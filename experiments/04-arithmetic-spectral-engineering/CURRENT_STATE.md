@@ -54,3 +54,49 @@ G4 decision: GO for a single next validation only on passing G0–G3; otherwise 
 
 ## Governance
 One active objective. Preserve exact statements, assumptions, source, results, negative results, and literature collisions before any new branch of inquiry. Change this checkpoint only on a concrete result, contradiction, or decision gate. Do not silently revise earlier claims; append dated correction with rationale. Existing experiments remain untouched. This branch is exploratory and not merged into main. 
+
+## 2026-12-06 — G0/G1 audit and O1 disposition (supersedes previous active-status line)
+**Status: FROZEN / NO-GO for continued optimization or manuscript on current evidence.** One bounded resource-law candidate was evaluated in the course of G1. It is known in substance and quantitatively noncompetitive; the G3 gate fails for this candidate. This is not an impossibility theorem for all tighter bounds or architectures. Reopen only on a specific mathematically distinct candidate, concrete error, or substantive new evidence. No new optimization, hardware or publication claims.
+
+### G0 — PASS for frozen baseline (not global optimization replay)
+Archive SHA-256: 460341313bcbf6e4b90088bd105eef9d2114378583553536262292376be58ac2 (gedanken_experiment_04_checkpoint_2026-12-06.zip, preserved separately; not uploaded to GitHub). All 19 payload hashes match the manifest and local originals. Python 3.13.5, numpy 2.3.5, scipy 1.17.0, pandas 2.2.3. Reproducible verifier: [verify_frozen_filters.py](verify_frozen_filters.py), with frozen winning inputs embedded, optional original archive for the full audit. Local execution with archive passed 48 design constraints (42 Phase IV + 6 refinements), independently bracketed all training minima and checked holdout consistency, and replayed six original enclosures with maximum discrepancy 1.208e-13 dB. This is not a rerun of the optimization search or all early-phase simulations.
+
+Independent enclosure: Fourier series implies abs(R''(f)) <= M=2(10/ln10) pi^2 sum_i A_i tau_i^2, using consistent frequency/time units. For a uniform grid of spacing h, piecewise-linear interpolation error <= M h^2/8; hence min(sample R)-M h^2/8 <= min_continuous R <= min(sample R). h=0.01 GHz. The archived winner enclosures and independent brackets overlap, all within 0.02 dB. Not outward-rounded interval arithmetic.
+
+N | independent training R_min enclosure (dB) | holdout enclosure (dB) | FWHM (GHz)
+6 | [18.755354219,18.755363677] | [8.856393077,8.856402535] | 5.844957138
+8 | [24.508876496,24.508888943] | [7.846230416,7.846242863] | 5.052005128
+12 | [31.904716083,31.904734003] | [22.672479922,22.672497843] | 4.178699597
+
+C01–C06 analytical review: C01 follows by averaging distinct cosine frequencies; C02 by geometric-series convolution and unique factorization; C03 by uniform torus averaging; C04 by sin(pi d)>=2d for 0<=d<=1/2 and log concavity; the refinement uses concavity of sin^2(pi sqrt(z)) on [0,1/4] (derivative proportional to sinc(2pi sqrt(z)), decreasing on [0,pi]), followed by monotone concave log. C05 uses simultaneous recurrence (commensurate cases repeat exactly; incommensurate cases have arbitrarily late approximate recurrence). C06 follows by absolutely convergent Fourier series and endpoint sine bound. No contradictions found in these model-specific derivations. The above does not independently verify priority.
+
+### G1 — known-theory boundary
+- H. W. Bode, Relations Between Attenuation and Phase in Feedback Amplifier Design (1940), https://doi.org/10.1002/j.1538-7305.1940.tb00839.x; J. Bechhoefer, Kramers-Kronig, Bode, and the meaning of zero (2011), https://arxiv.org/abs/1107.0071, Section III Eq. (4) and Section V pure-delay example, full text inspected. Minimum-phase logarithmic magnitude fixes phase via Hilbert transform; taking the zero-frequency slope yields the weighted attenuation identity below. Pure reference delays and all-pass contributions are not determined by magnitude. This is a direct known-theory collision, not a new resource theorem.
+- R. M. Fano, Theoretical limitations on the broadband matching of arbitrary impedances (1950), https://www.sciencedirect.com/science/article/pii/0016003250900068 ; MIT thesis https://hdl.handle.net/1721.1/12909. Abstract/metadata inspected; Fano's log-reflection integrals concern matching a prescribed load, not normalized drop-port transmission. Do not equate the two without mapping physical ports and load conditions.
+- D. A. B. Miller, Fundamental Limit to Linear One-Dimensional Slow Light Structures, PRL 99 203903 (2007), https://doi.org/10.1103/PhysRevLett.99.203903. Abstract inspected: bounds number of delayed bits by length in wavelengths and maximum relative dielectric contrast. Distinct spatial/material resources, not the present lumped-delay model. Full theorem comparison not completed.
+- O. Schwelb, Transmission, Group Delay, and Dispersion in Single-Ring Optical Resonators and Add/Drop Filters (2004), https://doi.org/10.1109/JLT.2004.827666; W. Bogaerts et al., Silicon microring resonators (2012), https://doi.org/10.1002/lpor.201100017. Abstracts inspected: ring transmission, phase/group delay, circulating field, coupling/loss are established. No novelty for basic ring physical model.
+- Wavelength Tunable Matched-Pair Vernier Multi-Ring Filters Using Derivative-Free Optimization Algorithms (2020), https://ieeexplore.ieee.org/abstract/document/9007434. Abstract indexed: O-band silicon filter with 52 dB out-of-band extinction and FSR >100 nm. Different architecture/constraints; not a matched comparison. No engineering superiority claim.
+- C06 constant mean follows also from elementary Jensen/unit-circle log averaging: for 0<r<1, mean ln|1-r exp(i theta)|=0. No new Bode/Jensen claim.
+Access limitation: several full primary articles are paywalled or not retrievable; only the Bode/Bechhoefer collision was inspected at equation level. This audit supports a negative disposition for the tested candidate, not exhaustive novelty clearance.
+
+### O1 resource candidate — known Bode-type sum rule, exact in retained model
+Let omega=2pi f; excess delay G=-d(arg H)/d omega at omega=0 for the reference transfer H as defined above, with no added pure propagation delay. Direct differentiation gives G=sum_i tau_i r_i/(1-r_i). Use the nonnegative Fourier representation R(f)=(20/ln10)sum_i sum_{k>=1}(r_i^k/k)[1-cos(2pi k f tau_i)]. Tonelli and integral_0^infty (1-cos(a f))/f^2 df=pi|a|/2 yield exact identity:
+integral_0^infty R(f)/f^2 df = (20 pi^2/ln10) G.
+f in Hz and G in seconds. At f=0 the integrand has finite limit; at infinity R is bounded. This is the zero-frequency slope of classical minimum-phase Bode gain-phase relation, with our Fourier sign and dB convention. No RH/primes required.
+For 0<a<b, R>=0 and R>=R_min on [a,b] imply
+R_min <= (20 pi^2/ln10) G/(1/a-1/b).
+Equivalently, G >= (ln10/(20 pi^2)) R_min(1/a-1/b). A pure transit delay changes measured group delay without changing R; subtract the reference delay, and do not apply equality to arbitrary non-minimum-phase devices.
+Physical realization example (not architecture-independent): lossless symmetric traveling-wave add-drop ring with two identical directional couplers, real through amplitude sqrt(r), cross amplitude magnitude sqrt(1-r), half round-trip transit each. Resonant drop power is unity; drop transfer differs from H_i by constant phase and exp(-i omega tau_i/2). Circulating powers after first and second coupler are P_in/(1-r) and r P_in/(1-r) respectively. With energy per unit length P/v_g in a nondispersive ring, U_i/P_in=(tau_i/2)(1+r)/(1-r)=tau_i/2+tau_i r/(1-r). Ideal reflection-free cascade on resonance passes P_in at every drop port, so total ring energy divided by input power is sum_i tau_i/2+G. This excludes interconnect energy, loss, dispersion and other architectures. For r->0, excess delay and rejection vanish, while direct half-trip energy remains; for r->1, G diverges and the identity remains valid for each r<1. A pure added transit delay is an explicit counterexample to using arbitrary measured delay as an equality resource.
+Frozen winners, same stopband 25–2000 GHz:
+N | G (ps) | ring U/P (ps, ideal symmetric model) | C06 design-specific upper limit (dB) | Bode-type upper limit (dB)
+6 |75.296576|126.846336|33.759280|163.415099
+8 |94.177515|174.615537|38.443575|204.392137
+12|125.185209|273.361707|45.565614|271.687699
+The Bode-type bound is much weaker than even the uniform C06 limits (33.994,38.772,46.024 dB). The weighted integral is dominated by near-carrier attenuation; it cannot provide a tight far-detuned stopband constraint in these cases. Measured excess delay may still be informative for other specifications; this does not rule out a mathematically different joint resource bound.
+
+### Gate decision
+G0 PASS (frozen designs, not optimization re-execution; float enclosures).
+G1 direct collision for basic gain-phase resource identity; wider prior-art clearance incomplete.
+G2 exact model-specific physical interpretation and candidate bound derived; known in substance.
+G3 FAIL: 0/3 frozen cases improve C06 by >=1 dB, no qualitatively distinct new impossibility established.
+G4 NO-GO for tested O1; freeze. Do not convert this negative result into another arbitrary parameter sweep. No publication or fabrication. No external compute expenditure. Existing Experiments 01–03 and main unchanged. No manuscript/CI validation claim.
