@@ -160,3 +160,7 @@ Proof and frozen quadrature protocol [NEAR_CONTACT_THEOREM.md](NEAR_CONTACT_THEO
 **Negative/limits:** Highest first-order transition not the original low-T branch (which stays continuous); new transitions become arbitrarily weak. At tangency no first-order thermal energy jump; other singularities not ruled out. No general isolated melting instability or actual continuum material result. Fixed total-energy cutoff not extensive. Reentrance, fold scaling, exact decoration, Potts theorem and free-energy norm bounds are prior art; specific resource/observation combination not novelty cleared. No experimental or CI certification.
 
 **Decision:** GO for bounded-resource instability and resolution-aware theorem; NO-GO for manuscript. Next quantify effect of minimum latent heat, transition separation and observation resolution; investigate sharpness and physically realistic isolated branch prediction. Preserve separate continuum track, no repeated failed NPT optimization.
+
+## 2026-12-07T23:16:56Z — bounded-resource proof audit correction
+
+Commit d62bafe996b98cd666a3073700a6f56a010ed053 records dated addendum: coarse exponential bounds imply K(.035,100)>1.523 (lower expression 1.5239746285905174), not >1.525. Both exceed Kc. Actual calculated K=1.5256623282539812 unchanged; threshold proof and conclusions unaffected. No silent rewrite.
