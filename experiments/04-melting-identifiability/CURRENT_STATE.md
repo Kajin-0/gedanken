@@ -1,0 +1,62 @@
+# Microscopic Identifiability and Analytical Prediction of Equilibrium Melting
+
+Date: 2026-12-07. Exploratory theory checkpoint. No publication or priority claim. No new spending. No author-identifying information in research text.
+
+## Objective and stopping rule
+
+Determine whether static microscopic descriptors uniquely identify equilibrium melting, quantify the irreducible error when they do not, and then seek sufficient information or controlled analytical bounds. Target a substantial, independently falsifiable result rather than a new fitted melting criterion. Do not claim an exact solution for arbitrary compounds. Stop or redirect if the result is already known or quantitatively negligible.
+
+## Assumptions and scope
+
+Classical identical particles in 3D, stable tempered isotropic pair potential v0, fixed pressure P, periodic reference crystal with finite basis and locally finite shell-distance set D. The reference is a T=0 enthalpy minimizer at P. Assume an isolated first-order solid/liquid coexistence at T0>0, positive entropy jump per particle ds, and differentiable phase free-energy branches for admissible small potential perturbations, persisting as equilibrium phases without intervening phases. These are hypotheses, not an existence proof for a continuum crystal or its melting transition. The reference crystal need not have the same density as the finite-temperature crystal.
+
+Define the radial pair measure mu_a(B) = lim (1/N) E_a[sum_{i<j} 1(r_ij in B)] at coexistence for phase a. In the usual homogeneous/radially averaged notation d mu_a = 2 pi rho_a r^2 g_a(r) dr. Assume locally finite, absolutely continuous measures at T0 (no rigid distance constraints). Let nu = mu_l - mu_s. Let J be a bounded open radial set avoiding D, with closure away from D and r=0. w is a smooth compactly supported function on J, 0 <= w <= 1, and lambda >= 0 has energy units.
+
+## Derivation: static invisibility and melting response
+
+Set v_lambda = v0 + lambda w. All derivatives of w vanish at every distance in D. Every finite-order static displacement/strain derivative of the reference energy is unchanged; the complete harmonic dynamical matrix and all local force constants are identical, as are reference energy and pressure. The reference enthalpy remains a global minimizer: the perturbation is nonnegative for every configuration and exactly zero at the reference. Stability and tempering are preserved by a bounded, nonnegative, compactly supported addition. This is a C-infinity construction, not a real-analytic all-orders potential construction. It does not preserve finite-temperature phonon renormalization, quantum zero-point energy, defect energies, or a finite region of arbitrary homogeneous strain independent of w.
+
+Use Gibbs free energy per particle g_a. In a differentiable phase, partial_lambda g_a = integral w d mu_a, and partial_T g_a = -s_a. Implicit differentiation of g_l-g_s=0 yields
+
+    dT_m/dlambda at 0+ = (integral w d nu)/ds.
+
+This is Hamiltonian Gibbs-Duhem integration, established by Sturgeon and Laird (2000), not original.
+
+### Conditional identifiability theorem
+
+If nu is nonzero off D, there exists a nonnegative smooth compactly supported w in some bounded interval avoiding D with integral w d nu != 0. Proof: D is locally finite, its complement is a countable union of open intervals, and finite signed Radon measures are separated by smooth compactly supported tests; decompose a signed test into a difference of nonnegative smooth tests using a nonnegative smooth dominating envelope. Normalize the successful test to <=1. The above derivative is nonzero, so for sufficiently small positive lambda the coexistence temperature differs despite exact equality of every static local derivative and preservation of the classical ground-state crystal. Thus no universal map using only these static reference data can be exact on any admissible class containing the constructed pair.
+
+Sufficient physical condition: if rho_l != rho_s and mu_a([0,R])/(2 pi R^3/3) -> rho_a as R -> infinity (large-ball neighbor-count law), then nu is nonzero. Absolute continuity gives nu(D)=0. Hence a shell-avoiding perturbation exists. This uses a stated large-ball assumption; it does not guarantee the perturbation is within a prescribed short interaction range. Equal densities require a separate test of nu. If nu=0, first-order pair perturbations are blind; higher correlations or higher response order may matter.
+
+### Sharp local ambiguity over bounded perturbations
+
+For fixed J, write nu=nu_plus-nu_minus as Jordan decomposition. Over w in C_c^infty(J), 0<=w<=1, the infimum and supremum of integral w d nu are -nu_minus(J) and nu_plus(J). Radon regularity and smooth approximation of positive/negative sets prove sharpness (supremum may not be attained). Consequently the diameter of attainable one-sided first-order melting slopes is |nu|(J)/ds. For a predictor depending only on the identical static data and a known perturbation amplitude lambda, any two fixed smooth near-extremizers yield a worst-case absolute error >= half their melting-temperature separation. For the resulting worst-case error E(lambda), liminf as lambda->0+ of E(lambda)/lambda >= |nu|(J)/(2 ds), provided all those perturbations remain admissible. This lower bound uses fixed near-extremizers before taking the small-amplitude limit; no uniform remainder or finite-lambda sharpness is assumed. Units: nu is pairs per particle, ds is energy per particle per kelvin, lambda is energy. This is an information bound, not an absolute melting-temperature prediction.
+
+For radial densities the sensitivity kernel is K(r)=2 pi r^2 [rho_l g_l(r)-rho_s g_s(r)]/ds. Do not omit the distinct phase densities at fixed P. Testable slope sign and magnitude follow from independently measured or computed pair correlations and latent entropy at coexistence, without fitting perturbed melting data. Colloids with tunable pair potentials are a possible validation platform; no actual experiment or simulation has been performed.
+
+## Claim ledger
+
+- Standard microscopic free-energy crossing and Hamiltonian coexistence derivative: established prior art.
+- Static invisibility with nonnegative shell-avoiding smooth pair bump and conditional nonidentifiability: derived here, conditional on phase regularity and nonzero radial pair contrast; novelty unverified.
+- Local total-variation/minimax bound: derived here by standard measure duality; novelty and practical strength unverified.
+- Arbitrary actual Coulomb compounds, quantum nuclear ground-state equivalence, all-order analytic potentials, universal closed form, finite-amplitude lower bound, and independently verified numerical predictions: NOT established.
+- Diagram in discussion is schematic only; exact construction is defined by the equations above.
+
+## Initial literature ledger and collision boundary
+
+1. Sturgeon and Laird, Phys. Rev. B 62, 14720 (2000), https://doi.org/10.1103/PhysRevB.62.14720 ; https://arxiv.org/abs/cond-mat/0006390 . Explicit mechanical fitting vs melting mismatch and parameter-dependent coexistence response. Strong collision with broad original idea.
+2. Henderson, Phys. Lett. A 49, 197 (1974), https://doi.org/10.1016/0375-9601(74)90847-0 ; rigorous modern discussion https://arxiv.org/abs/1903.03317 . Full equilibrium correlation inverse problem, not static shell data.
+3. Pedersen et al., Nat. Commun. 7, 12386 (2016), https://doi.org/10.1038/ncomms12386 . Hidden scale invariance, anchored coexistence predictions.
+4. Wang et al., J. Chem. Phys. 153, 124106 (2020), https://ui.adsabs.harvard.edu/abs/2020JChPh.153l4106W/abstract . Practical inverse pair-statistics ambiguity.
+5. Melting Is Well-Known, but Is It Also Well-Understood? Chem. Rev. (2023), https://doi.org/10.1021/acs.chemrev.3c00489 .
+6. Breadth versus depth: Interactions that stabilize particle assemblies to changes in density or temperature (2016), https://doi.org/10.1063/1.4942117 . Ground-state inverse design vs thermal stability.
+7. Inverse Thermodynamics: Designing Interactions for Targeted Phase Behavior (2025), https://doi.org/10.1021/acs.jpcb.5c04056 . Targeted phase behavior via designed potentials.
+
+Initial search only; no exhaustive priority clearance. Read full closest works before manuscript consideration.
+
+## Next decision gates
+
+1. Establish explicit pair-potential witness with actual coexistence data or rigorous phase existence. Do not conflate a two-state toy model with continuum melting. Choose a reproducible baseline (e.g. a classical Lennard-Jones crystal/liquid at specified P); verify reference shell geometry, stability, phase selection and independent free energy. Freeze perturbation from baseline correlations only, then test held-out positive amplitudes. Use zero-cost sources/CPU and record uncertainty.
+2. Quantify short-range ambiguity, with bounded force/curvature as well as energy so near-shell arbitrarily steep bumps do not artificially inflate the result. Seek sharp constrained dual certificates and finite-amplitude error bounds. Compare against known potential fitting/inverse thermodynamics.
+3. Pursue constructive side: determine which additional nonlocal data close the ambiguity, and derive certified free-energy/melting intervals without fitting experimental melting values. Explore multispecies and quantum extensions separately.
+4. GO for theory only. NO-GO for manuscript until a quantitatively material result, explicit validity checks, literature collision audit, and adversarial review are complete. No CI or numeric validation claimed for this analytic note.
