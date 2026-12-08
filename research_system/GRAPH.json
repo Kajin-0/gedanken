@@ -4588,6 +4588,101 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a8-uniform-holder-concentration",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "be3a44639b286b407ae5fe2e09a1c6c499dfcd6e",
+        "path": "experiments/06-arithmetic-physical-predictability/A8_QUANTITATIVE_BOUNDARY_CONCENTRATION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Averaged boundary spectral concentration C_M(eps)<=K[eps^alpha+exp(-kappa(M-1))] uniformly in the bounded nonstationary independent binary bath family. Half-line concentration <=K eps^alpha. Proof via paired SL2 transfer growth and orthogonal-polynomial spectral weight.",
+      "scope": "A5–A7 positive fixed-strength Jacobi chain, p_i in[p0,1-p0] fixed p0>0; a,h,J compact positive boxes. Constants existential, not numerically certified. Does not establish absolute continuity or pointwise Fourier decay.",
+      "evidence": "Archived A8 analytical proof, imported GK theorem assumptions checked, and 1961 executed finite diagnostics; no numeric uniform constants or independent verification.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Quantitative local boundary estimate with finite-size correction; known random-matrix theorem and polynomial method, priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof, primary GK theorem pages checked, finite regression; closest priority audit incomplete.",
+        "next_step": "Audit closest boundary-measure results; consider a finite-block certified growth bound or operational side-information theorem.",
+        "blocker": "No extracted numerical constants or independent verification.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit closest boundary-measure results; consider a finite-block certified growth bound or operational side-information theorem.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No certified uniform constants or calibrated next-step forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a8-uniform-recurrence-rate",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "be3a44639b286b407ae5fe2e09a1c6c499dfcd6e",
+        "path": "experiments/06-arithmetic-physical-predictability/A8_QUANTITATIVE_BOUNDARY_CONCENTRATION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Triangular Fourier window yields uniform R_eta,M(s,T)<=min(1,2K[A_alpha T^-alpha+A_0 exp(-kappa(M-1))]/(1-2eta)^2), eta<1/2. Preserves spectral Holder exponent; no generic spectrum requirement.",
+      "scope": "A6 prepared boundary channel, A8 binary bath; dimensionless window length T>0, arbitrary start; no first-return or pointwise nonrecurrence claim.",
+      "evidence": "Archived A8 analytical proof, imported GK theorem assumptions checked, and 1961 executed finite diagnostics; no numeric uniform constants or independent verification.",
+      "depends_on": [
+        "predictability.a8-uniform-holder-concentration",
+        "predictability.a6-spectral-measure-obstruction"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Converts uniform spectral regularity into quantitative operational recurrence-density suppression; contrast deterministic engineered arbitrary memory horizons, not general equilibration.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof, primary GK theorem pages checked, finite regression; closest priority audit incomplete.",
+        "next_step": "Derive side-information/time tradeoff for explicitly specified bath-record protocol.",
+        "blocker": "No sharpness or numeric constants; novelty and independent audit outstanding.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Derive side-information/time tradeoff for explicitly specified bath-record protocol.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No certified uniform constants or calibrated next-step forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -5400,6 +5495,24 @@
       "to": "predictability.a6-spectral-measure-obstruction",
       "type": "analogizes",
       "note": "Finite spectral observability and long-time behavior can separate; different models and observables, no implication."
+    },
+    {
+      "from": "predictability.a8-uniform-holder-concentration",
+      "to": "predictability.a7-binary-atomlessness",
+      "type": "implies",
+      "note": "Power concentration in infinite chain implies atomlessness for the same parameter family, using an established random-product theorem rather than elementary tail-influence proof."
+    },
+    {
+      "from": "predictability.a8-uniform-recurrence-rate",
+      "to": "predictability.a7-uniform-recurrence-density",
+      "type": "implies",
+      "note": "Explicit functional dependence strengthens joint-limit result, constants not numerically certified."
+    },
+    {
+      "from": "predictability.a8-uniform-recurrence-rate",
+      "to": "thermalization.arbitrary-memory-horizons",
+      "type": "analogizes",
+      "note": "Contrasting spectral regularity and memory horizons in distinct models. Independent nondegenerate binary disorder supplies a uniform rate absent in engineered deterministic reservoirs; no logical contradiction or proof dependency."
     }
   ]
 }
