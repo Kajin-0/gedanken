@@ -88,7 +88,7 @@ for _ in range(240):
     counts['dual_certificate']+=1
 
 for _ in range(160):
-    n=12; d=int(rng.integers(1,7)); r=int(rng.integers(1,n+1))
+    n=12; d=int(rng.integers(1,7)); r=int(rng.integers(1,n+1));
     V=np.linalg.qr(random_matrix(n,d))[0]; A=np.linalg.qr(random_matrix(n,r))[0]; P=A@A.conj().T
     X=P@V; U,w,Yh=np.linalg.svd(X,full_matrices=False); pos=w>1e-10
     W=(U[:,pos])@Yh[pos,:]; Q=V.conj().T@P@V
