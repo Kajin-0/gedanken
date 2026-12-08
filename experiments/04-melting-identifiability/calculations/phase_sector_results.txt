@@ -1,0 +1,8 @@
+Python 3.13.5
+N=16 pure_weight=0.0555555555556 residual=0.888888888889 minus_log_p_per_site=0.180648234869 pressure_bound=0.241950063182
+N=64 pure_weight=0.00387596899225 residual=0.992248062016 minus_log_p_per_site=0.0867649935144 pressure_bound=0.10380921458
+N=256 pure_weight=1.52583234154e-05 residual=0.999969483353 minus_log_p_per_site=0.0433218179925 pressure_bound=0.0476131530376
+N=1024 pure_weight=2.32830643545e-10 residual=0.999999999534 minus_log_p_per_site=0.021660849393 pressure_bound=0.0227337129557
+N=4096 pure_weight=5.42101086243e-20 residual=1 minus_log_p_per_site=0.0108304246962 pressure_bound=0.011098640587
+N=16384 pure_weight=2.93873587706e-39 residual=1 minus_log_p_per_site=0.00541521234812 pressure_bound=0.00548226632082
+comparisons 1944 max_positive_violation 0
