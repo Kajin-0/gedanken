@@ -4961,6 +4961,147 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a10-optimal-final-decoder",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "a2226e0ba06888da4a9ec2ddbd45d2fc9dec0a50",
+        "path": "experiments/06-arithmetic-physical-predictability/A10_QUANTUM_RECOVERY_AND_ECHO.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For prepared boundary qubit evolving in conserved bath Y, retain ell active spins and a d-dimensional cq bath record sigma_y. With q=E||v_y||² and X=E v_y tensor sigma_y, the optimal deterministic final recovery Bell fidelity is exactly (1+q+2||X||_1)/4, achieved by a polar-isometry syndrome decoder.",
+      "scope": "Vacuum plus one excitation, record independent of probe input; nonorthogonal quantum label records permitted; arbitrary final CPTP decoder; Bell overlap rather than exact diamond optimum. No active intervention or input bypass.",
+      "evidence": "A10 analytic proof and final 1420 executed finite diagnostics with matching source hash; no independent reconstruction or experiments.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Exact operational decomposition into escape probability and recoverable coherence; known polar and recovery ingredients, originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A10 derivation, scoped dependency checks and finite diagnostics; primary searches at abstract/statement level, full novelty audit incomplete.",
+        "next_step": "Audit closest exact recovery formulas and use optimum in a genuinely restricted control problem.",
+        "blocker": "Independent reconstruction and full priority audit open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit closest exact recovery formulas and use optimum in a genuinely restricted control problem.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast for more general control/physical resource protocol."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a10-quantum-record-converse",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "a2226e0ba06888da4a9ec2ddbd45d2fc9dec0a50",
+        "path": "experiments/06-arithmetic-physical-predictability/A10_QUANTUM_RECOVERY_AND_ECHO.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For fixed time-independent cq bath record and ell retained sites, define Q2=E Tr(sigma_y rho^-1 sigma_y)<=d and prior spectral Fourier norm bound B(T). Under timing density <=A, Pr(F_opt>=1-eta)<=min(1,A ell Q2 B(T)/(1-2eta)^2), eta<1/2; mean F_opt<=1/2+sqrt(A ell Q2 B(T))/2. A8 implies logarithmic combined log d+log ell+log A resource necessity in infinite chain.",
+      "scope": "Prepared boundary probe; arbitrary final decoder including actual-time dependence, no dynamic control; timing sampled independently of hidden label; fixed record encoder across times; no general coherent bath interaction, no Holevo lower bound. A8 constants existential.",
+      "evidence": "A10 analytic proof and final 1420 executed finite diagnostics with matching source hash; no independent reconstruction or experiments.",
+      "depends_on": [
+        "predictability.a10-optimal-final-decoder",
+        "predictability.a8-uniform-holder-concentration"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Extends spectral-information obstruction beyond passive recurrence to arbitrary deterministic final quantum recovery with bounded coherent record and spatial access.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A10 derivation, scoped dependency checks and finite diagnostics; primary searches at abstract/statement level, full novelty audit incomplete.",
+        "next_step": "Test genuinely spatially restricted active control or matching partial record protocol.",
+        "blocker": "No actual-chain achievability, certified constants or priority clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Test genuinely spatially restricted active control or matching partial record protocol.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast for more general control/physical resource protocol."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a10-global-echo-scope",
+      "campaign": "arithmetic-predictability",
+      "kind": "counterexample",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "a2226e0ba06888da4a9ec2ddbd45d2fc9dec0a50",
+        "path": "experiments/06-arithmetic-physical-predictability/A10_QUANTUM_RECOVERY_AND_ECHO.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For finite A5 bipartite exchange chain, alternating X and ZX pulses W satisfy W* K W=S_B-K with S_B bath-only commuting with K. Thus W*U(t2)W U(t1)=exp(-2pi i t2 S_B)U(t1-t2), giving exact active recovery at matched durations with zero bath information and two ideal global pulse layers.",
+      "scope": "All active sites controlled; conserved bath; ideal instantaneous pulses, bipartite exchange, no extra ZZ/dynamic bath; arbitrary active inputs and ancilla. Common timing error cancels, differential mismatch remains. Not a counterexample to no-control A9/A10 assumptions.",
+      "evidence": "A10 analytic proof and final 1420 executed finite diagnostics with matching source hash; no independent reconstruction or experiments.",
+      "depends_on": [],
+      "significance": {
+        "potential": 1,
+        "achieved": null,
+        "rationale": "Known Loschmidt echo principle; explicit model-specific scope counterexample prevents extrapolating passive information necessity to unrestricted reversal.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 0,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A10 derivation, scoped dependency checks and finite diagnostics; primary searches at abstract/statement level, full novelty audit incomplete.",
+        "next_step": "Investigate spatially restricted echo with explicit locality and pulse-error resources.",
+        "blocker": "Established sign-inversion mechanism; no independent novelty claim.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Investigate spatially restricted echo with explicit locality and pulse-error resources.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast for more general control/physical resource protocol."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -5821,6 +5962,24 @@
       "to": "arithmetic.b23-local-relaxation-dark-threshold",
       "type": "depends_on",
       "note": "B24 uses preceding trial and dark-output vacuum projection arguments with a dephasing correction."
+    },
+    {
+      "from": "predictability.a10-quantum-record-converse",
+      "to": "predictability.a10-optimal-final-decoder",
+      "type": "depends_on",
+      "note": "Exact Bell recovery formula forces recoverable coherence to be large for high fidelity."
+    },
+    {
+      "from": "predictability.a10-quantum-record-converse",
+      "to": "predictability.a9-information-timing-converse",
+      "type": "analogizes",
+      "note": "Parallel spectral Fourier resource converse for fixed quantum record, retained spins and arbitrary final decoder. Timing assumptions differ, not a logical generalization of record-dependent scheduling."
+    },
+    {
+      "from": "predictability.a10-global-echo-scope",
+      "to": "predictability.a10-quantum-record-converse",
+      "type": "restricts",
+      "note": "Active Hamiltonian reversal evades the no-intervention protocol; does not contradict scoped final-recovery bound."
     }
   ]
 }
