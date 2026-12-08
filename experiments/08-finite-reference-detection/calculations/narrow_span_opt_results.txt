@@ -1,0 +1,14 @@
+start_utc 2026-12-08T21:51:59.594466+00:00
+500 random complex covariant instruments, variable input/output degeneracies PASS; max completeness error 1.48e-15; max positive frontier violation 0; min slack 0.0278
+246 explicit optimal four-Kraus instrument cases PASS; max absolute error 6.38e-16
+a=0.25 exact N=1 budget=4 gap=3 corrected_gap=1.61371
+a=0.2 exact N=2 budget=6.25 gap=4.25 corrected_gap=2.41742
+a=0.15 exact N=6 budget=11.1111 gap=5.11111 corrected_gap=2.70317
+a=0.1 exact N=20 budget=25 gap=5 corrected_gap=1.78112
+a=0.05 exact N=93 budget=100 gap=7 corrected_gap=2.39483
+a=0.02 exact N=616 budget=625 gap=9 corrected_gap=2.56225
+a=0.01 exact N=2490 budget=2500 gap=10 corrected_gap=2.17595
+a=0.005 exact N=9989 budget=10000 gap=11 corrected_gap=1.78966
+a=0.001 exact N=249985 budget=250000 gap=15 corrected_gap=2.57078
+9 forward/backward lifetime recurrences PASS
+end_utc 2026-12-08T21:52:00.086251+00:00
