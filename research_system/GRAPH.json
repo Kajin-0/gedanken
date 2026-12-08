@@ -1148,6 +1148,86 @@
       ],
       "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b13-nonlinear-bandwidth-resource",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Finite-band exact number-conserving Hamiltonian gives F<=2 min(M r_B,K_e y_B,sqrt(M K_e x_B)), x_B=min(k_s L,Lambda_s L²), y_B=min(k_r L,Lambda_r L²), r_B=min(1,x_B)min(1,y_B).",
+      "scope": "Hard M source photons, ground material Q<=K, lowering vector sum sigma_i*sigma_i<=Q, vacuum other reservoirs, no direct path; exact source interference and Parseval. Global receiver occupation, no irreversible loss floor or general matching nonlinear lower.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_no_new_nonlinear_simulation",
+      "source": {
+        "commit": "910798b6b47a8c7c8a8f49e83a10dd9e7cb9050b",
+        "path": "experiments/04-arithmetic-spectral-engineering/B13_BANDWIDTH_LATENCY_CROSSOVER_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b12-finite-band-photon-envelope"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b13-flat-band-crossover",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Resonant scalar flat symmetric bands, GL<=1/8, p=x_B y_B: p/500<=||T||²<=||T||_HS²<=p/2. Matched hard-one-photon phase Holevo Theta(p log(1+1/p)), number Theta(p); GL->0 joint limits give 4,3,2 latency exponents with exact coefficients.",
+      "scope": "One-excitation or linear sector, positive physical carrier, independently finite bands, ground/vacuum outside source; global receiver at L, no spatial detection; linear K>=M extension, not active saturation lower.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_26_scalar_crossover_diagnostics",
+      "source": {
+        "commit": "910798b6b47a8c7c8a8f49e83a10dd9e7cb9050b",
+        "path": "experiments/04-arithmetic-spectral-engineering/B13_BANDWIDTH_LATENCY_CROSSOVER_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b13-nonlinear-bandwidth-resource",
+        "arithmetic.b9-hard-photon-entropy",
+        "arithmetic.b10-hard-support-bosonic-code"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b13-controlled-markov-limit",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Flat symmetric scalar bands satisfy E_mem<=C sum(k_p/B_p)log(1+B_p L) and embedded ||T_B-T_M||_HS<=sqrt(k_s k_r)L[E_mem/sqrt2+sqrt(8/(pi B_s L))+sqrt(8/(pi B_r L))]. Hard-M linear channel and finite-D Holevo continuity follow.",
+      "scope": "Fixed finite observation or controlled joint scaling, all vacuum loss bands included in memory; no general strong nonlinear limit or uniform growing M,D, no localized detector. Markov approximation itself established prior art.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_four_broadband_comparisons",
+      "source": {
+        "commit": "910798b6b47a8c7c8a8f49e83a10dd9e7cb9050b",
+        "path": "experiments/04-arithmetic-spectral-engineering/B13_BANDWIDTH_LATENCY_CROSSOVER_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b13-flat-band-crossover"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b13-finite-band-loss-obstruction",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "Equal sharply truncated flat bands with any positive G have symmetric bound poles and positive time-averaged material survival, despite a nonzero carrier spectral decay rate. Finite-band rate cannot imply exact irreversible exponential decay for all time.",
+      "scope": "Scalar Friedrichs model, prepared excitation used only to test decay; bound-state physics established prior art. No contradiction of finite-window absolute Markov approximation.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_known_ingredient_boundary",
+      "source": {
+        "commit": "910798b6b47a8c7c8a8f49e83a10dd9e7cb9050b",
+        "path": "experiments/04-arithmetic-spectral-engineering/B13_BANDWIDTH_LATENCY_CROSSOVER_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
   "relationships": [
@@ -1684,6 +1764,48 @@
       "to": "arithmetic.b12-finite-band-photon-envelope",
       "type": "suggests",
       "note": "Microscopic spectral couplings motivate bandwidth-resolved non-Markov resource model."
+    },
+    {
+      "from": "arithmetic.b13-nonlinear-bandwidth-resource",
+      "to": "arithmetic.b12-finite-band-photon-envelope",
+      "type": "depends_on",
+      "note": "Retains finite-band excitation and source derivative upper, strengthens with exact source interference."
+    },
+    {
+      "from": "arithmetic.b13-flat-band-crossover",
+      "to": "arithmetic.b13-nonlinear-bandwidth-resource",
+      "type": "depends_on",
+      "note": "Bandwidth scales, hard-one-photon entropy and linear hard-M constructive codes."
+    },
+    {
+      "from": "arithmetic.b13-flat-band-crossover",
+      "to": "arithmetic.b9-hard-photon-entropy",
+      "type": "depends_on",
+      "note": "Bandwidth scales, hard-one-photon entropy and linear hard-M constructive codes."
+    },
+    {
+      "from": "arithmetic.b13-flat-band-crossover",
+      "to": "arithmetic.b10-hard-support-bosonic-code",
+      "type": "depends_on",
+      "note": "Bandwidth scales, hard-one-photon entropy and linear hard-M constructive codes."
+    },
+    {
+      "from": "arithmetic.b13-controlled-markov-limit",
+      "to": "arithmetic.b13-flat-band-crossover",
+      "type": "depends_on",
+      "note": "Uses exact scalar finite-window Volterra factorization."
+    },
+    {
+      "from": "arithmetic.b13-controlled-markov-limit",
+      "to": "arithmetic.b13-finite-band-loss-obstruction",
+      "type": "restricts",
+      "note": "Broadband finite-time convergence cannot be interpreted as irreversible all-time decay."
+    },
+    {
+      "from": "arithmetic.b11-sharp-active-throughput",
+      "to": "arithmetic.b13-nonlinear-bandwidth-resource",
+      "type": "analogizes",
+      "note": "Same lossless resource form with bandwidth-reduced scales; not a nonlinear convergence proof."
     }
   ]
 }
