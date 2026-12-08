@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "claims": [
+    {
+      "id": "melting.static-obstruction",
+      "campaign": "melting",
+      "kind": "counterexample",
+      "statement": "Shell-avoiding smooth nonnegative pair perturbations preserve all static local crystal derivatives while changing coexistence temperature under stated phase hypotheses.",
+      "scope": "Classical stable tempered isotropic pair potentials; differentiable persistent first-order coexistence; nonzero off-shell pair contrast; not universal Coulomb materials.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "indexed_source_only",
+      "source": {
+        "commit": "cda8da80af2489c217f2365fed706ae4f0370b1c",
+        "path": "experiments/04-melting-identifiability/CURRENT_STATE.md"
+      },
+      "depends_on": []
+    },
+    {
+      "id": "arithmetic.recurrence",
+      "campaign": "arithmetic-spectra",
+      "kind": "limitation",
+      "statement": "Finite stable nondispersive resonator cascades have arbitrarily late near-recurrences; no unlimited-bandwidth rejection guarantee.",
+      "scope": "Normalized all-pole ideal finite cascades; not a physical absolute throughput claim.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "indexed_source_only",
+      "source": {
+        "commit": "5da0f3f19068f205582c540d52cc0be5cb5441eb",
+        "path": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md"
+      },
+      "depends_on": []
+    },
+    {
+      "id": "thermalization.local-memory",
+      "campaign": "quantum-thermalization",
+      "kind": "counterexample",
+      "statement": "Matched first 2m bonds in dimerized and uniform-lead half-line hopping chains imply matching local moments through 4m+1 but different asymptotic boundary memory.",
+      "scope": "Bounded nonzero hopping, thermodynamic limit before long time; integrable local relaxation, not ETH or general thermalization.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "indexed_source_only",
+      "source": {
+        "commit": "afa6339e82852f033136dd3d5578c02a834911fc",
+        "path": "experiments/05-quantum-thermalization/CURRENT_STATE.md"
+      },
+      "depends_on": []
+    }
+  ],
+  "relationships": [
+    {
+      "from": "melting.static-obstruction",
+      "to": "thermalization.local-memory",
+      "type": "analogizes",
+      "note": "Finite/local descriptors can miss distinct macroscopic outcomes; not a proof, equivalence, general law, or dependency."
+    }
+  ]
+}
