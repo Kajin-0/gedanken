@@ -6548,6 +6548,52 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.multiphoton-noise-conversion",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "e0d1e05a9acfa9bb9517a296d6f278029fba7765",
+        "path": "experiments/07-rank-boundary-realizability/MULTIPHOTON_NOISE_CONVERSION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For full complex coherent displacement z on fixed positive-radius ball, target coherent Az plus ordered quadratic marks Psi(zz*), R=A*A+Psi*(I)<=I, and displaced noise tau_s=vac+s(W-Tr W vac)+o(s), W>=0 trace class nonvacuum and number-block-diagonal, optimal uniform half trace deficiency d_s/s->Tr W[I-Gamma(I-R)]. Scalar coefficient sum w_k[1-(1-eta)^k]; fixed mean noise alone does not bound coefficient below without particle cap.",
+      "scope": "Finite one-particle and mark spaces, full complex control, no incoming rare-mark factor, leading gauge-invariant perturbation. Arbitrary normal parameter-independent channels allowed. No finite-s optimality, cross-number coherence, restricted real control, mixed-target or mean dark-count claim.",
+      "evidence": "Complete same-agent proof using coherent diagonal uniqueness of baseline effect and passive loss upper; 50 explicit symmetric tensor loss checks,96 finite oscillator passive count-TV checks, six equal-mean examples; executed source/output blob hashes verified remotely.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Exact arbitrary-channel multiphoton first-order coefficient distinguishes noise statistics beyond occupation; standard coherent tomography and loss ingredients; full complex control restriction and novelty audit pending.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Full scoped analytical derivation and actual finite diagnostics, overlapping concurrent work reconciled; prior-art abstracts, CP03 and concurrent full proof read.",
+        "next_step": "Audit closest full proofs and seek mixed-target operational classification rather than routine noise variants.",
+        "blocker": "Known informational completeness and passive attenuation, no independent proof or comprehensive priority audit; full complex displacement assumption.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest prior-art comparison and higher-significance frontier selection",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -7618,6 +7664,12 @@
       "to": "rank-boundary.weak-noise-hybrid-conversion",
       "type": "suggests",
       "note": "Exact positive-occupation obstruction and zero-noise limit motivate the sharp quantitative conversion law; low-noise proof separately imports pure CP03 criterion."
+    },
+    {
+      "from": "rank-boundary.multiphoton-noise-conversion",
+      "to": "rank-boundary.weak-noise-hybrid-conversion",
+      "type": "generalizes",
+      "note": "Extends first-order noise to arbitrary number-sector populations under narrower full-complex/no-input-marks assumptions; proof self-contained and not a dependency on previous optimality theorem."
     }
   ]
 }
