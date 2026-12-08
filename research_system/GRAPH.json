@@ -6738,6 +6738,52 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.mixed-gaussian-mark-conversion",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "489ca0723472b427c1a78043b54f4c828f8caf8a",
+        "path": "experiments/07-rank-boundary-realizability/MIXED_GAUSSIAN_MARK_CONVERSION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For independently fully complex controlled coherent z and displaced faithful thermal w, independent real quadratic Poisson input G(v), exact (equiv zero uniform deficiency) conversion to a product fixed-covariance Gaussian and quadratic Poisson F requires and suffices F=Psi(zz*)+Phi(G(v)), both CP subchannels, R=Psi*(I), S=sqrt(I-R), target Gaussian mean X(x(Sz),x(w)) and Vout-X Vin X^T+i(Omega_out-X Omega_in X^T)/2>=0. In scalar phase-preserving case nout>=h^2 nin+max(0,g^2/(1-eta)+h^2-1).",
+      "scope": "Finite-mode independent full complex coherent/thermal controls and independent input mark controls, target conditional product; thermal input fixed strictly positive occupations; arbitrary normal CPTP. No shared-real-control classification, correlated output or quantitative finite-error bound.",
+      "evidence": "Analytic faithful-support/one-mark necessity, local informational completeness, no-mark Stinespring polar decomposition, Gaussian CP and passive split construction; actual 240 tensor,200 coherent filter,1000 covariance tests, remote source/output blob matches.",
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Exact joint mixed Gaussian/Poisson conversion criterion and sharp disturbance restriction even for non-Gaussian channels; narrower full complex controls; closest priority unknown.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped complete same-agent derivation, executed diagnostics, targeted literature search and established Gaussian CP and compactness tools; no independent audit.",
+        "next_step": "Closest theorem-level priority and hostile reconstruction, then test shared real controls or tied source marks.",
+        "blocker": "Informational completeness needs full independent complex displacement; known information-disturbance theory needs full comparison.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest prior-art/proof comparison and shared-control extension feasibility",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -7850,6 +7896,24 @@
       "to": "rank-boundary.faithful-sector-nonactivation",
       "type": "depends_on",
       "note": "Faithful source support argument and averaged pure hybrid jet extraction supply the simultaneous singular-sector constraints."
+    },
+    {
+      "from": "rank-boundary.mixed-gaussian-mark-conversion",
+      "to": "rank-boundary.three-sector-conversion",
+      "type": "analogizes",
+      "note": "Complementary quantum Gaussian output classification for independent full complex controls, not an implication for shared real classical settings."
+    },
+    {
+      "from": "rank-boundary.mixed-gaussian-mark-conversion",
+      "to": "rank-boundary.faithful-sector-nonactivation",
+      "type": "generalizes",
+      "note": "Faithful thermal factor can contribute to mixed Gaussian output but not to dark quadratic marks in this specified independent-control model."
+    },
+    {
+      "from": "rank-boundary.mixed-gaussian-mark-conversion",
+      "to": "rank-boundary.multiphoton-noise-conversion",
+      "type": "analogizes",
+      "note": "Both exploit local coherent diagonal uniqueness to constrain a photon-vacuum effect; no proof dependency."
     }
   ]
 }
