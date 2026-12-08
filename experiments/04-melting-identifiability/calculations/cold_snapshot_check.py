@@ -53,7 +53,7 @@ for b in map(mp.mpf,['2','4','6','8','12','20']):
     a0=mp.exp(n*mp.log1p(-p0));a1=mp.exp(n*mp.log1p(-p1))
     lo=a0/2; hi=(a0+1-a1)/2
     lower_mm=a0*a1/(a0+a1)
-    upper_mm=a0/(a0+a1) if a0+a1>=1 else a0
+    upper_mm=a0/(a0+a1) if a0+a1>=1 else max(a0,1-a1)
     assert lo<=hi and lower_mm<=upper_mm
     print('b',b,'p0',f(p0),'p1',f(p1),'ratio0',f(r0),'ratio1',f(r1),'n',n,'Bayes bracket',f(lo),f(hi),'minimax bracket',f(lower_mm),f(upper_mm))
     prev=(r0,r1)
