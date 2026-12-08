@@ -1,0 +1,9 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+compact polynomial p=2: two-hop integral exponent=11.99616843, limiting=12
+compact polynomial p=4: two-hop integral exponent=19.99209382, limiting=20
+compact polynomial p=8: two-hop integral exponent=35.98384605, limiting=36
+smooth bump: successive one-hop effective exponents=13.9521,28.3691,57.2161,114.92
+Weyl qubits scale=0.05 theta=0.06 Delta=0.04 receiver_D=0.000647360386 bound=0.0048
+Weyl qubits scale=0.2 theta=0.24 Delta=0.16 receiver_D=0.00982942104 bound=0.0768
+Weyl qubits scale=0.7 theta=0.84 Delta=0.56 receiver_D=0.0605448594 bound=0.9408
+PASS 3 compact-polynomial, 1 smooth-front, 3 Weyl-qubit diagnostics
