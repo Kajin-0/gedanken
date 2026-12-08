@@ -1,0 +1,17 @@
+Python 3.13.5 NumPy 2.3.5
+step terms 1 rank 2 factor error 0 min nonzero 0.149621026
+step terms 2 rank 4 factor error 2.77555756e-17 min nonzero 0.000248409902
+step terms 3 rank 6 factor error 2.22044605e-16 min nonzero 5.91374391e-05
+step terms 4 rank 8 factor error 4.4408921e-16 min nonzero 7.81568267e-06
+disjoint intervals 2 minimum diagonal 0.00217948915 off-diagonal max 8.77737892e-18
+disjoint intervals 4 minimum diagonal 0.000131494401 off-diagonal max 2.75666873e-18
+disjoint intervals 8 minimum diagonal 1.02179344e-05 off-diagonal max 1.98540102e-18
+jump 0.8 a 0.125 norm scaled 2.7925524 error scaled 0.43648721 error*norm^(1/3) 0.61466522
+jump 0.8 a 0.0625 norm scaled 2.8805261 error scaled 0.44278852 error*norm^(1/3) 0.63001896
+jump 0.8 a 0.03125 norm scaled 2.9251806 error scaled 0.44590871 error*norm^(1/3) 0.63772022
+jump 0.8 a 0.015625 norm scaled 2.9476273 error scaled 0.44746066 error*norm^(1/3) 0.64157246
+jump 1.570796 a 0.125 norm scaled 4.1350319 error scaled 0.62554888 error*norm^(1/3) 1.0040474
+jump 1.570796 a 0.0625 norm scaled 4.1390474 error scaled 0.6258266 error*norm^(1/3) 1.0048182
+jump 1.570796 a 0.03125 norm scaled 4.1400565 error scaled 0.62589608 error*norm^(1/3) 1.0050114
+jump 1.570796 a 0.015625 norm scaled 4.1403091 error scaled 0.62591345 error*norm^(1/3) 1.0050597
+PASS: four signed step ranks, three disjoint-block tests, eight jump-approximation designs
