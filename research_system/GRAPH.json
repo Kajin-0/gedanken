@@ -6656,7 +6656,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For original unknown iid binary localized half-line chain, one controlled site and finite local ancillas suffice at every finite storage t and positive annealed halfdiamond error eta: coherent extraction, isolate memory, identify finite prefix via A16, decode with cut-chain memory amplitude. Error <=1.5 r_N+2.5 eps+delta+zeta. At fixed eta, capture N independent of t, prefix n<=2 ln(1+t+Ns)/mu+O_eta(1), total duration polynomial in t; A12 lower yields ln(1+R_star(T,eta))=Theta(log T) for fixed eta<1/2, uniform-in-window recovery cap at fixed L=1. Exponents not matched.",
       "scope": "Static classical iid labels, vacuum/e1 encoding, known common parameters and storage time, no pre-storage control, ideal instantaneous swaps and protected decoupled quantum memory, ideal Ramsey readout and arbitrary local decoder. Annealed deterministic channel, no postselection. No exact finite-deadline or uniform worst-case all-y recovery, no hardware or CPU complexity guarantee.",
-      "evidence": "A17 analytical derivation and 720 executed finite diagnostics, archived matching source; primary protocol and monitored recurrence theorem compared at page level. No independent reconstruction.",
+      "evidence": "A17 analytical derivation and 720 executed finite diagnostics, archived matching source; primary protocol and monitored recurrence theorem compared at page level. No independent reconstruction. A18 audit archived at 223e06eb810281ed57cf8be48798b670866b9e51; same-agent M4 scoped integrated proof, 10446 existing diagnostic reruns and 1589 new checks. Achieved significance and originality remain unresolved.",
       "depends_on": [
         "predictability.a17-singular-coherent-capture",
         "predictability.a12-coupled-tail-recovery-duration",
@@ -6670,20 +6670,20 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 3,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof using A12, A16 and imported localization/monitored recurrence; direct prior overlap with 2006–2007 finite memory downloading, actual primary pages checked; comprehensive audit incomplete.",
-        "next_step": "Perform hostile integrated A12–A17 proof and closest full-text priority audit.",
-        "blocker": "No independent reconstruction, explicit numeric constants, optimal exponent, integrated feedback experiment or comprehensive novelty clearance.",
+        "basis": "A18 same-agent hostile reconstruction of integrated A17 and load-bearing A8/A9 Fourier/A10/A12/A16 proofs, actual imported theorem statements checked, archived diagnostic reruns and integrated finite feedback tests. Not independent reconstruction. Targeted full-text priority comparison, no comprehensive clearance.",
+        "next_step": "Independent proof reconstruction and broader priority comparison; pursue a sharper quantitative resource theorem only if consequential.",
+        "blocker": "No independent reconstruction, exact exponent, effective numerical constants, realistic hardware error model or comprehensive priority clearance.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Perform hostile integrated A12–A17 proof and closest full-text priority audit.",
-          "horizon": "next bounded cycle",
-          "rationale": "Requires hostile integrated audit and closest prior-art comparison."
+          "milestone": "Complete independent or formal reconstruction and broader originality audit.",
+          "horizon": "next bounded cycle; timing unknown",
+          "rationale": "Requires genuinely independent checking or formal certification and wider literature comparison."
         },
         "cost": {
           "inference_minutes": null,
@@ -6778,6 +6778,55 @@
           "milestone": "Closest prior-art/proof comparison and shared-control extension feasibility",
           "horizon": "next bounded research cycle; duration unknown",
           "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a18-multiscale-dressed-root-sensing",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "223e06eb810281ed57cf8be48798b670866b9e51",
+        "path": "experiments/06-arithmetic-physical-predictability/A18_HOSTILE_AUDIT_AND_MULTISCALE_SENSING.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Exact normalized dressed-frequency intervals for binary prefixes of depth k have gap at least e^-2 d_k/2 when g<=Delta/sqrt(k). Multiscale Ramsey phase unwrapping and A16 uniform-time instrument bound yield sufficient sensing duration O(d_k^-1 k² ln³(2+k)) at fixed errors, improving A17 upper exponent to 4 ln((Omega+B)/J)/mu with logarithmic factors (one sixth of previous exponent).",
+      "scope": "A16 static binary Jacobi ensemble, ideal local off-band probe, exact phase/timing and instantaneous controls, fixed target identification and conditional instrument errors. A17 recovery with protected memory; no matched polynomial exponent, hardware speedup, or novelty claim for standard phase estimation.",
+      "evidence": "A18 full derivation, 741 exact rational root-gap checks, 800 adversarial bounded mean-error unwrap tests, 48 finite integrated instrument/decoder checks, matching remote blob. Established robust phase estimation compared at statement level.",
+      "depends_on": [
+        "predictability.a16-dispersive-prefix-identification",
+        "predictability.a17-unknown-localized-recovery"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Useful quantitative refinement of a scoped recovery theorem; established multiscale phase estimation, novelty restricted to exact dressed-root separation and disturbance-compatible resource conversion.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete same-agent derivation, exact rational and finite feedback tests, prior robust phase estimation compared; no independent proof.",
+        "next_step": "Evaluate if matching lower exponent or effective constants warrant further work.",
+        "blocker": "No numerical localization constants, exact exponent or comprehensive novelty audit.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Identify consequential improvement beyond standard multiscale phase estimation.",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated probability."
         },
         "cost": {
           "inference_minutes": null,
@@ -7914,6 +7963,18 @@
       "to": "rank-boundary.multiphoton-noise-conversion",
       "type": "analogizes",
       "note": "Both exploit local coherent diagonal uniqueness to constrain a photon-vacuum effect; no proof dependency."
+    },
+    {
+      "from": "predictability.a18-multiscale-dressed-root-sensing",
+      "to": "predictability.a16-dispersive-prefix-identification",
+      "type": "depends_on",
+      "note": "Uses uniform-in-duration product-instrument bound and continued-fraction separation; exact dressed roots remove perturbative frequency bias."
+    },
+    {
+      "from": "predictability.a18-multiscale-dressed-root-sensing",
+      "to": "predictability.a17-unknown-localized-recovery",
+      "type": "depends_on",
+      "note": "Improves sufficient sensing and total recovery-time exponent in established capture-before-identification construction; does not match converse."
     }
   ]
 }
