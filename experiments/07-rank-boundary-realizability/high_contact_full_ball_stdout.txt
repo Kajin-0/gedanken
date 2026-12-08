@@ -1,0 +1,6 @@
+perturbed block factor/cross reconstruction: 5600 max scaled factor 28.010306436956014 max scaled cross 5.105573786390041
+exact normalized chain/terminal cases: 108
+near-chain perturbations: 3000 min terminal / target^p 0.005207447222322225
+majority calibration perturbation cases: 6000 max error/bound 0.7100006734333686
+positive exponent slack cases: 19 (m=2..20)
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T21:14:12.296641+00:00 PASS
