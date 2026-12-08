@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "indexed_on": "2026-12-07",
+  "indexed_on": "2026-12-08",
   "scope": "Branch-aware inventory, not exhaustive or a live status monitor. Resolve live head first, then read entrypoint on that branch; observed commits are immutable last-observed snapshots, not live heads. Frozen science references remain in campaign files.",
   "campaigns": [
     {
@@ -69,6 +69,17 @@
       "status": "explore",
       "next": "Seed only; audit novelty and verification; no ETH or general thermalization claim.",
       "entrypoint": "experiments/05-quantum-thermalization/CURRENT_STATE.md"
+    },
+    {
+      "id": "arithmetic-predictability",
+      "title": "Arithmetic Limits of Physical Predictability",
+      "repository": "Kajin-0/gedanken",
+      "branch": "research/arithmetic-physical-predictability",
+      "observed_commit": "90f3870ab209da4f485b9090c33217ad471c37a1",
+      "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "A2: exact robust channel recurrence, structured uncertainty and calibration resource bounds; audit conditional effective arithmetic imports and prior art. No manuscript.",
+      "entrypoint": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md"
     }
   ]
 }
