@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "3daea89e96df6eebf99a0162c0858b0bf7c4f655",
+      "observed_commit": "0bc91366a439c77db167404d8c42ccbbdc26650e",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Sharp smoothness cost and exact coherent-to-Poisson Gram conversion (S4 conditional), including fixed pure iid closure. Audit closest proof-level priority and derive mixed-source accessible geometry or thermal Gaussian conversion. No manuscript.",
+      "next": "Faithful regular-sector nonactivation and sharp weak-thermal-noise hybrid conversion coefficient (S4 conditional). Audit closest Gaussian purification/dilution proofs, then mixed-target conversion or quantitative faithful-sector gap. Earlier coherent criterion overlaps frozen CP03; no manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]

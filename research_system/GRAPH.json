@@ -6328,7 +6328,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For coherent source z(u)=sum u_j z_j, H_ij=<z_i,z_j>, exact CPTP conversion to ordered quadratic Poisson marks Pi_F exists iff F=L(u)L(u)* with linear L and Gamma_ij=Tr L_i*L_j <= H in complex Loewner order. Same iff for vanishing uniform one-way deficiency from fixed pure differentiable iid source at local scale. Equal real Fisher Gram can conceal infeasibility.",
       "scope": "Finite parameter and mark dimensions, fixed coherent or pure iid source; mixed purification only supplies necessity, no arbitrary thermal Gaussian or two-way equivalence claim.",
-      "evidence": "Analytic Stinespring projection, Gram compactness and coherent attenuation construction; exact rank/eigenvalue counterexample and 186 binomial/coherent embedding comparisons.",
+      "evidence": "Analytic Stinespring projection, Gram compactness and coherent attenuation construction; exact rank/eigenvalue counterexample and 186 binomial/coherent embedding comparisons. Historical overlap correction 2026-12-08: frozen Gaussian–Poisson CP03 (source repository) already proves the full pure hybrid exact criterion and zero-deficiency closure, including this coherent-to-mark case; do not count this as an independent new theorem. The pure-iid embedding is separate scope.",
       "depends_on": [
         "rank-boundary.sharp-smoothness-cost",
         "rank-boundary.full-tensor-gram"
@@ -6336,7 +6336,7 @@
       "significance": {
         "potential": 4,
         "achieved": null,
-        "rationale": "Complete scoped operational conversion classification with complex tangent geometry; pure LAN, coherent attenuation and Gram ideas known.",
+        "rationale": "Complete scoped operational conversion classification with complex tangent geometry; pure LAN, coherent attenuation and Gram ideas known. Conditional theorem significance, not new discovery credit relative to frozen CP03.",
         "assessed_on": "2026-12-08"
       },
       "assessment": {
@@ -6450,6 +6450,98 @@
           "milestone": "Test sensing–recovery compatibility or conduct full prior-art audit.",
           "horizon": "next bounded research cycle",
           "rationale": "Requires a separate proof and prior-art comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "702f83754e5fb06666261c6c07a94f74f2b70df7",
+        "path": "experiments/07-rank-boundary-realizability/THERMAL_HYBRID_CONVERSION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "depends_on": [],
+      "id": "rank-boundary.faithful-sector-nonactivation",
+      "statement": "Tensoring any faithful-at-zero, predual-norm-continuous regular experiment to a pure coherent/marked-Poisson hybrid does not change exact or zero-uniform-deficiency convertibility into a pure hybrid target on a fixed local ball.",
+      "scope": "Product regular sector on von Neumann algebra, faithful baseline (or restricted fixed support); normal CPTP; pure hybrid target only. No arbitrary mixed-target comparison.",
+      "evidence": "Faithful support annihilation and first/second jet extraction; finite-output compression with ultraweak compactness. Imported frozen CP03 exact pure hybrid comparison.",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Excludes activation by arbitrary faithful regular information, including thermal and classical Gaussian sectors; bridges pure and mixed reference comparison.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped analytic derivation, actual component diagnostics, frozen CP03 full proof inspected, Tsang section 5 equation-level prior-art comparison; no independent proof or exhaustive novelty audit.",
+        "next_step": "Extend to quantitative deficiency or mixed target only with explicit new consequences.",
+        "blocker": "Prior faithful-state support methods known; exact priority unverified.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest proof-level priority and next mixed-sector theorem",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "702f83754e5fb06666261c6c07a94f74f2b70df7",
+        "path": "experiments/07-rank-boundary-realizability/THERMAL_HYBRID_CONVERSION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "depends_on": [],
+      "id": "rank-boundary.weak-noise-hybrid-conversion",
+      "statement": "For a displaced coherent/Poisson hybrid source with weak incoherent noise tau_s=vac+s[W^(1)-Tr(W)vac]+o(s) and a zero-noise feasible pure hybrid target, optimal uniform one-way half-trace deficiency satisfies delta_s/s -> min feasible Tr W(A*A+Psi*(I)). Arbitrary s-dependent parameter-independent channels; matching passive contraction and Poisson processing.",
+      "scope": "Fixed positive local ball, finite coherent/mark spaces, trace-norm noise expansion confined to one-particle first order, unchanged source marks. Exact finite-s optimality not established; s occupation scale, not temperature.",
+      "evidence": "Finite jet Choi compactness and baseline positive effect lower; passive contraction upper, 300 random contractions, 900 determinant checks and 1000 scalar budget identities; executed source/output hashes verified.",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Sharp noise-weighted operational resource coefficient reduces arbitrary-channel multimode hybrid comparison to finite SDP; correlated inactive modes can reduce penalty.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped analytic derivation, actual component diagnostics, frozen CP03 full proof inspected, Tsang section 5 equation-level prior-art comparison; no independent proof or exhaustive novelty audit.",
+        "next_step": "Compare closest Gaussian purification/dilution proof in full and seek mixed-target theorem.",
+        "blocker": "One-mode global Gaussian attenuation known; priority and scope distinction need full proof audit. No independent validation or generic SDP execution.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest proof-level priority and next mixed-sector theorem",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
         },
         "cost": {
           "inference_minutes": null,
@@ -7520,6 +7612,12 @@
       "to": "predictability.a15-resonant-point-spectrum-capture",
       "type": "suggests",
       "note": "Known conditional calibration unitary and fully identified pure-point H permit subsequent resonant capture; finite-prefix learning alone does not resolve uncountable iid recovery."
+    },
+    {
+      "from": "rank-boundary.faithful-sector-nonactivation",
+      "to": "rank-boundary.weak-noise-hybrid-conversion",
+      "type": "suggests",
+      "note": "Exact positive-occupation obstruction and zero-noise limit motivate the sharp quantitative conversion law; low-noise proof separately imports pure CP03 criterion."
     }
   ]
 }
