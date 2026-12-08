@@ -4399,6 +4399,149 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a7-binary-atomlessness",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "157a656e36766888de462ec4c27a321d52e20c70",
+        "path": "experiments/06-arithmetic-physical-predictability/A7_THERMODYNAMIC_RECURRENCE_DENSITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Half-line Jacobi boundary spectral measure averaged over independent binary onsite occupations with uniformly nondegenerate probabilities is atomless. Fixed-energy eigenvalue event must change under at least one of each adjacent pair of bit flips, whereas tail influences of every measurable event tend to zero.",
+      "scope": "Bounded nonstationary coefficients, all hoppings and binary shifts nonzero, product bath, fixed boundary; no claim absolute continuity or absence of eigenvalues in individual realizations.",
+      "evidence": "A7 analytic derivation and 2470 executed finite-dimensional diagnostics; no independent reconstruction or infinite-limit simulation.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Elementary nonstationary argument potentially useful for operational spectral averaging; random-operator continuity is established prior art.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A7 same-agent proof; finite tests and source-level prior-art comparisons, not comprehensive priority audit.",
+        "next_step": "Audit closest Bernoulli spectral continuity proofs and derive quantitative concentration modulus.",
+        "blocker": "Priority and quantitative rate unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit closest Bernoulli spectral continuity proofs and derive quantitative concentration modulus.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No established rate or calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a7-uniform-recurrence-density",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "157a656e36766888de462ec4c27a321d52e20c70",
+        "path": "experiments/06-arithmetic-physical-predictability/A7_THERMODYNAMIC_RECURRENCE_DENSITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "At any fixed half-diamond tolerance eta<1/2, high-fidelity local recurrence fraction tends to zero uniformly over translated observation windows and compact physical parameter box as chain length M and window duration T jointly tend to infinity, with no relative scaling constraint.",
+      "scope": "A6 prepared boundary channel; nonstationary binary product bath p in fixed [p0,1-p0]; bounded a,h,J with positive lower h,J; no pointwise absence or first-return bound. For fixed generic finite chain mean squared coherence <=product_i[p_i²+(1-p_i)²].",
+      "evidence": "A7 analytic derivation and 2470 executed finite-dimensional diagnostics; no independent reconstruction or infinite-limit simulation.",
+      "depends_on": [
+        "predictability.a7-binary-atomlessness",
+        "predictability.a6-spectral-measure-obstruction"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Potential thermodynamic operational separation between recurrent conditional localized realizations and vanishing annealed recurrence density, uniform joint limit; originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A7 same-agent proof; finite tests and source-level prior-art comparisons, not comprehensive priority audit.",
+        "next_step": "Obtain effective binary boundary spectral concentration or stronger pointwise obstruction with explicit assumptions.",
+        "blocker": "Compactness rate nonconstructive; binary absolute continuity and novelty unproved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Obtain effective binary boundary spectral concentration or stronger pointwise obstruction with explicit assumptions.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No established rate or calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a7-continuous-detuning-floor",
+      "campaign": "arithmetic-predictability",
+      "kind": "bound",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "157a656e36766888de462ec4c27a321d52e20c70",
+        "path": "experiments/06-arithmetic-physical-predictability/A7_THERMODYNAMIC_RECURRENCE_DENSITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Adding unobserved independent uniform boundary detuning of width W produces averaged spectral density <=1/W. For support width B, d(t)>=(1/2)sin²(pi W/[4(B+2/t)]), hence d(t)>=W²/(32 B²) for t>=2/B uniformly in size. Total good-time length <=1/[2W(1-2eta)²] for eta<1/2.",
+      "scope": "Distinct continuous-detuning extension, finite and half-line prepared channel; t and spectral width dimensionless. Not binary-only or conditioned deterministic realization.",
+      "evidence": "A7 analytic derivation and 2470 executed finite-dimensional diagnostics; no independent reconstruction or infinite-limit simulation.",
+      "depends_on": [
+        "predictability.a6-spectral-measure-obstruction"
+      ],
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Explicit finite-size operational floor and total recurrence-time bound from established rank-one spectral averaging and Fourier estimates; likely limited standalone novelty.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A7 same-agent proof; finite tests and source-level prior-art comparisons, not comprehensive priority audit.",
+        "next_step": "Compare to known spectral averaging and inhomogeneous dephasing; use as falsifiable contrast to binary model.",
+        "blocker": "Standard ingredients; novelty unresolved, not binary theorem.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare to known spectral averaging and inhomogeneous dephasing; use as falsifiable contrast to binary model.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No established rate or calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -5181,6 +5324,24 @@
       "to": "arithmetic.b18-lossy-kerr-resource",
       "type": "depends_on",
       "note": "Proof uses the pinned predecessor estimate or witness as reported; not independent certification."
+    },
+    {
+      "from": "predictability.a7-uniform-recurrence-density",
+      "to": "predictability.a7-binary-atomlessness",
+      "type": "depends_on",
+      "note": "Atomlessness and compact parameter-family weak convergence imply uniform concentration in the joint limit."
+    },
+    {
+      "from": "predictability.a7-uniform-recurrence-density",
+      "to": "thermalization.local-memory",
+      "type": "analogizes",
+      "note": "Shared spectral distinction between conditional recurrence and operationally unresolved late memory; no ETH or proof transfer."
+    },
+    {
+      "from": "predictability.a7-continuous-detuning-floor",
+      "to": "predictability.a7-uniform-recurrence-density",
+      "type": "analogizes",
+      "note": "Continuous boundary disorder gives a stronger pointwise obstruction in a distinct model; does not establish binary absolute continuity."
     }
   ]
 }
