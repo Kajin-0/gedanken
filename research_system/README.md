@@ -7,6 +7,7 @@
 Read [AUTONOMY.md](AUTONOMY.md) for the discovery-first decision policy and bounded autonomous loop. Run `python3 research_system/recover.py` from a local clone for live branch routing; `--campaign ID` retrieves the selected pinned entrypoint. If the script cannot recover an entrypoint, use direct branch-pinned reads. It is not a scheduler or a proof checker. Existing science and freezes are unchanged.
 
 ## Scientific assessment
+The [historical assessment inventory](HISTORICAL_ASSESSMENTS.json) retains the twelve previously reviewed research families with pinned cross-repository provenance and separate assessment axes. Use `python3 research_system/assessment.py --historical --json` for both inventories. Family and claim counts overlap; do not sum them. Resolve live source branches and respect freezes before research.
 Use [ASSESSMENT.md](ASSESSMENT.md) for all significance tiers, proof maturity, novelty evidence, tractability, leverage, falsifiability, forecast uncertainty and cost. Run `python3 research_system/assessment.py` for coverage and next-step inventory. Score meaningful lower-tier claims as well as flagship candidates, progressively as evidence is inspected. Unknown is not zero; no manufactured likelihood or proof completion percentage.
 
 ## Inference quality and compute boundary

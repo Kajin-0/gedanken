@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "assessed_on": "2026-12-08",
+  "scope": "Twelve previously screened research families; not exhaustive or disjoint. Potential range is conditional, achieved unknown. Do not add family counts to claim counts. All cross-repo references are internal.",
+  "families": [
+    {
+      "id": "gaussian-poisson",
+      "title": "Gaussian–Poisson local asymptotic equivalence",
+      "potential_range": [
+        5,
+        5
+      ],
+      "achieved": null,
+      "rationale": "Two-way Gaussian/marked-Poisson local experiment at fixed rank-changing reference.",
+      "source": {
+        "repository": "Kajin-0/The-Universal-Photodetection-Resource-Problem",
+        "branch": "research/gaussian-poisson",
+        "commit": "7934cb27cdd85f0248ad9a647430218679255209",
+        "path": "gaussian_poisson/CURRENT_STATE.md"
+      },
+      "disposition": "Frozen flagship; use for synthesis, do not reopen without substantive defect.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Compare singular E(u) with kernel Hessian and unitary cost.",
+        "blocker": "Hybrid extraction, degeneracy and closest theorem priority audit.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare singular E(u) with kernel Hessian and unitary cost.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "unitary-curvature",
+      "title": "Exact minimum unitary coupling cost",
+      "potential_range": [
+        4,
+        5
+      ],
+      "achieved": null,
+      "rationale": "Exact scoped V_min=Tr(C)/2 with energy-conserving dilation.",
+      "source": {
+        "repository": "Kajin-0/The-Universal-Photodetection-Resource-Problem",
+        "branch": "agent/autonomous-temporal-information-law",
+        "commit": "37c5a1166ea80ad0c86f32b9d942c494994b0962",
+        "path": "manuscript/dynamical_implementation_cost/MANUSCRIPT_HANDOFF.md"
+      },
+      "disposition": "Frozen manuscript.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Derive explicit map to Gaussian–Poisson singular sector.",
+        "blocker": "Ancilla optimization, trace-norm differentiability, priority.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Derive explicit map to Gaussian–Poisson singular sector.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "random-time-spectral",
+      "title": "Random-time spectral resource laws",
+      "potential_range": [
+        4,
+        4
+      ],
+      "achieved": null,
+      "rationale": "Spectral survival and sharp common-measurement divergence exponent.",
+      "source": {
+        "repository": "Kajin-0/The-Universal-Photodetection-Resource-Problem",
+        "branch": "main",
+        "commit": "778af639e78fcefa200dd53b6d77a706531ad3fa",
+        "path": "docs/CURRENT_RESEARCH_STATE.md"
+      },
+      "disposition": "Frozen Rev11; main is historical routing pointer.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Recover active temporal-information branch and compare energy constraint to nonlinear throughput.",
+        "blocker": "Separate collective modewise from fixed common POVM; priority unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Recover active temporal-information branch and compare energy constraint to nonlinear throughput.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "autonomous-temporal",
+      "title": "Two spectral-resource regimes",
+      "potential_range": [
+        4,
+        4
+      ],
+      "achieved": null,
+      "rationale": "Finite-radius survival and rank-boundary synthesis action.",
+      "source": {
+        "repository": "Kajin-0/The-Universal-Photodetection-Resource-Problem",
+        "branch": "agent/autonomous-temporal-information-law",
+        "commit": "37c5a1166ea80ad0c86f32b9d942c494994b0962",
+        "path": "manuscript/autonomous_temporal_information/MANUSCRIPT_HANDOFF.md"
+      },
+      "disposition": "Frozen R3/R4.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Map action coefficients to adjacent resource laws without double-counting.",
+        "blocker": "Overlaps random-time and implementation cost; priority unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Map action coefficients to adjacent resource laws without double-counting.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "thermodynamic-computability",
+      "title": "Microscopic thermodynamic computability",
+      "potential_range": [
+        4,
+        5
+      ],
+      "achieved": null,
+      "rationale": "Conditional computability of pressure and designated enthalpy kinks.",
+      "source": {
+        "repository": "Kajin-0/gedanken",
+        "branch": "research/melting-identifiability",
+        "commit": "d9a61050895ee218168c447d31df4930523492fb",
+        "path": "experiments/04-melting-identifiability/HANDOFF.md"
+      },
+      "disposition": "Active; resolve live head.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Check Coulomb localization and effective phase recognition.",
+        "blocker": "Structural melting recognition, proof integration and priority.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check Coulomb localization and effective phase recognition.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "nonlinear-saturation",
+      "title": "Nonlinear quantum information under material saturation",
+      "potential_range": [
+        4,
+        4
+      ],
+      "achieved": null,
+      "rationale": "Matched hard-resource throughput and selected-mode Holevo laws.",
+      "source": {
+        "repository": "Kajin-0/gedanken",
+        "branch": "research/04-arithmetic-spectral-engineering",
+        "commit": "1639e32c335cc4642a92071509741198d4aec172",
+        "path": "experiments/04-arithmetic-spectral-engineering/B12_INFORMATION_MICROSCOPIC_BANDWIDTH_2026-12-08.md"
+      },
+      "disposition": "Active; overlaps principal graph.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Check B11–B12 proof chain and live successors.",
+        "blocker": "Multimode, sustained rate, microscopic closure and priority.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check B11–B12 proof chain and live successors.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "thermal-carriers",
+      "title": "Optical spectral-weight lower bound on thermal carrier populations",
+      "potential_range": [
+        3,
+        4
+      ],
+      "achieved": null,
+      "rationale": "Thermal optical kernel and projected velocity cap bound populations.",
+      "source": {
+        "repository": "Kajin-0/gedanken_3",
+        "branch": "experiment-13-observable-resource-unification",
+        "commit": "8e2dff6f8984c7f07e330c3d85c2d6e0b94a14b5",
+        "path": "experiments/13-observable-resource-unification/CURRENT_STATE.md"
+      },
+      "disposition": "Frozen manuscript family; Experiment 12 overlaps.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Compare exact projected optical inequality against neighboring primary sum rules.",
+        "blocker": "Bulk uniform capacity, optical sum-rule prior art; not detector noise law.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare exact projected optical inequality against neighboring primary sum rules.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "maxwell-causality",
+      "title": "Microscopic-to-continuum electromagnetic causality",
+      "potential_range": [
+        4,
+        4
+      ],
+      "achieved": null,
+      "rationale": "Conditional exponential spacelike suppression on refinement.",
+      "source": {
+        "repository": "Kajin-0/gedanken",
+        "branch": "research/04-arithmetic-spectral-engineering",
+        "commit": "dedbe0a78eb8ece399f2a79fa4e7bf5b445ff3e7",
+        "path": "experiments/04-arithmetic-spectral-engineering/B16_SHARED_FIELD_CONTINUUM_CAUSALITY_2026-12-08.md"
+      },
+      "disposition": "Active; overlaps principal graph.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Check B16 bound and live B17+ obstacles.",
+        "blocker": "Nontrivial susceptibility, continuum existence and gauge-complete matter open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check B16 bound and live B17+ obstacles.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "gravity-throughput",
+      "title": "Inertia-controlled gravitational throughput",
+      "potential_range": [
+        3,
+        4
+      ],
+      "achieved": null,
+      "rationale": "Two-ended inertia bound in compact passive narrowband retained sectors.",
+      "source": {
+        "repository": "Kajin-0/gedanken",
+        "branch": "main",
+        "commit": "a51f00d3bb91ae86649effe4fb948ac470e10159",
+        "path": "experiments/02-passive-gravitational-throughput/CURRENT_STATE.md"
+      },
+      "disposition": "Frozen; overlaps principal graph.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Use pinned theorem as ingredient only; verify retained-mode assumptions.",
+        "blocker": "Whole-spectrum and constitutive closure, not capacity.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Use pinned theorem as ingredient only; verify retained-mode assumptions.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "gravity-link",
+      "title": "Source-resolved quantum link budget",
+      "potential_range": [
+        3,
+        3
+      ],
+      "achieved": null,
+      "rationale": "Conserved source, TT mode normalization and capability chain.",
+      "source": {
+        "repository": "Kajin-0/gedanken",
+        "branch": "main",
+        "commit": "a51f00d3bb91ae86649effe4fb948ac470e10159",
+        "path": "experiments/01-causal-quantum-branch-information/CURRENT_STATE_REVIEW_CLOSED_V7.md"
+      },
+      "disposition": "Frozen.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Reuse propagation normalization in permitted new investigation.",
+        "blocker": "Conditional source coherence; no generic channel novelty.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Reuse propagation normalization in permitted new investigation.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "spectral-depth",
+      "title": "Spectral-depth closure tests for photocarrier transport",
+      "potential_range": [
+        2,
+        3
+      ],
+      "achieved": null,
+      "rationale": "Shockley–Ramo finite-rank spectral/RF model falsification.",
+      "source": {
+        "repository": "Kajin-0/gendanken_2",
+        "branch": "main",
+        "commit": "6f23b443d2081ffb8952c27002a6ae0224151e13",
+        "path": "README.md"
+      },
+      "disposition": "Respect anonymous baseline and preservation rules.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Read Rev9 ledger and compare known Hankel model-order tests.",
+        "blocker": "Closest primary comparison and combined-physics validation.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Read Rev9 ledger and compare known Hankel model-order tests.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "detector-ordering",
+      "title": "Task-dependent photodetector ordering",
+      "potential_range": [
+        2,
+        3
+      ],
+      "achieved": null,
+      "rationale": "Equal detectivity need not imply equal task performance.",
+      "source": {
+        "repository": "Kajin-0/gedanken_3",
+        "branch": "main",
+        "commit": "f9cece75fb0db0aee2d366c472f54be7e2664811",
+        "path": "README.md"
+      },
+      "disposition": "Frozen fallback per Experiment 13.",
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": null,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
+        "next_step": "Recover Experiment 01 canonical manuscript and explicit task definitions.",
+        "blocker": "Exact historical proof and novelty not inspected in this triage.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Recover Experiment 01 canonical manuscript and explicit task definitions.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    }
+  ],
+  "additional_repositories": [
+    {
+      "repository": "Kajin-0/emergence",
+      "branch": "main",
+      "commit": "9ece9886882536a736952bb09ec9288b5d1b0ad3",
+      "path": "README.md",
+      "status": "entrypoint reviewed; detailed results not assessed"
+    },
+    {
+      "repository": "Kajin-0/MCT-research",
+      "branch": "main",
+      "commit": "77063dacaf22488bf2c4dbbe90f7db38f9598adc",
+      "path": "README.md",
+      "status": "entrypoint reviewed; detailed contributions not assessed"
+    },
+    {
+      "repository": "Kajin-0/RCFT",
+      "branch": "main",
+      "commit": "7dd00a50f96a74f643209f5e4d316b39562e77fe",
+      "path": "README.md",
+      "status": "entrypoint reviewed; detailed contributions not assessed"
+    }
+  ]
+}

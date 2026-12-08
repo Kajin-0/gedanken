@@ -59,7 +59,35 @@
         "commit": "5da0f3f19068f205582c540d52cc0be5cb5441eb",
         "path": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md"
       },
-      "depends_on": []
+      "depends_on": [],
+      "significance": {
+        "potential": 1,
+        "achieved": null,
+        "rationale": "Finite ideal cascades inherit familiar recurrence; useful rejection-limit caveat.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Compare simultaneous Diophantine recurrence proof and existing filter theory.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Normalized all-pole ideal finite cascades; not a physical absolute throughput claim.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare simultaneous Diophantine recurrence proof and existing filter theory.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "thermalization.local-memory",
@@ -120,7 +148,35 @@
         "path": "experiments/02-passive-gravitational-throughput/CURRENT_STATE.md"
       },
       "depends_on": [],
-      "validation_commit": "bfae23af41aefb3104d639099299b3432b4a14fe"
+      "validation_commit": "bfae23af41aefb3104d639099299b3432b4a14fe",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Broad scoped inertia resource cut, with historical audit; not general gravity capacity.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": null,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Reuse frozen theorem only after checking retained modal ceiling and sector projections against the new target.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Compact narrowband passive bounded-port Markov retained modal sectors, far-zone; not information capacity, not unrestricted PDE or full spectrum.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Reuse frozen theorem only after checking retained modal ceiling and sector projections against the new target.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "melting.phase-sector-certificate",
@@ -136,7 +192,35 @@
         "commit": "d1178946202218c1089935a7fb5b197e50a53e0f",
         "path": "experiments/04-melting-identifiability/HANDOFF.md"
       },
-      "depends_on": []
+      "depends_on": [],
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Conditional pressure-kink certificate is meaningful, but standard convex thermodynamics may subsume it.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check subexponential tail hypotheses against standard large-deviation phase coexistence criteria.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Beta-independent Hamiltonian, thermodynamic limit, energy tails a<b; structural solid-liquid identity separate; no continuum material certificate.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check subexponential tail hypotheses against standard large-deviation phase coexistence criteria.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.o4-priority-collision",
@@ -250,6 +334,34 @@
       "audit_source": {
         "commit": "3934eab02356482dbd007173df987bcd1b58491a",
         "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
+      },
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Conditional joint power-radius asymptotic; divergent power restricts implications.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check B2 scaling against B3 fixed-resource obstruction before reuse.",
+        "blocker": "Correctness/priority not independently established in this review; scope: B1d scalar separated zero-direct-path geometry, fixed Lorentz palette s, R=o(gamma^(2/3)), P proportional gamma²/V²; power diverges, not a fixed-resource loss law.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check B2 scaling against B3 fixed-resource obstruction before reuse.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     },
     {
@@ -270,7 +382,35 @@
         "arithmetic.b1-oscillator-measure"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Reusable loss-independent spectral tail mechanism, with familiar weak-L1 ingredients.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b3-fixed-resource-upper.",
+        "next_step": "Audit weighted weak-L1 sum and analytic mode expansion uniformity.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Fixed scalar source/receiver modes, positive separation, positive band and W,N floors, Lorentz palette, zero direct path for volume scaling; no finite-order field approximation.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit weighted weak-L1 sum and analytic mode expansion uniformity.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b3-fixed-resource-upper",
@@ -290,7 +430,35 @@
         "arithmetic.b3-spectral-concentration"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Uniform small-loss capacity upper bound in fixed-profile physical class.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b3-fixed-power-volume, arithmetic.b7-outgoing-holevo.",
+        "next_step": "Check power/noise normalization and spectral concentration to capacity optimization.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Same separated scalar current-to-field Lorentz model, fixed total drive power, external noise and insertion floors, no direct path; finite-band bound in proof; not arbitrary lossless or port channels.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check power/noise normalization and spectral concentration to capacity optimization.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b3-fixed-power-volume",
@@ -310,7 +478,35 @@
         "arithmetic.b3-fixed-resource-upper"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Matching volume exponent under explicit geometry and loss constraints.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b3-loss-universality-fails, arithmetic.b3-fixed-power-gap, arithmetic.b4-latency-limitation.",
+        "next_step": "Check detuned sphere lower and uniformity in gamma.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Normalized electrical radius, sphere dipole spectral gap, fixed separated scalar modes, no direct path, fixed material oscillator strength; no peak-field or finite-time bound.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check detuned sphere lower and uniformity in gamma.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b3-loss-universality-fails",
@@ -330,7 +526,35 @@
         "arithmetic.b3-fixed-power-volume"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Counterexample separates fixed-resource from joint scaling; narrower than general capacity law.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Verify fixed-radius lower persists in the stated gamma limit.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Not a refutation of scoped B2; positive lower bound for at least one fixed profile, not all profiles or exact zero loss.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Verify fixed-radius lower persists in the stated gamma limit.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b3-fixed-power-gap",
@@ -350,7 +574,35 @@
         "arithmetic.b3-fixed-power-volume"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Divergent relaxation-versus-realizability gap for a physical family.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check retuned width, fixed power and ratio asymptotics.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Same palette and geometry per member, retuned dynamic depolarization shift, dipole Schur complement with radiative O(R³) width, external noise; no claim for fixed nonzero volume.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check retuned width, fixed power and ratio asymptotics.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b3-finite-duration-question",
@@ -366,7 +618,35 @@
         "commit": "3934eab02356482dbd007173df987bcd1b58491a",
         "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
       },
-      "depends_on": []
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Potential general finite-duration resource closure, not yet a result.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 0,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Historical open-question record; verify successor status before research. Pinned source and evidence fields retained.",
+        "next_step": "Read B4–B7 and later checkpoints first; separate closed portions from residual question.",
+        "blocker": "Open or partly superseded question; current status and residual target require live recovery.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Read B4–B7 and later checkpoints first; separate closed portions from residual question.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b4-scalar-crossover",
@@ -384,7 +664,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Exact scalar crossover is useful but singular-value ingredients are familiar.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b4-measure-convolution, arithmetic.b4-latency-limitation, arithmetic.b5-scalar-state-cap, arithmetic.b7-bosonic-window.",
+        "next_step": "Compare single-pole finite-window spectrum with known Volterra channel results.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Scalar complex envelope, zero initial state, finite observation, mean energy, white noise, unrestricted detuning; not full Maxwell or power-port bound. Lossless high-xi asymptote; fixed damping long-time formula separately derived.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare single-pole finite-window spectrum with known Volterra channel results.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b4-measure-convolution",
@@ -404,7 +712,35 @@
         "arithmetic.b4-scalar-crossover"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Sharp general measure-response entropy exponents in scoped class.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b5-uniform-joint-upper, arithmetic.b10-linear-many-photon-regimes.",
+        "next_step": "Check triangular truncation and singular-value constants against primary sources.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Abstract projected spectral response, zero initial state, mean energy, complex white noise; established triangular truncation theorem, no arbitrary bounded kernel or Maxwell claim.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check triangular truncation and singular-value constants against primary sources.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b4-causal-polarization",
@@ -424,7 +760,35 @@
         "arithmetic.b1-oscillator-measure"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 1,
+        "achieved": null,
+        "rationale": "Direct causal consequence of the oscillator measure, useful for upper bounds.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b4-fixed-time-volume.",
+        "next_step": "Verify sine kernel estimate and normalization from B1.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Continuum local Lorentz palette, gamma>0, bounded support, causal initially zero response; not port gain or pointwise internal field bound.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Verify sine kernel estimate and normalization from B1.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b4-fixed-time-volume",
@@ -444,7 +808,35 @@
         "arithmetic.b4-causal-polarization"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Matching finite-duration volume law distinguishes latency from stationary scaling.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b4-latency-limitation.",
+        "next_step": "Check fixed-window lower and work/noise assumptions.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Local Lorentz palette, initial zero field and polarization, total supplied work with positive insertion, real external noise floor, white noise for lower, fixed geometry and sufficiently long finite L; no full-wave test, hard internal-field or FDT guarantee.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check fixed-window lower and work/noise assumptions.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b4-latency-limitation",
@@ -473,6 +865,34 @@
           "path": "experiments/04-arithmetic-spectral-engineering/B5B_DETUNED_SUBSPACE_SHARPNESS_2026-12-07.md"
         },
         "note": "Historical open uniform-crossover statement at B4; B5b derives a candidate restricted matched Maxwell resolution. Original source and statement retained."
+      },
+      "significance": {
+        "potential": 1,
+        "achieved": null,
+        "rationale": "Important scope correction, not standalone broad law.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Use fixed-time versus stationary limits to screen extensions.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Different order of limits and observables; finite-time bits vs stationary bits/s, causal initial state, matched smooth-mode geometry.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Use fixed-time versus stationary limits to screen extensions.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     },
     {
@@ -493,7 +913,35 @@
         "arithmetic.b1-oscillator-measure"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 0,
+        "achieved": null,
+        "rationale": "Established static sum-rule ingredient.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 0,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b5-uniform-joint-upper, arithmetic.b5b-detuned-window.",
+        "next_step": "Reuse with positive restoring floor; do not claim standalone novelty.",
+        "blocker": "Established ingredient or prior art; no standalone novelty promotion.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Reuse with positive restoring floor; do not claim standalone novelty.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b5-uniform-joint-upper",
@@ -514,7 +962,35 @@
         "arithmetic.b4-measure-convolution"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Joint latency, volume and damping upper envelope in a meaningful class.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b5-charge-pole, arithmetic.b5b-sharp-four-resource.",
+        "next_step": "Audit singular values and solenoidal restriction on damping term.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Fixed smooth separated modes, zero direct path, initially zero state, local Lorentz floor, finite supplied net work plus insertion, external noise floor; damping term not general charged-source bound.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit singular values and solenoidal restriction on damping term.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b5-material-energy",
@@ -532,7 +1008,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Quantifies divergent energy density required for unconstrained volume exponent.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b5-charge-pole, arithmetic.b5b-sharp-four-resource, arithmetic.b7-outgoing-holevo.",
+        "next_step": "Check restoring-floor and receiver projection inequality; compare peak-cap extensions.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Fixed separated smooth receiver, no direct path, positive Lorentz restoring-frequency floor, external real Gaussian noise; peak polarization cap also bounds nonlinear polarization readout, no peak electric-field equivalence.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check restoring-floor and receiver projection inequality; compare peak-cap extensions.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b5-scalar-state-cap",
@@ -552,7 +1056,35 @@
         "arithmetic.b4-scalar-crossover"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Sharp abstract scalar three-resource law, limited physical closure.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b7-bosonic-window.",
+        "next_step": "Check the cap-constrained water filling and scalar interpretation.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Complex white noise, zero initial state, mean input energy, eta=signal-output energy cap/noise; state interpretation only with proportional output; not a Maxwell or power-port theorem.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check the cap-constrained water filling and scalar interpretation.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b5-charge-pole",
@@ -573,7 +1105,35 @@
         "arithmetic.b5-material-energy"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Constructive obstruction to damping-only bound under reversible charging.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Test gross supply and fixed positive carrier restrictions against counterexample.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Original parity geometry, zero net charge change per pulse, ideal net-work recovery and unrestricted low frequency; gross supply, fixed positive optical band or peak charge constraint can exclude construction.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Test gross supply and fixed positive carrier restrictions against counterexample.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b5b-detuned-window",
@@ -593,7 +1153,35 @@
         "arithmetic.b5-inverse-moment"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Technical lower-bound mechanism addressing transient startup.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b5b-sharp-four-resource.",
+        "next_step": "Audit trace/Frobenius mode counting and trimming.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Homogeneous sphere, smooth solenoidal source/parity receiver, gamma<=c_d R², detuned band width d~R², Ld sufficiently large; no reset or assumption of all-mode radiative decay.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit trace/Frobenius mode counting and trimming.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b5b-sharp-four-resource",
@@ -615,7 +1203,35 @@
         "arithmetic.b5b-detuned-window"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Matched multi-resource Maxwell scaling in restricted geometry may be major if novel.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b6-thermal-robustness.",
+        "next_step": "Audit all four regimes, especially hard gross-work and per-message lower construction.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Fixed solenoidal loop/parity geometry, local Lorentz palette and positive restoring floor, zero initial state, real white external noise for lower; small V, P in fixed positive compact interval, L>=L0, 0<gamma<=gamma0, arbitrary u_*; not peak or FDT/quantum or finite-error operational claim.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit all four regimes, especially hard gross-work and per-message lower construction.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b5b-peak-fdt-question",
@@ -633,7 +1249,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Physical caps and coupled noise could substantially broaden resource law.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 0,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Historical open-question record; verify successor status before research. Pinned source and evidence fields retained.",
+        "next_step": "Read B6–B7 and later results; isolate residual hard peak or operational-coding problem.",
+        "blocker": "Open or partly superseded question; current status and residual target require live recovery.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Read B6–B7 and later results; isolate residual hard peak or operational-coding problem.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b6-thermal-ultraviolet",
@@ -702,7 +1346,35 @@
         "arithmetic.b6-thermal-ultraviolet"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Preserves exponents under explicitly conditional equilibrium noise model.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check covariance and eigenspace trimming without conflating excess and absolute energy.",
+        "blocker": "Correctness/priority not independently established in this review; scope: B5b matched geometry, coherent displacement material-energy cap, hard gross signal work and expected actual gross work; not hard stochastic total cap, thermal-only, or quantum readout.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check covariance and eigenspace trimming without conflating excess and absolute energy.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b7-bosonic-window",
@@ -723,7 +1395,35 @@
         "arithmetic.b5-scalar-state-cap"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Sharp abstract photon-starvation and temporal-mode crossover.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Audit Holevo lower construction across resource regimes.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Exact scalar singular spectrum, independent displaced thermal modes with occupation b in bounded range, mean input energy and signal photon cap; no physical finite-time Maxwell quantum port or finite-error coding theorem.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit Holevo lower construction across resource regimes.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b7-outgoing-holevo",
@@ -744,7 +1444,35 @@
         "arithmetic.b5-material-energy"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Conditional macroscopic radiation-mode quantum resource law.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b7-quantum-energy-threshold.",
+        "next_step": "Check dilation, outgoing-mode normalization and fixed-band resource assumptions.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Fixed positive band, passive macroscopic scattering dilation, classical impressed drive, parity-zero direct path, smooth separated source, sphere lower, fixed P compact range, mean coherent work/state budgets; constant or comparable b, Planck min/max sandwich otherwise; not finite-window quantum Maxwell.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check dilation, outgoing-mode normalization and fixed-band resource assumptions.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b7-quantum-energy-threshold",
@@ -764,7 +1492,35 @@
         "arithmetic.b7-outgoing-holevo"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Shows thermal occupancy changes logarithmic enhancement but not energy threshold.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check joint limits of log enhancement and stored energy.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Conditional stationary outgoing mode B7; log enhancement insufficient when r/M0 tends to zero. Not a general quantum state transmission theorem or hard pointwise lower.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check joint limits of log enhancement and stored energy.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b7-quantum-latency-peak-question",
@@ -782,7 +1538,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "A physical finite-window quantum closure could be consequential.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 0,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Historical open-question record; verify successor status before research. Pinned source and evidence fields retained.",
+        "next_step": "Read B8–B18 and isolate a remaining local-mode/peak constraint.",
+        "blocker": "Open or partly superseded question; current status and residual target require live recovery.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Read B8–B18 and isolate a remaining local-mode/peak constraint.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b8-microscopic-photon-bound",
@@ -800,7 +1584,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Microscopic hard-excitation readout bound from collective spin algebra.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b8-hard-support-separation.",
+        "next_step": "Compare norm inequality with known Tavis–Cummings resource bounds.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Prepared spin-to-single-cavity unitary, no drive/loss during readout, no prep or collection cost, not continuum or stationary capacity.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare norm inequality with known Tavis–Cummings resource bounds.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b8-hard-support-separation",
@@ -820,7 +1632,35 @@
         "arithmetic.b8-microscopic-photon-bound"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Hard support yields collective versus separable Holevo separation.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b8-dipole-entropy-coefficient.",
+        "next_step": "Audit uniform weak-time estimates and distinguish mean-cap counterexample.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Hard initial excitation support, vacuum cavity, phase reference, small g tau sqrt(NK), single-readout Holevo not operational rate; initial state prep uncharged, no all-time separability assumption.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit uniform weak-time estimates and distinguish mean-cap counterexample.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b8-dipole-entropy-coefficient",
@@ -840,7 +1680,35 @@
         "arithmetic.b8-hard-support-separation"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Exact leading information coefficient links dipole geometry and entropy.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check entropy expansion and finite-N versus joint-limit quantifiers.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Fixed finite N,K then g tau->0, vacuum single mode and external phase reference; no uniform remainder for large N; spontaneous intensity cancels in leading entropy increment.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check entropy expansion and finite-N versus joint-limit quantifiers.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b8-mean-cap-counterexample",
@@ -904,7 +1772,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "End-to-end preparation and collection cost could determine real quantum advantage.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 0,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Historical open-question record; verify successor status before research. Pinned source and evidence fields retained.",
+        "next_step": "Compare later ground-state port bounds and isolate preparation/phase-reference resource.",
+        "blocker": "Open or partly superseded question; current status and residual target require live recovery.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare later ground-state port bounds and isolate preparation/phase-reference resource.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b9-passive-port-envelope",
@@ -922,7 +1818,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Uniform transfer bounds over passive internal dimension, useful resource backbone.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b9-hard-photon-entropy, arithmetic.b10-linear-many-photon-regimes.",
+        "next_step": "Audit all finite-window norm estimates under stated port constraints.",
+        "blocker": "Correctness/priority not independently established in this review; scope: One input and observed output port, zero direct feedthrough, time-independent internal generator, finite window, other ports vacuum; no physical all-band Maxwell claim.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit all finite-window norm estimates under stated port constraints.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b9-hard-photon-entropy",
@@ -942,7 +1866,35 @@
         "arithmetic.b9-passive-port-envelope"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Matched hard-one-photon information law and phase distinction.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b9-optimal-latency, arithmetic.b9-relative-degree, arithmetic.b13-flat-band-crossover.",
+        "next_step": "Check mode count and scalar bright-pole lower under the full envelope.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Hard vacuum+one incident excitation, ground-state medium, no free internal preparation, arbitrary finite internal dimension; lower can select smaller effective couplings; narrowband Markov, not operational sustained rate.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check mode count and scalar bright-pole lower under the full envelope.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b9-optimal-latency",
@@ -962,7 +1914,35 @@
         "arithmetic.b9-hard-photon-entropy"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Useful optimized observation scale, not a sustained rate law.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Verify optimization over L and explicit overhead exclusions.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Same B9 port-budget family; N equal-phase emitters in balanced Markov ports have linear low-loss optimum rather than quadratic rate. Source/reset/measurement overhead not included.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Verify optimization over L and explicit overhead exclusions.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b9-relative-degree",
@@ -982,7 +1962,35 @@
         "arithmetic.b9-hard-photon-entropy"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Exact early-time coefficient links network relative degree to entropy.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b12-quartic-latency-entropy.",
+        "next_step": "Compare known control-system relative degree and Volterra asymptotics.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Fixed finite-dimensional network, zero direct path, hard one incident excitation, Markov mathematical short-time limit; uniform countable-mode entropy argument; no relativistic front or arbitrary bandwidth claim.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare known control-system relative degree and Volterra asymptotics.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b10-nonlinear-photon-budget",
@@ -1000,7 +2008,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "General all-sector nonlinear passive resource upper bound.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b10-finite-mode-entropy, arithmetic.b11-relative-hard-cap-ladder, arithmetic.b11-sharp-active-throughput.",
+        "next_step": "Audit source interference and excitation-cap inequalities.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Hard incident M photons, finite internal excitation cap K, number-conserving H, identity scattering, all other ports vacuum; arbitrary temporal input correlations; no full Maxwell or nonlinear spectral entropy claim.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit source interference and excitation-cap inequalities.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b10-finite-mode-entropy",
@@ -1020,7 +2056,35 @@
         "arithmetic.b10-nonlinear-photon-budget"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 1,
+        "achieved": null,
+        "rationale": "Standard thermal entropy bound plus scoped number/phase bookkeeping.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b11-low-count-saturated-information.",
+        "next_step": "Check finite retained-mode requirement and use only within proved cap.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Same B10 nonlinear model, hard per-message photon cap, finite retained receiver modes, not exact time-bandwidth rank; no matched arbitrary active-saturation lower.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check finite retained-mode requirement and use only within proved cap.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b10-hard-support-bosonic-code",
@@ -1038,7 +2102,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Uniform matched hard-photon coding law across regimes.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b10-linear-many-photon-regimes, arithmetic.b13-flat-band-crossover.",
+        "next_step": "Audit finite support of adjacent-Fock, spacing and grouped codes.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Exact hard support, eta in (0,1], no unbounded coherent codes, no finite-error sustained rate claim; number-only matching only in specified low-global or high-per-mode regimes.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit finite support of adjacent-Fock, spacing and grouped codes.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b10-linear-many-photon-regimes",
@@ -1060,7 +2152,35 @@
         "arithmetic.b10-hard-support-bosonic-code"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Nontrivial regime structure under hard photon and modal resources.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check singular envelope and optimization over effective mode count.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Optional D retained modes selected by receiver; hard internal cap K>=M for finite oscillator lower. Unrestricted envelope admits photon-starved, square-root and cube-root regimes; nonlinear active saturation and literal finite optical bandwidth not solved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check singular envelope and optimization over effective mode count.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b10-dark-ladder-obstruction",
@@ -1078,7 +2198,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Explicit nonlinear counterexample to ground-sector-only characterization.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Verify pulse branch and energy accounting; apply to proposed all-sector extensions.",
+        "blocker": "Correctness/priority not independently established in this review; scope: One photon remains stored, disjoint incident pulses, no free precharge or direct feedthrough; explicit branch p~a0 a1 b1 T³, not sharp total nonlinear latency law.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Verify pulse branch and energy accounting; apply to proposed all-sector extensions.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b10-active-saturation-question",
@@ -1096,7 +2244,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Potential sharp nonlinear closure; successors partially address it.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 0,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Historical open-question record; verify successor status before research. Pinned source and evidence fields retained.",
+        "next_step": "Read B11–B13 first; retain only unresolved spectral/multimode portion.",
+        "blocker": "Open or partly superseded question; current status and residual target require live recovery.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Read B11–B13 first; retain only unresolved spectral/multimode portion.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b11-relative-hard-cap-ladder",
@@ -1116,7 +2292,35 @@
         "arithmetic.b10-nonlinear-photon-budget"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Load-bearing finite-ladder and relative tail estimate enables hard-cap lower.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b11-sharp-active-throughput, arithmetic.b12-all-q-single-mode-information, arithmetic.b12-progressive-spin-throughput.",
+        "next_step": "Audit factorial moments and photon projection error relative to signal.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Ground-state Markov ladder, constant proportional lowering couplings, no independent drive; coherent input auxiliary replaced by specified finite-support state; source preparation cost beyond photon budget not derived.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit factorial moments and photon projection error relative to signal.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b11-sharp-active-throughput",
@@ -1137,7 +2341,35 @@
         "arithmetic.b11-relative-hard-cap-ladder"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Matched nonlinear hard-resource throughput under active saturation.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b11-low-count-saturated-information, arithmetic.b12-variance-obstruction, arithmetic.b12-all-q-single-mode-information, arithmetic.b12-progressive-spin-throughput.",
+        "next_step": "Audit rate optimization and uniformity in M,K and loss; compare nonlinear channel literature.",
+        "blocker": "Correctness/priority not independently established in this review; scope: B10 nonlinear passive Markov model, all-sector rate and loss inequalities, ground material, constant device rates chosen within budgets, finite observation; not full Maxwell, sustainable rate or all-device matching.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit rate optimization and uniformity in M,K and loss; compare nonlinear channel literature.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b11-low-count-saturated-information",
@@ -1158,7 +2390,35 @@
         "arithmetic.b10-finite-mode-entropy"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Matches low-count entropy under genuine active saturation.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b12-all-q-single-mode-information, arithmetic.b12-progressive-spin-throughput.",
+        "next_step": "Check selected mode and phase/no-phase code lower.",
+        "blocker": "Correctness/priority not independently established in this review; scope: B11 matched design and hard-support states, one selected mode, phase pair or twirled on/off, no general multimode or high-q matching; upper entropy from B10.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check selected mode and phase/no-phase code lower.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b11-high-resource-entropy-question",
@@ -1176,7 +2436,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Multimode high-count entropy remains potentially major; single-mode successor exists.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 0,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Historical open-question record; verify successor status before research. Pinned source and evidence fields retained.",
+        "next_step": "Read B12 all-q result before formulating residual multimode test.",
+        "blocker": "Open or partly superseded question; current status and residual target require live recovery.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Read B12 all-q result before formulating residual multimode test.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b12-variance-obstruction",
@@ -1246,7 +2534,35 @@
         "arithmetic.b11-sharp-active-throughput"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Sharp selected-mode information across count scales with hard caps.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check reduced-drive lower, exact support and high-count distinguishability.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Abstract passive Markov finite ladder and all-sector upper; fixed selected output mode, reduced-drive coherent approximation with exact hard photon support. Uses O(sqrt(q)) signal count at high q, not full-throughput noise bound; no D>1 or sustainable rate claim.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check reduced-drive lower, exact support and high-count distinguishability.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b12-progressive-spin-throughput",
@@ -1268,7 +2584,35 @@
         "arithmetic.b11-low-count-saturated-information"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Partial microscopic collective-spin realization of abstract bound.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check chosen-rate constraints and local loss mixing.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Equal-phase source/receiver coupling, H=0 rotating frame, K=N, actual constant rates may be designed within budgets. Exact integrated Dicke-rung flux; local loss not restricted to symmetric subspace. Arbitrary weak local loss and long collective-dominated window remain open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check chosen-rate constraints and local loss mixing.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b12-dark-deficit-balance",
@@ -1286,7 +2630,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Exact spin-sector balance is a useful local-loss diagnostic.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check commutator algebra and whether it closes excitation tails.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Collective drive and collective lowering conserve total-spin sectors; local loss can mix them. Does not by itself bound high excitation tails uniformly in weak local loss.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check commutator algebra and whether it closes excitation tails.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b12-microscopic-port-gram",
@@ -1304,7 +2676,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "All-sector port Gram resource links abstract rates to dipoles; known decay ingredients.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Compare normalized port and collective damping identities with known literature.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Born-Markov weak dipole model, actual normalized port modes, free-space parallel dipoles for dark trace estimate. Standard decay matrix and rates prior art; no independent geometry or linewidth choice, no true continuous V->0 extrapolation.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare normalized port and collective damping identities with known literature.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b12-finite-band-photon-envelope",
@@ -1322,7 +2722,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Exact finite-band nonlinear bound includes quartic onset.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b12-quartic-latency-entropy, arithmetic.b13-nonlinear-bandwidth-resource.",
+        "next_step": "Audit reservoir operator estimates and distinguish global occupation from detector arrival.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Orthogonal source/receiver frequency reservoirs, no direct field-field path, finite bands, hard total photons. Receiver global reservoir occupation at time L, memory/reabsorption allowed; not spatial detector arrival, no Markov loss floor or all-band Maxwell.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit reservoir operator estimates and distinguish global occupation from detector arrival.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b12-quartic-latency-entropy",
@@ -1343,7 +2771,35 @@
         "arithmetic.b9-relative-degree"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Exact short-time information coefficient at finite bandwidth.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check remainder and hard-M ordering of limits.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Ground-state exact Hamiltonian, nonzero two-step transfer, fixed M then L->0, no direct path. Not a spatial causality theorem or uniform Markov limit, no sustained capacity.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check remainder and hard-M ordering of limits.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b13-nonlinear-bandwidth-resource",
@@ -1363,7 +2819,35 @@
         "arithmetic.b12-finite-band-photon-envelope"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Non-Markov all-sector resource upper extends photon bound.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b13-flat-band-crossover.",
+        "next_step": "Check Parseval and source interference under hard total support.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Hard M source photons, ground material Q<=K, lowering vector sum sigma_i*sigma_i<=Q, vacuum other reservoirs, no direct path; exact source interference and Parseval. Global receiver occupation, no irreversible loss floor or general matching nonlinear lower.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check Parseval and source interference under hard total support.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b13-flat-band-crossover",
@@ -1385,7 +2869,35 @@
         "arithmetic.b10-hard-support-bosonic-code"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Matched finite-band/Markov crossover with multiple latency exponents.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b13-controlled-markov-limit.",
+        "next_step": "Audit joint GL limit and scalar one-excitation restriction.",
+        "blocker": "Correctness/priority not independently established in this review; scope: One-excitation or linear sector, positive physical carrier, independently finite bands, ground/vacuum outside source; global receiver at L, no spatial detection; linear K>=M extension, not active saturation lower.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit joint GL limit and scalar one-excitation restriction.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b13-controlled-markov-limit",
@@ -1405,7 +2917,35 @@
         "arithmetic.b13-flat-band-crossover"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Quantified approximation in scalar flat-band class; established Markov framework.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Compare memory bound with existing weak-coupling and flat-band error estimates.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Fixed finite observation or controlled joint scaling, all vacuum loss bands included in memory; no general strong nonlinear limit or uniform growing M,D, no localized detector. Markov approximation itself established prior art.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare memory bound with existing weak-coupling and flat-band error estimates.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b13-finite-band-loss-obstruction",
@@ -1423,7 +2963,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 1,
+        "achieved": null,
+        "rationale": "Known bound-state physics provides useful irreversible-decay caveat.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check exact pole condition; no novelty claim for standard Friedrichs bound states.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Scalar Friedrichs model, prepared excitation used only to test decay; bound-state physics established prior art. No contradiction of finite-window absolute Markov approximation.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check exact pole condition; no novelty claim for standard Friedrichs bound states.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b14-two-hop-causal-bound",
@@ -1441,7 +3009,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Nonperturbative retarded path bound for independent field-mediated transfer.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b14-smooth-front-obstruction, arithmetic.b14-local-information-noise, arithmetic.b15-serial-hybrid-commutator, arithmetic.b16-common-field-paths.",
+        "next_step": "Audit Weyl reordering and interpolation against detector signalling literature.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Fixed-frame rigid finite-dimensional material, smooth smeared full field-strength couplings, no direct path, common initial state; d1+d2 path delay not necessarily actual relativistic material propagation, no hard total number conservation.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit Weyl reordering and interpolation against detector signalling literature.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b14-smooth-front-obstruction",
@@ -1461,7 +3057,35 @@
         "arithmetic.b14-two-hop-causal-bound"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "All-orders front suppression for fixed smooth profiles.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b15-serial-information-front.",
+        "next_step": "Check retarded support and moment estimates; no uniform shrinking claim.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Same B14 two-hop model, finite spectral moments, fixed profiles, bounded switches; not universal joint shrinking limit or full Maxwell matter. Finite spectral projections generally destroy exact locality.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check retarded support and moment estimates; no uniform shrinking claim.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b14-local-information-noise",
@@ -1481,7 +3105,35 @@
         "arithmetic.b14-two-hop-causal-bound"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Useful quantitative noise-dependent information conversion.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b15-serial-information-front.",
+        "next_step": "Compare entropy continuity and relative-entropy bounds; verify two-qubit witness.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Common baseline, finite detector, two independent fields, fixed full-rank noise for quadratic order. Source-only field energy supplies conditional drive bound, not full switching/gross apparatus budget.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare entropy continuity and relative-entropy bounds; verify two-qubit witness.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b14-hard-cap-locality-obstruction",
@@ -1499,7 +3151,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 0,
+        "achieved": null,
+        "rationale": "Known Knight/Licht localization obstruction; useful physical boundary.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 0,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Reuse known theorem under stated cyclicity and normal-state assumptions.",
+        "blocker": "Established ingredient or prior art; no standalone novelty promotion.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Reuse known theorem under stated cyclicity and normal-state assumptions.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b15-serial-hybrid-commutator",
@@ -1519,7 +3199,35 @@
         "arithmetic.b14-two-hop-causal-bound"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Exact serial hybrid retarded path envelope, restricted interaction partition.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b15-serial-information-front.",
+        "next_step": "Check cut dressing and compare LR path recursion.",
+        "blocker": "Correctness/priority not independently established in this review; scope: No shared-field shortcuts; bounded site operators, common initial state, local dynamics and independent baths; endpoint observables exclude interior field access. Known LR bond-product/subset and Weyl ingredients; joint priority unverified.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check cut dressing and compare LR path recursion.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b15-serial-information-front",
@@ -1541,7 +3249,35 @@
         "arithmetic.b14-smooth-front-obstruction"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Combined field/bond causal-front scaling within declared path class.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained. Recorded direct proof dependents: arithmetic.b15-sharp-path-benchmarks.",
+        "next_step": "Check time ordering and all-path assumptions.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Independent link fields and bounded material bonds, summed field support delays; fixed smooth smearings superalgebraic onset, finite detector noise via B14. Rigid cell interiors and finite lattice tails not full relativistic matter; no total photon cap or full apparatus work.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check time ordering and all-path assumptions.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b15-sharp-path-benchmarks",
@@ -1561,7 +3297,35 @@
         "arithmetic.b15-serial-information-front"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Explicit scoped benchmarks establish path order, not spatial universality.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Verify archived small-window tolerance and shortest path expansion.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Prepared local probes and prescribed switching; constant quadratures not spatial EM; no general spatial-front lower or sustained rate. Initial exponent gate failure archived, final smaller-window test passes same tolerance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Verify archived small-window tolerance and shortest path expansion.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b15-shared-field-bypass",
@@ -1579,7 +3343,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Important counterexample against applying serial bottleneck to shared field.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "2026-12-08 retrospective statement/scope and registry metadata triage, not a fresh proof or priority audit. Pinned source and evidence fields retained.",
+        "next_step": "Check bypass construction and route to B16 common-field result.",
+        "blocker": "Correctness/priority not independently established in this review; scope: Effective finite lattice vs field-mediated network; known LR tails, no continuum limit claim. B15 exact path bound requires declared interaction partition and accounting of all paths.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check bypass construction and route to B16 common-field result.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast or supported time estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b16-common-field-paths",

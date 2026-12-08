@@ -1,7 +1,7 @@
 """Adversarial structural tests; synthetic data, no scientific certification."""
 import unittest
 from copy import deepcopy
-from assessment import validate_assessment, inventory
+from assessment import validate_assessment, inventory, historical_inventory
 from validate import validate
 from test_validate import P, G
 
@@ -60,5 +60,14 @@ class AssessmentTests(unittest.TestCase):
         self.assertEqual(inventory(g)["assessment_present"],1)
         g["claims"][0]["assessment"]["maturity"]=9
         with self.assertRaises(ValueError): validate(P,g)
+    def test_historical_inventory(self):
+        f=dict(id="family", title="Fixture", rationale="Scoped", disposition="Frozen", potential_range=[3,5], achieved=None, source=dict(repository="test/repo",branch="main",commit="a"*40,path="state.md"),assessment=deepcopy(A))
+        d=dict(schema_version=1,families=[f])
+        self.assertEqual(historical_inventory(d),d)
+        for key,value in [("potential_range",[5,3]),("achieved",True),("source",{**f["source"],"commit":"main"})]:
+            with self.subTest(key=key),self.assertRaises(ValueError):
+                historical_inventory(dict(schema_version=1,families=[{**f,key:value}]))
+        with self.assertRaises(ValueError):
+            historical_inventory(dict(schema_version=1,families=[f,f]))
 if __name__=="__main__":
     unittest.main()
