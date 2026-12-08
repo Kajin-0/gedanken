@@ -1,0 +1,4 @@
+PASS 400 port designs; minimum proxy/target=0.111111111
+PASS 40 coherent ladder evolutions; min population integral/scale=0.338697991; max boundary factor=0.00924704962
+PASS 6 hard-cap Fock hierarchy evolutions; min flux/scale=0.993030865; min squared coherent amplitude/scale=0.993009521
+PASS all B11 diagnostics
