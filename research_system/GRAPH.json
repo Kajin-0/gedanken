@@ -9438,7 +9438,7 @@
         "path": "experiments/06-arithmetic-physical-predictability/A27_GENERIC_RECOVERY_AND_DENSE_ERASURE.md"
       },
       "empirical": "not_tested",
-      "reproducibility": "no_execution_required_analytic",
+      "reproducibility": "analytic_proof_no_independent_replication",
       "statement": "For fixed compact interval I and positive bounded raw spectral densities w in L1, full delayed grid recovery for every finite code is residual; densities bounded below are dense and yield late Bell floor 1/(d+1)^2. Qubit asymptotic fidelity everywhere discontinuous in density topology despite continuous finite-horizon scalar optima and finite head Jacobi coefficients. Reciprocal-integrable intervals protected.",
       "scope": "Fixed grid, ideal local vacuum-fixing one-excitation unitaries, one boundary site, arbitrary finite duration, finite reusable memory, suprema. No continuous-time upper, operator norm topology, uniform drive or finite-duration robustness. Baire category not probability.",
       "evidence": "A27 analytic proof: domination min(w,Lv), countable strict witnesses, scalar column stitching, Fourier summability erasure, compact finite horizon. No new numerical execution or independent reconstruction. Olevskii theorem statement primary text; finite-chain memory/control comparisons primary HTML.",
