@@ -1,0 +1,6 @@
+250 rate congruence and mean checks; max residual 3.55271368e-15
+200 scalar sample-rate LP checks PASS
+800 microscopic spectral moment comparisons; max residual 5.68434189e-14
+exact example: equal reference SLD, minimum input/output ratio 2
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0 UTC 2026-12-08T19:59:36.883452+00:00
+PASS
