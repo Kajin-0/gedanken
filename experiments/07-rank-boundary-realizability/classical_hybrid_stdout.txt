@@ -1,0 +1,8 @@
+200 conditional POVM checks: min eigenvalue -9.992007244776595e-16 max conditional mean 2.551400245361135e-16 max Gram error 9.84145108908578e-15
+gain 0 min eig 0.0
+gain 1 min eig 0.0
+gain 1.4142135623730951 min eig -4.440892098500626e-16
+gain 1.5 min eig -0.25
+gain 2 min eig -2.0
+1000 scalar allocation checks PASS
+Python 3.13.5 numpy 2.3.5 UTC 2026-12-08T18:47:56.433875+00:00
