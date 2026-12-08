@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "randomCases": 6000,
+  "checks": 42000,
+  "maxConvexRatio": 0.9995410726793096,
+  "maxDualError": 6.750155989720952e-14,
+  "maxGeneratorError": 9.226380847435024e-16,
+  "maxSkewError": 0,
+  "maxCompressionRatio": 0.9999999033360882,
+  "maxScaleRatio": 0.9999943586687583,
+  "scope": "finite complex two-dimensional generator, convexity, dual identity and resource domination checks; not global numerical optimization or infinite witness simulation"
+}
