@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "36eafba98ee6544a3d539aa9480edd7c34e2c17a",
+      "observed_commit": "bad1e75923f7c2e4ef91ccf92434c0ca192b2191",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T01 baseline scalar/matrix exact realization and finite-error Loewner certificates. Classical ingredients, novelty unresolved. Derive direct response bound, physically realizable finite-resolution scaling and constructive comparison; no manuscript.",
+      "next": "T02 scalar finite-resolution quantile upper bound and sharp broad-band degree lower bound; symmetric Hubbard array witness is only coarse-grained memory, not intrinsic full-density memory. Pursue matrix compression and asymmetric dimer rank witness; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
