@@ -1,0 +1,6 @@
+exact marked-race probabilities 13932
+exact truncated race identities 384
+numerical CP mark/race matrix identities 997 max Frobenius residual 2.479717966090795e-16
+noncommuting finite site-mixture tensor checks 120 max Frobenius residual 2.322529919952922e-16
+exact pooled Chernoff algebra (toy geometric cost) 60
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T21:35:19.047142+00:00 PASS
