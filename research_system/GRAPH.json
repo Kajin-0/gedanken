@@ -7405,6 +7405,52 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.positive-map-rare-event-overhead",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "b0228eff539ba8b2bf23a66cc12dd7af2be190c9",
+        "path": "experiments/07-rank-boundary-realizability/POSITIVE_MAP_RARE_EVENT_OVERHEAD_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For any complex-linear positive TNI mark map L, finite microscopic rho_id(w)->rho_L(w) at w=u/sqrt(M) on fixed local ball has exact conversion for N>=M if L CP; otherwise no finite exact conversion and sharp uniform deficiency Theta(M/N). With r=N/M, CP cone trace-norm gap g>0, high-r error >=5g²/(304r) and <=(d-1)(1+R²)/r. Same Poisson and phase-invariant full complex coherent source result. Includes mixed target and strictly positive non-SOS Choi example.",
+      "scope": "Full complex pure input mark directions, phase-invariant quadratic target L(ww*), positive TNI map, fixed finite dimensions and ball including zero, no additional informative sectors. Not arbitrary real-slice non-SOS, mixed source, sharp constant or fixed-rate exact conversion with N<M.",
+      "evidence": "One-mark CP extraction, two-radius count likelihood bound, covariant pure-state estimator bias and tensor Taylor upper, exact occupancy coupling, Choi witness. 10386 exact rational cases and 3250 floating PSD/Taylor checks, actual remote diagnostic hashes match.",
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "General sharp exponent and finite microscopic/Poisson/coherent operational dichotomy for all positive maps in phase-invariant class, including strictly positive maps that admit guaranteed-copy exact extensions. Extends transposition, connects non-SOS preparation to quantitative sample overhead. Priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent scoped analytic proof, actual rational and numerical checks. Dong et al PRA99 052352 SecII and Thms3/4 Cor5 inspected on primary PDF pp2,5; guaranteed-copy task distinguished. Prior Choi map, Haar state estimator, Poisson thinning known. No independent or exhaustive priority review.",
+        "next_step": "Hostile proof and priority audit, arbitrary real-slice or mixed-source extension only if concrete new route.",
+        "blocker": "Independent validation and closest rare-event priority audit absent; general comparison integration not fully audited, no arbitrary real-slice exponent established.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Independent-style proof reconstruction and nearest priority comparison",
+          "horizon": "next bounded cycle, duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [

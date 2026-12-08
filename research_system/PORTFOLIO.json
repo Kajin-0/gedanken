@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "8c7d3191532582828af59c1b567d05cecc3042cb",
+      "observed_commit": "0897305f72a4c5d6a16dade412e62caecff5afa8",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "General microscopic finite-ratio SDP and exact finite rare-mark transposition minimax/Theta(M/N) overhead archived. Integrated hostile proof and priority audit; pursue non-SOS/mixed-mark overhead only if substantive. No manuscript.",
+      "next": "General positive non-CP map rare-event conversion: sharp Theta(M/N) law for finite microscopic and phase-invariant Poisson/coherent sources, mixed target marks and explicit non-SOS Choi example. Hostile full proof/priority audit; extend arbitrary real-slice or mixed input only with substantive route. No manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]
