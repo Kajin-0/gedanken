@@ -5196,6 +5196,55 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a11-logarithmic-spatial-reversal",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "b7097899c8f110325e05fde6a5bed905002dd1ab",
+        "path": "experiments/06-arithmetic-physical-predictability/A11_LOGARITHMIC_SPATIAL_REVERSAL.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For the iid binary half-line chain, free forward evolution for t followed by midpoint disconnection and exact inversion of the first L spins achieves fixed-tolerance high-fidelity boundary recovery with L=O(log T) for all t in [T,2T]. Conversely, the stronger protocol granting exact prefix bath labels and arbitrary final decoding obeys S<=min(1,A L 2^L B(T)/(1-2eta)^2), forcing L+log2 L>=alpha log2 T-O(1) for fixed success, eta<1/2 and bounded timing selectivity. Thus the minimum prefix size in this protocol is Theta(log T).",
+      "scope": "Prepared boundary qubit, others vacuum, conserved binary bath; iid constant hopping for sufficiency, A8 nonstationary compact parameter class for necessity. No controls before midpoint, perfect boundary-bond cut, ideal prefix reversal; timing independent of hidden bath label. Fixed tolerance and success, half-line or finite chain with finite-size correction. Not arbitrary coupled-tail control.",
+      "evidence": "A11 analytic proof using Macera–Sodin theorem 2 and A10 converse, 1200 executed finite diagnostics with matching source hash; no independent proof reconstruction.",
+      "depends_on": [
+        "predictability.a10-quantum-record-converse",
+        "predictability.a10-global-echo-scope"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Matching-order spatial resource obstruction in explicit reversal model; established localization and echo ingredients, combination priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Archived derivation, primary localization theorem hypotheses checked, finite diagnostics, scoped A10 dependence.",
+        "next_step": "Investigate coupled-tail bounded-support control with explicit pulse and time budgets or pivot to a distinct foundational frontier.",
+        "blocker": "No arbitrary-control lower bound, numerical localization constants, comprehensive priority audit or independent proof.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine whether fixed-support repeated control can replace growing spatial radius in a specified coupled-tail model.",
+          "horizon": "next bounded research cycle",
+          "rationale": "Distinct control model and proof required."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -6092,6 +6141,18 @@
       "to": "predictability.a6-spectral-measure-obstruction",
       "type": "analogizes",
       "note": "Spatial cutoff changes finite-resolution spectral visibility; different operational observables."
+    },
+    {
+      "from": "predictability.a11-logarithmic-spatial-reversal",
+      "to": "predictability.a10-quantum-record-converse",
+      "type": "depends_on",
+      "note": "Granting a classical prefix record makes midpoint-disconnect reversal a special case of the final-decoder resource bound."
+    },
+    {
+      "from": "predictability.a11-logarithmic-spatial-reversal",
+      "to": "predictability.a10-global-echo-scope",
+      "type": "restricts",
+      "note": "Spatially restricted isolated prefix echo has a logarithmic size law, unlike unrestricted full-chain echo; no claim about arbitrary active controls."
     }
   ]
 }
