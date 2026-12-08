@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "d7183c68b23b4b5a87bdca32c4edd0b67c95e160",
+      "observed_commit": "6387adda60a6d3a1828d633e6275106f50d4e810",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A6: compare fixed-bath versus arbitrary-bath recurrence/observability, exact spectral affine rank, and dissipative margin reachability. A5 degree-three fixed-strength exponential lower exponent, S4 potential, achieved unknown; no manuscript.",
+      "next": "A7: finite-resolution thermodynamic spectral-measure obstruction vs finite-shot calibration or dissipative reachability. A6 fixed prepared bath retains exponential calibration exponent, S4 potential, achieved unknown.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     }
   ]
