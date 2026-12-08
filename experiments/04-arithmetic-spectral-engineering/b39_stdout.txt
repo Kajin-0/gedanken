@@ -1,0 +1,9 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+limiting HS constant 0.126951661237; grid 0.126958436261; RMS constant 0.179536761088
+a=0.2500000 raw_HS/a=0.156253676 optimal_HS/a=0.153321588 projection_change/a=0.030128092
+a=0.1250000 raw_HS/a=0.145271224 optimal_HS/a=0.144310595 projection_change/a=0.016678748
+a=0.0625000 raw_HS/a=0.137198525 optimal_HS/a=0.136914221 projection_change/a=0.008827865
+a=0.0312500 raw_HS/a=0.132377132 optimal_HS/a=0.132299097 projection_change/a=0.004544680
+a=0.0156250 raw_HS/a=0.129746598 optimal_HS/a=0.129726104 projection_change/a=0.002305969
+a=0.0078125 raw_HS/a=0.128372795 optimal_HS/a=0.128367540 projection_change/a=0.001161501
+PASS: six boundary widths, limiting conditional residual constant, six exponent checks
