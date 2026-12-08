@@ -1,0 +1,3 @@
+finite-to-coherent occupation amplitude checks 182 max ratio to 4(1+a^2)/n 0.08128491428149431
+exact multinomial centered moments 252
+POVM inverse checks 1600 max chart error 2.1170734735605352e-16

@@ -1,0 +1,14 @@
+finite-to-coherent occupation amplitude checks 182 max ratio to 4(1+a^2)/n 0.08128491428149431
+exact multinomial centered moments 252
+POVM inverse checks 1600 max chart error 2.1170734735605352e-16
+exact finite binomial scalar derivative and factorial checks 1288
+scalar far correction M=4 r=16: raw_TV=0.013810155 signed_TV=0.00076656628
+scalar far correction M=4 r=64: raw_TV=0.0032998244 signed_TV=4.6316339e-05
+scalar far correction M=4 r=256: raw_TV=0.00081676551 signed_TV=2.8465682e-06
+scalar far correction M=16 r=16: raw_TV=0.0097856499 signed_TV=0.00042498842
+scalar far correction M=16 r=64: raw_TV=0.0024829363 signed_TV=2.8260372e-05
+scalar far correction M=16 r=256: raw_TV=0.00062304401 signed_TV=1.7934865e-06
+scalar far correction M=64 r=16: raw_TV=0.0089181663 signed_TV=0.00044068345
+scalar far correction M=64 r=64: raw_TV=0.0022828388 signed_TV=3.0033153e-05
+scalar far correction M=64 r=256: raw_TV=0.00057417005 signed_TV=1.918481e-06
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T21:27:00.174550+00:00 PASS
