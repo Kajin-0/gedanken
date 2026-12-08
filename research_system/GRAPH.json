@@ -6594,6 +6594,102 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a17-singular-coherent-capture",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "789cccd937fcf2246514504e53dd8a2f46051ec3",
+        "path": "experiments/06-arithmetic-physical-predictability/A17_EXTRACT_THEN_IDENTIFY_RECOVERY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For bounded half-line Jacobi H with purely singular boundary spectral measure, choose fixed step with ||I-U||<1 and K=(I-P1)U. Imported monitored recurrence plus cyclicity imply K^N strongly tends to zero. Coherent repeated swaps capture any fixed vacuum/one-excitation state in local memory; for iid pure-point H_y, E sup_t ||K_y^N exp(-2pi itH_y)e1||² tends to zero, so capture size at fixed tolerance is independent of storage time.",
+      "scope": "Purely singular (including purely singular continuous) known or unknown fixed H; compact pure-point orbit used for uniform-time average over iid law; decoder basis still depends on H, no mixed ac/singular classification or worst-case all-y guarantee.",
+      "evidence": "A17 analytical derivation and 720 executed finite diagnostics, archived matching source; primary protocol and monitored recurrence theorem compared at page level. No independent reconstruction.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Extends finite receiver-memory download with singular spectral criterion and uniform-in-storage capture for random pure-point realization; strong established prior overlap.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 3,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof using A12, A16 and imported localization/monitored recurrence; direct prior overlap with 2006–2007 finite memory downloading, actual primary pages checked; comprehensive audit incomplete.",
+        "next_step": "Audit infinite-memory download and monitored recurrence literature.",
+        "blocker": "Imported recurrence and localization, no numeric capture size or complete priority review.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit infinite-memory download and monitored recurrence literature.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires hostile integrated audit and closest prior-art comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a17-unknown-localized-recovery",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "789cccd937fcf2246514504e53dd8a2f46051ec3",
+        "path": "experiments/06-arithmetic-physical-predictability/A17_EXTRACT_THEN_IDENTIFY_RECOVERY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For original unknown iid binary localized half-line chain, one controlled site and finite local ancillas suffice at every finite storage t and positive annealed halfdiamond error eta: coherent extraction, isolate memory, identify finite prefix via A16, decode with cut-chain memory amplitude. Error <=1.5 r_N+2.5 eps+delta+zeta. At fixed eta, capture N independent of t, prefix n<=2 ln(1+t+Ns)/mu+O_eta(1), total duration polynomial in t; A12 lower yields ln(1+R_star(T,eta))=Theta(log T) for fixed eta<1/2, uniform-in-window recovery cap at fixed L=1. Exponents not matched.",
+      "scope": "Static classical iid labels, vacuum/e1 encoding, known common parameters and storage time, no pre-storage control, ideal instantaneous swaps and protected decoupled quantum memory, ideal Ramsey readout and arbitrary local decoder. Annealed deterministic channel, no postselection. No exact finite-deadline or uniform worst-case all-y recovery, no hardware or CPU complexity guarantee.",
+      "evidence": "A17 analytical derivation and 720 executed finite diagnostics, archived matching source; primary protocol and monitored recurrence theorem compared at page level. No independent reconstruction.",
+      "depends_on": [
+        "predictability.a17-singular-coherent-capture",
+        "predictability.a12-coupled-tail-recovery-duration",
+        "predictability.a16-dispersive-prefix-identification"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Closes A12–A16 unknown uncountable localized approximate retrieval feasibility and polynomial order gap via learning after extraction. Generic swap extraction and prior finite download established; novelty of combined infinite disorder result unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 3,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof using A12, A16 and imported localization/monitored recurrence; direct prior overlap with 2006–2007 finite memory downloading, actual primary pages checked; comprehensive audit incomplete.",
+        "next_step": "Perform hostile integrated A12–A17 proof and closest full-text priority audit.",
+        "blocker": "No independent reconstruction, explicit numeric constants, optimal exponent, integrated feedback experiment or comprehensive novelty clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Perform hostile integrated A12–A17 proof and closest full-text priority audit.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires hostile integrated audit and closest prior-art comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -7670,6 +7766,36 @@
       "to": "rank-boundary.weak-noise-hybrid-conversion",
       "type": "generalizes",
       "note": "Extends first-order noise to arbitrary number-sector populations under narrower full-complex/no-input-marks assumptions; proof self-contained and not a dependency on previous optimality theorem."
+    },
+    {
+      "from": "predictability.a17-unknown-localized-recovery",
+      "to": "predictability.a17-singular-coherent-capture",
+      "type": "depends_on",
+      "note": "Capture memory size fixed at tolerance independently of storage time."
+    },
+    {
+      "from": "predictability.a17-unknown-localized-recovery",
+      "to": "predictability.a12-coupled-tail-recovery-duration",
+      "type": "depends_on",
+      "note": "Cut comparison gives logarithmic prefix; earlier lower bound gives positive polynomial recovery-time necessity."
+    },
+    {
+      "from": "predictability.a17-unknown-localized-recovery",
+      "to": "predictability.a16-dispersive-prefix-identification",
+      "type": "depends_on",
+      "note": "After extraction conditional record instrument identifies prefix without further phase accumulation in isolated memory."
+    },
+    {
+      "from": "predictability.a17-unknown-localized-recovery",
+      "to": "predictability.a14-rare-prefix-error-floor",
+      "type": "analogizes",
+      "note": "Approximate annealed recovery with unbounded finite deadline complements finite-deadline positive error and does not imply uniform worst-case recovery."
+    },
+    {
+      "from": "predictability.a17-singular-coherent-capture",
+      "to": "predictability.a15-resonant-point-spectrum-capture",
+      "type": "analogizes",
+      "note": "Coherent swaps provide a different capture route for purely singular spectra; no implication for mixed ac/singular."
     }
   ]
 }
