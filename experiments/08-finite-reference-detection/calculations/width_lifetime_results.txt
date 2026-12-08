@@ -1,0 +1,4 @@
+start_utc 2026-12-08T21:35:15.578442+00:00
+32 random full covariant emission sequences; 96 cut pullback/commutator checks; dyadic identities PASS; max positive violation 0
+300 narrow-span covariant joint-emission mode-tradeoff checks PASS; max positive violation 0
+end_utc 2026-12-08T21:35:15.775242+00:00
