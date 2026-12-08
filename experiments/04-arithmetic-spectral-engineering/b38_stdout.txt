@@ -1,0 +1,10 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+g=1 gamma 0.2 d 0.3 T 1.5707963267948966 w_star 0.328142646873
+rank-two identity max error 4.44089e-16
+a 0.25 norm*a^1.5 8.20958045 Kerr/sqrt(a) 1.32069846 ferr/sqrt(a) 1.24595225 w_a 0.318504024 reconstruction error 1.11022e-15
+a 0.125 norm*a^1.5 8.39397172 Kerr/sqrt(a) 1.34102354 ferr/sqrt(a) 1.25035876 w_a 0.32572457 reconstruction error 1.88738e-15
+a 0.0625 norm*a^1.5 8.48051916 Kerr/sqrt(a) 1.35022913 ferr/sqrt(a) 1.25146803 w_a 0.327539199 reconstruction error 3.66374e-15
+a 0.03125 norm*a^1.5 8.52225498 Kerr/sqrt(a) 1.35457645 ferr/sqrt(a) 1.25174583 w_a 0.327992049 reconstruction error 1.15463e-14
+a 0.015625 norm*a^1.5 8.54272671 Kerr/sqrt(a) 1.35668438 ferr/sqrt(a) 1.25181531 w_a 0.328105038 reconstruction error 1.22125e-14
+example b,p,alpha 0.3 0.695 0.02 signal exponent 0.0125 residual/signal exponent -0.005 phase shot/signal exponent -0.1625
+PASS: rank identity, five cutoff designs, exponent inequalities
