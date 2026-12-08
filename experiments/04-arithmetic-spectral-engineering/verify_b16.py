@@ -4,7 +4,7 @@ import scipy
 from scipy.sparse import csr_matrix, eye, kron
 from scipy.sparse.linalg import expm_multiply
 print('Python',sys.version.split()[0],'NumPy',np.__version__,'SciPy',scipy.__version__)
-X=csr_matrix([[0,1],[1,0]],dtype=complex); Y=csr_matrix([[0,-1j],[1j,0]],dtype=complex); Z=csr_matrix([[1,0],[0,-1]],dtype=complex)
+X=csr_matrix([[0,1],[1,0]],dtype=complex); Y=csr_matrix([[0,-1j],[1j,0]]); Z=csr_matrix([[1,0],[0,-1]],dtype=complex)
 def run(n,t,direct):
     # Two relay qubits, one detector, two COMMON field modes, all switches overlap.
     dims=[2,2,2,n,n]; a=csr_matrix(np.diag(np.sqrt(np.arange(1,n)),1)); ad=a.getH()
