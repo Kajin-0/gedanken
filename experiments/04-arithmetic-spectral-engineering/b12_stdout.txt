@@ -1,0 +1,26 @@
+ladder K=1 G=0.2 sstar=9.76563e-05 actual_s=6.10322e-06 ideal_mode_mean=2.71973e-06 displaced_mode=1.26360017e-10 integrated_bound=1.35195808e-10 nfev=82
+ladder K=1 G=100 sstar=0.0488281 actual_s=0.00297987 ideal_mode_mean=0.0117943 displaced_mode=4.52812312e-07 integrated_bound=5.63512696e-06 nfev=561
+ladder K=1 G=100000 sstar=48.8281 actual_s=0.432327 ideal_mode_mean=1.72934 displaced_mode=1.78413946e-08 integrated_bound=0.000119611424 nfev=597
+ladder K=1 G=1e+07 sstar=4882.81 actual_s=4.36687 ideal_mode_mean=17.4675 displaced_mode=9.56207412e-10 integrated_bound=0.000122044458 nfev=571
+ladder K=2 G=10000 sstar=9.76562 actual_s=0.18602 ideal_mode_mean=0.744007 displaced_mode=1.48413022e-11 integrated_bound=2.47470782e-08 nfev=561
+ladder K=4 G=100 sstar=0.195312 actual_s=0.0111653 ideal_mode_mean=0.044192 displaced_mode=4.16481977e-12 integrated_bound=1.25367002e-10 nfev=528
+PASS 6 selected-mode QRT and integrated discrepancy checks
+Poisson decoder Amax=16 codewords=3 max_error=8.04467604e-13
+Poisson decoder Amax=64 codewords=9 max_error=8.04467604e-13
+Poisson decoder Amax=256 codewords=33 max_error=8.04467604e-13
+Poisson decoder Amax=1024 codewords=129 max_error=8.04467604e-13
+PASS Poisson spacing diagnostics max error=8.04467604e-13
+spin N=1 Gc=0.05 z=0 theta=1e-05 local=False ratios n,f,alpha=0.36068802,0.36068802,0.52065223
+spin N=8 Gc=1 z=0 theta=1e-05 local=False ratios n,f,alpha=0.93188971,0.93188971,0.85224525
+spin N=32 Gc=100 z=0 theta=1e-05 local=False ratios n,f,alpha=3.957988,3.957988,1.9796
+spin N=16 Gc=1000 z=0 theta=0.01 local=False ratios n,f,alpha=3.9976837,3.995976,1.9979948
+spin N=2 Gc=10 z=5 theta=1e-05 local=True ratios n,f,alpha=3.64156,3.64156,1.8490462
+spin N=3 Gc=1 z=10 theta=1e-05 local=True ratios n,f,alpha=3.4691258,3.4691258,1.7867452
+spin N=3 Gc=0.1 z=0.05 theta=1e-05 local=True ratios n,f,alpha=0.41688259,0.41688259,0.56089056
+spin N=3 Gc=100 z=0.01 theta=0.01 local=True ratios n,f,alpha=3.9603243,3.9579307,1.9795841
+PASS 8 spin operator identities and finite-window evolution checks (2 outside proved small-drive scope)
+geometry kR=0.001 dark trace/(N*(kR)^2)=0.171428553
+geometry kR=0.01 dark trace/(N*(kR)^2)=0.171426697
+geometry kR=0.1 dark trace/(N*(kR)^2)=0.171241275
+geometry kR=0.5 dark trace/(N*(kR)^2)=0.16682038
+PASS 4 free-space angular Gram diagnostics
