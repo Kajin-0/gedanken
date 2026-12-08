@@ -1009,6 +1009,145 @@
       "depends_on": [],
       "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b12-variance-obstruction",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "No uniform O(q) selected-mode photon-number variance bound holds over all hard-cap codewords with B11 resources: a vacuum/high-count mixture gives Omega(q²) variance. Conditional O(q) variance and a mean interval of width Omega(q) would suffice for logarithmic information.",
+      "scope": "Arbitrary admissible mixed input; number twirl preserves count. Does not rule out specially constructed low-noise codes or bounds on individual pure codewords.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_counterexample_and_Chebyshev_Fano_criterion",
+      "source": {
+        "commit": "1639e32c335cc4642a92071509741198d4aec172",
+        "path": "experiments/04-arithmetic-spectral-engineering/B12_INFORMATION_MICROSCOPIC_BANDWIDTH_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b11-sharp-active-throughput"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b12-all-q-single-mode-information",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Optimized one-selected-mode Holevo Theta(g_B(q)) with phase and Theta(log2(1+q)) for number-invariant inputs, uniformly across B11 hard excitation and photon budgets.",
+      "scope": "Abstract passive Markov finite ladder and all-sector upper; fixed selected output mode, reduced-drive coherent approximation with exact hard photon support. Uses O(sqrt(q)) signal count at high q, not full-throughput noise bound; no D>1 or sustainable rate claim.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_6_selected_mode_QRT_4_Poisson_decoder_diagnostics",
+      "source": {
+        "commit": "1639e32c335cc4642a92071509741198d4aec172",
+        "path": "experiments/04-arithmetic-spectral-engineering/B12_INFORMATION_MICROSCOPIC_BANDWIDTH_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b11-low-count-saturated-information",
+        "arithmetic.b11-relative-hard-cap-ladder",
+        "arithmetic.b11-sharp-active-throughput"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b12-progressive-spin-throughput",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Normalized true collective spin a=S_-/sqrt(N) attains B11 photon-count Theta(q) and low-count single-mode information for z=0, or specified chosen-rate regimes G_c<=4z or G<=1 with local population decay.",
+      "scope": "Equal-phase source/receiver coupling, H=0 rotating frame, K=N, actual constant rates may be designed within budgets. Exact integrated Dicke-rung flux; local loss not restricted to symmetric subspace. Arbitrary weak local loss and long collective-dominated window remain open.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_8_spin_identity_evolutions_2_illustrative",
+      "source": {
+        "commit": "1639e32c335cc4642a92071509741198d4aec172",
+        "path": "experiments/04-arithmetic-spectral-engineering/B12_INFORMATION_MICROSCOPIC_BANDWIDTH_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b11-sharp-active-throughput",
+        "arithmetic.b11-relative-hard-cap-ladder",
+        "arithmetic.b11-low-count-saturated-information"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b12-dark-deficit-balance",
+      "campaign": "arithmetic-spectra",
+      "kind": "lemma",
+      "statement": "For normalized collective spin with independent local lowering, dark deficit D=Q-a*a-Q(Q-1)/N has exact evolution <D>'=z[-<D>+<Q(Q-1)>/N].",
+      "scope": "Collective drive and collective lowering conserve total-spin sectors; local loss can mix them. Does not by itself bound high excitation tails uniformly in weak local loss.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_operator_identity",
+      "source": {
+        "commit": "1639e32c335cc4642a92071509741198d4aec172",
+        "path": "experiments/04-arithmetic-spectral-engineering/B12_INFORMATION_MICROSCOPIC_BANDWIDTH_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b12-microscopic-port-gram",
+      "campaign": "arithmetic-spectra",
+      "kind": "lemma",
+      "statement": "Optimal all-sector single-port k_p=||w_p||² and loss floor lambda_min Gamma_loss for dipole jump C_p=w_p* sigma; orthogonal EM ports obey w_s w_s*+w_r w_r*<=Gamma_rad, with subwavelength dark trace <=N Gamma0(k0R)².",
+      "scope": "Born-Markov weak dipole model, actual normalized port modes, free-space parallel dipoles for dark trace estimate. Standard decay matrix and rates prior art; no independent geometry or linewidth choice, no true continuous V->0 extrapolation.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_Gram_calibration_4_angular_quadratures_primary_literature",
+      "source": {
+        "commit": "1639e32c335cc4642a92071509741198d4aec172",
+        "path": "experiments/04-arithmetic-spectral-engineering/B12_INFORMATION_MICROSCOPIC_BANDWIDTH_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b12-finite-band-photon-envelope",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Exact finite-band number-conserving field-material Hamiltonian from ground/vacuum outside source gives receiver occupation F<=min(M,Lambda_s M L²,Lambda_r K_e L²,k_r^band K_e L,Lambda_s Lambda_r M L^4/4,k_r^band Lambda_s M L³/3), Lambda_p=int||g_p||² dω, k_p^band=2pi esssup||g_p||².",
+      "scope": "Orthogonal source/receiver frequency reservoirs, no direct field-field path, finite bands, hard total photons. Receiver global reservoir occupation at time L, memory/reabsorption allowed; not spatial detector arrival, no Markov loss floor or all-band Maxwell.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_exact_number_balance_and_Parseval",
+      "source": {
+        "commit": "1639e32c335cc4642a92071509741198d4aec172",
+        "path": "experiments/04-arithmetic-spectral-engineering/B12_INFORMATION_MICROSCOPIC_BANDWIDTH_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b12-quartic-latency-entropy",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "At fixed finite bands and fixed parameters, one-excitation T_L=-(L²/2)V_r*V_s+O_HS(L³), phase Holevo leading coefficient ||V_r*V_s||²/16 multiplying L^4 log2((Lref/L)^4), number Theta(L^4) if overlap nonzero. Scalar form factors attain photon upper leading M Lambda_s Lambda_r L^4/4 even fixed M>1,K=1.",
+      "scope": "Ground-state exact Hamiltonian, nonzero two-step transfer, fixed M then L->0, no direct path. Not a spatial causality theorem or uniform Markov limit, no sustained capacity.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_12_finite_band_discrete_reservoir_time_points",
+      "source": {
+        "commit": "1639e32c335cc4642a92071509741198d4aec172",
+        "path": "experiments/04-arithmetic-spectral-engineering/B12_INFORMATION_MICROSCOPIC_BANDWIDTH_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b12-finite-band-photon-envelope",
+        "arithmetic.b9-relative-degree"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
   "relationships": [
@@ -1467,6 +1606,84 @@
       "to": "arithmetic.b11-high-resource-entropy-question",
       "type": "suggests",
       "note": "Matching low count does not settle high-resource multimode law."
+    },
+    {
+      "from": "arithmetic.b12-variance-obstruction",
+      "to": "arithmetic.b11-sharp-active-throughput",
+      "type": "depends_on",
+      "note": "A hard-cap code with Omega(q) selected-mode count makes the mixed-code variance counterexample."
+    },
+    {
+      "from": "arithmetic.b12-all-q-single-mode-information",
+      "to": "arithmetic.b11-low-count-saturated-information",
+      "type": "depends_on",
+      "note": "Retains B11 low-count result, controlled ladder moment identities and port resource design."
+    },
+    {
+      "from": "arithmetic.b12-all-q-single-mode-information",
+      "to": "arithmetic.b11-relative-hard-cap-ladder",
+      "type": "depends_on",
+      "note": "Retains B11 low-count result, controlled ladder moment identities and port resource design."
+    },
+    {
+      "from": "arithmetic.b12-all-q-single-mode-information",
+      "to": "arithmetic.b11-sharp-active-throughput",
+      "type": "depends_on",
+      "note": "Retains B11 low-count result, controlled ladder moment identities and port resource design."
+    },
+    {
+      "from": "arithmetic.b12-progressive-spin-throughput",
+      "to": "arithmetic.b11-sharp-active-throughput",
+      "type": "depends_on",
+      "note": "B11 upper, rate optimization, relative photon-cap conversion and low-count information construction."
+    },
+    {
+      "from": "arithmetic.b12-progressive-spin-throughput",
+      "to": "arithmetic.b11-relative-hard-cap-ladder",
+      "type": "depends_on",
+      "note": "B11 upper, rate optimization, relative photon-cap conversion and low-count information construction."
+    },
+    {
+      "from": "arithmetic.b12-progressive-spin-throughput",
+      "to": "arithmetic.b11-low-count-saturated-information",
+      "type": "depends_on",
+      "note": "B11 upper, rate optimization, relative photon-cap conversion and low-count information construction."
+    },
+    {
+      "from": "arithmetic.b12-progressive-spin-throughput",
+      "to": "arithmetic.b12-dark-deficit-balance",
+      "type": "suggests",
+      "note": "Dark-sector dynamics under weak local loss motivates an exact deficit identity."
+    },
+    {
+      "from": "arithmetic.b12-microscopic-port-gram",
+      "to": "arithmetic.b12-progressive-spin-throughput",
+      "type": "restricts",
+      "note": "Physical port rates and common bright profile must be compatible with one electromagnetic Gram matrix."
+    },
+    {
+      "from": "arithmetic.b12-quartic-latency-entropy",
+      "to": "arithmetic.b12-finite-band-photon-envelope",
+      "type": "depends_on",
+      "note": "Finite-band Hamiltonian and count envelope specify the short-time resource."
+    },
+    {
+      "from": "arithmetic.b12-quartic-latency-entropy",
+      "to": "arithmetic.b9-relative-degree",
+      "type": "depends_on",
+      "note": "Uses the hard-one-excitation weak-channel entropy expansion."
+    },
+    {
+      "from": "arithmetic.b11-high-resource-entropy-question",
+      "to": "arithmetic.b12-all-q-single-mode-information",
+      "type": "suggests",
+      "note": "Closes single-mode high-count portion, not general multimode question."
+    },
+    {
+      "from": "arithmetic.b12-microscopic-port-gram",
+      "to": "arithmetic.b12-finite-band-photon-envelope",
+      "type": "suggests",
+      "note": "Microscopic spectral couplings motivate bandwidth-resolved non-Markov resource model."
     }
   ]
 }
