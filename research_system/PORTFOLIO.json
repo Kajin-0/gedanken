@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "4403af07e1402290e6901b4026ebaac5d8f4542c",
+      "observed_commit": "72489ab692f64cf666fe1c50e5eaa867377bc7b7",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Shared-real-control fixed-covariance Gaussian/marked-Poisson exact conversion and zero-deficiency finite SDP (S4 conditional); phase-sensitive scalar gain law. Classical–quantum degenerate CCR extension requires additional audit. Hostile reconstruction, closest priority, equivalence invariants and microscopic transfer. No manuscript.",
+      "next": "Shared-control arbitrary-channel Gaussian–Poisson SDP preserved and separately reconstructed; reversible sector rigidity and faithful Gaussian spectral fingerprints (S3–S4 conditional). Audit closest modular sufficiency/D-invariance and CP03 reversible work, then near-reversible leakage or transfer to matching proved microscopic LAN. No manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]
