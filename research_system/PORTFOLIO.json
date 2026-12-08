@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "7c01faaafe29630de430f2a2159229a033e2521e",
+      "observed_commit": "f5595b622a431c5dc3444a973f610249ba2e5602",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A13 exact finite ensemble Lie classification and common inversion; worst-case uniform recovery horizon at least exponential in chain length. S4 conditional potential, achieved unknown. Compare cumulative proof/priority audit, quantitative synthesis or infinite-chain obstruction, and dynamic bath/dissipative frontier. No manuscript.",
+      "next": "A14 clean half-line outgoing-mode erasure uniform over post-storage local recovery durations; rare Bernoulli prefix excludes exact finite-deadline reversal after long storage. S4/S3 conditional, achieved unknown. Actual iid approximate recovery with unbounded finite duration remains open; compare hostile audit or different frontier. No manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     }
   ]
