@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "201c285ab74c6b2449ee54a75ef7f8a0c4904d5b",
+      "observed_commit": "ff75f9776dc3d515d735810512152e2fa7e554a3",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B15: audit serial retarded kernel, pursue shared-field paths/continuum causal material or quantitative localization-energy-approximate photon tradeoff; no manuscript.",
+      "next": "B16: hostile audit of shared-field deletion and Maxwell light-shell continuum refinement; test nontrivial susceptibility and saturation-energy closure, compare lateral spectral-identifiability and other live frontiers. Potential S4, achieved unknown; no manuscript.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
-      "active_frontier": "Distributed material causal information, microscopic excitation and bandwidth resources; O1–O4 closed"
+      "active_frontier": "Shared-field retarded information and conditional causal continuum refinement; O1–O4 closed"
     },
     {
       "id": "quantum-thermalization",
