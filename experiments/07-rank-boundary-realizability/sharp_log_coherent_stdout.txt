@@ -1,0 +1,17 @@
+filter exact integrals [2048/3003, 1024/385, 1024/35] variance constant 39/20 fourth moment constant 429/40
+Fourier/filter checks 20
+ellipse ratio 1e+02 T 2.146 L 67 T/L 0.032029
+ellipse ratio 1e+04 T 3.0349 L 133 T/L 0.022818
+ellipse ratio 1e+08 T 4.2919 L 266 T/L 0.016135
+ellipse ratio 1e+16 T 6.0697 L 532 T/L 0.011409
+ellipse ratio 1e+64 T 12.139 L 2127 T/L 0.0057073
+ellipse ratio 1e+256 T 24.279 L 8505 T/L 0.0028547
+finite normalized ellipse checks 4812 max exponent 1.0626258672070736
+tensor Laplacian checks 160 max relative scaled norm 93.02354016607049 max FD residual 3.9259976266136003e-07
+log(s) 10 B 1.291 T 1.7783 log normalized clipping envelope 1.7043
+log(s) 100 B 4.0825 T 3.1623 log normalized clipping envelope -42.144
+log(s) 1000 B 12.91 T 5.6234 log normalized clipping envelope -490.99
+log(s) 10000 B 40.825 T 10 log normalized clipping envelope -4989.8
+log(s) 100000 B 129.1 T 17.783 log normalized clipping envelope -49989
+log(s) 1000000 B 408.25 T 31.623 log normalized clipping envelope -4.9999e+05
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T21:12:13.249973+00:00 PASS
