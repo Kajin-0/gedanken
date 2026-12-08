@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "97d9ccaf43cabf0914fcb9f8aa3c42701ef75eb1",
+      "observed_commit": "1ace9889003b451d04f39c9689d368669f39bcff",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A9 conditional bath information/timing tradeoff, logarithmic information lower bound and scalar tight-order example; S3 scoped, achieved unknown. Compare actual-chain partial bath records, coherent access, dissipative reachability, and cumulative hostile proof/novelty audit. No manuscript.",
+      "next": "A10 exact optimal final quantum decoder and quantum-record/spatial/timing converse; zero-record full-chain echo limits scope. S3 scoped, S4 broader potential, achieved unknown. Compare spatially restricted active reversal, actual-chain partial records, dissipative reachability, and cumulative priority audit. No manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     }
   ]
