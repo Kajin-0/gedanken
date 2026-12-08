@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": 9705,
+  "parameterCases": 75,
+  "maxTaylorCoefficientBoundRatio": 0.04727261499521139,
+  "maxApproximationErrorToBoundPlusRoundoff": 0.004228283363505497,
+  "maxZeroDelayIdentityError": 2.48374603233007e-16,
+  "maxHarmonicUpperBoundRatio": 0.9999746680137749,
+  "scope": "finite rational Taylor and harmonic measure inequalities; not physical optimal control or infinite witness simulation"
+}
