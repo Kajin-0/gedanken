@@ -6168,6 +6168,102 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a15-resonant-point-spectrum-capture",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "20bdace1e479fa6dd7e34056217db15b740020aa",
+        "path": "experiments/06-arithmetic-physical-predictability/A15_SPECTRAL_RECOVERABILITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For a known bounded Jacobi chain, coherent boundary-ancilla exchange at finitely selected atomic eigenfrequencies followed by sequential rotations captures their total spectral weight q, attaining Bell fidelity arbitrarily close to (1+sqrt(q))^2/4. Operator norm averaging works without an isolated-eigenvalue gap, uniformly in start time; at fixed H and tolerance the finite recovery horizon is independent of storage time.",
+      "scope": "Known H, vacuum/e1 qubit, phase-accurate complex exchange with an initially independent local ancillary qubit, arbitrary finite duration. No uniform time bound over H, no common unknown-disorder control or exact finite attainment.",
+      "evidence": "A15 analytical derivation, 855 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Constructive point-spectrum recovery without truncation-time competition; established resonant averaging prior art, originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof, finite diagnostics, primary literature abstract/statement comparisons; closest full-text novelty audit incomplete.",
+        "next_step": "Audit exact prior infinite-dimensional averaging results and investigate direct-integral unknown-disorder recovery.",
+        "blocker": "Requires known eigenfrequencies, prior art and independent verification unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit exact prior infinite-dimensional averaging results and investigate direct-integral unknown-disorder recovery.",
+          "horizon": "next bounded research cycle",
+          "rationale": "Separate analysis and priority review required."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a15-spectral-weight-recovery-law",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "20bdace1e479fa6dd7e34056217db15b740020aa",
+        "path": "experiments/06-arithmetic-physical-predictability/A15_SPECTRAL_RECOVERABILITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For known half-line Jacobi chain, if ac tail vectors with L1 boundary amplitude are dense and initial spectral weights are p pure point and a absolutely continuous, (1+sqrt(p))^2/4 <= F_opt(t) and limsup F_opt(t)<=(1+sqrt(1-a))^2/4. If no singular continuous part, exact late-time optimum is (1+sqrt(p))^2/4, in particular for eventually constant Jacobi tails. Upper uniform all finite local recovery durations and arbitrary permitted head controls; lower constructive.",
+      "scope": "A14 vacuum/e1 encoding, fixed head including site1, no controls during storage, free tail and fixed link, known H, Bell fidelity optimized over deterministic local recovery with ancillas. Singular continuous not classified, no unknown iid ensemble achievability or exact diamond optimum.",
+      "evidence": "A15 analytical derivation, 855 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.",
+      "depends_on": [
+        "predictability.a14-outgoing-mode-erasure",
+        "predictability.a10-optimal-final-decoder",
+        "predictability.a15-resonant-point-spectrum-capture"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Matching optimal local recovery law for mixed point and continuum spectral weight; combines established scattering and averaging with A14 operational mode isolation. Priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof, finite diagnostics, primary literature abstract/statement comparisons; closest full-text novelty audit incomplete.",
+        "next_step": "Audit closest bound-state quantum-memory retrieval and scattering-control literature; test unknown-disorder recovery or singular continuous regime.",
+        "blocker": "Conditional tail integrability, known Hamiltonian, no independent proof or complete novelty audit.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit closest bound-state quantum-memory retrieval and scattering-control literature; test unknown-disorder recovery or singular continuous regime.",
+          "horizon": "next bounded research cycle",
+          "rationale": "Separate analysis and priority review required."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -7178,6 +7274,24 @@
       "to": "rank-boundary.choi-precision-obstruction",
       "type": "depends_on",
       "note": "Explicit non-SOS rare-mark intensity gives the exact conversion obstruction."
+    },
+    {
+      "from": "predictability.a15-spectral-weight-recovery-law",
+      "to": "predictability.a14-outgoing-mode-erasure",
+      "type": "generalizes",
+      "note": "Under specified tail hypothesis, escaping absolutely continuous weight yields amplitude damping, recovering complete erasure at pure ac."
+    },
+    {
+      "from": "predictability.a15-spectral-weight-recovery-law",
+      "to": "predictability.a15-resonant-point-spectrum-capture",
+      "type": "depends_on",
+      "note": "Constructive capture attains pure-point contribution and matches upper bound in absence of singular continuous spectrum."
+    },
+    {
+      "from": "predictability.a15-spectral-weight-recovery-law",
+      "to": "predictability.a10-optimal-final-decoder",
+      "type": "depends_on",
+      "note": "Amplitude damping after inaccessible mode trace admits exact optimal Bell fidelity."
     }
   ]
 }
