@@ -6025,6 +6025,149 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "331a930410844f18886d73ff3e12cade5841797c",
+        "path": "experiments/07-rank-boundary-realizability/FULL_TENSOR_REALIZABILITY_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "rank-boundary.full-tensor-gram",
+      "statement": "For finite-dimensional target and fixed deficient reference, restricted tangents PD_jP=QD_jQ=0, full quadratic kernel jet F(u), B(u)=QD(u)P, smooth joint unitary realization exists iff Schur excess E(u)=F(u)-B(u)A^-1 B(u)* admits a linear matrix Gram factorization. If feasible minimum sum of baseline generator variances equals sum_j Tr F(e_j); if infeasible no fixed jointly differentiable purification realizes the full jet.",
+      "scope": "Fixed global baseline, jointly norm-Frechet differentiable action on its fixed purification, real parameters, prescribed first derivatives and kernel second derivatives only; not full-family implementation or separate directional differentiability.",
+      "evidence": "Complete purification necessity and finite flag construction; related frozen contracted-curvature theorem inspected at pinned source, no source modifications.",
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Potentially consequential distinction between state positivity and joint smooth physical implementation across finite-dimensional rank boundaries; known Gram/purification ingredients and exact originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped analytic derivation and actual symbolic/numeric diagnostics; preliminary source-level literature and frozen theorem scope inspected, not independent or exhaustive novelty review.",
+        "next_step": "Audit smooth purification and full tensor interpolation prior art.",
+        "blocker": "Known purification geometry and positive-matrix factorization may already imply or contain the result.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest proof-level prior-art comparison and operational scope audit",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "campaign": "rank-boundary-realizability",
+      "kind": "counterexample",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "331a930410844f18886d73ff3e12cade5841797c",
+        "path": "experiments/07-rank-boundary-realizability/FULL_TENSOR_REALIZABILITY_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "rank-boundary.choi-precision-obstruction",
+      "statement": "Four-level analytic density family with kernel jet equal to classical Choi quadratic matrix plus delta||u||² I3 has joint linear Gram realization iff delta>=2/sqrt(3)-1. For 0<delta<threshold it is full rank away from origin but not jointly smoothly purifiable. Nine-direction operator-norm gap at delta=.1 >=.028005; same trace and contracted Hessian as a realizable isotropic family.",
+      "scope": "Three real parameters, three kernel levels, zero first derivative; precise isotropic coefficient normalization, not universal physical noise threshold; robust gap for leading quadratic jets, no uniform finite-t bound without higher-derivative control.",
+      "evidence": "Exact symbolic determinant, minors, rank-5 threshold Gram reconstruction and PSD checks; 10000 seeded directional positivity checks and 3 gap-root evaluations, archived source/output hashes.",
+      "depends_on": [
+        "rank-boundary.full-tensor-gram"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Explicit robust no-go and falsifiable finite-direction test; Choi non-SOS example established in 1975, exact threshold may be known.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped analytic derivation and actual symbolic/numeric diagnostics; preliminary source-level literature and frozen theorem scope inspected, not independent or exhaustive novelty review.",
+        "next_step": "Compare generalized Choi map real-slice thresholds and regularity-preserving factorization.",
+        "blocker": "Classical Choi form and standard Gram methods are prior art; threshold priority unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest proof-level prior-art comparison and operational scope audit",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "331a930410844f18886d73ff3e12cade5841797c",
+        "path": "experiments/07-rank-boundary-realizability/FULL_TENSOR_REALIZABILITY_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "rank-boundary.poisson-mark-obstruction",
+      "statement": "For the non-SOS block-diagonal Choi jet F, iid states rho(u/sqrt N) converge in both channel directions to ordered quantum Poisson marks Pi_F with half-trace distance <=(Tr F)^2/N on compact parameters. Pi_F has no jointly differentiable fixed purification and cannot be obtained exactly by parameter-independent CPTP conversion from a smoothly purifiable experiment.",
+      "scope": "Explicit block-diagonal pure-reference rare-mark family, exact conversion on open neighborhood; no unrestricted approximate/asymptotic conversion impossibility, N-dependent encoder no-go, or general Gaussian–Poisson theorem dependency.",
+      "evidence": "Direct binomial/Poisson count coupling and fixed Stinespring isometry argument; four actual numerical TV comparisons. Frozen hybrid source unchanged.",
+      "depends_on": [
+        "rank-boundary.full-tensor-gram",
+        "rank-boundary.choi-precision-obstruction"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Connects singular statistical experiments to joint unitary realizability and distinguishes full marks from scalar counts; actual stronger operational classification remains open.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped analytic derivation and actual symbolic/numeric diagnostics; preliminary source-level literature and frozen theorem scope inspected, not independent or exhaustive novelty review.",
+        "next_step": "Investigate robust conversion with uniform differentiability constraints; compare exact prior art.",
+        "blocker": "No uniform approximate conversion theorem; exact obstruction may follow from established smooth purification results.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest proof-level prior-art comparison and operational scope audit",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -7017,6 +7160,24 @@
       "to": "thermalization.interacting-remote-erasure",
       "type": "analogizes",
       "note": "Different mechanisms of inaccessible local information: reversible escape in free clean tail versus actual remote depolarization in interacting model. No proof transfer or general equilibration claim."
+    },
+    {
+      "from": "rank-boundary.choi-precision-obstruction",
+      "to": "rank-boundary.full-tensor-gram",
+      "type": "depends_on",
+      "note": "Non-SOS Gram threshold supplies a physical joint-jet counterexample by the criterion."
+    },
+    {
+      "from": "rank-boundary.poisson-mark-obstruction",
+      "to": "rank-boundary.full-tensor-gram",
+      "type": "depends_on",
+      "note": "One-mark block of Poisson state inherits the Gram necessity."
+    },
+    {
+      "from": "rank-boundary.poisson-mark-obstruction",
+      "to": "rank-boundary.choi-precision-obstruction",
+      "type": "depends_on",
+      "note": "Explicit non-SOS rare-mark intensity gives the exact conversion obstruction."
     }
   ]
 }
