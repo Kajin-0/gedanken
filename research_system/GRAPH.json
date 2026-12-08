@@ -7210,6 +7210,55 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.microscopic-sample-conversion-rate",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "b1b7f5b98e1c9fe6e8eb690be533b104cccf3ff3",
+        "path": "experiments/07-rank-boundary-realizability/MICROSCOPIC_SAMPLE_CONVERSION_RATE_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For fixed finite-dimensional C² rank-changing models on a fixed local parameter ball, N/M→r finite, limiting conversion deficiency equals that of the scaled source Gaussian–Poisson limit to the target limit. The optimal finite sample ratio is the minimum r in an affine joint CP/Gram SDP, with scaled CP budgets rI and input Gram blocks rK_r. No finite ratio from Gram Schur excess to non-SOS target. Microscopic reversible fingerprints include population/equal-spectrum classical zero frequency and strict-gap thermal complex Grams.",
+      "scope": "Fixed reference spectra, two-sided local models, iid samples, common real parameter, finite asymptotic ratio; depends on audited frozen Gaussian–Poisson core and candidate shared-control/reversible classification; targeted classical CCR normality extension, no independent audit, no global or superlinear conversion or whole-LAN rate claim.",
+      "evidence": "Analytic two-way deficiency transfer, affine congruence, classical normality reconstruction and intrinsic spectral formula. 250 rescaling tests, 200 scalar HiGHS LP comparisons, 800 spectral moment comparisons, exact rational qutrit example; actual hashes verified.",
+      "depends_on": [
+        "rank-boundary.shared-control-gaussian-poisson",
+        "rank-boundary.reversible-hybrid-fingerprint"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Optimal microscopic sample overhead with singular mark obstruction and intrinsic spectral data; elementary rescaling depends on substantive preceding comparison and LAN results, novelty unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped same-model derivation and actual component diagnostics, frozen core M4 audit reviewed; no independent proof or full generic SDP solve.",
+        "next_step": "Integrated hostile proof audit including degenerate CCR normality and closest operational comparison/sufficiency priority.",
+        "blocker": "Candidate shared-control dependency; no comprehensive originality or independent proof, no whole-LAN quantitative rate.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Integrated proof and priority assessment",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -8406,6 +8455,24 @@
       "to": "predictability.a19-finite-code-spectral-loss",
       "type": "depends_on",
       "note": "Supplies A19 upper hypothesis for new irregular spectral class."
+    },
+    {
+      "from": "rank-boundary.microscopic-sample-conversion-rate",
+      "to": "rank-boundary.shared-control-gaussian-poisson",
+      "type": "depends_on",
+      "note": "Scaled joint comparison SDP requires shared-control theorem, with classical extension reconstructed in new proof."
+    },
+    {
+      "from": "rank-boundary.microscopic-sample-conversion-rate",
+      "to": "rank-boundary.reversible-hybrid-fingerprint",
+      "type": "depends_on",
+      "note": "Microscopic reversible invariant transfers sector rigidity and regular moments."
+    },
+    {
+      "from": "rank-boundary.microscopic-sample-conversion-rate",
+      "to": "rank-boundary.choi-precision-obstruction",
+      "type": "analogizes",
+      "note": "Non-SOS mark obstruction gives an infinite finite-ratio sample overhead; no extra proof dependency on specific Choi example."
     }
   ]
 }
