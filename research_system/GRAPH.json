@@ -6264,6 +6264,103 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.sharp-smoothness-cost",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "8846369c062899ca4f2b86a14e3becae03ea8fd9",
+        "path": "experiments/07-rank-boundary-realizability/ROBUST_CONVERSION_SMOOTHNESS_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For strictly angular-positive non-SOS Choi rho_F or Pi_F, minimal purification Taylor remainder constant and derivative alpha-Holder seminorm scale Theta(epsilon^-alpha/2) for uniform half-trace error epsilon, 0<alpha<=1. Fixed jointly Frechet differentiable microscopic source at local iid u/sqrt N scale has positive liminf one-way deficiency to either target under arbitrary parameter-independent collective CPTP channels.",
+      "scope": "Fixed local ball, strict delta in (0,2/sqrt3-1), arbitrary ancillary dimension; source fixed, not N-dependent or increasing tangent resource. Regularity not energy/work. No uniform bound over all unbounded source budgets.",
+      "evidence": "Analytic finite-direction inequality, matched cutoff construction, and product tangent proof. 960 sampled cutoff cases and 707 product comparisons, exact executed hashes.",
+      "depends_on": [
+        "rank-boundary.choi-precision-obstruction"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Sharp regularity resource and dimension-free robust collective iid obstruction, with established SOS and pure-state LAN ingredients.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Full scoped same-agent derivation, actual diagnostics, preliminary primary-literature searches; no independent proof or priority clearance.",
+        "next_step": "Audit closest full proofs; examine actual accessible mixed-state geometry.",
+        "blocker": "Priority unresolved; constants conservative and no physical controller resource link.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest proof-level priority comparison and mixed-source extension",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "rank-boundary.coherent-poisson-gram-conversion",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "3f93a7b4a0839d2e7775674e888e4589c7cd09c2",
+        "path": "experiments/07-rank-boundary-realizability/COHERENT_POISSON_GRAM_CONVERSION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For coherent source z(u)=sum u_j z_j, H_ij=<z_i,z_j>, exact CPTP conversion to ordered quadratic Poisson marks Pi_F exists iff F=L(u)L(u)* with linear L and Gamma_ij=Tr L_i*L_j <= H in complex Loewner order. Same iff for vanishing uniform one-way deficiency from fixed pure differentiable iid source at local scale. Equal real Fisher Gram can conceal infeasibility.",
+      "scope": "Finite parameter and mark dimensions, fixed coherent or pure iid source; mixed purification only supplies necessity, no arbitrary thermal Gaussian or two-way equivalence claim.",
+      "evidence": "Analytic Stinespring projection, Gram compactness and coherent attenuation construction; exact rank/eigenvalue counterexample and 186 binomial/coherent embedding comparisons.",
+      "depends_on": [
+        "rank-boundary.sharp-smoothness-cost",
+        "rank-boundary.full-tensor-gram"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Complete scoped operational conversion classification with complex tangent geometry; pure LAN, coherent attenuation and Gram ideas known.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Full scoped same-agent derivation, actual diagnostics, preliminary primary-literature searches; no independent proof or priority clearance.",
+        "next_step": "Mixed-source accessible tangent or thermal Gaussian conversion, and full theorem-level priority audit.",
+        "blocker": "No independent proof or comprehensive priority search; not general hybrid classification.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest proof-level priority comparison and mixed-source extension",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -7292,6 +7389,24 @@
       "to": "predictability.a10-optimal-final-decoder",
       "type": "depends_on",
       "note": "Amplitude damping after inaccessible mode trace admits exact optimal Bell fidelity."
+    },
+    {
+      "from": "rank-boundary.sharp-smoothness-cost",
+      "to": "rank-boundary.choi-precision-obstruction",
+      "type": "depends_on",
+      "note": "Uses prior certified nine-direction distance from linear Gram cone."
+    },
+    {
+      "from": "rank-boundary.coherent-poisson-gram-conversion",
+      "to": "rank-boundary.sharp-smoothness-cost",
+      "type": "depends_on",
+      "note": "Uses finite-error projected-amplitude estimate and iid product tangent bound for approximate-channel closure."
+    },
+    {
+      "from": "rank-boundary.coherent-poisson-gram-conversion",
+      "to": "rank-boundary.full-tensor-gram",
+      "type": "depends_on",
+      "note": "Adds source complex Gram dominance to the prior linear factor feasibility."
     }
   ]
 }
