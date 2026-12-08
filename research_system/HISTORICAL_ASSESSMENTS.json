@@ -164,33 +164,33 @@
       "title": "Microscopic thermodynamic computability",
       "potential_range": [
         4,
-        5
+        4
       ],
       "achieved": null,
-      "rationale": "Conditional computability of pressure and designated enthalpy kinks.",
+      "rationale": "Current conditional S4 after integrated same-agent audit and closest-lineage comparison; earlier S4–S5 range retained in dated historical narrative. No achieved promotion.",
       "source": {
         "repository": "Kajin-0/gedanken",
         "branch": "research/melting-identifiability",
-        "commit": "d9a61050895ee218168c447d31df4930523492fb",
-        "path": "experiments/04-melting-identifiability/HANDOFF.md"
+        "commit": "f1b616d4ae16469c0b9ec9d1a1ab7f7d8c93854e",
+        "path": "experiments/04-melting-identifiability/INTEGRATED_COULOMB_AUDIT.md"
       },
       "disposition": "Active; resolve live head.",
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
-        "tractability": null,
-        "leverage": null,
-        "falsifiability": null,
-        "confidence": "low",
-        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
-        "next_step": "Check Coulomb localization and effective phase recognition.",
-        "blocker": "Structural melting recognition, proof integration and priority.",
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Integrated same-agent hostile audit with imported primary theorem statements; spin scope repaired and fixed-density dual verified. Subsequent priority comparison at c777068ad746769b17d7dccb3be8cde8ecfe6075; no direct combined collision located, no clearance or independent reconstruction.",
+        "next_step": "Independent reconstruction and closest-lineage equation-level priority audit; extract constants only if substantive.",
+        "blocker": "Independent verification and priority unresolved; fixed universal constants unextracted.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Check Coulomb localization and effective phase recognition.",
-          "horizon": "next authorized bounded investigation; duration unknown",
-          "rationale": "No calibrated outcome data."
+          "milestone": "Independent reconstruction and priority comparison",
+          "horizon": "next authorized bounded cycle; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,

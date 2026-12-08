@@ -4272,39 +4272,39 @@
       "id": "melting.coulomb-computability",
       "campaign": "melting",
       "kind": "theorem",
-      "statement": "Scoped candidate effective quantum Coulomb pressure/free energy and computability of positive enthalpy kinks, with designated jump uniformly locatable under unique known threshold promise; normalized variable-width localization derived from fixed-width theorem.",
-      "scope": "Neutral quantum Coulomb continuum with fixed species/composition and stated thermodynamic promises; existence of fixed universal majorants, not explicit solver; no positional melting recognition, arbitrary materials or efficiency.",
+      "statement": "Effective bulk zero-field quantum Coulomb pressure, canonical free energy at positive neutral composition, fixed-pressure free energy, and individual positive enthalpy-kink computability under the audited promises.",
+      "scope": "Restricted 3D nonrelativistic pure Coulomb class, fixed finite spin multiplicities and separate species statistics, positive computable parameters; audited corrected spin scope. Universal geometry constants exist but unextracted; no implemented solver, structural melting recognition or efficiency.",
       "status": "candidate",
-      "correctness": "reported_derivation",
+      "correctness": "same_agent_proof_checked",
       "novelty": "unverified",
-      "evidence": "Reported analytical closure of localization normalization; HLS fixed-width lemma inspected, earlier dependencies not fully reaudited; no numerical run.",
+      "evidence": "Integrated same-agent hostile audit with imported primary theorem statements; spin scope repaired and fixed-density dual verified. Subsequent priority comparison at c777068ad746769b17d7dccb3be8cde8ecfe6075; no direct combined collision located, no clearance or independent reconstruction.",
       "source": {
-        "commit": "3c9776b0655e9519fff17ce290c59d4ced97810f",
-        "path": "experiments/04-melting-identifiability/COULOMB_LOCALIZATION_CLOSURE.md"
+        "commit": "f1b616d4ae16469c0b9ec9d1a1ab7f7d8c93854e",
+        "path": "experiments/04-melting-identifiability/INTEGRATED_COULOMB_AUDIT.md"
       },
       "depends_on": [],
       "significance": {
         "potential": 4,
         "achieved": null,
-        "rationale": "Conditional scoped potential from recorded checkpoint; upper end of S2–S3 range used where reported. Imported results and unextracted constants; proof dependencies and priority unresolved.",
+        "rationale": "Current scoped candidate S4 after integrated audit; earlier historical S4–S5 range not a proven upgrade. Achieved unknown.",
         "assessed_on": "2026-12-08"
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
-        "falsifiability": 2,
+        "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Live checkpoint reconciliation, recorded same-agent derivations and evidence; not independent proof or priority audit. Reported analytical closure of localization normalization; HLS fixed-width lemma inspected, earlier dependencies not fully reaudited; no numerical run.",
-        "next_step": "Integrated hostile proof audit and effective periodic-source pressure test.",
-        "blocker": "Imported results and unextracted constants; proof dependencies and priority unresolved.",
+        "basis": "Integrated same-agent hostile audit with imported primary theorem statements; spin scope repaired and fixed-density dual verified. Subsequent priority comparison at c777068ad746769b17d7dccb3be8cde8ecfe6075; no direct combined collision located, no clearance or independent reconstruction.",
+        "next_step": "Independent reconstruction and closest-lineage equation-level priority audit; extract constants only if substantive.",
+        "blocker": "Independent verification and priority unresolved; fixed universal constants unextracted.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Integrated hostile proof audit and effective periodic-source pressure test.",
-          "horizon": "next authorized bounded investigation; duration unknown",
-          "rationale": "No calibrated outcome forecast."
+          "milestone": "Independent reconstruction and priority comparison",
+          "horizon": "next authorized bounded cycle; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
@@ -5436,6 +5436,500 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "arithmetic.b26-correlated-dark-threshold",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "For correlated dephasing G with fixed diagonal, Xi=min(||G||op,sum|G_jk|/N)=o(N^(1/3)) suffices for sharp calibrated dark readout hard-cap N^(2/3) microscopic threshold, using a conditional product trial and all-input photon bound.",
+      "scope": "Fixed cavity RWA parameters, ground identical TLS, independent amplitude losses, real PSD Markov covariance, retained cavity only; not arbitrary strong correlation or bright output.",
+      "evidence": "72 finite mean inequalities, 12 single-excitation matches, 12 conditional-loss moment checks, 3 isospectral contrasts recorded.",
+      "source": {
+        "commit": "1b492823bd9ddef8cb45e46adcb96667162328f4",
+        "path": "experiments/04-arithmetic-spectral-engineering/B26_CORRELATED_DEPHASING_GEOMETRY_THRESHOLD_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b24-local-dephasing-dark-threshold"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; Closest priority and independent reconstruction outstanding.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. 72 finite mean inequalities, 12 single-excitation matches, 12 conditional-loss moment checks, 3 isospectral contrasts recorded.",
+        "next_step": "Determine directional stochastic invariant or stronger all-input bound.",
+        "blocker": "Closest priority and independent reconstruction outstanding.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine directional stochastic invariant or stronger all-input bound.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "arithmetic.b26-sharp-harmonic-background",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "For entrywise nonnegative G and S=sum G_jk, conditional harmonic transmission intensity has E eta asymp S/N² and E eta²<=C(S/N²)^2; uniform vacuum convergence at dark readout iff M S/N²->0.",
+      "scope": "Fixed parameters and calibrated dark readout. Background suppression only, not necessary for optimal nonlinear discrimination. Signed covariance excluded.",
+      "evidence": "Same B26 diagnostic receipt, not independent proof.",
+      "source": {
+        "commit": "1b492823bd9ddef8cb45e46adcb96667162328f4",
+        "path": "experiments/04-arithmetic-spectral-engineering/B26_CORRELATED_DEPHASING_GEOMETRY_THRESHOLD_2026-12-08.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; No full priority audit; scalar background is not discrimination converse.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. Same B26 diagnostic receipt, not independent proof.",
+        "next_step": "Compare signed covariance and directional receiver counterexamples.",
+        "blocker": "No full priority audit; scalar background is not discrimination converse.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare signed covariance and directional receiver counterexamples.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "arithmetic.b27-strong-correlation-sufficiency",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "For Xi=o(N), nondegenerate calibrated dark signal, M/max(N^(2/3),sqrt(N Xi))->infinity suffices for nonlinear discrimination approaching unity.",
+      "scope": "Fixed-rate B26 model; constructive count witness; sufficient only, not necessary.",
+      "evidence": "Recovered B27 derivation in B28 proof; no independent rerun.",
+      "source": {
+        "commit": "5cc86bc3fe33bdb7394ae19132b8e99956613e83",
+        "path": "experiments/04-arithmetic-spectral-engineering/B28_DIRECTIONAL_NOISE_COUNTEREXAMPLE_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b26-correlated-dark-threshold"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; Sufficiency not sharp in directional noise.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. Recovered B27 derivation in B28 proof; no independent rerun.",
+        "next_step": "Use B28 to avoid scalar necessity extrapolation.",
+        "blocker": "Sufficiency not sharp in directional noise.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Use B28 to avoid scalar necessity extrapolation.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "arithmetic.b28-directional-noise-counterexample",
+      "campaign": "arithmetic-spectra",
+      "kind": "counterexample",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "Resonant phase-assisted counted-reference readout can distinguish with M~N^0.7 under common covariance component h~N^-0.5, although M/sqrt(N Xi)->0; refutes universal scalar strong-noise converse. Directional sufficient scale max(N^(2/3),Nh).",
+      "scope": "Fixed calibrated resonant dark model, entrywise nonnegative covariance, weak common component, counted reference photons; no sharp general converse or phase-blind optimality.",
+      "evidence": "8192 reduced SDE paths per h, 2048 steps, 4 loose scaling checks; numerical diagnostic not load-bearing and not full spin simulation.",
+      "source": {
+        "commit": "5cc86bc3fe33bdb7394ae19132b8e99956613e83",
+        "path": "experiments/04-arithmetic-spectral-engineering/B28_DIRECTIONAL_NOISE_COUNTEREXAMPLE_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b27-strong-correlation-sufficiency"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; Known quadrature methods; priority and independent proof open.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. 8192 reduced SDE paths per h, 2048 steps, 4 loose scaling checks; numerical diagnostic not load-bearing and not full spin simulation.",
+        "next_step": "Investigate distribution-level directional invariants and bright output.",
+        "blocker": "Known quadrature methods; priority and independent proof open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Investigate distribution-level directional invariants and bright output.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "arithmetic.b31-wiener-chaos-residual",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "Reduced common-noise dark SDE first/second Wiener chaos has exact kernels; conditional expectation on first chaos explains fraction 25/(6pi²-32) of second-chaos variance, leaving strictly positive residual.",
+      "scope": "Reduced SDE, weak common noise, single first-chaos statistic, squared-error loss; no physical receiver or resource-exponent converse.",
+      "evidence": "Symbolic triangle integrals and three midpoint-grid eigenvalue diagnostics recorded.",
+      "source": {
+        "commit": "23d921fc0e1218b4e58038077a4b8406a633ceee",
+        "path": "experiments/04-arithmetic-spectral-engineering/B31_WIENER_CHAOS_KERNEL_2026-12-08.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; Standard Gaussian conditioning; no new literature audit.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": null,
+        "tractability": 3,
+        "leverage": 2,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. Symbolic triangle integrals and three midpoint-grid eigenvalue diagnostics recorded.",
+        "next_step": "Test conditional distribution regularity or multi-mode reconstruction.",
+        "blocker": "Standard Gaussian conditioning; no new literature audit.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Test conditional distribution regularity or multi-mode reconstruction.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "melting.high-temperature-structural-gap",
+      "campaign": "melting",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "Neutral activity scaling in quantum Coulomb grand ensemble gives uniform positive tilted-pressure gap for any prescribed nonzero structural amplitude threshold over compact nonzero wavevector band at sufficiently high temperature and large volume.",
+      "scope": "Nonrelativistic formal high-T regime; given stability majorants; threshold-specific, no uniform zero Bragg intensity at fixed T or material prediction.",
+      "evidence": "16 exact finite-spectrum comparisons, 54 deterministic line-average tests and Bessel-series brackets reported; no interacting partition simulation.",
+      "source": {
+        "commit": "fcc52c8d7dbf5664530cfe9156705db77625ffce",
+        "path": "experiments/04-melting-identifiability/HIGH_T_STRUCTURAL_GAP_CERTIFICATE.md"
+      },
+      "depends_on": [
+        "melting.structural-pressure-exclusion"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; No extracted physical thresholds; closest novelty unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. 16 exact finite-spectrum comparisons, 54 deterministic line-average tests and Bessel-series brackets reported; no interacting partition simulation.",
+        "next_step": "Audit finite-temperature quantitative regime or consolidate.",
+        "blocker": "No extracted physical thresholds; closest novelty unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit finite-temperature quantitative regime or consolidate.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "melting.canonical-free-energy-oracle",
+      "campaign": "melting",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "At strictly positive neutral nuclear composition, computable bulk Coulomb pressure and computable compact dual search bound give uniform canonical Helmholtz density computability.",
+      "scope": "Restricted audited zero-field Coulomb class with imported thermodynamic and stability results; positive composition interior, not explicit efficient solver.",
+      "evidence": "Proof-only same-agent integrated audit; no computation.",
+      "source": {
+        "commit": "f1b616d4ae16469c0b9ec9d1a1ab7f7d8c93854e",
+        "path": "experiments/04-melting-identifiability/INTEGRATED_COULOMB_AUDIT.md"
+      },
+      "depends_on": [
+        "melting.coulomb-computability"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; Standard convex ingredients; numerical universal constants unextracted.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 2,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. Proof-only same-agent integrated audit; no computation.",
+        "next_step": "Compare closest effective thermodynamic duality results.",
+        "blocker": "Standard convex ingredients; numerical universal constants unextracted.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare closest effective thermodynamic duality results.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "melting.random-boundary-flatness",
+      "campaign": "melting",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "Computable continuous F vanishing on [alpha,1] at Martin-Lof random alpha has eventually arbitrarily small computable positive rational prescribed sup tolerances on [alpha-2^-n,alpha]. Applied to PLC bulk energy, fixed computable finite-size error certificate can fail to resolve sign near random transition.",
+      "scope": "Effective continuous functions with stated zero-side property; certificate insufficiency not actual finite-size discrimination or complexity lower bound.",
+      "evidence": "Proof-only, effective cover construction and primary theorem comparison reported; no independent audit.",
+      "source": {
+        "commit": "c777068ad746769b17d7dccb3be8cde8ecfe6075",
+        "path": "experiments/04-melting-identifiability/COULOMB_PRIORITY_AND_SPECTRAL_BRIDGE.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; Priority unresolved; potential S3–S4 conditional; use conservative S3 pending audit.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. Proof-only, effective cover construction and primary theorem comparison reported; no independent audit.",
+        "next_step": "Attack quantifiers and actual PLC finite-size sector inequalities.",
+        "blocker": "Priority unresolved; potential S3–S4 conditional; use conservative S3 pending audit.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Attack quantifiers and actual PLC finite-size sector inequalities.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "melting.random-boundary-response-coexistence",
+      "campaign": "melting",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "Under computable zero-temperature joint pressure and stated PLC response assumptions, effectively closed variational coexistence set containing random transition has positive measure in every neighborhood.",
+      "scope": "Variational energy-density minimizing states, not distinct pure phases, finite-volume ground states, spectral coexistence or quantitative measure.",
+      "evidence": "Proof-only; no independent review.",
+      "source": {
+        "commit": "c777068ad746769b17d7dccb3be8cde8ecfe6075",
+        "path": "experiments/04-melting-identifiability/COULOMB_PRIORITY_AND_SPECTRAL_BRIDGE.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; Potential S2–S3; known effective closed-set and convex arguments.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. Proof-only; no independent review.",
+        "next_step": "Check whether direct PLC sector structure already implies stronger coexistence.",
+        "blocker": "Potential S2–S3; known effective closed-set and convex arguments.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Check whether direct PLC sector structure already implies stronger coexistence.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "thermalization.interacting-remote-erasure",
+      "campaign": "quantum-thermalization",
+      "kind": "counterexample",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "Interacting XXZ half-line with whole tail depolarization beyond r has local autocorrelation derivatives identical to isolated chain through order 2r, first difference at 2r+1, yet for fixed r noisy dynamics relaxes strongly to scalar in trace L².",
+      "scope": "Open interacting chain at infinite temperature, full depolarizing tail; no closed interacting thermalization, one-site noise or generic mixing claim.",
+      "evidence": "48 derivative and 6 first-difference checks; same-agent proof; infinite-time limit analytical.",
+      "source": {
+        "commit": "135f4bb74d4a0b85a6e3354eebfff735f67efbe6",
+        "path": "experiments/05-quantum-thermalization/INTERACTING_REMOTE_ERASURE_2026-12-08.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; Known remote strong-zero-mode protection; novelty unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. 48 derivative and 6 first-difference checks; same-agent proof; infinite-time limit analytical.",
+        "next_step": "Audit infinite-volume semigroup/compactness argument and closest distant-noise literature.",
+        "blocker": "Known remote strong-zero-mode protection; novelty unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit infinite-volume semigroup/compactness argument and closest distant-noise literature.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "thermalization.dirichlet-memory-protection",
+      "campaign": "quantum-thermalization",
+      "kind": "bound",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "For normalized exact Hamiltonian charge Q, triangular autocorrelation W>= [|<Q,O>|-(2/3)sqrt(T d_Q/2)]_+². XYZ strong zero mode at X=Y=.5 gives d_Q=Theta(gamma lambda^r), lambda=(5+sqrt297)/32, and explicit exponential lower memory horizon.",
+      "scope": "Trace-L² contraction and Dirichlet form assumptions, entire noisy tail, exact infinite Hamiltonian charge; lower horizon bound not sharp lifetime.",
+      "evidence": "11 endpoint norm and 100 finite contraction-matrix checks; Fendley formulas and closest Vasiloiu prior art inspected.",
+      "source": {
+        "commit": "135f4bb74d4a0b85a6e3354eebfff735f67efbe6",
+        "path": "experiments/05-quantum-thermalization/INTERACTING_REMOTE_ERASURE_2026-12-08.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped conditional potential; No independent proof; no claim new strong zero modes or distant noise protection.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live branch proof/checkpoint review; reported same-agent evidence, not independent verification. 11 endpoint norm and 100 finite contraction-matrix checks; Fendley formulas and closest Vasiloiu prior art inspected.",
+        "next_step": "Compare closest finite-time Dirichlet inequalities and audit proof.",
+        "blocker": "No independent proof; no claim new strong zero modes or distant noise protection.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare closest finite-time Dirichlet inequalities and audit proof.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -6380,6 +6874,36 @@
       "to": "predictability.a12-coupled-tail-recovery-duration",
       "type": "depends_on",
       "note": "Finite-size saturation at exponential observation windows yields worst-case recovery-duration growth in M."
+    },
+    {
+      "from": "arithmetic.b26-correlated-dark-threshold",
+      "to": "arithmetic.b24-local-dephasing-dark-threshold",
+      "type": "depends_on",
+      "note": "Reported proof uses predecessor result; not independent certification."
+    },
+    {
+      "from": "arithmetic.b27-strong-correlation-sufficiency",
+      "to": "arithmetic.b26-correlated-dark-threshold",
+      "type": "depends_on",
+      "note": "Reported proof uses predecessor result; not independent certification."
+    },
+    {
+      "from": "arithmetic.b28-directional-noise-counterexample",
+      "to": "arithmetic.b27-strong-correlation-sufficiency",
+      "type": "depends_on",
+      "note": "Reported proof uses predecessor result; not independent certification."
+    },
+    {
+      "from": "melting.high-temperature-structural-gap",
+      "to": "melting.structural-pressure-exclusion",
+      "type": "depends_on",
+      "note": "Reported proof uses predecessor result; not independent certification."
+    },
+    {
+      "from": "melting.canonical-free-energy-oracle",
+      "to": "melting.coulomb-computability",
+      "type": "depends_on",
+      "note": "Reported proof uses predecessor result; not independent certification."
     }
   ]
 }

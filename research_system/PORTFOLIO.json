@@ -41,10 +41,10 @@
       "title": "Microscopic identifiability of equilibrium melting",
       "repository": "Kajin-0/gedanken",
       "branch": "research/melting-identifiability",
-      "observed_commit": "31cab590c2f829ee1d02302e61779b296f6d9895",
+      "observed_commit": "f96a1be4bff28ea55b3bbcdad5ba605ed65d5e3e",
       "state": "experiments/04-melting-identifiability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Structural pressure exclusion (S3): actual uniform periodic-field gap, positive phase-selection witness or integrated Coulomb proof audit; no material prediction/manuscript.",
+      "next": "Integrated Coulomb audit M4/S4 conditional; random-boundary flatness bridge S3–S4 target. Audit PLC finite-size quantifiers; no manuscript.",
       "entrypoint": "experiments/04-melting-identifiability/HANDOFF.md"
     },
     {
@@ -52,22 +52,22 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "0d7673b1a1e50962bb5eb441779c5a1743aadea7",
+      "observed_commit": "6f6be9314be418525ddeba9382f3565c3e67bede",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B24 local pure dephasing extension: read pinned B24 proof directly alongside canonical state; compare passive-network dark modes, bright-port bound and correlated dephasing.",
+      "next": "Read B26, B28, B31 pinned proofs directly (handoff stops at B26); directional covariance converse refuted, conditional distribution/bright output/multi-mode next.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
-      "active_frontier": "B22–B24 microscopic local relaxation and dephasing; dark threshold family S4 potential."
+      "active_frontier": "B26–B31 directional correlated-noise resource law and conditional chaos residual."
     },
     {
       "id": "quantum-thermalization",
       "title": "Quantum equilibration and irreversibility",
       "repository": "Kajin-0/gedanken",
       "branch": "research/quantum-thermalization",
-      "observed_commit": "b5d6c6f6e3ca89e91246e3b471d392e4e8f22bad",
+      "observed_commit": "5c8a3bb285b43da017e70664843d5f3e5ddac047",
       "state": "experiments/05-quantum-thermalization/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Correlated hopping precision and boundary detuning result archived (S3 potential). Stop routine variants; compare closest-prior-art and cumulative proof audit, genuinely interacting memory, or higher-significance cross-campaign frontier. No manuscript.",
+      "next": "Interacting open XXZ remote erasure and finite-time Dirichlet protection, S2–S3; audit closest literature and proof or pivot. No closed interacting ETH claim.",
       "entrypoint": "experiments/05-quantum-thermalization/HANDOFF.md"
     },
     {
