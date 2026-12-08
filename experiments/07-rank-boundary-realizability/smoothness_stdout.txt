@@ -1,0 +1,10 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+nine-direction gap 0.0280050697513
+cutoff h | max sampled error/h^2 | h*max sampled directional second derivative
+0.03 1.04738475 22.0981064
+0.015 1.04738475 22.0980245
+0.0075 1.04738475 22.0980043
+0.00375 1.04738475 22.0979992
+product tangent checks 707 max remainder/a^2 0.866025114
+zeta 0.000497733395 upper gap incl. Poisson correction 0.0100219066
+PASS
