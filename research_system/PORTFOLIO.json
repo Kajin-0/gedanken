@@ -41,10 +41,10 @@
       "title": "Microscopic identifiability of equilibrium melting",
       "repository": "Kajin-0/gedanken",
       "branch": "research/melting-identifiability",
-      "observed_commit": "f96a1be4bff28ea55b3bbcdad5ba605ed65d5e3e",
+      "observed_commit": "3ea6c6ae083396fbb2308c2660addbe8f50780b2",
       "state": "experiments/04-melting-identifiability/CURRENT_STATE.md",
-      "status": "explore",
-      "next": "Integrated Coulomb audit M4/S4 conditional; random-boundary flatness bridge S3–S4 target. Audit PLC finite-size quantifiers; no manuscript.",
+      "status": "parked",
+      "next": "Parked after source-level frontier review. Reopen only with qualifying continuum ordered-phase/coexistence evidence, constrained minimax witness, matched material phase data or concrete mathematical leverage. Preserve pinned S4 conditional M4 Coulomb result; no manuscript.",
       "entrypoint": "experiments/04-melting-identifiability/HANDOFF.md"
     },
     {
@@ -91,6 +91,17 @@
       "status": "explore",
       "next": "Real coherent non-SOS overhead exact polynomial exponent one (logarithmic gap), no phase dephasing, direct normalized linear pure iid analogue; concurrent sharp high-contact restricted-path rate preserved. Seek log-free lower or coherent improvement, or pivot to full-ball high-contact/closest singular priority. No routine variants or manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
+    },
+    {
+      "id": "finite-reference-detection",
+      "title": "Finite quantum time-reference resources for coherent detection",
+      "repository": "Kajin-0/gedanken",
+      "branch": "research/finite-reference-detection",
+      "observed_commit": "5983bc6bf18feee48e8a31790ca8cfdbef3edc49",
+      "state": "experiments/08-finite-reference-detection/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "Exact invariant zero-miss weighted Pearson law, binary QFI/binomial saturation and matched-null clock-noise boundary layer; S3 potential M3/N2, achieved unknown. Next closest priority audit, exact finite-error or repeated-use resource law, multigap feasibility. No manuscript.",
+      "entrypoint": "experiments/08-finite-reference-detection/HANDOFF.md"
     }
   ]
 }
