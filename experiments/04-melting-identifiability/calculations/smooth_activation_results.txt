@@ -1,0 +1,19 @@
+Python 3.13.5 SciPy 1.17.0 mpmath 1.3.0
+s 1 beta 100 logJ_plus_betaDelta -25.1751303132 coefficient 2.51751303132 target 2.82842712475 relative_error 0.109924732 replay_diff 0
+s 1 beta 1000 logJ_plus_betaDelta -82.0243755315 coefficient 2.59383850333 target 2.82842712475 relative_error 0.0829396025 replay_diff 0
+s 1 beta 10000 logJ_plus_betaDelta -271.318521583 coefficient 2.71318521583 target 2.82842712475 relative_error 0.0407441676 replay_diff 0
+s 1 beta 100000 logJ_plus_betaDelta -878.849942787 coefficient 2.77916754072 target 2.82842712475 relative_error 0.017415893 replay_diff 0
+direct 1 2 h 2.860433390777e-6 relative_error 1.728439e-66
+direct 1 5 h 1.241024541258e-6 relative_error 2.459948e-66
+direct 1 10 h 5.480605930204e-8 relative_error 1.125407e-65
+direct 1 20 h 5.150576551057e-11 relative_error 3.675488e-61
+s 2 beta 100 logJ_plus_betaDelta -53.0158858113 coefficient 2.46077943586 target 2.38110157795 relative_error 0.0334626035 replay_diff 0
+s 2 beta 1000 logJ_plus_betaDelta -241.626530236 coefficient 2.41626530236 target 2.38110157795 relative_error 0.0147678389 replay_diff 0
+s 2 beta 10000 logJ_plus_betaDelta -1118.75378029 coefficient 2.41028195387 target 2.38110157795 relative_error 0.01225499 replay_diff 0
+s 2 beta 100000 logJ_plus_betaDelta -5170.45372325 coefficient 2.39991202665 target 2.38110157795 relative_error 0.00789989343 replay_diff 0
+direct 2 2 h 1.093594542356e-7 relative_error 1.675278e-65
+direct 2 5 h 2.278887614061e-8 relative_error 5.477083e-64
+direct 2 10 h 2.644295141537e-10 relative_error 3.274221e-62
+direct 2 20 h 1.450446751131e-14 relative_error 3.573458e-58
+max_replay_diff 0.0 max_direct_relative_error 3.5734576e-58
+all frozen gates passed
