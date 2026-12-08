@@ -255,6 +255,106 @@
         "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
       },
       "depends_on": []
+    },
+    {
+      "id": "arithmetic.b4-scalar-crossover",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Exact causal single-pole singular spectrum yields block mutual information scaling linear in xi at low xi and xi^(1/3) at high xi; xi=|A|² E L²/N0.",
+      "scope": "Scalar complex envelope, zero initial state, finite observation, mean energy, white noise, unrestricted detuning; not full Maxwell or power-port bound. Lossless high-xi asymptote; fixed damping long-time formula separately derived.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified_established_ingredients",
+      "evidence": "analytic_derivation_and_executed_scalar_galerkin_waterfill",
+      "source": {
+        "commit": "730ee63cca48b56edd56beba47901c45d0feae95",
+        "path": "experiments/04-arithmetic-spectral-engineering/B4_FINITE_DURATION_2026-12-07.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b4-measure-convolution",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Finite complex spectral measure of TV m yields causal interval convolution s_n<=21mL/n, ||K||<=2mL/pi, and sharp information exponents min(xi,xi^(1/3)) for xi=m²L²E/N0.",
+      "scope": "Abstract projected spectral response, zero initial state, mean energy, complex white noise; established triangular truncation theorem, no arbitrary bounded kernel or Maxwell claim.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_derivation_using_published_weak_trace_class_theorem",
+      "source": {
+        "commit": "730ee63cca48b56edd56beba47901c45d0feae95",
+        "path": "experiments/04-arithmetic-spectral-engineering/B4_FINITE_DURATION_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b4-scalar-crossover"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b4-causal-polarization",
+      "campaign": "arithmetic-spectra",
+      "kind": "mechanism",
+      "statement": "Lorentz scattering POVM mass sI implies causal material response kernel J(t) has operator norm <=s t, uniformly in material loss.",
+      "scope": "Continuum local Lorentz palette, gamma>0, bounded support, causal initially zero response; not port gain or pointwise internal field bound.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_derivation_from_established_oscillator_measure",
+      "source": {
+        "commit": "730ee63cca48b56edd56beba47901c45d0feae95",
+        "path": "experiments/04-arithmetic-spectral-engineering/B4_FINITE_DURATION_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b1-oscillator-measure"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b4-fixed-time-volume",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "At fixed E,L, smooth separated Maxwell test modes and zero direct path, all admissible profiles obey I_L<=E s² V² a_L² b_L² L⁴/(8 alpha nu ln2); matching homogeneous sphere yields Theta(V²) for suitable fixed L.",
+      "scope": "Local Lorentz palette, initial zero field and polarization, total supplied work with positive insertion, real external noise floor, white noise for lower, fixed geometry and sufficiently long finite L; no full-wave test, hard internal-field or FDT guarantee.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_no_maxwell_simulation",
+      "source": {
+        "commit": "730ee63cca48b56edd56beba47901c45d0feae95",
+        "path": "experiments/04-arithmetic-spectral-engineering/B4_FINITE_DURATION_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b4-causal-polarization"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b4-latency-limitation",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "Stationary V^(2/3) rate scaling cannot be used as a sharp fixed-duration volume law; scalar crossover suggests L proportional V^-2/3 at fixed P but no uniform Maxwell crossover established.",
+      "scope": "Different order of limits and observables; finite-time bits vs stationary bits/s, causal initial state, matched smooth-mode geometry.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "same_agent_analytic_comparison",
+      "source": {
+        "commit": "730ee63cca48b56edd56beba47901c45d0feae95",
+        "path": "experiments/04-arithmetic-spectral-engineering/B4_FINITE_DURATION_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b4-fixed-time-volume",
+        "arithmetic.b3-fixed-power-volume",
+        "arithmetic.b4-scalar-crossover"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
   "relationships": [
@@ -335,6 +435,66 @@
       "to": "thermalization.local-memory",
       "type": "analogizes",
       "note": "Limit order and insufficient finite data matter; not proof or equivalence."
+    },
+    {
+      "from": "arithmetic.b4-measure-convolution",
+      "to": "arithmetic.b4-scalar-crossover",
+      "type": "depends_on",
+      "note": "Single atom establishes matching lower exponents."
+    },
+    {
+      "from": "arithmetic.b4-causal-polarization",
+      "to": "arithmetic.b1-oscillator-measure",
+      "type": "depends_on",
+      "note": "Inverse Fourier-Laplace representation gives uniform causal kernel bound."
+    },
+    {
+      "from": "arithmetic.b4-fixed-time-volume",
+      "to": "arithmetic.b4-causal-polarization",
+      "type": "depends_on",
+      "note": "Causal cascade and finite supplied-work constraint yield volume upper."
+    },
+    {
+      "from": "arithmetic.b4-latency-limitation",
+      "to": "arithmetic.b4-fixed-time-volume",
+      "type": "depends_on",
+      "note": "Fixed-duration exponent differs from stationary rate law."
+    },
+    {
+      "from": "arithmetic.b4-latency-limitation",
+      "to": "arithmetic.b3-fixed-power-volume",
+      "type": "depends_on",
+      "note": "Stationary result remains scoped, not invalidated."
+    },
+    {
+      "from": "arithmetic.b4-latency-limitation",
+      "to": "arithmetic.b4-scalar-crossover",
+      "type": "depends_on",
+      "note": "Scalar crossover scale only."
+    },
+    {
+      "from": "arithmetic.b3-fixed-resource-upper",
+      "to": "arithmetic.b4-fixed-time-volume",
+      "type": "suggests",
+      "note": "Scientific genealogy: stationary concentration motivated causal time-domain spin-off, not proof dependence."
+    },
+    {
+      "from": "arithmetic.b3-finite-duration-question",
+      "to": "arithmetic.b4-fixed-time-volume",
+      "type": "suggests",
+      "note": "Partial resolution under smooth-mode zero-state assumptions; uniform crossover and peak/FDT remain open."
+    },
+    {
+      "from": "thermalization.local-memory",
+      "to": "arithmetic.b4-measure-convolution",
+      "type": "analogizes",
+      "note": "Return amplitude spectral measure can define abstract driven convolution only after separate coupling/readout model; no ETH or quantum capacity claim."
+    },
+    {
+      "from": "gravity-throughput.spectral-budget",
+      "to": "arithmetic.b4-fixed-time-volume",
+      "type": "analogizes",
+      "note": "Conditional finite-time HS area argument uses actual admitted causal full-spectrum transfer, not unrestricted gravity theorem."
     }
   ]
 }
