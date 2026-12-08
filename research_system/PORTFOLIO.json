@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "2a475a38fb441d97211cb6a823336bfccbe9e04c",
+      "observed_commit": "0713a17747393c0ff7b1f7fb540fcb97b02efbc2",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B5/B5b unified four-resource law: hostile proof and priority audit, then hard pointwise field or FDT constraints; no manuscript.",
+      "next": "B7 photon-starved stationary optical resource law: audit quantum normalization and simultaneous state/power bounds; finite-window quantum and hard peak constraints open.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
-      "active_frontier": "Sharp joint information-latency-material-energy candidate; O1–O4 closed"
+      "active_frontier": "Classical four-resource and conditional quantum optical material-energy law; O1–O4 closed"
     },
     {
       "id": "quantum-thermalization",
