@@ -1,0 +1,11 @@
+exact six-state 2-design: PASS
+exact high-count likelihood checks: 4950 coefficient: 5/404
+exact thinning and upper-bound cases: 684 max ratio*error: 0.9
+exact fixed-count overlap and union-bound cases: 845
+LP N=4 M=4 r=1: grid_minimax=0.213616071 dense_kernel_max=0.213616071 lipschitz_upper_float=0.213866071 hypergeom_max=0.246825397 worst_lambda=1.00000
+LP N=8 M=4 r=2: grid_minimax=0.170038287 dense_kernel_max=0.170038287 lipschitz_upper_float=0.170413287 hypergeom_max=0.201397089 worst_lambda=1.00000
+LP N=16 M=4 r=4: grid_minimax=0.127119267 dense_kernel_max=0.127133093 lipschitz_upper_float=0.127758093 hypergeom_max=0.145507166 worst_lambda=0.91875
+LP N=32 M=4 r=8: grid_minimax=0.0843264683 dense_kernel_max=0.0843277434 lipschitz_upper_float=0.0854527434 hypergeom_max=0.092526483 worst_lambda=0.30600
+LP N=64 M=4 r=16: grid_minimax=0.0496328053 dense_kernel_max=0.0496329929 lipschitz_upper_float=0.0517579929 hypergeom_max=0.0532584511 worst_lambda=0.49325
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0 SymPy 1.14.0
+UTC 2026-12-08T20:01:04.017307+00:00 PASS
