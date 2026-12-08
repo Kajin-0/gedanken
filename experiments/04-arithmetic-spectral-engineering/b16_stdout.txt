@@ -1,0 +1,9 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+common field direct=0: exponent=3.98273438, target=4, largest-time D/bound=0.96260598, cutoff difference=5.09e-18
+common field direct=0.08: exponent=1.97910433, target=2, largest-time D/bound=0.93903102, cutoff difference=3.82e-16
+32 cubic shell counts: maximum count/(1+radius)^2=47.64257812
+illustrative a=0.0625: p=25.3984, eta=0.0404281, minimum relays=3, log tail bound=17.1748
+illustrative a=0.015625: p=64, eta=0.03125, minimum relays=10, log tail bound=32.8401
+illustrative a=0.00390625: p=161.27, eta=0.0254681, minimum relays=39, log tail bound=23.6716
+illustrative a=0.0009765625: p=406.375, eta=0.0218258, minimum relays=154, log tail bound=-175.08
+PASS shared-field dynamics, shell packing, and conditional tail arithmetic
