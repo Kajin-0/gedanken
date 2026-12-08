@@ -1,0 +1,13 @@
+exact majority derivative and elasticity cases 80
+exact path/coin reduction cases 132
+m=1 p=2 k=90 grid_max_TV=0.193228538 oracle_max_TV=0.193228538 scaled=1.83312686
+m=1 p=2 k=900 grid_max_TV=0.178435063 oracle_max_TV=0.178435063 scaled=5.35305188
+m=1 p=2 k=9000 grid_max_TV=0.132053125 oracle_max_TV=0.132053125 scaled=12.5276595
+m=2 p=4 k=90 grid_max_TV=0.189717449 oracle_max_TV=0.189717449 scaled=0.401619103
+m=2 p=4 k=900 grid_max_TV=0.188058794 oracle_max_TV=0.188058794 scaled=0.584342397
+m=2 p=4 k=9000 grid_max_TV=0.182826397 oracle_max_TV=0.182826397 scaled=0.833833462
+m=3 p=8 k=90 grid_max_TV=0.189883263 oracle_max_TV=0.189883263 scaled=0.261863783
+m=3 p=8 k=900 grid_max_TV=0.189822673 oracle_max_TV=0.189822673 scaled=0.308578318
+m=3 p=8 k=9000 grid_max_TV=0.189631521 oracle_max_TV=0.189631521 scaled=0.363376153
+exact hypergeometric and group-size cases 2660
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T20:51:16.954404+00:00 PASS
