@@ -1,0 +1,5 @@
+SymPy 1.14.0
+PASS 48 exact symbolic/rational assertions
+threshold = 0.154700538379251529 rank = 5
+delta=.1 nine-direction lower bound > 0.028 (exact rational certificate)
+This is an algebraic check, not a proof assistant or independent scientific replication.
