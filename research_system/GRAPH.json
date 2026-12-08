@@ -4811,6 +4811,103 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a9-information-timing-converse",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "b34d0430f29d6b3e3643eb60de83f4e3d6db20d7",
+        "path": "experiments/06-arithmetic-physical-predictability/A9_INFORMATION_REVERSIBILITY_TRADEOFF.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For prepared boundary channel with classical bath record R and conditional timing density <=A relative to uniform window, success S at eta<1/2 obeys (1-2eta)^2 S<= A B(T)(1+chi²(P_RE||P_R P_E)) <=A B(T)2^Leak(E->R)<=A B(T)L for L record labels. Shannon I(Y;R)>=binary KL((1-2eta)^2S||min(1,A B(T))) in the nontrivial regime. B(T) is prior spectral Fourier operator bound; A8 gives logarithmic information lower scale at fixed A,S.",
+      "scope": "Record obtained without changing bath or probe input, R-Y-E latent spectral sample, timing independent of hidden Y given R; bounded timing density, no arbitrary recovery. Deterministic exact-time selection excluded. Shannon result extends to standard Borel records; finite-label leakage bound separate.",
+      "evidence": "A9 analytical derivation and 1500 executed finite spectral/record diagnostics; no independent verification or actual bath-record experiment.",
+      "depends_on": [
+        "predictability.a8-uniform-holder-concentration",
+        "predictability.a6-prepared-bath-exponential"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Operational Fourier witness connects spectral concentration to environmental information and timing resources; established information-theoretic inequalities are close prior art.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A9 same-agent proof, primary information-theory abstracts and finite diagnostics; comprehensive priority audit incomplete.",
+        "next_step": "Test physical partial-record acquisition or coherent-access distinction in actual chain.",
+        "blocker": "Matching chain achievability, certified A8 constants, independent proof and full novelty audit open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Test physical partial-record acquisition or coherent-access distinction in actual chain.",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast or matching actual-chain protocol."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a9-scalar-detuning-achievability",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "b34d0430f29d6b3e3643eb60de83f4e3d6db20d7",
+        "path": "experiments/06-arithmetic-physical-predictability/A9_INFORMATION_REVERSIBILITY_TRADEOFF.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Scalar commuting detuning model with uniform or translated Cantor frequency distribution admits S=1 on [T,2T] using finite bin record, timing selectivity A<=4pi/eta and I<=alpha log2 T+O_eta(1). Matches logarithmic order of A9 information converse, not coefficient at fixed eta. Zero-record deterministic late recurrence of finite discrete spectra is a counterexample to unconditional information lower bound.",
+      "scope": "Distinct scalar dephasing model with E=Y and direct bin access; alpha=1 or ln2/ln3; no claim matching protocol for A8 chain or unrestricted time selection.",
+      "evidence": "A9 analytical derivation and 1500 executed finite spectral/record diagnostics; no independent verification or actual bath-record experiment.",
+      "depends_on": [
+        "predictability.a9-information-timing-converse"
+      ],
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Provides order-sharpness and explicit negative scope result for information tradeoff in simple spectral models.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A9 same-agent proof, primary information-theory abstracts and finite diagnostics; comprehensive priority audit incomplete.",
+        "next_step": "Find matching or impossible partial-bath-record protocols in bounded-degree chain.",
+        "blocker": "Simple constructed examples, standalone originality likely limited.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Find matching or impossible partial-bath-record protocols in bounded-degree chain.",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast or matching actual-chain protocol."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -5647,6 +5744,18 @@
       "to": "arithmetic.b22-local-relaxation-coherent-witness",
       "type": "depends_on",
       "note": "Uses the recorded coherent critical witness for the lower bound."
+    },
+    {
+      "from": "predictability.a9-information-timing-converse",
+      "to": "predictability.a8-uniform-recurrence-rate",
+      "type": "generalizes",
+      "note": "Extends recurrence density to conditional bath records and bounded-selectivity timing using a stronger Fourier operator estimate; trivial record and uniform timing recover the previous bound."
+    },
+    {
+      "from": "predictability.a9-scalar-detuning-achievability",
+      "to": "predictability.a9-information-timing-converse",
+      "type": "restricts",
+      "note": "Demonstrates matching logarithmic order in a distinct commuting model and excludes extrapolation to unconstrained deterministic timing."
     }
   ]
 }
