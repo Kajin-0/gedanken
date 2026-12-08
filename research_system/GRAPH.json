@@ -9273,6 +9273,158 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a26-bounded-reverse-path-realization",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "0309ed03b8043bf505b8af4d85f00fe89162d62b",
+        "path": "experiments/06-arithmetic-physical-predictability/A26_BOUNDED_TRAJECTORY_AC_RECOVERY_COUNTEREXAMPLE.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For fixed grid and local port orbit E_j=U(-js)E, finite operator-valued reverse suffix paths S_k=sum_(j=k)^N E_j A_j are physically realizable as adjoint chain emission from r reusable memory modes iff ||S_k||op<=1 for every k. Construct memory blocks M_k=sqrt(I-S_k*S_k), equal accessible Gram matrices, local unitary extensions; physical forward increasing-time gates are adjoints, capture block S_m*. Works simultaneously for unknown finite code superpositions.",
+      "scope": "Known bounded H, vacuum-fixing single-excitation-preserving finite local gates at absolute grid times, independent initially empty memories, no bypass/postselection/pre-storage intervention. Reverse is algebraic, no physical backward drift. One memory for scalar, r for operator maps.",
+      "evidence": "A26 analytical proof and actual 3654 finite deterministic diagnostics; corrected executable source a368ab5ed454302f6fe177bd376a8383301ccb2b, remote blob 99171da8eeb3dc005cb479a35b51825b88b2f719 matches executed local bytes. Finite unitary Gram and capture checks, not infinite pure AC simulation. Primary Olevskii theorem PDF text/HTML metadata inspected, screenshot failed.",
+      "depends_on": [
+        "predictability.a25-causal-source-duality",
+        "predictability.a24-coherent-feedback-action-obstruction"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Closes A25's terminal/intermediate norm vs physically admissible gate gap in exact discrete coherent model.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Explicit Gram-preserving realization and 1347 local unitary checks plus 120 forward captures. Standard unitary completion not novelty.",
+        "next_step": "Hostile proof reconstruction of Olevskii import, bounded prefix open mapping, block stitching, physical adjoint gate ordering and finite-code realization; closest-priority audit before any manuscript decision.",
+        "blocker": "No finite gate strength/error guarantees or general excitation-changing equivalence.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile proof reconstruction of Olevskii import, bounded prefix open mapping, block stitching, physical adjoint gate ordering and finite-code realization; closest-priority audit before any manuscript decision.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires hostile reconstruction and full comparison with closest prior."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a26-bv-coherent-grid-classification",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "0309ed03b8043bf505b8af4d85f00fe89162d62b",
+        "path": "experiments/06-arithmetic-physical-predictability/A26_BOUNDED_TRAJECTORY_AC_RECOVERY_COUNTEREXAMPLE.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Let B be closure of limits of norm-BV sequences h_j orthogonal to ran E_j, A=Bperp. Scalar suffix endpoint support tends to ||P_A g|| by c0/ell1 Hahn-Banach duality; for finite r, operator-norm suffix endpoint support tends to ||P_A G||_1, intersection of norm closures over start m is all contractions C^r->A. B reduces H for injective clock and lies in AC, containing full-port integrable class. For finite code Q=V*P_A V, lim_t F_grid(t)=f(Q) with uniform asymptotic postprocessing upper and f(Q) lower at every t.",
+      "scope": "Known irreducible bounded Jacobi, fixed injective clock and finite head, arbitrary coherent excitation-preserving local gates, reusable memories and final decoder, unlimited finite duration. Upper not for all possible continuous or excitation-changing local controllers.",
+      "evidence": "A26 analytical proof and actual 3654 finite deterministic diagnostics; corrected executable source a368ab5ed454302f6fe177bd376a8383301ccb2b, remote blob 99171da8eeb3dc005cb479a35b51825b88b2f719 matches executed local bytes. Finite unitary Gram and capture checks, not infinite pure AC simulation. Primary Olevskii theorem PDF text/HTML metadata inspected, screenshot failed.",
+      "depends_on": [
+        "predictability.a26-bounded-reverse-path-realization",
+        "predictability.a19-finite-code-spectral-loss",
+        "predictability.a24-sector-passive-spectral-law",
+        "predictability.a25-causal-source-duality"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Exact operational reducing-subspace classification beyond spectral type, with physical finite-code norm-conserving equivalence.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complex Hahn-Banach on c0 suffix space, trace/nuclear extension, summation by parts, polar loss channel. Standard duality prior; exact operational synthesis candidate.",
+        "next_step": "Hostile proof reconstruction of Olevskii import, bounded prefix open mapping, block stitching, physical adjoint gate ordering and finite-code realization; closest-priority audit before any manuscript decision.",
+        "blocker": "BV subspace of A25 witness unknown; full proof and novelty audit pending.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile proof reconstruction of Olevskii import, bounded prefix open mapping, block stitching, physical adjoint gate ordering and finite-code realization; closest-priority audit before any manuscript decision.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires hostile reconstruction and full comparison with closest prior."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a26-pure-ac-perfect-coherent-recovery",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "0309ed03b8043bf505b8af4d85f00fe89162d62b",
+        "path": "experiments/06-arithmetic-physical-predictability/A26_BOUNDED_TRAJECTORY_AC_RECOVERY_COUNTEREXAMPLE.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "There exists one fixed bounded irreducible positive-bond half-line Jacobi H with purely AC spectrum and bounded positive-a.e. density on [-1/4,1/4], for which F_grid(t)=F_inf(t)=1 as supremum over finite protocols for every finite storage time and every vacuum+finite one-excitation code. Olevskii 2002 norm-convergent analytic expansion property, arc restriction, open mapping uniform prefix bound and shifted block stitching yield contractive suffix paths approximating any code isometry; local Gram-unitary realization uses one site and d reusable memories. Refutes universal unrestricted AC-erasure conjecture; smooth uniform AC on same interval has late fidelity floor despite same spectral type/support/a.e. dimension.",
+      "scope": "Existence from published nonconstructive weight; fixed H, known H/t/V, ideal instantaneous deterministic local coherent gates, no physical inverse drift, no pre-storage access or postselection. Finite protocol fidelity approaches 1, exact attainment or uniform deadline not proved. A15/A19 conditional upper and A24 sector-passive classification remain valid. Not A25 specific E or A23 constant-hopping class.",
+      "evidence": "A26 analytical proof and actual 3654 finite deterministic diagnostics; corrected executable source a368ab5ed454302f6fe177bd376a8383301ccb2b, remote blob 99171da8eeb3dc005cb479a35b51825b88b2f719 matches executed local bytes. Finite unitary Gram and capture checks, not infinite pure AC simulation. Primary Olevskii theorem PDF text/HTML metadata inspected, screenshot failed.",
+      "depends_on": [
+        "predictability.a26-bounded-reverse-path-realization",
+        "predictability.a25-pure-ac-no-integrable-vectors",
+        "predictability.a19-finite-code-spectral-loss",
+        "predictability.a24-sector-passive-spectral-law",
+        "predictability.a21-spectral-dimension-deadline"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Potentially fundamental counterexample: continuous spectral escape does not determine operational irreversibility, even in fixed known local quantum material model. Direct physical proof avoids relaxed external sources. Achieved significance withheld pending audit.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Olevskii primary Theorem(i) p279, continuation p280 and proof text pp281–282, DOI10.1016/S1631-073X(02)02205-7; established harmonic analysis excluded from novelty. Direct open-mapping + block stitching proof independent of BV classification. Primary quantum control comparisons at statement level; no closest comprehensive priority audit.",
+        "next_step": "Hostile proof reconstruction of Olevskii import, bounded prefix open mapping, block stitching, physical adjoint gate ordering and finite-code realization; closest-priority audit before any manuscript decision.",
+        "blocker": "Nonconstructive H, potentially huge gate count/duration, no uniform lower hopping, finite strength/noise robustness, independent proof, or novelty clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile proof reconstruction of Olevskii import, bounded prefix open mapping, block stitching, physical adjoint gate ordering and finite-code realization; closest-priority audit before any manuscript decision.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires hostile reconstruction and full comparison with closest prior."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -10763,6 +10915,48 @@
       "to": "rank-boundary.sharp-log-coherent-eb-conversion",
       "type": "depends_on",
       "note": "Audited non-SOS lower and filtered measurement ingredients reused; universal upper new."
+    },
+    {
+      "from": "predictability.a26-bounded-reverse-path-realization",
+      "to": "predictability.a25-causal-source-duality",
+      "type": "generalizes",
+      "note": "Adds exact intermediate operator norm and unitary physical realization for discrete grid."
+    },
+    {
+      "from": "predictability.a26-bv-coherent-grid-classification",
+      "to": "predictability.a26-bounded-reverse-path-realization",
+      "type": "depends_on",
+      "note": "Bounded suffix endpoint dual characterizes physically implementable capture."
+    },
+    {
+      "from": "predictability.a26-bv-coherent-grid-classification",
+      "to": "predictability.a24-sector-passive-spectral-law",
+      "type": "generalizes",
+      "note": "Coherent reuse allowed; grid condition retained, AC classification replaced by BV protected subspace."
+    },
+    {
+      "from": "predictability.a26-pure-ac-perfect-coherent-recovery",
+      "to": "predictability.a26-bounded-reverse-path-realization",
+      "type": "depends_on",
+      "note": "Actual local unitary capture of stitched bounded suffix paths."
+    },
+    {
+      "from": "predictability.a26-pure-ac-perfect-coherent-recovery",
+      "to": "predictability.a19-finite-code-spectral-loss",
+      "type": "restricts",
+      "note": "Disproves conjectured universal extension without tail condition; conditional theorem untouched."
+    },
+    {
+      "from": "predictability.a26-pure-ac-perfect-coherent-recovery",
+      "to": "predictability.a25-pure-ac-no-integrable-vectors",
+      "type": "supports",
+      "note": "Different pure AC model resolves physical recovery counterexample; A25 specific BV subspace still open."
+    },
+    {
+      "from": "predictability.a26-pure-ac-perfect-coherent-recovery",
+      "to": "predictability.a24-sector-passive-spectral-law",
+      "type": "restricts",
+      "note": "Same model passive floor versus perfect coherent-feedback supremum; not violation of scoped passive theorem."
     }
   ]
 }
