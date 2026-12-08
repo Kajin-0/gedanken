@@ -929,6 +929,86 @@
       "depends_on": [],
       "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b11-relative-hard-cap-ladder",
+      "campaign": "arithmetic-spectra",
+      "kind": "lemma",
+      "statement": "Driven finite excitation ladder has factorial moment bound sqrt(n_j)<=u^j; controlled top probability gives coherent amplitude lower, and sector-weighted Poisson tail estimates preserve count and amplitude under exact hard incident photon projection.",
+      "scope": "Ground-state Markov ladder, constant proportional lowering couplings, no independent drive; coherent input auxiliary replaced by specified finite-support state; source preparation cost beyond photon budget not derived.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_40_ladder_6_Fock_hierarchy_diagnostics",
+      "source": {
+        "commit": "57f03d5e476823b8404cd399ed6ca92903f1974d",
+        "path": "experiments/04-arithmetic-spectral-engineering/B11_ACTIVE_SATURATION_THROUGHPUT_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b10-nonlinear-photon-budget"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b11-sharp-active-throughput",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Optimized nonlinear collected photon count Theta(q), q=min(Mr,K_e y,sqrt(K_e M x)), K_e=min(K,M), for hard excitation and incident photon support including active K<M; comparable coherent amplitude squared in one selected output mode.",
+      "scope": "B10 nonlinear passive Markov model, all-sector rate and loss inequalities, ground material, constant device rates chosen within budgets, finite observation; not full Maxwell, sustainable rate or all-device matching.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_400_port_design_cases",
+      "source": {
+        "commit": "57f03d5e476823b8404cd399ed6ca92903f1974d",
+        "path": "experiments/04-arithmetic-spectral-engineering/B11_ACTIVE_SATURATION_THROUGHPUT_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b10-nonlinear-photon-budget",
+        "arithmetic.b11-relative-hard-cap-ladder"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b11-low-count-saturated-information",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Optimized single-output-mode low-count q<=1 Holevo Theta(q log(1+1/q)) with phase, Theta(q) for number-invariant input, including active saturation K<M.",
+      "scope": "B11 matched design and hard-support states, one selected mode, phase pair or twirled on/off, no general multimode or high-q matching; upper entropy from B10.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_output_coherent_amplitude_not_full_entropy_simulation",
+      "source": {
+        "commit": "57f03d5e476823b8404cd399ed6ca92903f1974d",
+        "path": "experiments/04-arithmetic-spectral-engineering/B11_ACTIVE_SATURATION_THROUGHPUT_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b11-sharp-active-throughput",
+        "arithmetic.b10-finite-mode-entropy"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b11-high-resource-entropy-question",
+      "campaign": "arithmetic-spectra",
+      "kind": "open_question",
+      "statement": "Is the nonlinear active-saturation entropy upper D g_B(9q/D) attainable beyond low-count single-mode regime, with finite-mode correlations and actual material bandwidth accounted for?",
+      "scope": "Open; throughput sharpness alone does not control multimode entropy, high-q single-mode lower currently constant. True physical finite bandwidth and material/volume closure remain separate.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "explicit_limitation",
+      "source": {
+        "commit": "57f03d5e476823b8404cd399ed6ca92903f1974d",
+        "path": "experiments/04-arithmetic-spectral-engineering/B11_ACTIVE_SATURATION_THROUGHPUT_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
   "relationships": [
@@ -1345,6 +1425,48 @@
       "to": "arithmetic.b10-active-saturation-question",
       "type": "suggests",
       "note": "Linear lower cannot silently be used with K<M."
+    },
+    {
+      "from": "arithmetic.b11-relative-hard-cap-ladder",
+      "to": "arithmetic.b10-nonlinear-photon-budget",
+      "type": "depends_on",
+      "note": "Sector population inequality controls discarded coherent photon tail."
+    },
+    {
+      "from": "arithmetic.b11-sharp-active-throughput",
+      "to": "arithmetic.b10-nonlinear-photon-budget",
+      "type": "depends_on",
+      "note": "Nonlinear upper for all admissible devices."
+    },
+    {
+      "from": "arithmetic.b11-sharp-active-throughput",
+      "to": "arithmetic.b11-relative-hard-cap-ladder",
+      "type": "depends_on",
+      "note": "Finite ladder and exact hard-support incident state supply uniform lower."
+    },
+    {
+      "from": "arithmetic.b11-low-count-saturated-information",
+      "to": "arithmetic.b11-sharp-active-throughput",
+      "type": "depends_on",
+      "note": "Selected output mode coherent amplitude supplies phase-pair lower."
+    },
+    {
+      "from": "arithmetic.b11-low-count-saturated-information",
+      "to": "arithmetic.b10-finite-mode-entropy",
+      "type": "depends_on",
+      "note": "Single-mode low-count entropy upper."
+    },
+    {
+      "from": "arithmetic.b10-active-saturation-question",
+      "to": "arithmetic.b11-sharp-active-throughput",
+      "type": "suggests",
+      "note": "Resolves throughput portion, not general entropy question."
+    },
+    {
+      "from": "arithmetic.b11-low-count-saturated-information",
+      "to": "arithmetic.b11-high-resource-entropy-question",
+      "type": "suggests",
+      "note": "Matching low count does not settle high-resource multimode law."
     }
   ]
 }
