@@ -1537,6 +1537,84 @@
         "rationale": "Identifies incompatible hard density and local energy-norm refinement assumptions for nonzero response; model-specific and novelty unverified.",
         "assessed_on": "2026-12-08"
       }
+    },
+    {
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "41c2e8d39d3fd632767322ceda3e9fdb8e92387c",
+        "path": "experiments/04-arithmetic-spectral-engineering/B18_LOSS_DEPENDENT_SATURATION_THRESHOLD_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "arithmetic.b18-lossy-kerr-resource",
+      "statement": "Post-Kerr vacuum pure loss gives hard-M half diamond upper min(1,|theta|M(M-1)/2,|theta|sqrt[4(M)_3 tau/r+2(M)_2(1/r²-1)]); a fixed-number two-component code attains sharp resource threshold R_N=max(sqrt N,(rN²)^(1/3)) for theta=C/N, tau>=tau0>0.",
+      "scope": "Single use, loss environment unobserved, lossless counted bypass for lower; arbitrary retained ancilla upper. No simultaneous loss, tau->0 threshold, or active QEC. M^(-3/2) lossy nonlinear metrology scaling established prior art.",
+      "evidence": "analytic_candidate_binomial_moments_affinity_and_joint_resource_checks",
+      "depends_on": [],
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Explicit finite hard-cap discrimination crossover; strong prior art on Kerr metrology exponent and purification method.",
+        "assessed_on": "2026-12-08"
+      }
+    },
+    {
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "41c2e8d39d3fd632767322ceda3e9fdb8e92387c",
+        "path": "experiments/04-arithmetic-spectral-engineering/B18_LOSS_DEPENDENT_SATURATION_THRESHOLD_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "arithmetic.b18-critical-material-fluctuation",
+      "statement": "Detuned collective spin return with m/N^(2/3)->s has a common residual material coherent fluctuation after removing linear and first-order Kerr phases. HP degree-six expansion and finite-support Duhamel give norm convergence on initialized number sectors to a forced oscillator state, not a uniform critical gate approximation.",
+      "scope": "Fixed nonzero detuning, fixed g,T, initially ground spin, lossless interaction. Neighboring photon-number branches m,n differing O(sqrt m) share limiting vector; finite support convergence, no arbitrary critical-sector operator-norm claim.",
+      "evidence": "analytic_candidate_exact_finite_sector_material_population_and_overlap_checks",
+      "depends_on": [
+        "arithmetic.b17-sharp-kerr-window"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Controls the material remainder at the first scale where the previous Kerr approximation cannot establish uniform convergence; originality unverified.",
+        "assessed_on": "2026-12-08"
+      }
+    },
+    {
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "41c2e8d39d3fd632767322ceda3e9fdb8e92387c",
+        "path": "experiments/04-arithmetic-spectral-engineering/B18_LOSS_DEPENDENT_SATURATION_THRESHOLD_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "arithmetic.b18-exact-loss-threshold",
+      "statement": "Exact detuned collective spin return followed by unobserved signal pure loss has sharp joint resource R_N=max(sqrt N,(rN²)^(1/3)), tau=1-r>=tau0>0: D_M->0 below scale, liminf positive at comparable scale, ->1 above. At fixed loss and m~sN^(2/3), (m-n)/sqrt m->h, code D->exp(-rh²/(8tau))|sin(C_K h s^1.5)|.",
+      "scope": "B17 single-mode detuned return, loss AFTER interaction, known linear phase calibration, lossless physical bypass counted in total hard cap. Loss smooths finite material-number shifts. Not all inhomogeneous spin materials, mean budget, thermal or simultaneous loss, or optimized critical constant.",
+      "evidence": "analytic_candidate_33_diagnostics_including_four_exact_spin_attenuator_cases",
+      "depends_on": [
+        "arithmetic.b18-lossy-kerr-resource",
+        "arithmetic.b18-critical-material-fluctuation",
+        "arithmetic.b17-sharp-kerr-window"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Potential sharp microscopic operational boundary under joint loss and resource scaling, not just ideal Kerr sensitivity; exact priority and proof independent audit pending.",
+        "assessed_on": "2026-12-08"
+      }
     }
   ],
   "relationships": [
@@ -2235,6 +2313,36 @@
       "to": "arithmetic.b16-maxwell-light-shell-refinement",
       "type": "analogizes",
       "note": "A controlled nontrivial fixed-band harmonic limit is possible, but it is not the full-field causal continuum of B16."
+    },
+    {
+      "from": "arithmetic.b18-critical-material-fluctuation",
+      "to": "arithmetic.b17-sharp-kerr-window",
+      "type": "depends_on",
+      "note": "Uses the pinned proof component with its stated loss and resource assumptions."
+    },
+    {
+      "from": "arithmetic.b18-exact-loss-threshold",
+      "to": "arithmetic.b18-lossy-kerr-resource",
+      "type": "depends_on",
+      "note": "Uses the pinned proof component with its stated loss and resource assumptions."
+    },
+    {
+      "from": "arithmetic.b18-exact-loss-threshold",
+      "to": "arithmetic.b18-critical-material-fluctuation",
+      "type": "depends_on",
+      "note": "Uses the pinned proof component with its stated loss and resource assumptions."
+    },
+    {
+      "from": "arithmetic.b18-exact-loss-threshold",
+      "to": "arithmetic.b17-sharp-kerr-window",
+      "type": "depends_on",
+      "note": "Uses the pinned proof component with its stated loss and resource assumptions."
+    },
+    {
+      "from": "arithmetic.b18-exact-loss-threshold",
+      "to": "arithmetic.b17-hard-core-channel-bound",
+      "type": "restricts",
+      "note": "Fixed post-interaction loss can raise the threshold in the detuned return example; does not establish the same threshold for all inhomogeneous systems."
     }
   ]
 }
