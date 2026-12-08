@@ -1,0 +1,8 @@
+60 independent Lindblad matrix comparisons; max abs error 1.998e-15
+fixed-loss critical limit 0.5852308353
+N=    1024 m=   142 n=   129 D=0.5542352060 error=3.100e-02
+N=    8192 m=   569 n=   543 D=0.5687394727 error=1.649e-02
+N=   65536 m=  2276 n=  2224 D=0.5750946416 error=1.014e-02
+N=  524288 m=  9103 n=  8998 D=0.5824173449 error=2.813e-03
+N= 4194304 m= 36411 n= 36201 D=0.5839342696 error=1.297e-03
+PASS critical limit
