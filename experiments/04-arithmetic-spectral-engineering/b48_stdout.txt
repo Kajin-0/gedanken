@@ -1,0 +1,15 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+C_K=0.208260137726 alpha_1=5.80613213227e-14-0.138840091817j chi_1=0.0108468821732
+N=512 M=80 r=0.2 sampled_n=11 max_gauge_norm_upper=0.0610817136 argmax_n=80
+N=512 M=80 r=0.5 sampled_n=11 max_gauge_norm_upper=0.0532750808 argmax_n=80
+N=512 M=80 r=0.8 sampled_n=11 max_gauge_norm_upper=0.0497461543 argmax_n=80
+  max_material_vector_error_upper=0.0470546709 max_ungauged_vacuum_error=0.21361526 max_tail_mass=5.55e-15
+N=4096 M=320 r=0.2 sampled_n=11 max_gauge_norm_upper=0.0325348596 argmax_n=320
+N=4096 M=320 r=0.5 sampled_n=11 max_gauge_norm_upper=0.02773599 argmax_n=320
+N=4096 M=320 r=0.8 sampled_n=11 max_gauge_norm_upper=0.0257497207 argmax_n=320
+  max_material_vector_error_upper=0.0242762738 max_ungauged_vacuum_error=0.203811476 max_tail_mass=1.13e-14
+N=32768 M=1280 r=0.2 sampled_n=11 max_gauge_norm_upper=0.0167602523 argmax_n=1280
+N=32768 M=1280 r=0.5 sampled_n=11 max_gauge_norm_upper=0.0141198327 argmax_n=1280
+N=32768 M=1280 r=0.8 sampled_n=11 max_gauge_norm_upper=0.0130704456 argmax_n=1280
+  max_material_vector_error_upper=0.0123041953 max_ungauged_vacuum_error=0.198953011 max_tail_mass=4.16e-14
+PASS: 33 exact spin sectors, 99 sector-gauge comparisons, 27 shifted-binomial bounds; sampled diagnostics, not diamond optimization
