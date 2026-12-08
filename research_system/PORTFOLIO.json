@@ -64,10 +64,10 @@
       "title": "Quantum equilibration and irreversibility",
       "repository": "Kajin-0/gedanken",
       "branch": "research/quantum-thermalization",
-      "observed_commit": "ebda4093449fc431f4b79a6c38a8d8b6f74c984f",
+      "observed_commit": "0f49b03080c88232caf5c9bb7d656ceb5c76eed5",
       "state": "experiments/05-quantum-thermalization/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Arbitrary-memory theorem candidate (S3 potential): audit closest prior art and proof, then seek regular-bath rate bounds or a genuinely interacting extension; no ETH or publication claim.",
+      "next": "Finite structured reservoir spatial/time crossover (S3 candidate) and summability result archived. Compare precision/disorder robustness or pivot to interacting/cross-campaign frontier; audit prior art. No manuscript.",
       "entrypoint": "experiments/05-quantum-thermalization/HANDOFF.md"
     },
     {
