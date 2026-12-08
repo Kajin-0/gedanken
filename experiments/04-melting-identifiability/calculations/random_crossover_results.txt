@@ -1,0 +1,12 @@
+start UTC 2026-12-08T18:11:00.285922+00:00 Python 3.13.5
+L 1 subsets 2
+L 2 subsets 16
+L 3 subsets 512
+L 4 subsets 65536
+exact subsets 66066 mixed 66058 minimum right-side relative gap lower bound 1/2
+corner L 8 mixed energy upper given beta*site_norm<=1 -5
+eta 1 first loss lower 10 guaranteed nontrivial by 23
+eta 1/10 first loss lower 100 guaranteed nontrivial by 221
+eta 1/100 first loss lower 1000 guaranteed nontrivial by 2201
+eta 1/10000 first loss lower 100000 guaranteed nontrivial by 220001
+end UTC 2026-12-08T18:11:00.577410+00:00
