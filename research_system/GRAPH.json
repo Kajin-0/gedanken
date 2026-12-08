@@ -737,6 +737,84 @@
       "depends_on": [],
       "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b9-passive-port-envelope",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "For passive finite-dimensional ground-state one-excitation Markov transfer with source/receiver coupling budgets and intrinsic population-decay floor, ||T_L||²<=min(1,9r), ||T_L||_HS²<=2rm, r=min(1,k_s L/(1+gamma L))min(1,k_r L/(1+gamma L)), m=1+(gamma+min(k_s,k_r))L.",
+      "scope": "One input and observed output port, zero direct feedthrough, time-independent internal generator, finite window, other ports vacuum; no physical all-band Maxwell claim.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_32_passive_network_diagnostics",
+      "source": {
+        "commit": "d9a698ec6aeca13c2b9c486a32fbba26094386e0",
+        "path": "experiments/04-arithmetic-spectral-engineering/B9_GROUND_STATE_PORT_LATENCY_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b9-hard-photon-entropy",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Matched optimized single-block Holevo is Theta(r log2(1+m/r)) with vacuum-photon phase encoding and Theta(r log2(1+m)) for independently number-invariant inputs; scalar bright pole suffices under coupling budgets.",
+      "scope": "Hard vacuum+one incident excitation, ground-state medium, no free internal preparation, arbitrary finite internal dimension; lower can select smaller effective couplings; narrowband Markov, not operational sustained rate.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_125_scalar_lower_diagnostics",
+      "source": {
+        "commit": "d9a698ec6aeca13c2b9c486a32fbba26094386e0",
+        "path": "experiments/04-arithmetic-spectral-engineering/B9_GROUND_STATE_PORT_LATENCY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b9-passive-port-envelope"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b9-optimal-latency",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Optimal block-normalized Holevo over L has order k_s k_r/(k_++gamma) times log2(1+(k_++gamma)^2/(k_s k_r)) with phase, and no log without phase; L of order 1/(k_++gamma) suffices.",
+      "scope": "Same B9 port-budget family; N equal-phase emitters in balanced Markov ports have linear low-loss optimum rather than quadratic rate. Source/reset/measurement overhead not included.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_no_operational_rate_claim",
+      "source": {
+        "commit": "d9a698ec6aeca13c2b9c486a32fbba26094386e0",
+        "path": "experiments/04-arithmetic-spectral-engineering/B9_GROUND_STATE_PORT_LATENCY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b9-hard-photon-entropy"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b9-relative-degree",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "For fixed passive Markov network, first nonzero c*A^j b gives short-window optimized phase Holevo leading coefficient |c*A^j b|² ||J^(j+1)||²/4 multiplying L^(2j+2) log2((Lref/L)^(2j+2)); number-invariant order L^(2j+2).",
+      "scope": "Fixed finite-dimensional network, zero direct path, hard one incident excitation, Markov mathematical short-time limit; uniform countable-mode entropy argument; no relativistic front or arbitrary bandwidth claim.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_four_chain_latency_exponents_and_phase_pair_diagnostics",
+      "source": {
+        "commit": "d9a698ec6aeca13c2b9c486a32fbba26094386e0",
+        "path": "experiments/04-arithmetic-spectral-engineering/B9_GROUND_STATE_PORT_LATENCY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b9-hard-photon-entropy"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
   "relationships": [
@@ -1075,6 +1153,36 @@
       "to": "arithmetic.b8-preparation-question",
       "type": "suggests",
       "note": "Need charge preparation and propagation before end-to-end comparison."
+    },
+    {
+      "from": "arithmetic.b9-hard-photon-entropy",
+      "to": "arithmetic.b9-passive-port-envelope",
+      "type": "depends_on",
+      "note": "Gain and integrated photon transfer bounds control countable-mode entropy."
+    },
+    {
+      "from": "arithmetic.b9-optimal-latency",
+      "to": "arithmetic.b9-hard-photon-entropy",
+      "type": "depends_on",
+      "note": "Optimize derived block Holevo order over observation length."
+    },
+    {
+      "from": "arithmetic.b9-relative-degree",
+      "to": "arithmetic.b9-hard-photon-entropy",
+      "type": "depends_on",
+      "note": "Uses finite-mode entropy weighting and passive hard-photon channel structure."
+    },
+    {
+      "from": "arithmetic.b8-preparation-question",
+      "to": "arithmetic.b9-hard-photon-entropy",
+      "type": "suggests",
+      "note": "Ground-state incident-photon benchmark addresses preparation latency without claiming separable advantage."
+    },
+    {
+      "from": "arithmetic.b8-dipole-entropy-coefficient",
+      "to": "arithmetic.b9-relative-degree",
+      "type": "analogizes",
+      "note": "Both leading entropy coefficients are variances of encoded coherence; distinct physical channels."
     }
   ]
 }
