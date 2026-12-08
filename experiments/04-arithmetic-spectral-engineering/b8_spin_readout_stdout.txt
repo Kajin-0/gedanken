@@ -1,0 +1,3 @@
+Dicke: 40 checks; min chi/scale=0.0800200481; max photon/leading=0.999999989; min coherence/leading=0.992383078
+product: 40 checks; min chi/scale=0.249485238; max photon/leading=0.999999991; min coherence/leading=0.997243356
+PASS: 80 exact finite-dimensional evolutions and entropy/energy checks
