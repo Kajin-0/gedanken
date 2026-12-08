@@ -1,6 +1,6 @@
 # AGENTS.md — Experiment 04 recovery and continuous research handoff
 
-This experiment is active exploratory research on the analytical prediction and microscopic identifiability of equilibrium melting. Work on branch research/melting-identifiability. Read and obey the repository root AGENTS.md; preserve other research tracks. The user explicitly requires continuous documentation so any successor can resume after context exhaustion without access to prior chats.
+This experiment is parked as of 2026-12-08 pending the explicit reopen gates in FRONTIER_PARKING_REVIEW.md. It remains exploratory research on the analytical prediction and microscopic identifiability of equilibrium melting. Work on branch research/melting-identifiability. Read and obey the repository root AGENTS.md; preserve other research tracks. The user explicitly requires continuous documentation so any successor can resume after context exhaustion without access to prior chats.
 
 ## Mandatory recovery order
 
