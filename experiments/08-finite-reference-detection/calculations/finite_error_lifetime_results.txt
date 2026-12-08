@@ -1,0 +1,11 @@
+start_utc 2026-12-08T21:13:23.233672+00:00
+150 exact rational growing-ladder trajectories PASS
+L=2 eps=0.25 I0=0.25 I80=0.25 QFI_lower=0.0833333333
+L=3 eps=0.146446609 I0=0.5 I80=0.5 QFI_lower=0.25
+L=5 eps=0.0669872981 I0=1.16666667 I80=1.16666667 QFI_lower=0.75
+L=10 eps=0.0202535132 I0=3.95064722 I80=3.95064722 QFI_lower=2.89967639
+L=20 eps=0.00558458689 I0=14.4079303 I80=14.4079303 QFI_lower=11.0043682
+400 floating QFI diffusion checks PASS; max positive increase 2.66e-12; min lower slack 0.167
+16 exact rational fixed-ladder bond-diffusion trajectories PASS (floating tail-bound comparison)
+9 explicit matrix completeness, energy covariance, null-history and signal checks PASS
+end_utc 2026-12-08T21:13:23.872951+00:00
