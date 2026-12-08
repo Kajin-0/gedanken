@@ -1,0 +1,8 @@
+s 1 beta 100 normalized_log_information_ratio 1.01067911264 target 1.17157287525 relative_error 0.137331417
+s 1 beta 1000 normalized_log_information_ratio 1.10400796515 target 1.17157287525 relative_error 0.0576702581
+s 1 beta 10000 normalized_log_information_ratio 1.14452673441 target 1.17157287525 relative_error 0.0230853252
+s 1 beta 100000 normalized_log_information_ratio 1.16120627962 target 1.17157287525 relative_error 0.00884844285
+s 2 beta 100 normalized_log_information_ratio 1.37484529763 target 1.39866157173 relative_error 0.0170279034
+s 2 beta 1000 normalized_log_information_ratio 1.40444377463 target 1.39866157173 relative_error 0.0041340972
+s 2 beta 10000 normalized_log_information_ratio 1.40643835199 target 1.39866157173 relative_error 0.00556015867
+s 2 beta 100000 normalized_log_information_ratio 1.40376324415 target 1.39866157173 relative_error 0.00364753885
