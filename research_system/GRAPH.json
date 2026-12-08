@@ -6924,6 +6924,101 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a19-weak-capture-singular-projection",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "3dafd760e60a993000f4814c0918e54f89e382e1",
+        "path": "experiments/06-arithmetic-physical-predictability/A19_WEAK_CAPTURE_SPECTRAL_PROJECTION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For cyclic unitary U and boundary vector e, K_r=(I-(1-r)|e><e|)U and infinite coherent partial-swap capture map B_r have strong limit B_r*B_r -> P_s as r->1, where P_s is singular spectral projection. Proof via weak convergence of Clark densities minus L1-convergent ac remainder and approximate Laurent-polynomial intertwining. N->infty precedes r->1.",
+      "scope": "General cyclic unitary, mathematical infinite sequence limit; physically finite local partial swaps approximate for fixed state, no norm convergence, uniform rates or finite-N weak limit. Weak monitoring generating function established prior.",
+      "evidence": "A19 analytic derivation, 2360 executed exact-rational/finite diagnostics, verified matching source blobs; primary March2026 weak-monitoring generating-function prior directly compared at equation level. No independent reconstruction.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Strong projection limit discriminates mixed spectral types, extending earlier pure singular extraction; priority in general Clark literature unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof, finite/rational diagnostics, directly overlapping weak-monitoring formula identified, general Clark model compared at abstract level; full priority audit open.",
+        "next_step": "Audit general Clark model and weak-monitoring literature for projection-limit overlap.",
+        "blocker": "No full priority audit, independent verification or convergence rate.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit general Clark model and weak-monitoring literature for projection-limit overlap.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires new proof or broader primary audit."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a19-finite-code-spectral-loss",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "3dafd760e60a993000f4814c0918e54f89e382e1",
+        "path": "experiments/06-arithmetic-physical-predictability/A19_WEAK_CAPTURE_SPECTRAL_PROJECTION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For known bounded half-line Jacobi H and finite one-excitation code V plus vacuum, Q=V*P_s(H)V. Matrix loss channel L_Q with transmitted amplitude sqrt(Q) is approachable at any fixed t using finite coherent weak swaps and local memory. Under dense L1-boundary-amplitude ac-tail condition of A15, every sufficiently late arbitrary local recovery is uniformly close to a CPTP postprocessing of L_Q. Exact asymptotic optimal Bell fidelity=(1+Tr sqrt Q)^2/(d+1)^2, including mixed sc/ac. Explicit uniform-band plus Cantor-measure Jacobi example satisfies hypothesis.",
+      "scope": "Known fixed H, positive bonds, vacuum+finite orthogonal one-excitation code, no pre-storage control, fixed head with local ancillas and free quadratic tail. L1-density only for upper; no unknown mixed ensemble, multi-excitation code, dynamic bath, uniform sc time cap or capacity claim.",
+      "evidence": "A19 analytic derivation, 2360 executed exact-rational/finite diagnostics, verified matching source blobs; primary March2026 weak-monitoring generating-function prior directly compared at equation level. No independent reconstruction.",
+      "depends_on": [
+        "predictability.a19-weak-capture-singular-projection",
+        "predictability.a15-spectral-weight-recovery-law"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Channel-level classification of scoped operational recovery including singular continuous spectra; established weak-monitoring/scattering ingredients, originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof, finite/rational diagnostics, directly overlapping weak-monitoring formula identified, general Clark model compared at abstract level; full priority audit open.",
+        "next_step": "Remove ac-tail integrability density hypothesis or produce counterexample; audit strongest prior.",
+        "blocker": "Tail hypothesis, known H, single-excitation code and independent correctness/priority audit remain open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Remove ac-tail integrability density hypothesis or produce counterexample; audit strongest prior.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires new proof or broader primary audit."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -8072,6 +8167,24 @@
       "to": "rank-boundary.faithful-sector-nonactivation",
       "type": "depends_on",
       "note": "Faithful regular reference kills nonvacuum mark output from singular-vacuum input; same-channel joint quadrature projection supplies remaining budget."
+    },
+    {
+      "from": "predictability.a19-finite-code-spectral-loss",
+      "to": "predictability.a19-weak-capture-singular-projection",
+      "type": "depends_on",
+      "note": "Strong convergence restricted to finite code gives capture Gram Q and attainable matrix loss channel."
+    },
+    {
+      "from": "predictability.a19-finite-code-spectral-loss",
+      "to": "predictability.a15-spectral-weight-recovery-law",
+      "type": "generalizes",
+      "note": "Under same dispersive-tail hypothesis, finite-code matrix loss law includes singular continuous weight; finite outgoing-mode isolation extends A15 upper."
+    },
+    {
+      "from": "predictability.a19-weak-capture-singular-projection",
+      "to": "predictability.a17-singular-coherent-capture",
+      "type": "analogizes",
+      "note": "Mixed spectrum requires weak partial swaps and ordered limits, unlike strong swap stability for entirely singular spectrum."
     }
   ]
 }
