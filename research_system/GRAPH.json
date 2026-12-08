@@ -7259,6 +7259,52 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.rare-mark-transpose-overhead",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "6426970e4caced0a07cffae6ffb0ddf4daf14ce7",
+        "path": "experiments/07-rank-boundary-realizability/RARE_MARK_TRANSPOSE_OVERHEAD_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For analytic vacuum-plus-pure-mark rank-changing rho(w)=diag(1-||w||²,ww*), exact finite N-to-M transpose minimax half-trace error at w=u/sqrt(M) reduces to stochastic count-kernel semi-infinite LP with overlap D_k/D_(k+l). On fixed positive-radius local ball, for fixed d>=2 and sufficiently large r=N/M, error bounded below 5/(404r) and above min(1,(d-1)/(r+1)); vanishing iff r->infinity. Same Poisson analogue. Pairwise fidelity and classical POVM equivalence at equal samples do not imply quantum convertibility.",
+      "scope": "Full complex pure mark directions, unknown event intensity including zero, fixed reference basis, independent copies, fixed finite mark dimension; no mixed marks, additional nuisance resource, global or general non-SOS overhead theorem. Sharp exponent not constant; no LAN dependency.",
+      "evidence": "Exact occupancy count reduction, Haar CP instrument overlap, attainable covariant eigenline preparation, two-radius likelihood witness, hypergeometric thinning. Actual 6479 exact rational checks plus six-state design and five SciPy HiGHS LPs; local and remote diagnostic Git hashes match.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Quantitative finite-ensemble orientation barrier and exact minimax count reduction, resolving divergent-overhead regime in explicit microscopic singular model. Universal fixed-count transpose known; new random-count scope requires priority audit.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped same-agent proof, actual rational/LP diagnostics; Brzic et al arXiv:2603.23628 Theorem1 Eqs1–3 full HTML inspected, fixed-count formula attributed, joint random-count priority unresolved.",
+        "next_step": "Integrated hostile proof/priority audit, then non-SOS/mixed marks overhead only with substantive consequence.",
+        "blocker": "Independent proof and comprehensive priority absent. Numerical LP not interval-certified. General comparison dependencies remain separate.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile reconstruction and closest prior-art audit",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
