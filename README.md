@@ -1,5 +1,10 @@
 # Gedanken
 
+## Research operating system
+
+Start with [the research protocol](research_system/README.md) and [branch-aware campaign index](research_system/PORTFOLIO.json). One agent is sufficient; the same workflow supports multiple independent workers later. The original research tracks below are preserved; active research may also live on separate branches indexed in the portfolio.
+
+
 First-principles theoretical physics thought experiments developed through explicit derivations, conservation checks, numerical falsification, adversarial review, and prior-art comparison.
 
 ## Research tracks
