@@ -7497,6 +7497,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.mixed-mark-stable-identifiability",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "e9e727df6777a1b2336d06564fe10aa1afb0810b",
+        "path": "experiments/07-rank-boundary-realizability/MIXED_MARK_STABLE_IDENTIFIABILITY_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For real PSD homogeneous quadratic rare-mark source F and target G with Tr F=||u||² and Tr G<=||u||², uniform finite microscopic conversion error at common w=u/sqrt(M) tends zero as r=N/M diverges iff G constant on fibers of F. Projective injectivity of F gives O(1/r) via smooth reconstruction and averaged tensor Taylor; if CP cone gap g>0 matching lower 5g²/(304r). Explicit strictly positive mixed-source/target model with kernel pencil determinant 2b³ is target-identifiable but obeys Omega(r^-1/4) lower and O(r^-1/6) upper, refuting universal inverse-overhead for identifiable targets. Same Poisson bounds.",
+      "scope": "Finite mark and real parameter dimensions, fixed ball including zero, vacuum-plus-quadratic-mark iid families, no coherent or other informative sector. Exact cubic exponent unresolved. No claim that arbitrary real coherent source has same law; projective geometry prior art.",
+      "evidence": "Finite CP-image closure; two-radius extraction; compact fiber recovery; projective immersion and tubular estimator average-bias cancellation; explicit cubic rank-two pencil and Bures/trace bounds. Executed symbolic determinant, 100 exact brackets, 2109 rational count cases, 3000 secant/6000 positivity checks and 100 cubic checks, local/remote hashes matched.",
+      "depends_on": [
+        "rank-boundary.positive-map-rare-event-overhead"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "General mixed rare-mark operational criterion and sharp exponent under stable recovery, plus explicit failure of universal 1/r even for identifiable target and strictly positive marks. Distinguishes information geometry from CP map gap; no novelty claim for known phase retrieval geometry. Priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped same-agent derivation with actual algebraic diagnostics; Wang/Xu arXiv:1605.08034v3 Theorem2.1 p8 and Dong et al arXiv:1808.05788 p5 directly inspected. Concurrent Gaussian-only priority correction preserved; no independent proof or comprehensive priority.",
+        "next_step": "Sharp cubic conversion exponent or higher-order rank-two contact construction; real coherent count interference if concrete progress. No routine examples.",
+        "blocker": "Sharp cubic rate unknown; no independent validation or closest exhaustive priority audit; arbitrary coherent real-control extension not established.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Sharp cubic-rate analysis or a higher-contact theorem",
+          "horizon": "next bounded research cycle, duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [

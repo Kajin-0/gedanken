@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "8a135511c6996f2fe9551e495685e005d1eeccf5",
+      "observed_commit": "eea3b46e714421132f60624cf658c567101367ca",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Integrated A–G same-model audit M4; Yamaguchi–Tajima 2609.11926 Gaussian-only priority overlap explicitly excluded. Direct faithful identifiable source to arbitrary quadratic rare target sharp Theta(M/N) theorem M3; concurrent positive-map result preserved. Singular-only closest priority and non-phase-invariant/mixed-source extension if substantive; no manuscript.",
+      "next": "Mixed quadratic rare-mark fiber criterion, projective stable-identifiability sharp inverse-overhead law, and explicit target-identifiable cubic singularity with Omega(r^-1/4) lower/O(r^-1/6) upper archived. Preserve concurrent Gaussian-only priority correction and faithful-source audit. Seek sharp cubic exponent/higher contact order or non-phase-invariant coherent source only with substantive route; closest priority audit, no manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]
