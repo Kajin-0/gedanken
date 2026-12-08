@@ -29,7 +29,6 @@ def ode(m,n,theta,r):
     G0=np.diag(-lam*(a+b)/2)+np.diag(lam*np.sqrt(a[:-1]*b[:-1]),-1)
     return .5*np.sum(np.abs(expm(G)[:,0]-expm(G0)[:,0]))
 
-
 if __name__=='__main__':
     err=0.; count=0
     for m,n in [(1,0),(2,0),(4,1),(8,5),(18,12)]:
