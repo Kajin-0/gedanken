@@ -4,18 +4,18 @@ import numpy as np
 import scipy
 from scipy.linalg import eigh_tridiagonal, expm
 rng=np.random.default_rng(20261208)
-counts=dict(polar_decoder=0,random_decoder=0,operator_bound=0,echo=0,echo_mismatch=0)
+counts=dict(polar_decoder=0,random_decoder=0,operator_bound=0,weighted_operator=0,echo=0,echo_mismatch=0)
 def fidelity(R,rho0,rho1,X,d):
     return .25*(sum((K@rho0@K.conj().T)[0,0].real+(K@rho1@K.conj().T)[1,1].real+2*(K[:,d:]@X@K[:,:d].conj().T)[1,0].real for K in R))
 for _ in range(100):
     M=int(rng.integers(2,6)); ell=int(rng.integers(1,M+1)); d=int(rng.integers(1,4)); n1=ell*d; N=d+n1; ny=2**M
     a=rng.uniform(4,5,M); h=rng.uniform(1,3,M); J=rng.uniform(1,1.25,M-1); p=rng.dirichlet(np.ones(ny)); t=rng.uniform(.01,4); T=rng.uniform(.2,20); s=rng.uniform(0,30)
-    rho=np.zeros((d,d),complex); D=rho.copy(); C=np.zeros((n1,n1),complex); X=np.zeros((n1,d),complex); energies=[]; weights=[]; vectors=[]
+    rho=np.zeros((d,d),complex); D=rho.copy(); C=np.zeros((n1,n1),complex); X=np.zeros((n1,d),complex); energies=[]; weights=[]; vectors=[]; sigmas=[]
     for y in range(ny):
         bits=np.array([(y>>i)&1 for i in range(M)]); E,U=eigh_tridiagonal(a+h*bits,J)
         H=rng.normal(size=(d,d))+1j*rng.normal(size=(d,d)); S=H@H.conj().T; S/=np.trace(S)
         v=U[:ell]@(U[0]*np.exp(-2j*np.pi*t*E)); qy=np.vdot(v,v).real
-        rho+=p[y]*S; D+=p[y]*(1-qy)*S; C+=p[y]*np.kron(np.outer(v,v.conj()),S); X+=p[y]*np.kron(v[:,None],S)
+        sigmas.append(S); rho+=p[y]*S; D+=p[y]*(1-qy)*S; C+=p[y]*np.kron(np.outer(v,v.conj()),S); X+=p[y]*np.kron(v[:,None],S)
         for j in range(M):
             energies.append(E[j]); weights.append(p[y]*U[0,j]**2); vectors.append((p[y]*np.kron((U[:ell,j]*U[0,j])[:,None],S)).ravel())
     rho0=np.zeros((N,N),complex);rho0[:d,:d]=rho
@@ -32,6 +32,10 @@ for _ in range(100):
     integral=np.sum(kernel*(F@F.conj().T)).real
     B=min(1,2*np.max(np.sinc(T*dif)**2@w))
     assert -1e-10<=integral<=ell*B+1e-10;counts['operator_bound']+=1
+    er,ur=np.linalg.eigh(rho); invsqrt=(ur*(1/np.sqrt(er)))@ur.conj().T
+    Q2=sum(p[y]*np.linalg.norm(sigmas[y]@invsqrt)**2 for y in range(ny)); F2=(F.reshape(-1,n1,d)@invsqrt).reshape(len(E),-1)
+    weighted=np.sum(kernel*(F2@F2.conj().T)).real
+    assert 1-1e-10<=Q2<=d+1e-10 and weighted<=ell*B*Q2+1e-10 and sv.sum()**2<=np.linalg.norm(X@invsqrt)**2+1e-10;counts['weighted_operator']+=1
 # Full spin echo: bath fixed sector, arbitrary active input, not restricted to one excitation.
 Xpa=np.array([[0,1],[1,0]],complex); Z=np.diag([1.,-1.]); P=np.diag([0.,1.]); Splus=np.array([[0,0],[1,0]],complex); I=np.eye(2)
 def kron(xs):
