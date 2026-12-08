@@ -1,5 +1,8 @@
 # AGENTS.md — Canonical Repository Recovery Protocol
 
+> **Portfolio-wide research recovery (2026-12-07):** Start with [research_system/README.md](research_system/README.md) and [research_system/PORTFOLIO.json](research_system/PORTFOLIO.json). This is the branch-aware routing and evidence protocol for single-agent or multi-agent research. Resolve the campaign's live branch before reading its state. The legacy experiment-specific instructions below remain binding for their respective tracks; they are not an exhaustive portfolio index. Fetch this protocol from live main when working on an older campaign branch. Preserve frozen work and all existing branch-specific scientific constraints.
+
+
 **Repository:** `Kajin-0/gedanken`
 
 This is the first operational file a new automated contributor should read.
