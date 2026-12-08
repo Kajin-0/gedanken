@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "d9ca7b05257d8d62ee32f22c8445786a79a4f83e",
+      "observed_commit": "e7fcfca0176fae206d65f9006b57acd615387935",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B8 hard-excitation spin readout: audit exact weak-time coefficient and priority; charge preparation and physical propagation before end-to-end claim.",
+      "next": "B9 ground-state hard-one-photon port/latency law: hostile review and targeted priority audit, then physically bandwidth-limited many-excitation saturation or cross-campaign retained-sector synthesis; no manuscript.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
-      "active_frontier": "Classical/quantum optical material resource and microscopic hard-support readout; O1–O4 closed"
+      "active_frontier": "Continuum resource bounds and ground-state single-excitation passive quantum transfer; O1–O4 closed"
     },
     {
       "id": "quantum-thermalization",
