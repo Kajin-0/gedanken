@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "4fa9f0f56ce76af2e20a1669c6e30bf1a3570f05",
+      "observed_commit": "98b230748d7e34b34ffd7f30bbe707e9f20c8209",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A33 exact-arithmetic certified SDP hierarchy, physical continuous reconstruction, O(sqrt h) gap or O(h) with peak, finite strong duality; 46181 diagnostics and stationary benchmark, no general solver. Conditional S4 M3/N2; A32 scoped M4. Next hostile A33, priority, validated finite solver or physical resource asymptotics; no manuscript.",
+      "next": "A34 spectral locality under smooth multiplier domination; arbitrary finite-union recoverable spectral masks within same pure AC band, exact separate moment matching and any limiting qubit fidelity [1/4,1] with identical arbitrarily long finite head and arbitrary L1 density proximity. Conditional S4–S5 M3/N2; A33 scoped M4. Next hostile A34 audit, measurable locality/actual spectral criterion and closest priority; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
