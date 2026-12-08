@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "0713a17747393c0ff7b1f7fb540fcb97b02efbc2",
+      "observed_commit": "d9ca7b05257d8d62ee32f22c8445786a79a4f83e",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B7 photon-starved stationary optical resource law: audit quantum normalization and simultaneous state/power bounds; finite-window quantum and hard peak constraints open.",
+      "next": "B8 hard-excitation spin readout: audit exact weak-time coefficient and priority; charge preparation and physical propagation before end-to-end claim.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
-      "active_frontier": "Classical four-resource and conditional quantum optical material-energy law; O1–O4 closed"
+      "active_frontier": "Classical/quantum optical material resource and microscopic hard-support readout; O1–O4 closed"
     },
     {
       "id": "quantum-thermalization",
