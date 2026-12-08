@@ -522,6 +522,127 @@
       "depends_on": [],
       "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b6-thermal-ultraviolet",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "Classical equilibrium Lorentz continuum has velocity covariance k_B theta s I and infinite absolute material kinetic energy at any positive temperature and nonzero volume; coherent displacement energy is distinct.",
+      "scope": "Local continuum FDT, positive temperature, generalized Gaussian states; finite microscopic cutoff changes trace; hard total Gaussian-state cap not feasible even with finite cutoff.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "established_ingredient",
+      "evidence": "analytic_equipartition_and_historical_scalar_diagnostic",
+      "source": {
+        "commit": "0901fcadb1554f0edf3fbe80eb32040de5bb6f20",
+        "path": "experiments/04-arithmetic-spectral-engineering/B6_THERMAL_FDT_EXCESS_ENERGY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b1-oscillator-measure"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b6-thermal-robustness",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "At fixed finite temperature and fixed independent white noise floor, conditional equilibrium Maxwell-Lorentz Langevin model retains four-resource exponents by finite-window covariance estimates and output-noise eigenspace trimming.",
+      "scope": "B5b matched geometry, coherent displacement material-energy cap, hard gross signal work and expected actual gross work; not hard stochastic total cap, thermal-only, or quantum readout.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_historical_scalar_diagnostics",
+      "source": {
+        "commit": "0901fcadb1554f0edf3fbe80eb32040de5bb6f20",
+        "path": "experiments/04-arithmetic-spectral-engineering/B6_THERMAL_FDT_EXCESS_ENERGY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b5b-sharp-four-resource",
+        "arithmetic.b6-thermal-ultraviolet"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b7-bosonic-window",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Abstract finite-window scalar bosonic displacement Holevo information is Theta(r log2(1+1/(b+r/m))), r=min(eta,xi/(1+delta²),xi^(1/3)), m=sqrt(xi/r).",
+      "scope": "Exact scalar singular spectrum, independent displaced thermal modes with occupation b in bounded range, mean input energy and signal photon cap; no physical finite-time Maxwell quantum port or finite-error coding theorem.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_derivation_executed_abstract_bose_diagnostics",
+      "source": {
+        "commit": "3b8da823c1808601b8b1ae092f5734ddd2ad36dc",
+        "path": "experiments/04-arithmetic-spectral-engineering/B7_BOSONIC_MATERIAL_RESOURCE_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b4-scalar-crossover",
+        "arithmetic.b5-scalar-state-cap"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b7-outgoing-holevo",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Stationary single outgoing angular radiation mode admits matched conditional Holevo rate Theta(r log2(1+1/(b+r/w))), r=min((PV²)^(1/3),PV²/gamma²,u_*V²), w=min(B0,V sqrt(P/r)).",
+      "scope": "Fixed positive band, passive macroscopic scattering dilation, classical impressed drive, parity-zero direct path, smooth separated source, sphere lower, fixed P compact range, mean coherent work/state budgets; constant or comparable b, Planck min/max sandwich otherwise; not finite-window quantum Maxwell.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_conditional_quantization_no_full_wave",
+      "source": {
+        "commit": "3b8da823c1808601b8b1ae092f5734ddd2ad36dc",
+        "path": "experiments/04-arithmetic-spectral-engineering/B7_BOSONIC_MATERIAL_RESOURCE_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b3-fixed-resource-upper",
+        "arithmetic.b5-material-energy"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b7-quantum-energy-threshold",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Vacuum readout with fixed positive density cap yields Theta(V² log(Vref/V)); fixed positive thermal occupancy restores Theta(V²). Achieving a nonvanishing fraction of V^(2/3) still requires density Omega(V^-4/3) and mean total energy Omega(V^-1/3).",
+      "scope": "Conditional stationary outgoing mode B7; log enhancement insufficient when r/M0 tends to zero. Not a general quantum state transmission theorem or hard pointwise lower.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_entropy_resource_comparison",
+      "source": {
+        "commit": "3b8da823c1808601b8b1ae092f5734ddd2ad36dc",
+        "path": "experiments/04-arithmetic-spectral-engineering/B7_BOSONIC_MATERIAL_RESOURCE_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b7-outgoing-holevo"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b7-quantum-latency-peak-question",
+      "campaign": "arithmetic-spectra",
+      "kind": "open_question",
+      "statement": "Can finite-window physically normalized outgoing-mode quantization and microscopic local saturation establish a sharp latency law with photon starvation and hard peak constraints?",
+      "scope": "Open; B7 stationary and abstract scalar models separate, B6 coherent excess not absolute thermal state energy; quantum receiver backaction not derived.",
+      "status": "candidate",
+      "correctness": "open_question",
+      "novelty": "unverified",
+      "evidence": "explicit_limitation",
+      "source": {
+        "commit": "3b8da823c1808601b8b1ae092f5734ddd2ad36dc",
+        "path": "experiments/04-arithmetic-spectral-engineering/B7_BOSONIC_MATERIAL_RESOURCE_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
   "relationships": [
@@ -752,6 +873,78 @@
       "to": "arithmetic.b5-material-energy",
       "type": "analogizes",
       "note": "A readout energy norm could yield a conditional Gaussian information bound; frozen gravity sector theorem not extended."
+    },
+    {
+      "from": "arithmetic.b6-thermal-ultraviolet",
+      "to": "arithmetic.b1-oscillator-measure",
+      "type": "depends_on",
+      "note": "Velocity covariance mass gives equipartition trace obstruction."
+    },
+    {
+      "from": "arithmetic.b6-thermal-robustness",
+      "to": "arithmetic.b5b-sharp-four-resource",
+      "type": "depends_on",
+      "note": "Preserves deterministic gain and cost lower construction."
+    },
+    {
+      "from": "arithmetic.b6-thermal-robustness",
+      "to": "arithmetic.b6-thermal-ultraviolet",
+      "type": "depends_on",
+      "note": "Cap interpreted as coherent displacement rather than absolute continuum thermal state."
+    },
+    {
+      "from": "arithmetic.b7-bosonic-window",
+      "to": "arithmetic.b4-scalar-crossover",
+      "type": "depends_on",
+      "note": "Uses exact finite-window resonance spectrum."
+    },
+    {
+      "from": "arithmetic.b7-bosonic-window",
+      "to": "arithmetic.b5-scalar-state-cap",
+      "type": "depends_on",
+      "note": "Uses scalar energy and output resource setup, replaces classical entropy objective."
+    },
+    {
+      "from": "arithmetic.b7-outgoing-holevo",
+      "to": "arithmetic.b3-fixed-resource-upper",
+      "type": "depends_on",
+      "note": "Uses amplitude spectral concentration machinery with outgoing radiation row."
+    },
+    {
+      "from": "arithmetic.b7-outgoing-holevo",
+      "to": "arithmetic.b5-material-energy",
+      "type": "depends_on",
+      "note": "Coherent polarization state cap bounds signal photon flux."
+    },
+    {
+      "from": "arithmetic.b7-quantum-energy-threshold",
+      "to": "arithmetic.b7-outgoing-holevo",
+      "type": "depends_on",
+      "note": "Asymptotic comparison of photon-starved entropy against spectral rate scale."
+    },
+    {
+      "from": "arithmetic.b6-thermal-robustness",
+      "to": "arithmetic.b7-outgoing-holevo",
+      "type": "suggests",
+      "note": "Fixed classical noise floor does not settle vacuum quantum entropy."
+    },
+    {
+      "from": "arithmetic.b7-bosonic-window",
+      "to": "arithmetic.b7-outgoing-holevo",
+      "type": "analogizes",
+      "note": "Related Gibbs dual and resource scales, distinct readout and observation assumptions."
+    },
+    {
+      "from": "arithmetic.b7-outgoing-holevo",
+      "to": "arithmetic.b7-quantum-latency-peak-question",
+      "type": "suggests",
+      "note": "Stationary quantum receiver candidate motivates finite-window extension."
+    },
+    {
+      "from": "arithmetic.b5b-peak-fdt-question",
+      "to": "arithmetic.b6-thermal-robustness",
+      "type": "suggests",
+      "note": "Conditional equilibrium classical noise resolution, hard peaks still open."
     }
   ]
 }
