@@ -80,6 +80,17 @@
       "status": "explore",
       "next": "A14 clean half-line outgoing-mode erasure uniform over post-storage local recovery durations; rare Bernoulli prefix excludes exact finite-deadline reversal after long storage. S4/S3 conditional, achieved unknown. Actual iid approximate recovery with unbounded finite duration remains open; compare hostile audit or different frontier. No manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
+    },
+    {
+      "id": "rank-boundary-realizability",
+      "title": "Joint unitary realizability of singular quantum-state models",
+      "repository": "Kajin-0/gedanken",
+      "branch": "research/rank-boundary-realizability",
+      "observed_commit": "69b557489fb75a42a1ac483f77e08636276b1461",
+      "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "Full tensor SOS feasibility and sharp Choi regularization threshold candidate (S3–S4). Audit closest differentiable-purification prior art and uniform smoothness/operational conversion constraints. No manuscript; frozen source programs unchanged.",
+      "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]
 }
