@@ -48,6 +48,213 @@
         "path": "experiments/05-quantum-thermalization/CURRENT_STATE.md"
       },
       "depends_on": []
+    },
+    {
+      "id": "gravity-throughput.spectral-budget",
+      "campaign": "gravity-throughput",
+      "kind": "theorem",
+      "statement": "Passive retained-sector coherent-transfer spectral area is bounded by a two-ended minimum of gravity-specific inertia resources with TT propagation factors.",
+      "scope": "Compact narrowband passive bounded-port Markov retained modal sectors, far-zone; not information capacity, not unrestricted PDE or full spectrum.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "bounded_historical_audit",
+      "evidence": "historical_validated_checkpoint_report",
+      "source": {
+        "commit": "c289285fc55c40df3ea5a598748a109847c995fc",
+        "path": "experiments/02-passive-gravitational-throughput/CURRENT_STATE.md"
+      },
+      "depends_on": [],
+      "validation_commit": "bfae23af41aefb3104d639099299b3432b4a14fe"
+    },
+    {
+      "id": "melting.phase-sector-certificate",
+      "campaign": "melting",
+      "kind": "theorem",
+      "statement": "Two energy tails with vanishing per-particle probability costs along an unbounded sequence force a pressure derivative jump at common limiting inverse temperature.",
+      "scope": "Beta-independent Hamiltonian, thermodynamic limit, energy tails a<b; structural solid-liquid identity separate; no continuum material certificate.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "reported_proof_and_abstract_spectrum_regression",
+      "source": {
+        "commit": "d1178946202218c1089935a7fb5b197e50a53e0f",
+        "path": "experiments/04-melting-identifiability/HANDOFF.md"
+      },
+      "depends_on": []
+    },
+    {
+      "id": "arithmetic.o4-priority-collision",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "Rank-k principal-angle trace-delay bound and optimizer have an explicit more-general public mathematical equivalent; standalone novelty route closed.",
+      "scope": "Ideal passive feed-forward PSD generator; correctness retained, novelty collision not proof invalidation.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "collision",
+      "evidence": "equation_level_external_comparison_report",
+      "source": {
+        "commit": "5da0f3f19068f205582c540d52cc0be5cb5441eb",
+        "path": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md"
+      },
+      "depends_on": []
+    },
+    {
+      "id": "arithmetic.b1-oscillator-measure",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "For local Lorentz palette, h=zT has positive operator-valued Cauchy measure of total mass s I on occupied domain.",
+      "scope": "Bounded measurable occupied support, gamma>0, bounded positive Omega0², vacuum Maxwell kernel; full-line measure, no arbitrary constitutive extension.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "established_ingredient",
+      "evidence": "analytic_derivation_same_agent_audit",
+      "source": {
+        "commit": "3934eab02356482dbd007173df987bcd1b58491a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b2-loss-exponent",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "C_fixed/B=Theta(gamma^(2/3)) and independent relaxation >=1 bit/s/Hz under B2 joint radius/power scaling.",
+      "scope": "B1d scalar separated zero-direct-path geometry, fixed Lorentz palette s, R=o(gamma^(2/3)), P proportional gamma²/V²; power diverges, not a fixed-resource loss law.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "same_agent_audit_and_scalar_replay",
+      "source": {
+        "commit": "b740b29791b8e0b8b0d719d2d58e8dfbdb6f3cf0",
+        "path": "experiments/04-arithmetic-spectral-engineering/B2_SHARP_LOSS_EXPONENT_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b1-oscillator-measure"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication",
+      "audit_source": {
+        "commit": "3934eab02356482dbd007173df987bcd1b58491a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
+      }
+    },
+    {
+      "id": "arithmetic.b3-spectral-concentration",
+      "campaign": "arithmetic-spectra",
+      "kind": "mechanism",
+      "statement": "Exact analytic frequency expansion of separated test fields and weighted weak-L1 union bound yield amplitude distribution tail <=K/lambda with K proportional to sV, independent of material loss.",
+      "scope": "Fixed scalar source/receiver modes, positive separation, positive band and W,N floors, Lorentz palette, zero direct path for volume scaling; no finite-order field approximation.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_derivation_same_agent_audit",
+      "source": {
+        "commit": "3934eab02356482dbd007173df987bcd1b58491a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b1-oscillator-measure"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b3-fixed-resource-upper",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Fixed-profile capacity <= (2/ln2)(3K²P/2)^(1/3), K proportional to sV; uniform as gamma decreases, no shrinking-radius requirement.",
+      "scope": "Same separated scalar current-to-field Lorentz model, fixed total drive power, external noise and insertion floors, no direct path; finite-band bound in proof; not arbitrary lossless or port channels.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_and_scalar_envelope_quadrature",
+      "source": {
+        "commit": "3934eab02356482dbd007173df987bcd1b58491a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b3-spectral-concentration"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b3-fixed-power-volume",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "In matched B1d sphere geometry, at fixed P and gamma<=R², optimal fixed-profile capacity is Theta(R²)=Theta(V^(2/3)); fixed small radius has positive lower bound as gamma decreases.",
+      "scope": "Normalized electrical radius, sphere dipole spectral gap, fixed separated scalar modes, no direct path, fixed material oscillator strength; no peak-field or finite-time bound.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_and_scalar_surrogate",
+      "source": {
+        "commit": "3934eab02356482dbd007173df987bcd1b58491a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b3-fixed-resource-upper"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b3-loss-universality-fails",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "The hypothetical universal fixed-power fixed-volume gamma^(2/3) capacity decay is contradicted by a fixed small detuned sphere lower bound.",
+      "scope": "Not a refutation of scoped B2; positive lower bound for at least one fixed profile, not all profiles or exact zero loss.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_derivation_same_agent_audit",
+      "source": {
+        "commit": "3934eab02356482dbd007173df987bcd1b58491a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b3-fixed-power-volume"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b3-fixed-power-gap",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "At fixed P, gamma=R³ and shrinking volume, independently retuned homogeneous sphere has capacity bounded below while all fixed profiles have capacity O(R²), so ratio tends to zero.",
+      "scope": "Same palette and geometry per member, retuned dynamic depolarization shift, dipole Schur complement with radiative O(R³) width, external noise; no claim for fixed nonzero volume.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_derivation_same_agent_audit",
+      "source": {
+        "commit": "3934eab02356482dbd007173df987bcd1b58491a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b3-fixed-power-volume"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b3-finite-duration-question",
+      "campaign": "arithmetic-spectra",
+      "kind": "open_question",
+      "statement": "Does the volume exponent or relaxation gap survive finite signaling duration, local field saturation, thermal FDT noise or fixed nonzero volume?",
+      "scope": "Open, these physical constraints are absent from B3; no extrapolation or priority claim.",
+      "status": "candidate",
+      "correctness": "open_question",
+      "novelty": "unverified",
+      "evidence": "explicit_limitation",
+      "source": {
+        "commit": "3934eab02356482dbd007173df987bcd1b58491a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B3_FIXED_RESOURCE_CAPACITY_2026-12-07.md"
+      },
+      "depends_on": []
     }
   ],
   "relationships": [
@@ -56,6 +263,78 @@
       "to": "thermalization.local-memory",
       "type": "analogizes",
       "note": "Finite/local descriptors can miss distinct macroscopic outcomes; not a proof, equivalence, general law, or dependency."
+    },
+    {
+      "from": "arithmetic.o4-priority-collision",
+      "to": "arithmetic.b1-oscillator-measure",
+      "type": "suggests",
+      "note": "Priority failure motivated separate broadband capacity spin-off; genealogy, not proof."
+    },
+    {
+      "from": "arithmetic.b2-loss-exponent",
+      "to": "arithmetic.b1-oscillator-measure",
+      "type": "depends_on",
+      "note": "Herglotz measure controls finite projected spectral response."
+    },
+    {
+      "from": "arithmetic.b3-spectral-concentration",
+      "to": "arithmetic.b2-loss-exponent",
+      "type": "generalizes",
+      "note": "Replaces constant-field projection by exact analytic test-field expansion; generalizes upper mechanism, not lower asymptotics."
+    },
+    {
+      "from": "arithmetic.b3-spectral-concentration",
+      "to": "arithmetic.b1-oscillator-measure",
+      "type": "depends_on",
+      "note": "Finite projected complex measure underlies weak-L1 control."
+    },
+    {
+      "from": "arithmetic.b3-fixed-resource-upper",
+      "to": "arithmetic.b3-spectral-concentration",
+      "type": "depends_on",
+      "note": "Rearranged amplitude tail implies inverse-square gain envelope."
+    },
+    {
+      "from": "arithmetic.b3-fixed-power-volume",
+      "to": "arithmetic.b3-fixed-resource-upper",
+      "type": "depends_on",
+      "note": "Upper exponent plus independent sphere lower proof."
+    },
+    {
+      "from": "arithmetic.b3-loss-universality-fails",
+      "to": "arithmetic.b3-fixed-power-volume",
+      "type": "depends_on",
+      "note": "Positive fixed-radius lower bound excludes universal loss decay."
+    },
+    {
+      "from": "arithmetic.b3-fixed-power-gap",
+      "to": "arithmetic.b3-fixed-power-volume",
+      "type": "depends_on",
+      "note": "Uniform fixed-profile upper paired with independently retuned lower."
+    },
+    {
+      "from": "arithmetic.b3-fixed-power-gap",
+      "to": "arithmetic.b3-finite-duration-question",
+      "type": "suggests",
+      "note": "Stationary optimized PSD may require long signaling duration; prospective extension only."
+    },
+    {
+      "from": "gravity-throughput.spectral-budget",
+      "to": "arithmetic.b3-fixed-resource-upper",
+      "type": "analogizes",
+      "note": "Passive spectral budget constrains transfer in both; different resources and observables, no implication."
+    },
+    {
+      "from": "thermalization.local-memory",
+      "to": "arithmetic.b3-spectral-concentration",
+      "type": "analogizes",
+      "note": "Spectral mass and frequency resolution influence observables; no theorem transfer."
+    },
+    {
+      "from": "melting.phase-sector-certificate",
+      "to": "thermalization.local-memory",
+      "type": "analogizes",
+      "note": "Limit order and insufficient finite data matter; not proof or equivalence."
     }
   ]
 }
