@@ -1304,6 +1304,86 @@
       "depends_on": [],
       "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b15-serial-hybrid-commutator",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "For serial finite material sites coupled by bounded bonds or independent endpoint-only bosonic fields, normalized commutator envelope recursively satisfies F_i=2 int J_i F_(i-1) or F_i=2 int dv int_v^T dt l_i(v)r_i(t)|Delta_i(t,v)|F_(i-1)(s,v). Exact backward dressing bounds each cross-cut perturbation.",
+      "scope": "No shared-field shortcuts; bounded site operators, common initial state, local dynamics and independent baths; endpoint observables exclude interior field access. Known LR bond-product/subset and Weyl ingredients; joint priority unverified.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_41_finite_model_diagnostics_including_cutoff_comparisons",
+      "source": {
+        "commit": "b09aba47d81ed5843ad6d0134b026a9cc6b2667e",
+        "path": "experiments/04-arithmetic-spectral-engineering/B15_DISTRIBUTED_MATERIAL_CAUSALITY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b14-two-hop-causal-bound"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b15-serial-information-front",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Classical local source plus serial hybrid network gives D_R<=int |h|a_in min(1,F_final)ds clipped at 1; for b bounded bonds and E total field legs, exact path-front bound C delta^(b+2E+sum n_j)/(b+2E+sum n_j)! with spectral moments.",
+      "scope": "Independent link fields and bounded material bonds, summed field support delays; fixed smooth smearings superalgebraic onset, finite detector noise via B14. Rigid cell interiors and finite lattice tails not full relativistic matter; no total photon cap or full apparatus work.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_serial_field_and_overlap_diagnostics",
+      "source": {
+        "commit": "b09aba47d81ed5843ad6d0134b026a9cc6b2667e",
+        "path": "experiments/04-arithmetic-spectral-engineering/B15_DISTRIBUTED_MATERIAL_CAUSALITY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b15-serial-hybrid-commutator",
+        "arithmetic.b14-local-information-noise",
+        "arithmetic.b14-smooth-front-obstruction"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b15-sharp-path-benchmarks",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Sequential XY chain vacuum-one coherence has shortest-path amplitude (-i)^ell prod J tau^ell/ell!, and independent Weyl field cascades multiply weak signed commutator factors. Fixed constant-CCR overlapping field model realizes leading T^(2E) receiver trace-distance coefficient.",
+      "scope": "Prepared local probes and prescribed switching; constant quadratures not spatial EM; no general spatial-front lower or sustained rate. Initial exponent gate failure archived, final smaller-window test passes same tolerance.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_16_XY_15_overlap_10_serial_field_cases",
+      "source": {
+        "commit": "b09aba47d81ed5843ad6d0134b026a9cc6b2667e",
+        "path": "experiments/04-arithmetic-spectral-engineering/B15_DISTRIBUTED_MATERIAL_CAUSALITY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b15-serial-information-front"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b15-shared-field-bypass",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "A shared electromagnetic field can bypass arbitrarily weak or zero direct spin bonds, so a serial bounded-bond bottleneck cannot constrain arbitrary shared-field matter. Finite bounded autonomous lattice response is analytic and cannot have a nontrivial exact internal delay.",
+      "scope": "Effective finite lattice vs field-mediated network; known LR tails, no continuum limit claim. B15 exact path bound requires declared interaction partition and accounting of all paths.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_counterexample_serial_field_channel",
+      "source": {
+        "commit": "b09aba47d81ed5843ad6d0134b026a9cc6b2667e",
+        "path": "experiments/04-arithmetic-spectral-engineering/B15_DISTRIBUTED_MATERIAL_CAUSALITY_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
   "relationships": [
@@ -1912,6 +1992,42 @@
       "to": "arithmetic.b14-two-hop-causal-bound",
       "type": "suggests",
       "note": "Localized detector observables require full retarded field commutators, not global receiver mode occupation."
+    },
+    {
+      "from": "arithmetic.b15-serial-hybrid-commutator",
+      "to": "arithmetic.b14-two-hop-causal-bound",
+      "type": "depends_on",
+      "note": "Extends exact Weyl commutator reordering to recursive last-cut dressing."
+    },
+    {
+      "from": "arithmetic.b15-serial-information-front",
+      "to": "arithmetic.b15-serial-hybrid-commutator",
+      "type": "depends_on",
+      "note": "Serial commutator envelope, spectral moments and detector entropy."
+    },
+    {
+      "from": "arithmetic.b15-serial-information-front",
+      "to": "arithmetic.b14-local-information-noise",
+      "type": "depends_on",
+      "note": "Serial commutator envelope, spectral moments and detector entropy."
+    },
+    {
+      "from": "arithmetic.b15-serial-information-front",
+      "to": "arithmetic.b14-smooth-front-obstruction",
+      "type": "depends_on",
+      "note": "Serial commutator envelope, spectral moments and detector entropy."
+    },
+    {
+      "from": "arithmetic.b15-sharp-path-benchmarks",
+      "to": "arithmetic.b15-serial-information-front",
+      "type": "depends_on",
+      "note": "Benchmarks test distinct path factors under specified models."
+    },
+    {
+      "from": "arithmetic.b15-shared-field-bypass",
+      "to": "arithmetic.b15-serial-hybrid-commutator",
+      "type": "restricts",
+      "note": "Shared fields or long-range cross-cut terms invalidate serial support assumptions."
     }
   ]
 }
