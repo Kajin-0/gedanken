@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "15342c3a9cbfb1ba07ac431713026352be71d981",
+      "observed_commit": "e0e135d2552ec43cd6fc07576df87cd79cabb643",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A4: compare local accessible-gap graph of noncommuting nominal dynamics, open-system exact vs finite-margin reachability, and spectral-information bridge. A3 scoped S3 potential, achieved unknown; no manuscript.",
+      "next": "A5: bounded-degree spectral nondegeneracy versus finite-time/known-bath crossover and dissipative reachability. A4 transverse-field exponential exponent separation, S4 potential, achieved unknown; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     }
   ]
