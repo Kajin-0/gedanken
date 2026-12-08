@@ -1436,6 +1436,107 @@
         "rationale": "May close an important artificial rigid-cell spacelike-signalling loophole under oscillator-strength-density refinement, but not interacting continuum existence; originality and full proof audit pending.",
         "assessed_on": "2026-12-08"
       }
+    },
+    {
+      "campaign": "arithmetic-spectra",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "2a90d6ef172567c62543f4e2a0419f42e667dc1a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B17_OPERATIONAL_HARMONIC_LIMIT_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "arithmetic.b17-hard-core-channel-bound",
+      "kind": "theorem",
+      "statement": "For diagonal TLS sites coupled to a common bounded-band RWA field, hard-core compression gives optical half diamond distance from harmonic comparison <=min(1, eta² M² t²/2), eta=max_j||g_j||, hard total excitation M, arbitrary reference. With eta=O(N^-1/2), M=o(sqrt N) is sufficient.",
+      "scope": "Number-conserving bounded-band field, no direct matter bonds, common initial hard-core material (ground for channel example), trace material. Not full local Maxwell or arbitrary unbounded field.",
+      "evidence": "analytic_candidate_exact_sector_diagnostics",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Uniform field-channel rather than low-order-observable error; exact priority unverified.",
+        "assessed_on": "2026-12-08"
+      }
+    },
+    {
+      "campaign": "arithmetic-spectra",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "2a90d6ef172567c62543f4e2a0419f42e667dc1a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B17_OPERATIONAL_HARMONIC_LIMIT_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "arithmetic.b17-sharp-kerr-window",
+      "kind": "theorem",
+      "statement": "Detuned collective TLS with fixed collective g has an optical Kerr return gate at T=2pi/sqrt(Delta²+4g²), calibrated phase C_K m(m-1)/N, C_K=3g⁴ Delta T/(Delta²+4g²)². Uniform error O(gT(M^1.5/N+M³/N²)) for M<=N/2. At M/sqrt N->s, half diamond from harmonic tends sin(min(pi,|C_K|s²)/2), proving sharp worst-case square-root resource threshold.",
+      "scope": "Lossless symmetric detuned single-mode RWA, initially ground matter, fixed g and T. Fixed-total-number witness needs retained bypass counted in cap. No claim of uniform lower for every geometry, resonant case or realistic loss.",
+      "evidence": "analytic_candidate_critical_and_Kerr_window_exact_sector_diagnostics",
+      "depends_on": [
+        "arithmetic.b17-hard-core-channel-bound"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Sharp operational distinction at vanishing excited fraction despite harmonic low-order response; HP and 1/N shifts known, exact growing-resource channel law requires novelty audit.",
+        "assessed_on": "2026-12-08"
+      }
+    },
+    {
+      "campaign": "arithmetic-spectra",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "2a90d6ef172567c62543f4e2a0419f42e667dc1a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B17_OPERATIONAL_HARMONIC_LIMIT_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "arithmetic.b17-mean-budget-coherence",
+      "kind": "theorem",
+      "statement": "At fixed mean excitation mu and eta=O(N^-1/2), optical channel error is O(N^-1/4) for number-coherent inputs and O(N^-1/2) for total-number-block-invariant inputs. Both orders sharp in the detuned Kerr benchmark using rare critical-number superposition versus mixture with fixed-number bypass.",
+      "scope": "Same finite-band RWA class, common hard-core initial material; bounded fixed times, mu>0 fixed; bypass photons counted. Not energy-costed phase reference, exact local source, or loss-tolerant information capacity.",
+      "evidence": "analytic_candidate_three_mean_budget_diagnostics",
+      "depends_on": [
+        "arithmetic.b17-hard-core-channel-bound",
+        "arithmetic.b17-sharp-kerr-window"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Mean-energy and hard-support resource distinction operationally quantified; phase coherence and rare tails materially alter convergence.",
+        "assessed_on": "2026-12-08"
+      }
+    },
+    {
+      "campaign": "arithmetic-spectra",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "2a90d6ef172567c62543f4e2a0419f42e667dc1a",
+        "path": "experiments/04-arithmetic-spectral-engineering/B17_OPERATIONAL_HARMONIC_LIMIT_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "arithmetic.b17-hard-polarization-sum-rule",
+      "kind": "negative_result",
+      "statement": "For bounded aligned cell dipoles ||D_j||<=P_* a³, O(V/a³) bounded-cardinality material Hamiltonian terms of norm O(hbar a^-nu), and shared field coupling commuting with tested P, equilibrium oscillator sum per volume is O(a^(3-nu)); chi(i xi)<=S/xi² and |chi_ret(t)|<=St. nu<=1 forces O(a²) finite-frequency response.",
+      "scope": "Ground-state positive spectral measure, self-adjoint semibounded full H assumed, aligned commuting dipole test, fixed finite time or xi>0. Not static soft-mode limits, noncommuting vector dipoles, unbounded canonical H, general Coulomb/charged matter. Known double-commutator sum-rule ingredients.",
+      "evidence": "analytic_candidate_three_finite_matrix_sum_rule_checks",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Identifies incompatible hard density and local energy-norm refinement assumptions for nonzero response; model-specific and novelty unverified.",
+        "assessed_on": "2026-12-08"
+      }
     }
   ],
   "relationships": [
@@ -2104,6 +2205,36 @@
       "to": "arithmetic.b15-shared-field-bypass",
       "type": "suggests",
       "note": "Accounts for bypasses in shared field while controlling accumulated rigid-cell shortcuts under a specific refinement."
+    },
+    {
+      "from": "arithmetic.b17-sharp-kerr-window",
+      "to": "arithmetic.b17-hard-core-channel-bound",
+      "type": "depends_on",
+      "note": "The universal sufficient bound and the detuned optical witness jointly establish sharp worst-case resource order."
+    },
+    {
+      "from": "arithmetic.b17-mean-budget-coherence",
+      "to": "arithmetic.b17-hard-core-channel-bound",
+      "type": "depends_on",
+      "note": "Sectorwise bounds are averaged with the stated coherence restrictions."
+    },
+    {
+      "from": "arithmetic.b17-mean-budget-coherence",
+      "to": "arithmetic.b17-sharp-kerr-window",
+      "type": "depends_on",
+      "note": "Critical number return phase supplies both sharp rare-tail witnesses."
+    },
+    {
+      "from": "arithmetic.b17-hard-polarization-sum-rule",
+      "to": "arithmetic.b16-maxwell-light-shell-refinement",
+      "type": "restricts",
+      "note": "A hard local polarization-density cap with bounded-speed-compatible norm scaling is stronger than B16 oscillator-density scaling and can force trivial finite-frequency susceptibility."
+    },
+    {
+      "from": "arithmetic.b17-hard-core-channel-bound",
+      "to": "arithmetic.b16-maxwell-light-shell-refinement",
+      "type": "analogizes",
+      "note": "A controlled nontrivial fixed-band harmonic limit is possible, but it is not the full-field causal continuum of B16."
     }
   ]
 }
