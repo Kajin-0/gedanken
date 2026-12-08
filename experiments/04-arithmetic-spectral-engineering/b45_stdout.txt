@@ -1,0 +1,31 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+T 0.9 loss eigenvalues [0.47985714 0.658303  ] lift compression error 4.718828816481121e-16
+n=2 compression error=9.78e-17 commutator=2.6488069e-07 microscopic residual/n^1.5=0.24426245 env residual/n^1.5=0.034354623
+  N=32 HP remainder*N^2/n^3=0.023570642
+  N=128 HP remainder*N^2/n^3=0.023291962
+  N=512 HP remainder*N^2/n^3=0.023223574
+n=4 compression error=8.3e-16 commutator=4.5176309e-06 microscopic residual/n^1.5=0.29711334 env residual/n^1.5=0.047564456
+  N=32 HP remainder*N^2/n^3=0.0440218
+  N=128 HP remainder*N^2/n^3=0.042556713
+  N=512 HP remainder*N^2/n^3=0.042209906
+n=6 compression error=1.33e-15 commutator=1.8686257e-05 microscopic residual/n^1.5=0.31246975 env residual/n^1.5=0.051925551
+  N=32 HP remainder*N^2/n^3=0.053749247
+  N=128 HP remainder*N^2/n^3=0.050824879
+  N=512 HP remainder*N^2/n^3=0.050156802
+n=8 compression error=2.21e-15 commutator=4.8690987e-05 microscopic residual/n^1.5=0.31982013 env residual/n^1.5=0.054101
+  N=32 HP remainder*N^2/n^3=0.060063502
+  N=128 HP remainder*N^2/n^3=0.055484048
+  N=512 HP remainder*N^2/n^3=0.054476156
+beta=1.0 n=3 lift residual=8.8817842e-16 exact formula=0
+beta=1.0 n=8 lift residual=1.4210855e-14 exact formula=0
+beta=1.0 n=16 lift residual=2.8421709e-14 exact formula=0
+beta=0.3 n=3 lift residual=13.316656 exact formula=13.316656
+beta=0.3 n=8 lift residual=65.333333 exact formula=65.333333
+beta=0.3 n=16 lift residual=190.29801 exact formula=190.29801
+beta=0.03 n=3 lift residual=118.73219 exact formula=118.73219
+beta=0.03 n=8 lift residual=409.61988 exact formula=409.61988
+beta=0.03 n=16 lift residual=983.57172 exact formula=983.57172
+beta=0.003 n=3 lift residual=1158.1439 exact formula=1158.1439
+beta=0.003 n=8 lift residual=3590.4023 exact formula=3590.4023
+beta=0.003 n=16 lift residual=7602.5925 exact formula=7602.5925
+PASS: 16 noncommuting compression/lift checks, 12 exact HP remainder checks, 12 loss-scaling identities
