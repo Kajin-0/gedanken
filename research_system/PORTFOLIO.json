@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "69b557489fb75a42a1ac483f77e08636276b1461",
+      "observed_commit": "3daea89e96df6eebf99a0162c0858b0bf7c4f655",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Full tensor SOS feasibility and sharp Choi regularization threshold candidate (S3–S4). Audit closest differentiable-purification prior art and uniform smoothness/operational conversion constraints. No manuscript; frozen source programs unchanged.",
+      "next": "Sharp smoothness cost and exact coherent-to-Poisson Gram conversion (S4 conditional), including fixed pure iid closure. Audit closest proof-level priority and derive mixed-source accessible geometry or thermal Gaussian conversion. No manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]
