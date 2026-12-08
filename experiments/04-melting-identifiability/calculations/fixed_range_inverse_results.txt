@@ -1,0 +1,8 @@
+exact rational weighted inequalities: 4000 passed
+exact rational overlap: 1001 passed
+a,R,inner,outer,shell,overlap,spacing 1.0 1.5 5.964117303299372 75.76637907524758 9.948376736367678 0.8835729338221293 7.5
+z=0.01 log10C=-7.32182247 log10_inverse_2C=7.02079247
+z=0.1 log10C=-8.39715229 log10_inverse_2C=8.09612230
+z=1 log10C=-36.80619968 log10_inverse_2C=36.50516968
+z=10 log10C=-332.70125652 log10_inverse_2C=332.40022653
+No actual equilibrium RDF, phase or numerical partition computation.
