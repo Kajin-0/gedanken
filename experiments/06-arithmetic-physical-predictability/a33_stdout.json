@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "randomCases": 160,
+  "checks": 46181,
+  "maxEndpointErrorToBound": 0.19880021542781603,
+  "maxNegativeQErrorToBound": 0.012953336535471505,
+  "maxOuterCostToAveragedCost": 0.5327098981798245,
+  "maxReconstructedCostToOuterCost": 0.6921209738507772,
+  "stationaryBenchmarks": [
+    {
+      "n": 16,
+      "lower": 0.42683187759987856,
+      "upper": 0.8944402362459447,
+      "exact": 0.644217687237691,
+      "gap": 0.46760835864606615,
+      "outerPrimal": 0.6979632252415332,
+      "outerDualUpper": 0.8944402362459447
+    },
+    {
+      "n": 64,
+      "lower": 0.5243219202239452,
+      "upper": 0.7609865946735003,
+      "exact": 0.644217687237691,
+      "gap": 0.23666467444955508,
+      "outerPrimal": 0.697954162707157,
+      "outerDualUpper": 0.7609865946735003
+    },
+    {
+      "n": 256,
+      "lower": 0.5966197605937548,
+      "upper": 0.7013130338294329,
+      "exact": 0.644217687237691,
+      "gap": 0.10469327323567812,
+      "outerPrimal": 0.697949145389622,
+      "outerDualUpper": 0.7013130338294329
+    },
+    {
+      "n": 1024,
+      "lower": 0.6184487450459758,
+      "upper": 0.6725466939150039,
+      "exact": 0.644217687237691,
+      "gap": 0.05409794886902808,
+      "outerPrimal": 0.6717232840028465,
+      "outerDualUpper": 0.6725466939150039
+    }
+  ],
+  "scope": "finite rotating-port exact piecewise integrals and sampled matrix inequalities; stationary supporting-plane certificate arithmetic; not general SDP solver or infinite witness simulation"
+}
