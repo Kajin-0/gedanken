@@ -1,0 +1,9 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+g,T,steps,kappa,gamma 1.0 1.4 3 0.6 0.25
+N=2 q=1 beta=0.70249140 projected_partial_residual=0.18913127 integrated_residual=0.21980190 crude_bound=0.98994949 max_sector_error=0.77856136 env_TV=0.09980699 stein_bound=0.16548150 max_Fock_count_TV=0.76933917 max_window_mismatch=0.35463372
+N=3 q=2 beta=0.69263262 projected_partial_residual=0.22866501 integrated_residual=0.28420715 crude_bound=1.14309521 max_sector_error=0.50861088 env_TV=0.14534760 stein_bound=0.31538812 max_Fock_count_TV=0.48356669 max_window_mismatch=0.22349014
+N=4 q=3 beta=0.65235975 projected_partial_residual=0.21768194 integrated_residual=0.30422849 crude_bound=1.21243557 max_sector_error=0.31998507 env_TV=0.13698336 stein_bound=0.38469477 max_Fock_count_TV=0.28144153 max_window_mismatch=0.25148420
+rare_counts N=128 q=8 TV=0.009888091 Stein=0.088428450 TV/e=0.158209455
+rare_counts N=512 q=16 TV=0.004745245 Stein=0.043986300 TV/e=0.151847850
+rare_counts N=2048 q=32 TV=0.002312317 Stein=0.021933836 TV/e=0.147988284
+PASS: 18 exact Fock-sector comparisons, 3 purified product trials, 18 Hellinger and loss-window checks, 3 rare-count convolution checks
