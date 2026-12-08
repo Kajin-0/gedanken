@@ -1,0 +1,4 @@
+exact Gram example: H rank 1 H-I eigenvalues -1,+1; real part I
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0 SymPy 1.14.0
+binomial/coherent embedding comparisons 186 max TV / bound 0.249997175
+PASS
