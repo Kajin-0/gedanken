@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "37ed65d957adedb51dfad566f04ec1525f200bb3",
+      "observed_commit": "0d7673b1a1e50962bb5eb441779c5a1743aadea7",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B23 sharp dark-port threshold with local atomic amplitude decay: read canonical CURRENT_STATE and B22–B23 proof (handoff still B21); compare bright-port all-input, local dephasing, passive-network dark-mode generalization.",
+      "next": "B24 local pure dephasing extension: read pinned B24 proof directly alongside canonical state; compare passive-network dark modes, bright-port bound and correlated dephasing.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
-      "active_frontier": "B22–B23 independent atomic relaxation; dark threshold S4 candidate, bright upper open."
+      "active_frontier": "B22–B24 microscopic local relaxation and dephasing; dark threshold family S4 potential."
     },
     {
       "id": "quantum-thermalization",

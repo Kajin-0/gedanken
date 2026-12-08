@@ -4914,6 +4914,53 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "arithmetic.b24-local-dephasing-dark-threshold",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "With independent local pure dephasing in addition to amplitude decay, backward observable estimate adds C_phi sqrt(M/N) to sqrt(output photon number). Comparison to locally number-dephased bosons yields sharp calibrated dark-readout threshold M~N^(2/3) under nondegenerate witness.",
+      "scope": "Fixed-rate RWA cavity, initially ground distinguishable TLS, hard input cap, retained cavity and inert reference, independent local vacuum loss and pure dephasing; bosonic comparator not finite-N Gaussian pure loss. Not bright-port, correlated dephasing, arbitrary fitted timing or geometry.",
+      "evidence": "B24 recorded local exit0: 32 mean inequalities, 4 single-photon matches and 5 trial ODE diagnostics. No independent verification or large-N exact spin simulation.",
+      "source": {
+        "commit": "0d7673b1a1e50962bb5eb441779c5a1743aadea7",
+        "path": "experiments/04-arithmetic-spectral-engineering/B24_LOCAL_DEPHASING_DARK_THRESHOLD_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b22-local-relaxation-coherent-witness",
+        "arithmetic.b23-local-relaxation-dark-threshold"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped extension S3; combined B22–B24 theorem family S4 potential; avoid double counting.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Read pinned B24 proof record, not independent reconstruction or rerun.",
+        "next_step": "Compare general passive-network dark modes, bright-output all-input comparison and correlated dephasing.",
+        "blocker": "Fixed rates, calibrated dark readout and independent local jumps only; novelty and independent proof audit open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare general passive-network dark modes, bright-output all-input comparison and correlated dephasing.",
+          "horizon": "next bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -5762,6 +5809,18 @@
       "to": "predictability.a9-information-timing-converse",
       "type": "restricts",
       "note": "Demonstrates matching logarithmic order in a distinct commuting model and excludes extrapolation to unconstrained deterministic timing."
+    },
+    {
+      "from": "arithmetic.b24-local-dephasing-dark-threshold",
+      "to": "arithmetic.b22-local-relaxation-coherent-witness",
+      "type": "depends_on",
+      "note": "B24 uses preceding trial and dark-output vacuum projection arguments with a dephasing correction."
+    },
+    {
+      "from": "arithmetic.b24-local-dephasing-dark-threshold",
+      "to": "arithmetic.b23-local-relaxation-dark-threshold",
+      "type": "depends_on",
+      "note": "B24 uses preceding trial and dark-output vacuum projection arguments with a dephasing correction."
     }
   ]
 }
