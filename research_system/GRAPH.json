@@ -6361,6 +6361,101 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a16-dispersive-prefix-identification",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "3d7893eb767c2220fcadf216cc33c09ed5f0b4db",
+        "path": "experiments/06-arithmetic-physical-predictability/A16_NONDESTRUCTIVE_HAMILTONIAN_IDENTIFICATION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For unknown classical binary Jacobi chain with known common parameters, one local off-band ancillary spin and repeated Ramsey measurement identify every finite prefix with arbitrarily small error while the conditional joint chain/record instrument is arbitrarily close in half-diamond to an outcome-independent chain unitary times an input-independent record. Single shot error <=2g/Delta uniformly in duration; prefix resolvent separation d_k=h/[2(Omega+B)^2]*(J²/(Omega+B)^2)^(k-1).",
+      "scope": "Quadratic XY chain, static binary labels, ideal local ancillary preparation/measurement/reset, exact phase reference; arbitrary conditional chain/reference state, no chain reset or copies. Unitary depends on unknown entire H and sensing time; not unconditional coherence preservation, identity or local retrieval.",
+      "evidence": "A16 analytic derivation and 3309 executed exact-rational/finite Fock diagnostics, matching archived source. No independent proof or experiment.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Explicit uniform-duration single-device instrument bound with constructive finite-prefix identification; close established gateway/no-initialization tomography and dispersive sensing.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof, exact rational interval checks, finite Fock simulations, primary prior-art statements including tomography without initialization. Full priority audit incomplete.",
+        "next_step": "Audit closest tomography proof and seek compensation of unknown conditional calibration dynamics.",
+        "blocker": "No proof that uncountable iid ensemble can be recovered after calibration, no noise model or priority clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit closest tomography proof and seek compensation of unknown conditional calibration dynamics.",
+          "horizon": "next bounded research cycle",
+          "rationale": "Requires a separate proof and prior-art comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a16-exponential-identification-depth",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "3d7893eb767c2220fcadf216cc33c09ed5f0b4db",
+        "path": "experiments/06-arithmetic-physical-predictability/A16_NONDESTRUCTIVE_HAMILTONIAN_IDENTIFICATION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "At fixed sufficiently small identification error and conditional instrument tolerance, minimum sensing duration for first k labels in iid binary localized half-line chain obeys log(1+R_min(k))=Theta(k) for fixed controlled head. Constructive Ramsey upper R=O(d_k^-6) uniformly over labels; A12 cut comparison and binary testing force R>c exp(mu(k-L-2)/2) even allowing arbitrary destructive head sensing when mean prefix error<min(p,1-p)/4.",
+      "scope": "Known iid law, static binary labels, fixed local head and no pre-storage intervention/remote target bit record; identification guarantee includes vacuum input; arbitrary finite local dilation for lower bound. Constants and exponential coefficients not matched; ideal coherence/readout for upper.",
+      "evidence": "A16 analytic derivation and 3309 executed exact-rational/finite Fock diagnostics, matching archived source. No independent proof or experiment.",
+      "depends_on": [
+        "predictability.a16-dispersive-prefix-identification",
+        "predictability.a12-coupled-tail-recovery-duration"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Matching exponential order for local Hamiltonian learning on live memory, independent of control strength in lower bound; originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof, exact rational interval checks, finite Fock simulations, primary prior-art statements including tomography without initialization. Full priority audit incomplete.",
+        "next_step": "Test sensing–recovery compatibility or conduct full prior-art audit.",
+        "blocker": "Conservative upper, no numerical localization exponent or unconditional retrieval theorem.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Test sensing–recovery compatibility or conduct full prior-art audit.",
+          "horizon": "next bounded research cycle",
+          "rationale": "Requires a separate proof and prior-art comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -7407,6 +7502,24 @@
       "to": "rank-boundary.full-tensor-gram",
       "type": "depends_on",
       "note": "Adds source complex Gram dominance to the prior linear factor feasibility."
+    },
+    {
+      "from": "predictability.a16-exponential-identification-depth",
+      "to": "predictability.a16-dispersive-prefix-identification",
+      "type": "depends_on",
+      "note": "Explicit Ramsey sensing protocol supplies exponential upper bound."
+    },
+    {
+      "from": "predictability.a16-exponential-identification-depth",
+      "to": "predictability.a12-coupled-tail-recovery-duration",
+      "type": "depends_on",
+      "note": "Control-independent distant-cut bound limits discrimination of paired remote bits."
+    },
+    {
+      "from": "predictability.a16-dispersive-prefix-identification",
+      "to": "predictability.a15-resonant-point-spectrum-capture",
+      "type": "suggests",
+      "note": "Known conditional calibration unitary and fully identified pure-point H permit subsequent resonant capture; finite-prefix learning alone does not resolve uncountable iid recovery."
     }
   ]
 }
