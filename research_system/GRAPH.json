@@ -9787,7 +9787,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Smooth spectral multiplier with |chi|² dnu<=C² dmu transfers recoverable subspaces from mu to nu; local mutual comparability gives identical recoverability on common open spectral regions. Realize any finite-union recoverable mask G within one pure AC interval by domination of Olevskii weight on G and reciprocal regularity outside. Separate polynomial moment corrections preserve arbitrarily many exact moments on G and complement and arbitrary L1 closeness to reference, hence exact finite head and prescribed boundary qubit limiting fidelity anywhere in [1/4,1].",
       "scope": "Bounded cyclic scalar H, single port, vacuum plus finite single-excitation code, arbitrary timing and positive peak with unlimited finite duration. G finite union or open null-boundary. No general necessary/sufficient density condition, arbitrary measurable mask exactness, norm closeness or constructive Olevskii weight claimed.",
-      "evidence": "Analytic Fourier cutoff-crossing estimate, small-increment stitching, local comparison, separate positive moment correction and Gram-Schmidt. Actual 28405 finite checks, source 3105e7a0e0c1a2044ee68554506a0d6547a12ead, output 21eb4dbfeda0c17e0fd83fea63a4e9eb0d4375ac. No infinite witness simulation; Olevskii primary PDF text and closely related polynomial-product step read, screenshot failed; full priority unresolved.",
+      "evidence": "Analytic Fourier cutoff-crossing estimate, small-increment stitching, local comparison, separate positive moment correction and Gram-Schmidt. Actual 28405 finite checks, source 3105e7a0e0c1a2044ee68554506a0d6547a12ead, output 21eb4dbfeda0c17e0fd83fea63a4e9eb0d4375ac. No infinite witness simulation; Olevskii primary PDF text and closely related polynomial-product step read, screenshot failed; full priority unresolved. A35 sec1 records scoped hostile reconstruction at b086a3998b10e9de0057b603ef82759c6d30d40b.",
       "depends_on": [
         "predictability.a26-bv-coherent-grid-classification",
         "predictability.a26-pure-ac-perfect-coherent-recovery",
@@ -9804,18 +9804,69 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped complete analytical derivation, actual finite diagnostics, primary weighted prediction proof compared. No independent verification or comprehensive priority clearance. A35 scoped same-model hostile reconstruction passed: cutoff crossing, smooth domination, open locality, mixed masks and separate moment correction. Arbitrary measurable extension now disproved, not part of A34. No independent verification.",
+        "next_step": "Retain open-region locality; use A35 counterexample to avoid false arbitrary measurable extension.",
+        "blocker": "No general density criterion, explicit spectral witness, full priority clearance or independent proof.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A34 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a35-measurable-nonlocality-topology-reversal",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "b086a3998b10e9de0057b603ef82759c6d30d40b",
+        "path": "experiments/06-arithmetic-physical-predictability/A35_MEASURABLE_NONLOCALITY_AND_TOPOLOGY_REVERSAL.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Arbitrary measurable spectral locality is false: full-recovery density w and erased w' agree outside arbitrarily small spectral length and mass, share full pure AC band and arbitrarily many exact moments, and can be arbitrarily close in absolute L-infinity norm. Same calibrated moment fiber has residual full recovery in L1 but open dense erased subclass in L-infinity. Removing arbitrarily small spectral mass from uniform erased band by compact nowhere-dense restriction can give full recovery; exact finite-head calibration via moment repair.",
+      "scope": "Bounded cyclic scalar H, single port, vacuum plus finite single-excitation code, arbitrary timing and positive peak with unlimited finite duration. Topology of spectral densities, not operator norm H. Moment fiber requires bounded above/below reference with strict cap slack. Restriction is different Hamiltonian, not passive operation on original; spectrum changes in restriction case.",
+      "evidence": "Localized floor repair on tiny positive-measure level set with positive polynomial moment correction; calibrated Baire argument; global domination on compact level set. Actual 223570 finite checks, source 9d6401f85cadba996ac79d7666afd4d6dccf80d3, output dbee9306aefb2f9839d7a43338f529d7da6f8cfb. Primary Olevskii theorem and sec4.2 indicator case text verified, screenshot failed; known harmonic analysis explicitly excluded from novelty. No infinite witness simulation or independent verification.",
+      "depends_on": [
+        "predictability.a34-spectral-locality-calibrated-fidelity",
+        "predictability.a27-generic-recovery-dense-erasure",
+        "predictability.a29-operator-norm-discontinuity-robust-erasure",
+        "predictability.a26-pure-ac-perfect-coherent-recovery"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: sharp failure of pointwise measurable spectral classification and opposite topology genericities under exact finite calibration; known weighted expansion and moment methods, physical interpretation priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
         "maturity": 3,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped complete analytical derivation, actual finite diagnostics, primary weighted prediction proof compared. No independent verification or comprehensive priority clearance.",
-        "next_step": "Hostile A34 reconstruction; measurable locality or necessary-sufficient spectral regularity, closest priority and unified theorem.",
-        "blocker": "No general density criterion, explicit spectral witness, full priority clearance or independent proof.",
+        "basis": "Complete scoped analytic derivation, actual finite diagnostics, primary weighted expansion theorem and indicator case compared, no independent proof or priority clearance.",
+        "next_step": "Hostile A35 reconstruction; global structural characterization or unified major theorem and full priority audit.",
+        "blocker": "No explicit constructive infinite spectral witness, complete global criterion, independent verification or comprehensive novelty clearance.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Hostile A34 reconstruction",
+          "milestone": "Hostile A35 reconstruction",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11476,6 +11527,24 @@
       "to": "predictability.a29-operator-norm-discontinuity-robust-erasure",
       "type": "generalizes",
       "note": "Exact finite-head calibration with arbitrary L1 tolerance; not a norm-density result."
+    },
+    {
+      "from": "predictability.a35-measurable-nonlocality-topology-reversal",
+      "to": "predictability.a34-spectral-locality-calibrated-fidelity",
+      "type": "generalizes",
+      "note": "Identifies failure of arbitrary measurable extension, adds calibrated L-infinity closeness and tiny changed set."
+    },
+    {
+      "from": "predictability.a35-measurable-nonlocality-topology-reversal",
+      "to": "predictability.a27-generic-recovery-dense-erasure",
+      "type": "generalizes",
+      "note": "Opposing Baire genericity on exact moment fibers in L1 vs L-infinity."
+    },
+    {
+      "from": "predictability.a35-measurable-nonlocality-topology-reversal",
+      "to": "predictability.a29-operator-norm-discontinuity-robust-erasure",
+      "type": "generalizes",
+      "note": "Distinct density-topology nonlocality; no new operator-norm approximation asserted."
     }
   ]
 }

@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "98b230748d7e34b34ffd7f30bbe707e9f20c8209",
+      "observed_commit": "b086a3998b10e9de0057b603ef82759c6d30d40b",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A34 spectral locality under smooth multiplier domination; arbitrary finite-union recoverable spectral masks within same pure AC band, exact separate moment matching and any limiting qubit fidelity [1/4,1] with identical arbitrarily long finite head and arbitrary L1 density proximity. Conditional S4–S5 M3/N2; A33 scoped M4. Next hostile A34 audit, measurable locality/actual spectral criterion and closest priority; no manuscript.",
+      "next": "A35 measurable locality FALSE: same full spectral band, exact finite moments, arbitrarily small changed spectral length/mass and absolute L-infinity distance, opposite late recovery; topology reversal on calibrated moment fiber; compact near-full spectral restriction can reverse erasure. Conditional S4–S5 M3/N2; A34 scoped M4 audit. Next hostile A35, global structural criterion and full priority, no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
