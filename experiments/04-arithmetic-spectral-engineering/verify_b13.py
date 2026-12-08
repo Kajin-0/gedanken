@@ -38,7 +38,6 @@ def projected_markov(bands,ks,kr,G):
     k=(phi(1j*(wr[:,None]-ws[None,:]))-phi(-a+1j*wr[:,None]))/(a-1j*ws[None,:])
     return -np.sqrt(ks*kr)/(2*np.pi)*np.sqrt(dr[:,None]*ds[None,:])*k
 
-
 print('Python',sys.version.split()[0],'NumPy',np.__version__,'SciPy',scipy.__version__)
 ks,kr=.003,.007
 rat=[]
