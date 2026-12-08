@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "00198ed05b906b9c760dc4cc2df6fdde0ab1a92c",
+      "observed_commit": "dbc550ee69e8a4584399452a3635d71be2e43bfc",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A28 arbitrary-time coherent control shares oversampled grid protected subspace and exact late code Bell law for bounded H; quantitative BV transfer, continuous integrable local number-preserving controls in closure. Conditional S4–S5 M3/N1, A27 grid theorem scoped M4 audit. Next hostile A28 reconstruction, priority, identify actual spectral subspaces or bounded-action law; no manuscript.",
+      "next": "A29 uniformly connected pure AC witness (a_j->1/8,b_j->0); exact-spectrum eventually-free norm approximants preserve finite head, force late erasure. Norm discontinuity at positive-excess H, fixed-radius uncertainty minimax floor, finite-horizon stability; conditional S4–S5 M3/N2. A28 scoped M4 same-model audit. Next hostile A29 and priority, structured uncertainty or quantitative tail/action; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {

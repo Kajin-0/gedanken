@@ -9411,9 +9411,9 @@
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Olevskii primary Theorem(i) p279, continuation p280 and proof text pp281–282, DOI10.1016/S1631-073X(02)02205-7; established harmonic analysis excluded from novelty. Direct open-mapping + block stitching proof independent of BV classification. Primary quantum control comparisons at statement level; no closest comprehensive priority audit. A27 direct-existence scope reconstructed, primary theorem statement verified, additional finite-chain control comparisons; retain whole-node M3 pending contrast dependencies and priority.",
+        "basis": "Olevskii primary Theorem(i) p279, continuation p280 and proof text pp281–282, DOI10.1016/S1631-073X(02)02205-7; established harmonic analysis excluded from novelty. Direct open-mapping + block stitching proof independent of BV classification. Primary quantum control comparisons at statement level; no closest comprehensive priority audit. A27 direct-existence scope reconstructed, primary theorem statement verified, additional finite-chain control comparisons; retain whole-node M3 pending contrast dependencies and priority. A29 applies Denisov–Rakhmanov to remove unknown positive hopping infimum: a_j->1/8, b_j->0; no explicit weight or numerical lower bound.",
         "next_step": "Audit remaining contrast and classification dependencies; compare closest infinite-dimensional boundary-control priority and explicit physical models.",
-        "blocker": "Nonconstructive H, potentially huge gate count/duration, no uniform lower hopping, finite strength/noise robustness, independent proof, or novelty clearance.",
+        "blocker": "Nonconstructive weight, potentially huge gate count/duration, finite strength/noise robustness, independent proof and novelty clearance; positive hopping infimum established in A29.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile proof reconstruction of Olevskii import, bounded prefix open mapping, block stitching, physical adjoint gate ordering and finite-code realization; closest-priority audit before any manuscript decision.",
@@ -9490,7 +9490,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For every bounded H and finite port with 2s||H||<1, arbitrary finite timing protocols and fixed-grid protocols have identical limiting scalar support ||P_A g|| and finite-code Bell fidelity (1+Tr sqrt(V*P_A V))²/(d+1)², independent of strictly oversampling clock. Continuous integrable local vacuum-fixing excitation-preserving Hamiltonian controls included in closure. Quantitative transfer bound by grid support and superpolynomial tail.",
       "scope": "Ideal local one-excitation coherent controls; uniform over finite gate count, duration and memory; no excitation-changing, many-body, fixed drive or finite-horizon equivalence. Strict spectral guard band, bounded H. A27 residuality and dense opposing erasure transfer to arbitrary timing.",
-      "evidence": "Analytic BV lift via smooth spectral interpolation, discrete Hahn–Banach dual, crossing count, exact decoder upper and column stitching. Actual JS 2394 finite checks (697 interpolation, 697 derivative, 1000 crossings); source 9e180a2b94416080c94a0b673ed63cb37da3e46b, raw output 60d9cde68e869684844d2460ef3cd16e7c3c2376. Max interpolation 6.7224e-11, derivative 1.6333e-10. Not independent verification or infinite-dimensional simulation.",
+      "evidence": "Analytic BV lift via smooth spectral interpolation, discrete Hahn–Banach dual, crossing count, exact decoder upper and column stitching. Actual JS 2394 finite checks (697 interpolation, 697 derivative, 1000 crossings); source 9e180a2b94416080c94a0b673ed63cb37da3e46b, raw output 60d9cde68e869684844d2460ef3cd16e7c3c2376. Max interpolation 6.7224e-11, derivative 1.6333e-10. Not independent verification or infinite-dimensional simulation. A29 proof sec1 records same-model hostile reconstruction at dbc550ee69e8a4584399452a3635d71be2e43bfc.",
       "depends_on": [
         "predictability.a26-bounded-reverse-path-realization",
         "predictability.a26-bv-coherent-grid-classification",
@@ -9504,18 +9504,68 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Archived analytic proof and actual finite numerical diagnostics; scoped A27 and A26 scalar dual reconstructed; adjacent literature abstract-level only.",
-        "next_step": "Hostile reconstruction of oversampling BV lift and priority audit; explicit protected spectral subspaces or bounded-action resource law.",
+        "basis": "Archived analytic proof and actual finite numerical diagnostics; scoped A27 and A26 scalar dual reconstructed; adjacent literature abstract-level only. A29 scoped same-model hostile reconstruction: spectral interpolation, BV lift, arbitrary timing uniform bound, finite-code decoder and continuous control approximation passed. No independent proof or priority clearance.",
+        "next_step": "Reuse audited classification; explicit spectral subspaces, quantitative control resources and priority.",
         "blocker": "No exact identification of A for general spectral measures, fixed-strength or duration robustness, independent audit or priority clearance.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile A28 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a29-operator-norm-discontinuity-robust-erasure",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "dbc550ee69e8a4584399452a3635d71be2e43bfc",
+        "path": "experiments/06-arithmetic-physical-predictability/A29_NORM_DISCONTINUITY_AND_UNIFORM_BONDS.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "The pure AC full-recovery Jacobi witness has uniformly positive bonds and asymptotically free coefficients. Every pure AC positive-a.e. interval-supported Jacobi H is operator-norm approximable by pure AC eventually-free H_N of exactly identical spectrum, positive uniform bonds and exact finite prefixes, with full asymptotic erasure. At every positive-excess H limiting recovery is norm-discontinuous; any fixed positive norm uncertainty and finite exact head gives minimax late Bell floor, even model-specific oracle. Finite-horizon common-control channel stability <=2pi T||H-H'||.",
+      "scope": "A28 ideal local vacuum-fixing single-excitation coherent control, arbitrary timing, finite memory and duration, pure AC interval spectral class, fixed finite code. No dense full recovery in operator norm, finite-time uniform onset, bounded drive or multiparticle assertion.",
+      "evidence": "Denisov–Rakhmanov Cor1.7 Remling Annals 2011 p132 screenshot verified; eventually-free measure theorem Webb–Olver CMP 2021 Theorems 4.14, 4.22 HTML; direct norm-preserving cosine/sine taper and Weyl recursion, Duhamel and minimax. Actual 5600 finite synthetic checks; source a77bd04d0e34cae2b9bcf8bc4d3f0919a24b88c4, raw output c52c92997e46649e893ee86f21bf2f1e8772ff43; max form error 4.16334e-17. Not actual infinite witness simulation.",
+      "depends_on": [
+        "predictability.a26-pure-ac-perfect-coherent-recovery",
+        "predictability.a27-generic-recovery-dense-erasure",
+        "predictability.a28-arbitrary-timing-bv-classification"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: sharp robust operational distinction within same pure AC spectral band and uniformly connected asymptotically homogeneous materials, stronger physical topology than density perturbations; imported spectral and norm identities known, priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped analytical proof, primary spectral theorem statements verified, actual finite diagnostic receipt, same-model audit only.",
+        "next_step": "Hostile A29 reconstruction and closest-priority audit; structured uncertainty or quantitative tail/control resource threshold.",
+        "blocker": "Nonconstructive full-recovery weight, no explicit finite recovery duration or precision scaling, independent verification and priority unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A29 reconstruction",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11086,6 +11136,24 @@
       "to": "predictability.a27-generic-recovery-dense-erasure",
       "type": "generalizes",
       "note": "Extends residual full recovery and dense opposing erasure to arbitrary timing."
+    },
+    {
+      "from": "predictability.a29-operator-norm-discontinuity-robust-erasure",
+      "to": "predictability.a26-pure-ac-perfect-coherent-recovery",
+      "type": "generalizes",
+      "note": "Uniform hopping and asymptotically free full recovery; exact-band norm perturbations."
+    },
+    {
+      "from": "predictability.a29-operator-norm-discontinuity-robust-erasure",
+      "to": "predictability.a27-generic-recovery-dense-erasure",
+      "type": "generalizes",
+      "note": "Physical operator norm erasure density with exact finite prefix, not just density topology."
+    },
+    {
+      "from": "predictability.a29-operator-norm-discontinuity-robust-erasure",
+      "to": "predictability.a28-arbitrary-timing-bv-classification",
+      "type": "depends_on",
+      "note": "Arbitrary timing erasure upper from audited classification."
     }
   ]
 }
