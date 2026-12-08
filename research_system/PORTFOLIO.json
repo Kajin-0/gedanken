@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "10711981865d32b87dc7bb916b6b0af798c381b0",
+      "observed_commit": "d0832d0e99a79d2e8710cd1ff0a9585fa4665293",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B10 many-photon resource law: adversarial proof/priority audit, then genuinely active saturation K<M matching or nonlinear spectral/bandwidth obstruction; no manuscript.",
+      "next": "B11 active-saturation throughput and low-count information: adversarial audit and priority check, then controlled high-resource output entropy or physical finite-bandwidth closure; no manuscript.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
-      "active_frontier": "Continuum information-energy bounds and passive many-photon quantum resource laws with explicit nonlinear saturation obstruction; O1–O4 closed"
+      "active_frontier": "Continuum information-energy bounds and nonlinear quantum saturation throughput with hard-resource information bounds; O1–O4 closed"
     },
     {
       "id": "quantum-thermalization",
