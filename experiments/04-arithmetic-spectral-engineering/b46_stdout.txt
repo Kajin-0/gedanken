@@ -1,0 +1,12 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+M=16 centered_cross_norm=0.140625000 pair_norm=0.474497305 cancellation_error=0.020081386 M_error=0.321302169
+M=32 centered_cross_norm=0.132812500 pair_norm=0.487145395 cancellation_error=0.010935059 M_error=0.349921897
+M=64 centered_cross_norm=0.128906250 pair_norm=0.493549555 cancellation_error=0.005736183 M_error=0.367115697
+M=128 centered_cross_norm=0.126953125 pair_norm=0.496769278 cancellation_error=0.002937045 M_error=0.375941806
+M=256 centered_cross_norm=0.125976562 pair_norm=0.498383298 cancellation_error=0.001485957 M_error=0.380405116
+M=16 phase_trial_TV=0.566944504 interior_limit=0.599581431 phase=1.205583750
+M=32 phase_trial_TV=0.583380728 interior_limit=0.599581431 phase=1.245769875
+M=64 phase_trial_TV=0.591510931 interior_limit=0.599581431 phase=1.265862937
+M=128 phase_trial_TV=0.595553695 interior_limit=0.599581431 phase=1.275909469
+M=256 phase_trial_TV=0.597569448 interior_limit=0.599581431 phase=1.280932734
+PASS: 5 cross-Kerr norms, 5 pair-exchange norms, 5 noncommuting cancellation checks, 5 fixed-number cat phase-trial checks
