@@ -5293,6 +5293,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a12-coupled-tail-recovery-duration",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "a18af64154cfa10d8c8fb49900817338c59e9aa3",
+        "path": "experiments/06-arithmetic-physical-predictability/A12_COUPLED_TAIL_RECOVERY_TIME.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For the iid binary half-line chain, after uncontrolled storage time sampled from a window of length T, arbitrary head-only recovery of duration at most R on L sites is approximated by a final decoder on n<=L+(2/mu)ln(1+R)+O(1) sites and their bath labels, via a cut comparison bounded by (2pi)^2 J_L J_n R^2 Q_y(L+1,n) independent of head drive strength/count. A10 forces L ln2+(2ln2/mu)ln(1+R)+ln(L+1+(2/mu)ln(1+R))>=alpha ln T-O(1) at fixed positive success and tolerance eta<1/2. At fixed L, R grows at least T^(alpha mu/(2ln2)) divided by (ln T)^(mu/(2ln2)) asymptotically.",
+      "scope": "Prepared boundary qubit, others vacuum during uncontrolled wait, iid classical conserved bath and constant hopping; bounded timing selectivity independent of hidden label. Tail free, no remote control or record, arbitrary finite local dilation and head-only controls after wait including excitation-changing operations. Finite-size correction and existential constants. No matching upper bound, pointwise or all-time control claim.",
+      "evidence": "Archived A12 analytic proof, Macera–Sodin theorem and A10 Fourier converse, 336 executed finite full-spin diagnostics with matching source blob. No independent reconstruction.",
+      "depends_on": [
+        "predictability.a10-quantum-record-converse"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Candidate spatial–temporal recovery resource obstruction independent of local drive strength or pulse count; established localization and control ingredients, full originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent derivation, primary localization theorem statement checked, finite full-spin diagnostics, scoped A8/A10 dependencies. Related zero-velocity LR and slow response literature compared at statement level.",
+        "next_step": "Test fixed-head ensemble controllability or a matching recovery-time construction; distinguish control throughout storage.",
+        "blocker": "No matching upper bound, numeric constants, independent proof, or full priority audit.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine fixed-head recovery feasibility under unknown remote binary labels.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires distinct constructive control or impossibility proof."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -6213,6 +6261,18 @@
       "to": "predictability.a11-logarithmic-spatial-reversal",
       "type": "analogizes",
       "note": "Both expose spatial or microscopic resource requirements for controlled local quantum dynamics; no proof transfer."
+    },
+    {
+      "from": "predictability.a12-coupled-tail-recovery-duration",
+      "to": "predictability.a10-quantum-record-converse",
+      "type": "depends_on",
+      "note": "Controlled tail truncation allows application of A10 with a finite prefix and classical labels; effective prefix grows logarithmically with recovery duration."
+    },
+    {
+      "from": "predictability.a12-coupled-tail-recovery-duration",
+      "to": "predictability.a11-logarithmic-spatial-reversal",
+      "type": "analogizes",
+      "note": "Allows continued coupling and arbitrary post-wait local controls, yielding a spatial–temporal tradeoff rather than isolated block inversion. Distinct protocols; storage-time control remains excluded."
     }
   ]
 }
