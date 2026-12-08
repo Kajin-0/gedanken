@@ -8091,6 +8091,103 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a24-sector-passive-spectral-law",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "d299d9c7a2f8e9eae55c8a80d9793053b7d37f43",
+        "path": "experiments/06-arithmetic-physical-predictability/A24_SECTOR_PASSIVE_SPECTRAL_RECOVERY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For arbitrary finite sector-passive fresh-memory extraction with contraction R_j and (I-R_j)^*(I-R_j)<=K(I-R_j^*R_j), common finite K, gate spacing >=s0>0, capture probability q<=4K sum_j ||E*U(s_j)v||² uniformly in duration. AC input suppression follows by density truncation, Plancherel and separated sampling; finite code vacuum+one-excitation late optimal fidelity exactly f(Q_s)=(1+Tr sqrt Q_s)^2/(d+1)^2 and channel uniformly approaches postprocessing of L_Qs, without any L1 tail hypothesis. Lower A19 weak swaps with admissible injective clock.",
+      "scope": "Known bounded irreducible half-line Jacobi, finite fixed head, vacuum+finite one-excitation code, no memory feedback, sector-limited local gates and fixed minimum spacing small enough for injective clock; arbitrary final memory decoder. Not full arbitrary-control model, no unknown H or interacting tail.",
+      "evidence": "A24 analytic proof and 962 executed finite diagnostics, source a29409a22d6549edbb9913778b9ec42f7ad89065, exact matching remote/local blob; no independent proof, infinite-chain simulation or CI.",
+      "depends_on": [
+        "predictability.a19-finite-code-spectral-loss",
+        "predictability.a19-weak-capture-singular-projection"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Exact unrestricted-duration classification in substantial restricted controller class, removing integrable-tail assumption entirely for that class.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Finite-horizon interaction-frame conservation identity, sector inequality, spectral density truncation, separated sampling and finite-code loss factorization; standard passivity/Clark/renewal results expressly prior.",
+        "next_step": "Fixed-AC coherent feedback counterexample or AC-specific causal reachability bound; sharp action and continuous-time rate characterization; full priority/proof audit.",
+        "blocker": "Coherent feedback and unrestricted excitation-changing controls not covered; minimum spacing and common sector constant essential to proof; full novelty and independent proof audit open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Fixed-AC coherent feedback counterexample or AC-specific causal reachability bound; sharp action and continuous-time rate characterization; full priority/proof audit.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires new proof or explicit counterexample and closest prior comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a24-coherent-feedback-action-obstruction",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "d299d9c7a2f8e9eae55c8a80d9793053b7d37f43",
+        "path": "experiments/06-arithmetic-physical-predictability/A24_SECTOR_PASSIVE_SPECTRAL_RECOVERY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Any coherent one-excitation port+memory protocol with vacuum memories satisfies q+||D||²=2Re sum<d_j,f_j> and q<=2 sqrt(AB), A=sum||free port amplitude||², B=sum||port change||². For AC input with f,f' L² and separated gates, nonzero capture requires B diverge as storage t->infinity. Explicit two-mode phase-flip sequence N-1 flips then swap has q=1, A=ceil(N/2)sin²(pi/(2N))->0 and B=2N-1, disproving universal finite-horizon q<=C A for unrestricted coherent feedback.",
+      "scope": "Deterministic coherent vacuum-preserving number-conserving local gates, reused memory allowed; action is mathematical squared port-change sum, not work. Counterexample varies finite two-mode Hamiltonian with N, not fixed infinite AC late-storage counterexample.",
+      "evidence": "A24 analytic proof and 962 executed finite diagnostics, source a29409a22d6549edbb9913778b9ec42f7ad89065, exact matching remote/local blob; no independent proof, infinite-chain simulation or CI.",
+      "depends_on": [
+        "predictability.a24-sector-passive-spectral-law"
+      ],
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Identifies failure of L2-only bound for arbitrary coherent feedback and a precise resource needed to bypass sector-passive erasure.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Exact finite-horizon conservation and two-mode echo construction, 962 total executed A24 diagnostics; no claim resonance/energy identity new.",
+        "next_step": "Fixed-AC coherent feedback counterexample or AC-specific causal reachability bound; sharp action and continuous-time rate characterization; full priority/proof audit.",
+        "blocker": "Does not decide unrestricted AC erasure; fixed AC construction or stronger estimate required.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Fixed-AC coherent feedback counterexample or AC-specific causal reachability bound; sharp action and continuous-time rate characterization; full priority/proof audit.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires new proof or explicit counterexample and closest prior comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -9437,6 +9534,24 @@
       "to": "rank-boundary.choi-precision-obstruction",
       "type": "implies",
       "note": "Strictly angular-positive regularized non-SOS Choi example now has sharp coherent and EB rate; no inverse-r lower or asymptotic EB separation in that model."
+    },
+    {
+      "from": "predictability.a24-sector-passive-spectral-law",
+      "to": "predictability.a19-finite-code-spectral-loss",
+      "type": "restricts",
+      "note": "Removes L1 tail hypothesis by restricting recovery to separated sector-passive fresh-bin extraction."
+    },
+    {
+      "from": "predictability.a24-sector-passive-spectral-law",
+      "to": "predictability.a19-weak-capture-singular-projection",
+      "type": "depends_on",
+      "note": "Admissible weak swaps attain singular spectral projection in supremum."
+    },
+    {
+      "from": "predictability.a24-coherent-feedback-action-obstruction",
+      "to": "predictability.a24-sector-passive-spectral-law",
+      "type": "restricts",
+      "note": "Lossless coherent feedback invalidates uniform energy-only estimate; cumulative port action may diverge."
     }
   ]
 }
