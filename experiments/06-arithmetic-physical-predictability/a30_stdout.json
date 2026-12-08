@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "cases": 24,
+  "checks": 93624,
+  "maxGramError": 5.3018922585579276e-11,
+  "maxFullUnitaryError": 5.3018922585579276e-11,
+  "maxReverseColumnError": 1.1102230246251565e-16,
+  "maxSourceIntegralError": 7.555650549662118e-11,
+  "maxPeakBoundRatio": 0.8325434487849225,
+  "scope": "real rotating-port finite-dimensional ODE diagnostics, not construction or numerical validation of infinite spectral witness"
+}
