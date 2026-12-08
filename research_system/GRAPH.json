@@ -6041,7 +6041,7 @@
       "id": "rank-boundary.full-tensor-gram",
       "statement": "For finite-dimensional target and fixed deficient reference, restricted tangents PD_jP=QD_jQ=0, full quadratic kernel jet F(u), B(u)=QD(u)P, smooth joint unitary realization exists iff Schur excess E(u)=F(u)-B(u)A^-1 B(u)* admits a linear matrix Gram factorization. If feasible minimum sum of baseline generator variances equals sum_j Tr F(e_j); if infeasible no fixed jointly differentiable purification realizes the full jet.",
       "scope": "Fixed global baseline, jointly norm-Frechet differentiable action on its fixed purification, real parameters, prescribed first derivatives and kernel second derivatives only; not full-family implementation or separate directional differentiability.",
-      "evidence": "Complete purification necessity and finite flag construction; related frozen contracted-curvature theorem inspected at pinned source, no source modifications.",
+      "evidence": "Complete purification necessity and finite flag construction; related frozen contracted-curvature theorem inspected at pinned source, no source modifications.; 2026-12-08 hostile proof reconstruction 4721f3f59ef335448c65da55bc7b8c5d9e25bb03:experiments/07-rank-boundary-realizability/audits/2026-12-08-full-tensor-robust/AUDIT.md; 48 exact algebraic assertions, source/output hashes verified.",
       "depends_on": [],
       "significance": {
         "potential": 4,
@@ -6051,25 +6051,32 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped analytic derivation and actual symbolic/numeric diagnostics; preliminary source-level literature and frozen theorem scope inspected, not independent or exhaustive novelty review.",
-        "next_step": "Audit smooth purification and full tensor interpolation prior art.",
-        "blocker": "Known purification geometry and positive-matrix factorization may already imply or contain the result.",
+        "basis": "Separate analytic reconstruction of all scoped proof obligations in same GPT-6.2 model, deterministic exact algebra checks; audit 4721f3f59ef335448c65da55bc7b8c5d9e25bb03:experiments/07-rank-boundary-realizability/audits/2026-12-08-full-tensor-robust/AUDIT.md. No independent reviewer, formal whole-proof verification or novelty upgrade.",
+        "next_step": "Resolve closest proof-level priority comparisons; reuse pinned audited mathematics unless concrete objection, dependency or scope change.",
+        "blocker": "Same-model M4 audit complete; independent/formal verification and originality unresolved. No broader physical implementation claim.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Closest proof-level prior-art comparison and operational scope audit",
-          "horizon": "next bounded research cycle; duration unknown",
-          "rationale": "No calibrated outcome data."
+          "milestone": "Closest proof-level originality comparison",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "audit-2026-12-08-1",
+            "statement": "Schur complement, purification tangent Gram, sufficiency and variance optimum",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -6087,7 +6094,7 @@
       "id": "rank-boundary.choi-precision-obstruction",
       "statement": "Four-level analytic density family with kernel jet equal to classical Choi quadratic matrix plus delta||u||² I3 has joint linear Gram realization iff delta>=2/sqrt(3)-1. For 0<delta<threshold it is full rank away from origin but not jointly smoothly purifiable. Nine-direction operator-norm gap at delta=.1 >=.028005; same trace and contracted Hessian as a realizable isotropic family.",
       "scope": "Three real parameters, three kernel levels, zero first derivative; precise isotropic coefficient normalization, not universal physical noise threshold; robust gap for leading quadratic jets, no uniform finite-t bound without higher-derivative control.",
-      "evidence": "Exact symbolic determinant, minors, rank-5 threshold Gram reconstruction and PSD checks; 10000 seeded directional positivity checks and 3 gap-root evaluations, archived source/output hashes.",
+      "evidence": "Exact symbolic determinant, minors, rank-5 threshold Gram reconstruction and PSD checks; 10000 seeded directional positivity checks and 3 gap-root evaluations, archived source/output hashes.; 2026-12-08 hostile proof reconstruction 4721f3f59ef335448c65da55bc7b8c5d9e25bb03:experiments/07-rank-boundary-realizability/audits/2026-12-08-full-tensor-robust/AUDIT.md; 48 exact algebraic assertions, source/output hashes verified.",
       "depends_on": [
         "rank-boundary.full-tensor-gram"
       ],
@@ -6099,25 +6106,37 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped analytic derivation and actual symbolic/numeric diagnostics; preliminary source-level literature and frozen theorem scope inspected, not independent or exhaustive novelty review.",
-        "next_step": "Compare generalized Choi map real-slice thresholds and regularity-preserving factorization.",
-        "blocker": "Classical Choi form and standard Gram methods are prior art; threshold priority unresolved.",
+        "basis": "Separate analytic reconstruction of all scoped proof obligations in same GPT-6.2 model, deterministic exact algebra checks; audit 4721f3f59ef335448c65da55bc7b8c5d9e25bb03:experiments/07-rank-boundary-realizability/audits/2026-12-08-full-tensor-robust/AUDIT.md. No independent reviewer, formal whole-proof verification or novelty upgrade.",
+        "next_step": "Resolve closest proof-level priority comparisons; reuse pinned audited mathematics unless concrete objection, dependency or scope change.",
+        "blocker": "Same-model M4 audit complete; independent/formal verification and originality unresolved. No broader physical implementation claim.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Closest proof-level prior-art comparison and operational scope audit",
-          "horizon": "next bounded research cycle; duration unknown",
-          "rationale": "No calibrated outcome data."
+          "milestone": "Closest proof-level originality comparison",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "audit-2026-12-08-2",
+            "statement": "Exact PSD and Gram threshold",
+            "status": "checked"
+          },
+          {
+            "id": "audit-2026-12-08-3",
+            "statement": "Nine-direction separation",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -6135,7 +6154,7 @@
       "id": "rank-boundary.poisson-mark-obstruction",
       "statement": "For the non-SOS block-diagonal Choi jet F, iid states rho(u/sqrt N) converge in both channel directions to ordered quantum Poisson marks Pi_F with half-trace distance <=(Tr F)^2/N on compact parameters. Pi_F has no jointly differentiable fixed purification and cannot be obtained exactly by parameter-independent CPTP conversion from a smoothly purifiable experiment.",
       "scope": "Explicit block-diagonal pure-reference rare-mark family, exact conversion on open neighborhood; no unrestricted approximate/asymptotic conversion impossibility, N-dependent encoder no-go, or general Gaussian–Poisson theorem dependency.",
-      "evidence": "Direct binomial/Poisson count coupling and fixed Stinespring isometry argument; four actual numerical TV comparisons. Frozen hybrid source unchanged.",
+      "evidence": "Direct binomial/Poisson count coupling and fixed Stinespring isometry argument; four actual numerical TV comparisons. Frozen hybrid source unchanged.; 2026-12-08 hostile proof reconstruction 4721f3f59ef335448c65da55bc7b8c5d9e25bb03:experiments/07-rank-boundary-realizability/audits/2026-12-08-full-tensor-robust/AUDIT.md; 48 exact algebraic assertions, source/output hashes verified.",
       "depends_on": [
         "rank-boundary.full-tensor-gram",
         "rank-boundary.choi-precision-obstruction"
@@ -6148,25 +6167,32 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped analytic derivation and actual symbolic/numeric diagnostics; preliminary source-level literature and frozen theorem scope inspected, not independent or exhaustive novelty review.",
-        "next_step": "Investigate robust conversion with uniform differentiability constraints; compare exact prior art.",
-        "blocker": "No uniform approximate conversion theorem; exact obstruction may follow from established smooth purification results.",
+        "basis": "Separate analytic reconstruction of all scoped proof obligations in same GPT-6.2 model, deterministic exact algebra checks; audit 4721f3f59ef335448c65da55bc7b8c5d9e25bb03:experiments/07-rank-boundary-realizability/audits/2026-12-08-full-tensor-robust/AUDIT.md. No independent reviewer, formal whole-proof verification or novelty upgrade.",
+        "next_step": "Resolve closest proof-level priority comparisons; reuse pinned audited mathematics unless concrete objection, dependency or scope change.",
+        "blocker": "Same-model M4 audit complete; independent/formal verification and originality unresolved. No broader physical implementation claim.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Closest proof-level prior-art comparison and operational scope audit",
-          "horizon": "next bounded research cycle; duration unknown",
-          "rationale": "No calibrated outcome data."
+          "milestone": "Closest proof-level originality comparison",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "audit-2026-12-08-4",
+            "statement": "Mark-preserving binomial/Poisson coupling and Stinespring obstruction",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -6280,7 +6306,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For strictly angular-positive non-SOS Choi rho_F or Pi_F, minimal purification Taylor remainder constant and derivative alpha-Holder seminorm scale Theta(epsilon^-alpha/2) for uniform half-trace error epsilon, 0<alpha<=1. Fixed jointly Frechet differentiable microscopic source at local iid u/sqrt N scale has positive liminf one-way deficiency to either target under arbitrary parameter-independent collective CPTP channels.",
       "scope": "Fixed local ball, strict delta in (0,2/sqrt3-1), arbitrary ancillary dimension; source fixed, not N-dependent or increasing tangent resource. Regularity not energy/work. No uniform bound over all unbounded source budgets.",
-      "evidence": "Analytic finite-direction inequality, matched cutoff construction, and product tangent proof. 960 sampled cutoff cases and 707 product comparisons, exact executed hashes.",
+      "evidence": "Analytic finite-direction inequality, matched cutoff construction, and product tangent proof. 960 sampled cutoff cases and 707 product comparisons, exact executed hashes.; 2026-12-08 hostile proof reconstruction 4721f3f59ef335448c65da55bc7b8c5d9e25bb03:experiments/07-rank-boundary-realizability/audits/2026-12-08-full-tensor-robust/AUDIT.md; 48 exact algebraic assertions, source/output hashes verified.",
       "depends_on": [
         "rank-boundary.choi-precision-obstruction"
       ],
@@ -6292,25 +6318,42 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Full scoped same-agent derivation, actual diagnostics, preliminary primary-literature searches; no independent proof or priority clearance.",
-        "next_step": "Audit closest full proofs; examine actual accessible mixed-state geometry.",
-        "blocker": "Priority unresolved; constants conservative and no physical controller resource link.",
+        "basis": "Separate analytic reconstruction of all scoped proof obligations in same GPT-6.2 model, deterministic exact algebra checks; audit 4721f3f59ef335448c65da55bc7b8c5d9e25bb03:experiments/07-rank-boundary-realizability/audits/2026-12-08-full-tensor-robust/AUDIT.md. No independent reviewer, formal whole-proof verification or novelty upgrade.",
+        "next_step": "Resolve closest proof-level priority comparisons; reuse pinned audited mathematics unless concrete objection, dependency or scope change.",
+        "blocker": "Same-model M4 audit complete; independent/formal verification and originality unresolved. No broader physical implementation claim.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Closest proof-level priority comparison and mixed-source extension",
-          "horizon": "next bounded research cycle; duration unknown",
-          "rationale": "No calibrated outcome data."
+          "milestone": "Closest proof-level originality comparison",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "audit-2026-12-08-5",
+            "statement": "Dimension-free regularity lower bound",
+            "status": "checked"
+          },
+          {
+            "id": "audit-2026-12-08-6",
+            "statement": "Matching smooth approximation construction",
+            "status": "checked"
+          },
+          {
+            "id": "audit-2026-12-08-7",
+            "statement": "Uniform fixed-source iid conversion no-go",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
