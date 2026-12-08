@@ -1,0 +1,13 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+conditional beta range 0.618851579 0.622786117 minimum loss-map secant 0.614816282 max beta secant 0.0510797073
+N 10000 n 91 inverse mismatch 0.039047586 harmonic mismatch 0.03899445
+N 10000 n 456 inverse mismatch 0.039129918 harmonic mismatch 0.03908617
+N 10000 n 912 inverse mismatch 0.019736401 harmonic mismatch 0.040144463
+N 1000000 n 2754 inverse mismatch 0.038832654 harmonic mismatch 0.03882242
+N 1000000 n 13771 inverse mismatch 0.038906621 harmonic mismatch 0.039327959
+N 1000000 n 27542 inverse mismatch 0.019530426 harmonic mismatch 0.04276566
+N 100000000 n 83176 inverse mismatch 0.038815972 harmonic mismatch 0.038822533
+N 100000000 n 415881 inverse mismatch 0.038838651 harmonic mismatch 0.040143628
+N 100000000 n 831763 inverse mismatch 0.019438914 harmonic mismatch 0.049065363
+200 gauge checks; max n-fold error / (sqrt(n)*||dz||) 1.24301
+PASS: loss-map monotonicity, nine count-window tests, 200 gauge checks, six exponent checks
