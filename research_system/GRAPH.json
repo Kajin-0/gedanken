@@ -5245,6 +5245,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "thermalization.correlated-precision-memory",
+      "campaign": "quantum-thermalization",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "edb31a7ba96430868e187af4e5721207e7d3356c",
+        "path": "experiments/05-quantum-thermalization/CORRELATED_PRECISION_MEMORY_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For finite marginal reservoir with bounded cumulative log-hopping imbalance S_j and 4^-m log(L+1)->0, actual averaged return at nominal scaled time v tends to p² F(2av exp(S_L)) up to o(1), p=3/4,a=3/16. Pair-common bounded errors cancel, worst-case nominal-curve convergence iff L epsilon->0, iid bounded centered unit-variance errors with sigma sqrt L->s give lognormal characteristic-time factor exp(-Z), Z normal(0,8s²). Boundary-only onsite detuning of order linewidth translates central Cauchy peak without altering leading averaged return.",
+      "scope": "Specific noninteracting finite structured reservoir plus infinite uniform lead, clean dimer prefix; joint limit, static errors. No generic distributed onsite disorder, fixed-strength random tail, arbitrary lifetime first-passage, or ETH claim.",
+      "evidence": "Actual archived Python diagnostics: 200 product checks, 200 envelope pairs, 36 imaginary windows, 12 detuned spectral quadratures, 100000 terminal log-product samples; verified source/output blobs. Not independent proof or random-chain time simulation.",
+      "depends_on": [
+        "thermalization.finite-reservoir-spatial-cost"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Correlation-sensitive precision criterion and actual time-domain limit; related chiral random hopping and open SSH lifetime prior art makes priority uncertain.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Full same-agent derivation and actual finite diagnostics; targeted abstract-level literature.",
+        "next_step": "Closest-prior-art and cumulative proof audit, then interacting extension or cross-campaign pivot if no substantive new mechanism.",
+        "blocker": "Known zero-energy products and CLT, related open SSH lead linewidth studies; no independent proof.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve closest prior-art comparison or select interacting mechanism",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -6153,6 +6201,18 @@
       "to": "predictability.a10-global-echo-scope",
       "type": "restricts",
       "note": "Spatially restricted isolated prefix echo has a logarithmic size law, unlike unrestricted full-chain echo; no claim about arbitrary active controls."
+    },
+    {
+      "from": "thermalization.correlated-precision-memory",
+      "to": "thermalization.finite-reservoir-spatial-cost",
+      "type": "depends_on",
+      "note": "Uses prior central spectral-window and Cauchy-limit proof, with a new perturbed reservoir recurrence."
+    },
+    {
+      "from": "thermalization.correlated-precision-memory",
+      "to": "predictability.a11-logarithmic-spatial-reversal",
+      "type": "analogizes",
+      "note": "Both expose spatial or microscopic resource requirements for controlled local quantum dynamics; no proof transfer."
     }
   ]
 }
