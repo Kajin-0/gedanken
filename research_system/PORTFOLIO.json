@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "5a03dbc617a64c83609c21e2867f131e12961d3a",
+      "observed_commit": "a09f6b9428babe287e1be19a12956cc0165039b9",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Sharp Theta(r^-1/[2(p-1)]) on explicit high-contact two-branch paths via calibrated randomized output; full-ball upper gap remains. Investigate robust full-ball normalization or multipoint converse, otherwise coherent interference/closest singular-only priority audit. No routine path variants or manuscript.",
+      "next": "Real coherent non-SOS overhead exact polynomial exponent one (logarithmic gap), no phase dephasing, direct normalized linear pure iid analogue; concurrent sharp high-contact restricted-path rate preserved. Seek log-free lower or coherent improvement, or pivot to full-ball high-contact/closest singular priority. No routine variants or manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]
