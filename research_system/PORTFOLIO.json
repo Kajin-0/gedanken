@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "16b10359fd53a7abeac5360ba187d91ebd858cb5",
+      "observed_commit": "d7183c68b23b4b5a87bdca32c4edd0b67c95e160",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A5: bounded-degree spectral nondegeneracy versus finite-time/known-bath crossover and dissipative reachability. A4 transverse-field exponential exponent separation, S4 potential, achieved unknown; no manuscript.",
+      "next": "A6: compare fixed-bath versus arbitrary-bath recurrence/observability, exact spectral affine rank, and dissipative margin reachability. A5 degree-three fixed-strength exponential lower exponent, S4 potential, achieved unknown; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     }
   ]
