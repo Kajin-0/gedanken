@@ -1,4 +1,5 @@
 import mpmath as mp
+from math import factorial
 iv=mp.iv;iv.dps=40
 print('mpmath',mp.__version__,'interval dps',iv.dps)
 # For t=sqrt(x), t'=sqrt(y), d=|t-t'|.  Maximum half phase gap
@@ -15,7 +16,7 @@ x=[iv.mpf(i)/100 for i in [25,48,49,76,77,100]]
 p=[iv.mpf(i)/9999 for i in [197,405,1285,1844,2822,3446]]
 L=iv.mpf(0)
 for k in range(41):
-    q=[pi*iv.exp(-10*xi)*(10*xi)**k/iv.mpf(mp.factorial(k)) for pi,xi in zip(p,x)]
+    q=[pi*iv.exp(-10*xi)*(10*xi)**k/iv.mpf(factorial(k)) for pi,xi in zip(p,x)]
     d2=sum(4*q[i]*q[j]*iv.sin(iv.pi*(x[i]**2-x[j]**2))**2 for i in range(6) for j in range(i))
     L+=iv.sqrt(d2)
 print('continuous pair upper endpoint',U)
