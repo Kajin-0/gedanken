@@ -9689,7 +9689,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For vacuum plus one logical excitation and arbitrary finite port, one reusable memory mode exactly suffices for optimal decoded fidelity under any common pointwise generator norm budget, preserving duration and reverse chain path. With realified x=E_u* S, q=1-||S_perp||², Q=qI-xx^T, exact local minimum squared norm k²=d^T Q^+d on range(Q), infinity otherwise, equals convex supremum over test vectors. Therefore finite-horizon physical quadratic and peak constrained recovery is an exact convex optimization, with attained optimum in measurable class. Finite peak obstruction for reciprocal-integrable AC interval even at zero delay and unlimited duration.",
       "scope": "Single logical excitation, bounded H, finite port, vacuum-preserving local Hermitian generator, arbitrary memory-only decoder, measurable integrable controls; no multi-logical excitation or restricted hardware claim. Peak obstruction single-port boundary code. Matching physical quadratic upper on full-recovery witness remains open.",
-      "evidence": "Projected tangent minimum norm, norm compression, singular pseudoinverse epigraph, convexity, weak compactness; weak-* causal limit and Schwarz reflection. Actual 42000 finite diagnostics, source 584e5f2032fefdee5e020d00cee15c12fdbf1129, raw output fa577afd10ea80a80378e07e5fb70270c13e9ee9. No convex solver or physical global numerical optimization; prior art abstracts screened.",
+      "evidence": "Projected tangent minimum norm, norm compression, singular pseudoinverse epigraph, convexity, weak compactness; weak-* causal limit and Schwarz reflection. Actual 42000 finite diagnostics, source 584e5f2032fefdee5e020d00cee15c12fdbf1129, raw output fa577afd10ea80a80378e07e5fb70270c13e9ee9. No convex solver or physical global numerical optimization; prior art abstracts screened. A33 sec1 records scoped hostile reconstruction at 4fa9f0f56ce76af2e20a1669c6e30bf1a3570f05.",
       "depends_on": [
         "predictability.a31-causal-quadratic-accuracy-bounds",
         "predictability.a30-sharp-lp-control-resource-threshold",
@@ -9703,18 +9703,66 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 4,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped complete analytic argument and actual finite diagnostics; no independent audit; adjacent primary abstracts only.",
-        "next_step": "Hostile A32 reconstruction, certified convex discretization/duality, physical resource upper and closest-priority comparison.",
+        "basis": "Scoped complete analytic argument and actual finite diagnostics; no independent audit; adjacent primary abstracts only. A33 scoped same-model hostile reconstruction passed: local tangent lemma, one-memory compression, singular epigraph, weak compactness and finite-peak uniqueness. Not independent verification or priority clearance.",
+        "next_step": "Use exact variational law and A33 convergent SDP hierarchy; pursue priority and physical resource asymptotics.",
         "blocker": "No independent proof, comprehensive priority clearance, multi-code generalization or matching physical upper; no solver available locally.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile A32 reconstruction and certified discretization",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a33-certified-sdp-recovery",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "4fa9f0f56ce76af2e20a1669c6e30bf1a3570f05",
+        "path": "experiments/06-arithmetic-physical-predictability/A33_CERTIFIED_SDP_DISCRETIZATION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For A32 single-logical-excitation physical finite-horizon quadratic-budget recovery, construct finite outer affine SDP via cell-averaged sources and frozen port. Any outer primal/dual feasible values P,D yield continuous amplitude bracket max(0,alpha(P-e))<=c*<=min(1,D+e); scaled outer source reconstructs true moving-port one-memory control respecting original budgets. With exact optimum, gap O(sqrt h), or O(h) with peak cap, and finite SDP Slater strong duality.",
+      "scope": "Bounded H, finite port, finite T/B, vacuum-preserving one-excitation control, arbitrary finite memories. Exact arithmetic and exact finite Gram data. No infinite-dimensional dual attainment, numerical rounding implementation or general SDP solution claimed.",
+      "evidence": "Cell averaging, uniform Q perturbation and scaling dominance, affine Schur lift, finite Slater dual, supporting-plane certificate. Actual 46181 finite tests and 4 stationary benchmark meshes, source 907227929145fa899c95f2343b24794a6e26907b, output 5b0f2846b09c0e98a5f9b5363ddcbe774427362a. No general solver or interval arithmetic; no infinite witness simulation.",
+      "depends_on": [
+        "predictability.a32-exact-convex-physical-recovery"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S4: quantitative convergent physical global optimality certificates, not a relaxation or merely local pulse search; standard SDP machinery, full priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 4,
+        "leverage": 4,
+        "falsifiability": 4,
+        "confidence": "medium",
+        "basis": "Complete scoped analytic derivation, finite diagnostic receipt, stationary exact benchmark; adjacent SDP/control literature screened.",
+        "next_step": "Hostile A33 reconstruction; validated numerical solver/Gram rounding and closest priority, or physical resource asymptotic separation.",
+        "blocker": "No independent proof, full priority clearance, general solver or interval verification; original full-recovery witness remains nonconstructive.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A33 reconstruction",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11351,6 +11399,12 @@
       "to": "predictability.a28-arbitrary-timing-bv-classification",
       "type": "depends_on",
       "note": "Uses reverse emission and optimal single-excitation decoder law."
+    },
+    {
+      "from": "predictability.a33-certified-sdp-recovery",
+      "to": "predictability.a32-exact-convex-physical-recovery",
+      "type": "generalizes",
+      "note": "Finite affine SDP upper and physical reconstructed lower with uniform mesh error."
     }
   ]
 }
