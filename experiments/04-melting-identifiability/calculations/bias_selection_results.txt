@@ -1,0 +1,27 @@
+Python 3.13.5
+mu=0 L=16 bias_gap=0.07679532065 pinned_gap=0.04523703208 max_bias_KL_density=0.004821859835 pinned_KL_density=0.0708929113
+mu=0 L=64 bias_gap=0.03722961609 pinned_gap=0.01130925802 max_bias_KL_density=0.001167856025 pinned_KL_density=0.01772322783
+mu=0 L=256 bias_gap=0.01846832268 pinned_gap=0.002827314505 max_bias_KL_density=0.0002891853549 pinned_KL_density=0.004430806956
+mu=0 L=1024 bias_gap=0.009215835579 pinned_gap=0.0007068286262 max_bias_KL_density=7.207871442e-05 pinned_KL_density=0.001107701739
+mu=4 L=16 bias_gap=0.02646649744 pinned_gap=0.09316059646 max_bias_KL_density=0.001740100265 pinned_KL_density=0.3657796984
+mu=4 L=64 bias_gap=0.01237226068 pinned_gap=0.02329079405 max_bias_KL_density=0.0003967873776 pinned_KL_density=0.0914459707
+mu=4 L=256 bias_gap=0.006079103327 pinned_gap=0.005822698513 max_bias_KL_density=9.623405822e-05 pinned_KL_density=0.02286149268
+mu=4 L=1024 bias_gap=0.003026175246 pinned_gap=0.001455674628 max_bias_KL_density=2.379722396e-05 pinned_KL_density=0.005715373169
+mu=10 L=16 bias_gap=0.003908418778 pinned_gap=0.113969259 max_bias_KL_density=0.0002571431566 pinned_KL_density=0.9978003213
+mu=10 L=64 bias_gap=0.002861825798 pinned_gap=0.02774988237 max_bias_KL_density=9.082060827e-05 pinned_KL_density=0.2477944401
+mu=10 L=256 bias_gap=0.00140183924 pinned_gap=0.006937583161 max_bias_KL_density=2.207408941e-05 pinned_KL_density=0.06194859449
+mu=10 L=1024 bias_gap=0.0006972808916 pinned_gap=0.00173439579 max_bias_KL_density=5.468675713e-06 pinned_KL_density=0.01548714862
+mu=20 L=16 bias_gap=3.404750979e-05 pinned_gap=0.1249473033 max_bias_KL_density=2.491344265e-06 pinned_KL_density=2.157512798
+mu=20 L=64 bias_gap=0.0009805239425 pinned_gap=0.02880209517 max_bias_KL_density=3.108144573e-05 pinned_KL_density=0.5361081209
+mu=20 L=256 bias_gap=0.00036089517 pinned_gap=0.007382239774 max_bias_KL_density=5.662718802e-06 pinned_KL_density=0.1340434505
+mu=20 L=1024 bias_gap=0.0001794588452 pinned_gap=0.001845559617 max_bias_KL_density=1.404975258e-06 pinned_KL_density=0.03351086142
+comparisons 768 max_positive_violation 0
+Illustrative 3D conservative sufficient radius in log activity:
+L=16 finite_size=2.308025 boundary_cost=6.127425 radius=85.72611789
+L=64 finite_size=0.5509191406 boundary_cost=1.602172266 radius=21.88101023
+L=256 finite_size=0.1361303772 boundary_cost=0.4052171448 radius=5.501499207
+L=1024 finite_size=0.03393311625 boundary_cost=0.1016007806 radius=1.377377
+L=16384 finite_size=0.002118879321 boundary_cost=0.006355862069 radius=0.08612542063
+L=131072 finite_size=0.0002648457706 boundary_cost=0.0007945251883 radius=0.01076596503
+L=262144 finite_size=0.0001324223802 boundary_cost=0.0003972641096 radius=0.005382992782
+minimum_L_for_this_bound_at_radius_.01 141112 volume 2809906323516928
