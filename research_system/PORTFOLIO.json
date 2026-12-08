@@ -97,10 +97,10 @@
       "title": "Finite quantum time-reference resources for coherent detection",
       "repository": "Kajin-0/gedanken",
       "branch": "research/finite-reference-detection",
-      "observed_commit": "165a7b759d7d889407936eb0e88abf5957fe34e5",
+      "observed_commit": "5eb53b17d17a3dbb967180ecfd2038f199e5f519",
       "state": "experiments/08-finite-reference-detection/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Dimension-independent finite-error lifetime: virtual remote qubit dyadic cut bound floor(log2 N)<=4(.5-a²)(W/Delta)²/a² for arbitrary degeneracy and adaptive memory of bounded spectral width; exponential not quadratic. Narrow W<2Delta mode tradeoff sum a_t²<=1/4. S3–S4 potential M3/N2, achieved unknown; seek genuine polynomial/quadratic width upper or superquadratic witness, higher-mode leverage and closest priority audit. No manuscript.",
+      "next": "Exact narrow-span (<2Delta) adaptive detection frontier and attainable lifetime recurrence, N=1/(4a²)-ln(1/(4a²))+O(1) for weak advantage; S2–S3 M3/N2, achieved unknown. General degeneracy-independent exponential width upper and quadratic sufficient construction retained; seek genuine polynomial upper or superquadratic witness, no narrow variants or manuscript.",
       "entrypoint": "experiments/08-finite-reference-detection/HANDOFF.md"
     }
   ]
