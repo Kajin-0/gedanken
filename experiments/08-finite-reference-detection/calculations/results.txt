@@ -1,0 +1,13 @@
+start_utc 2026-12-08T20:57:09.807499+00:00
+500 exact rational multi-energy block/chi-square/variance/scope cases PASS
+164 exact binomial variance saturation cases PASS
+250 exact matched-null finite-miss boundary cases PASS
+sine ladder m=1 mean=0.0 relative excess=1
+sine ladder m=2 mean=0.5 relative excess=0.5
+sine ladder m=5 mean=2.0 relative excess=0.178571429
+sine ladder m=10 mean=4.5 relative excess=0.063856443
+sine ladder m=20 mean=9.5 relative excess=0.0196096404
+sine ladder m=50 mean=24.5 relative excess=0.00358933926
+sine ladder m=100 mean=49.5 relative excess=0.00094052211
+end_utc 2026-12-08T20:57:10.196094+00:00
+Arithmetic checks only; no experimental or detector-rate data.
