@@ -8078,8 +8078,8 @@
         "falsifiability": 3,
         "confidence": "medium",
         "basis": "Complete scoped same-agent analytical derivation, exact symbolic and sampled numerical receipts, nearest priority unresolved; no independent reconstruction or global optimum computation.",
-        "next_step": "Hostile independent-style proof reconstruction and closest-literature audit; angular-zero or direct finite-copy matching upper; test distinct models for genuine EB separation.",
-        "blocker": "No independent verification, novelty clearance, general angular-zero upper, finite-copy matching upper or practical resource analysis.",
+        "next_step": "Moving-support decomposable subclass now has genuine CPTP versus EB separation; investigate nondecomposable angular zeros, direct finite-copy matching upper and hostile audit.",
+        "blocker": "General angular-zero upper and microscopic CPTP matching upper remain open; moving support and fixed-support decompositions give distinct EB rates in scoped classes. Priority and independent verification unresolved.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Resolve a remaining scope boundary or audit the sharp theorem",
@@ -8229,6 +8229,101 @@
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile full-ball and coherent logarithmic proof audit",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "44c483579b5340feb8b5a06ef50ea1147316e377",
+        "path": "experiments/07-rank-boundary-realizability/MOVING_SUPPORT_EB_SEPARATION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "rank-boundary.moving-support-eb-obstruction",
+      "statement": "Any two source states at half-trace distance D and target states with common rank-two compression b_i P_i (rank-one P_i) impose EB error >= gamma(min b_i-D)_+/(2+gamma), gamma=1-|<q0,q1>| for target kernel unit vectors. A differentiable rotating target kernel with nonzero derivative projected onto occupied support yields sharp EB Theta(1/r) for real coherent and direct normalized-linear pure finite iid sources to quadratic rare-mark targets.",
+      "scope": "Unconditional uniform error, arbitrary normal EB channels including continuous measurements and abstention accounted as output; moving kernel along a local curve in fixed ball, positive compression mass. Finite iid sufficiently large M,r; no arbitrary source or all angular-zero claim.",
+      "evidence": "Common measurement law overlap, positive kernel effects, rank-two compression; coherent and finite product trace bounds and averaged density Taylor. Actual 1500 random common-law, 500 projector spectral, 512 finite iid, 200 PSD/rank, 24 rotating compression, 120 interleave checks; 6 scale illustrations. Remote hashes match.",
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Identifies moving occupied quantum support as a sufficient obstruction to logarithmically improved measure-prepare conversion, even arbitrary collective measurements and variable success. Benchmark literature known; exact statement priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped derivation, actual finite diagnostics and primary comparison with Holevo integral representation and Guta/Bowles/Adesso trace-norm benchmarks. No independent reconstruction.",
+        "next_step": "General angular-zero EB classification and closest priority audit.",
+        "blocker": "Sufficient condition only; no comprehensive priority or independent validation.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Characterize fixed versus moving support geometry",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "44c483579b5340feb8b5a06ef50ea1147316e377",
+        "path": "experiments/07-rank-boundary-realizability/MOVING_SUPPORT_EB_SEPARATION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "rank-boundary.sharp-nonsos-quantum-eb-separation",
+      "statement": "For non-SOS quadratic F=H+G, H strictly angular-positive on fixed support and G linear Gram SOS, real coherent input admits sharp CPTP Theta(1/(r log r)); if rotating-kernel criterion holds, EB Theta(1/r), so delta_CPTP/delta_EB=Theta(1/log r)->0. Explicit rank-four 6-level target regularized Choi H_delta direct_sum uu^T, also arbitrary invertible congruence mixing. Separate fixed-support projected-control sums give EB O(1/(r log r)).",
+      "scope": "Fixed real coherent controls and ball, finite mark space; decomposition assumed, not universal. Both errors nonzero and vanish in separated class. No microscopic matching CPTP upper, optimal constants or empirical performance claim.",
+      "evidence": "Previous sharp logarithmic arbitrary-channel converse and strict-positive EB upper; passive coherent split, exact SOS conversion, independent ordered Poisson superposition; standalone rotating-kernel EB lower. Explicit finite two-setting measurable lower and diagnostics in same proof. No independent verification.",
+      "depends_on": [
+        "rank-boundary.moving-support-eb-obstruction",
+        "rank-boundary.sharp-log-coherent-eb-conversion"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Genuine asymptotic CPTP-versus-all-EB separation with both optimal errors nonzero, and geometric/decomposition boundary. S5 broader classification remains hypothetical; familiar pure transfer and benchmarks not novelty claims.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped reduction to prior candidate sharp-log theorem and new standalone EB witness; numerical diagnostics corroborate ingredients not optimality. Closest priority incomplete.",
+        "next_step": "Audit previous log theorem and this proof; investigate nondecomposable angular-zero cases or direct finite iid upper.",
+        "blocker": "Previous sharp-log theorem M3, no independent proof or full priority; scope does not cover arbitrary angular zeros.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Broader conversion classification or audit",
           "horizon": "next bounded research cycle; duration unknown",
           "rationale": "No calibrated outcome data."
         },
@@ -9601,6 +9696,24 @@
       "to": "predictability.a24-sector-passive-spectral-law",
       "type": "restricts",
       "note": "Lossless coherent feedback invalidates uniform energy-only estimate; cumulative port action may diverge."
+    },
+    {
+      "from": "rank-boundary.sharp-nonsos-quantum-eb-separation",
+      "to": "rank-boundary.moving-support-eb-obstruction",
+      "type": "depends_on",
+      "note": "Moving-kernel EB lower is independent of the sharp-log arbitrary-channel argument."
+    },
+    {
+      "from": "rank-boundary.sharp-nonsos-quantum-eb-separation",
+      "to": "rank-boundary.sharp-log-coherent-eb-conversion",
+      "type": "depends_on",
+      "note": "Uses all-non-SOS lower and positive-support upper in a split synthesis; extends sharp CPTP order to a decomposable angular-zero class."
+    },
+    {
+      "from": "rank-boundary.moving-support-eb-obstruction",
+      "to": "rank-boundary.faithful-source-overhead",
+      "type": "analogizes",
+      "note": "Inverse-overhead EB penalty from moving support differs from earlier faithful-input arbitrary-channel vacuum-positivity obstruction."
     }
   ]
 }
