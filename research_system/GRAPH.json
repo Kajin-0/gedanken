@@ -5930,6 +5930,101 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a14-outgoing-mode-erasure",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "7c372205efcf7796dce826afb3730d42855dbaf2",
+        "path": "experiments/06-arithmetic-physical-predictability/A14_OUTGOING_MODE_ERASURE.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For clean homogeneous half-line chain after uncontrolled boundary-qubit storage time t, any fixed finite head region and arbitrary post-storage local controls with local ancillas have output channel asymptotically close to a constant channel uniformly over all finite recovery durations. F_e<=1/4+o(1), halfdiamond from id>=3/4-o(1). Proof uses outgoing mode norm limit, tail CAR factorization and integrable boundary amplitude.",
+      "scope": "Clean half-line, fixed L, vacuum plus one excitation at storage, free tail and fixed link, arbitrary finite local dilation only after storage; no global information destruction, no direct tail access or logical bypass. Homogeneous label is null event in iid disorder.",
+      "evidence": "A14 analytic derivation and 469 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.",
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Candidate control-independent operational irreversibility from reversible scattering, stronger than passive recurrence or finite-duration obstruction; established scattering ingredients, originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof, finite diagnostics, primary literature at abstract/excerpt level; closest full priority audit incomplete.",
+        "next_step": "Audit closest open-system scattering/control limits and generalize only with verified outgoing-mode conditions.",
+        "blocker": "No full priority audit, independent proof or typical iid implication.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit closest open-system scattering/control limits and generalize only with verified outgoing-mode conditions.",
+          "horizon": "next bounded research cycle",
+          "rationale": "Requires separate proof and prior-art comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a14-rare-prefix-error-floor",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "7c372205efcf7796dce826afb3730d42855dbaf2",
+        "path": "experiments/06-arithmetic-physical-predictability/A14_OUTGOING_MODE_ERASURE.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "In iid binary half-line chain, after sufficiently large fixed uncontrolled storage t, any fixed head L and finite recovery deadline R give annealed infidelity and halfdiamond error >=(1-p)^n/2, n=L+1+max(1,ceil(8e pi J(t+R)),ceil(log2(max(1,32(2pi J)^2(1+t+R)^2)))). This excludes exact finite-deadline recovery and yields logarithmic accuracy-time necessity at fixed t.",
+      "scope": "A12 local recovery protocol, iid static labels, clean-prefix event, fixed tail coupling. No claim error floor uniform in R, typical iid localization erasure, or impossibility of annealed approximate recovery with unbounded finite duration.",
+      "evidence": "A14 analytic derivation and 469 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.",
+      "depends_on": [
+        "predictability.a14-outgoing-mode-erasure",
+        "predictability.a12-coupled-tail-recovery-duration"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Positive-measure rare-prefix consequence of deterministic clean erasure; establishes a pointwise finite-deadline obstruction without spectral recurrence density assumptions.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent proof, finite diagnostics, primary literature at abstract/excerpt level; closest full priority audit incomplete.",
+        "next_step": "Determine whether actual iid approximate recovery is attainable or prove stronger probabilistic obstruction.",
+        "blocker": "Rare-prefix floor decays with deadline; originality and independent verification open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine whether actual iid approximate recovery is attainable or prove stronger probabilistic obstruction.",
+          "horizon": "next bounded research cycle",
+          "rationale": "Requires separate proof and prior-art comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -6904,6 +6999,24 @@
       "to": "melting.coulomb-computability",
       "type": "depends_on",
       "note": "Reported proof uses predecessor result; not independent certification."
+    },
+    {
+      "from": "predictability.a14-rare-prefix-error-floor",
+      "to": "predictability.a14-outgoing-mode-erasure",
+      "type": "depends_on",
+      "note": "Clean outgoing-mode obstruction transfers to positive-probability prefixes using deterministic finite-horizon cut bound."
+    },
+    {
+      "from": "predictability.a14-rare-prefix-error-floor",
+      "to": "predictability.a12-coupled-tail-recovery-duration",
+      "type": "depends_on",
+      "note": "Uses A12 control-independent interaction-frame cut identity, replacing localization estimate with finite-hop Dyson bound."
+    },
+    {
+      "from": "predictability.a14-outgoing-mode-erasure",
+      "to": "thermalization.interacting-remote-erasure",
+      "type": "analogizes",
+      "note": "Different mechanisms of inaccessible local information: reversible escape in free clean tail versus actual remote depolarization in interacting model. No proof transfer or general equilibration claim."
     }
   ]
 }
