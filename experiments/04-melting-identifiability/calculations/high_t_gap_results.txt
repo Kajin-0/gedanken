@@ -1,0 +1,7 @@
+Python 3.13.5 start UTC 2026-12-08T17:33:11.003257+00:00
+I0 lower/upper (rounded) 1.010025027795146 1.010025027795146 exact width 7.594817909917615e-30
+limiting gap interval (rounded) 0.009974972204854165 0.009974972204854165
+illustrative upper 2.01054995426 stipulated baseline lower 1.999 gap (no packing computed) 0.00845004574015
+finite-spectrum exact checks 16
+line-average quadrature checks 54 max positive violation 0.0
+end UTC 2026-12-08T17:33:11.064973+00:00
