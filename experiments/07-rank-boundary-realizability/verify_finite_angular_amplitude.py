@@ -47,7 +47,7 @@ checks=0;worst=0.
 for _ in range(1000):
  y,z=rng.uniform(-.2,.2,2); x=1.
  F=np.array([[x*x+z*z,-x*y,-x*z],[-x*y,y*y+x*x,-y*z],[-x*z,-y*z,z*z+y*y]])
- A=F[:2,:2]; C=F[2,:2]; ev,U=np.linalg.eigh(A); sq=(U*np.sqrt(ev))@U.T; inv=(U/np.sqrt(ev))@U.T
+ A=F[:2,:2]; C=F[2:,:2]; ev,U=np.linalg.eigh(A); sq=(U*np.sqrt(ev))@U.T; inv=(U/np.sqrt(ev))@U.T
  L=np.zeros((3,4)); L[:2,:2]=sq; L[2,:2]=C@inv; L[2,2:]=[y*np.sqrt(1-3*z*z+y*y*z*z),z*z]/np.sqrt(np.linalg.det(A))
  err=np.linalg.norm(L@L.T-F);worst=max(worst,err);assert err<1e-12
  checks+=1
