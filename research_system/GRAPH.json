@@ -7067,6 +7067,52 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.thermal-moment-hierarchy",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "9ed9e9e68d48fd140cebceac3dbf675358806ba7",
+        "path": "experiments/07-rank-boundary-realizability/THERMAL_MOMENT_HIERARCHY_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For every m>=0, two finite faithful scalar thermal Gaussian displacement experiments exist with identical SLD and RLD information and normalized commutator moments through degree 2m+1, distinct at 2m+2. Explicit Lagrange signed weights yield quantum affinity coefficients a<b and arbitrary-CPTP uniform half-trace deficiency from A to B at least [exp(-a L²)-exp(-b L²)]²/8>0 for any allowed L>0.",
+      "scope": "Faithful product thermal modes, one real displacement parameter on fixed [-R,R], unrestricted finite mode counts; does not rely on shared-control LMI. Not optimal error, reverse-direction no-go, all-metric equivalence, or fixed-dimension impossibility.",
+      "evidence": "Analytic interpolation and strict divided-difference sign, thermal affinity formula, Petz DPI and Powers-Stormer; exact rational checks m=0..8 and Decimal100 numerical examples, executed hashes verified.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Explicit arbitrarily deep matching hierarchy with finite operational error certificate, but standard interpolation and information-theoretic ingredients; does not inherit S4–S5 parent rating.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped same-agent analytic proof and actual exact-rational diagnostics. Prior sufficiency, Gaussian affinity and DPI literature identified; precise joint construction novelty not cleared.",
+        "next_step": "Avoid routine hierarchy variants; microscopic LAN transfer or witnesses sensitive to odd symplectic orientation and noncommuting marks.",
+        "blocker": "Independent proof and comprehensive priority review absent; numerical lower bounds not interval-certified or optimal.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Microscopic operational transfer or new witness",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
