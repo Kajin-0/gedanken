@@ -97,10 +97,10 @@
       "title": "Finite quantum time-reference resources for coherent detection",
       "repository": "Kajin-0/gedanken",
       "branch": "research/finite-reference-detection",
-      "observed_commit": "061c682fbb39d4944ccfb5f24872ec010f79a33b",
+      "observed_commit": "306929895f1aa59aef2b6658d179d45bdb878b01",
       "state": "experiments/08-finite-reference-detection/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Sharp one-step QFI consumption under arbitrary covariant zero-miss instruments, adaptive all-null lifetime bound, binomial equality and fixed-b linear lifetime exponent; S3–S4 potential M3/N2, achieved unknown. Finite-miss bound may vanish; next rigorous fixed-error decrement or counterexample, repeated lifetime coefficient and closest proof-level priority. No manuscript.",
+      "next": "Fixed-error indefinite null-history detection with growing ladder and exactly preserved SLD QFI, O(sqrt N) sufficient preallocated span, strict entropy-asymmetry loss and compact fixed-apparatus lifetime. Strong catalytic/no-broadcast prior, S2–S3 M3/N2; prior zero-miss S3–S4 preserved. Next universal fixed-span lifetime modulus or counterexample, joint vanishing-error regime. No manuscript.",
       "entrypoint": "experiments/08-finite-reference-detection/HANDOFF.md"
     }
   ]
