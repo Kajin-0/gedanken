@@ -7847,6 +7847,108 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a23-fixed-hopping-local-obstruction",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "e449cfd6c1b265a59fb5fcd7931bd2f375eac0ce",
+        "path": "experiments/06-arithmetic-physical-predictability/A23_FIXED_HOPPING_GENERIC_RECOVERY_OSCILLATIONS.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For all J>0 and delta in (0,J], every finite clean prefix of a binary onsite chain v_n in {0,delta} with constant hopping J admits pure SC and pure point completions. Clean chain late unrestricted Bell fidelity is 1/4; singular completions have F_inf(t)=1 at every finite t. At fixed sufficiently late t0 and any finite R, an SC or PP completion can make F_R(t0)<=1/4+epsilon. No uniform deadline across models, and asymptotic fidelity discontinuous at clean H in operator norm as delta->0.",
+      "scope": "Boundary qubit, known H, arbitrary finite post-storage control of fixed head, free quadratic tail/link; fixed hopping exactly J. No joint prescribed spectral dimension or Frostman bound, no pure AC density in arbitrary binary cylinders.",
+      "evidence": "A23 analytic proof and 540 executed finite diagnostics, source 71551a17ada81db2975bff7bbb2ad376204a89e4 matching remote blob; no independent proof, infinite-chain simulation or CI.",
+      "depends_on": [
+        "predictability.a22-exact-prefix-reversibility-nonidentifiability",
+        "predictability.a22-no-uniform-singular-recovery-deadline",
+        "predictability.a15-spectral-weight-recovery-law",
+        "predictability.a19-finite-code-spectral-loss"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Eliminates weak physical links as explanation for exact-prefix certification obstruction and fixed-time nonuniformity.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Bernoulli localization and Wonderland genericity established; operational application candidate.",
+        "next_step": "Unrestricted-duration AC erasure without integrable tail amplitude or explicit counterexample; structural robustness and adversarial A19–A23 priority audit.",
+        "blocker": "No fixed SC dimension, independent reconstruction or full novelty audit.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Unrestricted-duration AC erasure without integrable tail amplitude or explicit counterexample; structural robustness and adversarial A19–A23 priority audit.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires new proof or closest prior comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a23-single-model-schedule-oscillations",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "e449cfd6c1b265a59fb5fcd7931bd2f375eac0ce",
+        "path": "experiments/06-arithmetic-physical-predictability/A23_FIXED_HOPPING_GENERIC_RECOVERY_OSCILLATIONS.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For each prescribed finite deadline sequence R(T), T integer, and constant hopping binary onsite class 0<delta<=J, a residual set of purely SC H has F_inf(t)=1 at every finite t but liminf_T sup_[T,2T] F_R(T)(t)<=b_delta, where b_delta=f(min(1,(1+sqrt(2/(3pi)))²(delta/J)^(6/7))), f(q)=(1+sqrt q)^2/4. If R(T)->infty, residual set also has limsup_T inf_[T,2T] F_R(T)(t)=1. Thus whole arbitrarily late windows exhibit oscillating recovery fidelity with prescribed arbitrarily fast diverging deadlines. b_delta->1/4 in weak-disorder limit.",
+      "scope": "Single fixed H per prescribed schedule or countable schedule family, pure SC, constant hopping J, arbitrary deterministic finite local head recovery, known H; Baire-category generic not probabilistic typical, no fixed dimension or efficient constructive model, no simultaneous all-schedule claim.",
+      "evidence": "A23 analytic proof and 540 executed finite diagnostics, source 71551a17ada81db2975bff7bbb2ad376204a89e4 matching remote blob; no independent proof, infinite-chain simulation or CI.",
+      "depends_on": [
+        "predictability.a23-fixed-hopping-local-obstruction",
+        "predictability.a19-finite-code-spectral-loss",
+        "predictability.a15-resonant-point-spectrum-capture",
+        "predictability.a21-spectral-dimension-deadline"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Moves model-varying nonuniformity to a single Hamiltonian with arbitrarily late whole-window recovery failure and success, even under fixed positive hopping.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Open dense cylinder construction, finite-cone continuity, separated-projection weak-disorder ceiling; Simon Wonderland, Anderson and generic transport results explicitly prior.",
+        "next_step": "Unrestricted-duration AC erasure without integrable tail amplitude or explicit counterexample; structural robustness and adversarial A19–A23 priority audit.",
+        "blocker": "Residual SC spectra need not have quantitative spectral concentration. Priority in generic quantum dynamics and independent reconstruction unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Unrestricted-duration AC erasure without integrable tail amplitude or explicit counterexample; structural robustness and adversarial A19–A23 priority audit.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires new proof or closest prior comparison."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -9133,6 +9235,36 @@
       "to": "predictability.a22-constructive-fractal-recovery",
       "type": "restricts",
       "note": "No uniform rate based only on Frostman dimension/concentration, consistent with upper depending on tube content."
+    },
+    {
+      "from": "predictability.a23-fixed-hopping-local-obstruction",
+      "to": "predictability.a22-no-uniform-singular-recovery-deadline",
+      "type": "generalizes",
+      "note": "Fixed positive hopping obstruction, but does not retain A22 common prescribed spectral dimension."
+    },
+    {
+      "from": "predictability.a23-fixed-hopping-local-obstruction",
+      "to": "predictability.a22-exact-prefix-reversibility-nonidentifiability",
+      "type": "restricts",
+      "note": "Exact clean-prefix ambiguity under binary fixed-hopping constraint."
+    },
+    {
+      "from": "predictability.a23-single-model-schedule-oscillations",
+      "to": "predictability.a23-fixed-hopping-local-obstruction",
+      "type": "depends_on",
+      "note": "Dense singular references and clean-tail comparisons under fixed hopping."
+    },
+    {
+      "from": "predictability.a23-single-model-schedule-oscillations",
+      "to": "predictability.a21-spectral-dimension-deadline",
+      "type": "depends_on",
+      "note": "Finite-cone estimate ensures uniform window continuity in prefix topology."
+    },
+    {
+      "from": "predictability.a23-single-model-schedule-oscillations",
+      "to": "predictability.a15-resonant-point-spectrum-capture",
+      "type": "depends_on",
+      "note": "Pure point dense references give uniformly high windows once deadline diverges."
     }
   ]
 }
