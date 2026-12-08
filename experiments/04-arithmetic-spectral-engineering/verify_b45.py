@@ -48,7 +48,7 @@ for n in (2,4,6,8):
  norm=lambda A:svdvals(A)[0] if A.size else 0.
  comp=[]; leak=[]; liftleak=[]; cerror=0.
  for t in (0.,.23,.51,.9):
-  C=expm(1j*t*h); H=quartic(4,n,C); B=quartic(2,n,C[:2]); G=quartic(4,n,V@C[:2])
+  C=expm(1j*t*h); H=quartic(4,n,C); B=quartic(2,n,C[:2]); G=quartic(4,n,V@C[:2]);
   # ids are ordered identically to the two-mode number basis
   cerror=max(cerror,norm(P.conj().T@H@P-B),norm(P.conj().T@G@P-B));comp.append(B)
   leak.append(norm(H@P-P@B));liftleak.append(norm(G@P-P@B))
