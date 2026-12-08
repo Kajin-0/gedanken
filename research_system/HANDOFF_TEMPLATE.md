@@ -1,0 +1,18 @@
+# Active research handoff
+Updated: YYYY-MM-DD HH:MM TZ (actual timestamp; do not invent)
+Campaign ID / repository / branch:
+Observed HEAD (at start) / latest verified remote commit (if known):
+Task ID / role / status (open, blocked, complete, parked):
+Question and significance (2-4 sentences):
+Exact scope, assumptions and definitions:
+Last established result (claim IDs + source references; distinguish reported from checked):
+Changes since previous handoff (positive and negative):
+Load-bearing evidence (proof path; command, version, source hash, raw output path, exit status, timestamp; mark missing/not run):
+Unresolved objections, novelty collisions and known failures:
+Next decisive action (exact file/command/equation + expected falsifier):
+Alternatives (advance, backtrack, spin-off, synthesize) and selection rationale:
+Stop/pivot criterion and allowed budget:
+Recovery read order (only necessary files, pinned refs when needed):
+Remote verification or local-only limitation:
+
+Keep concise (target <=1000 tokens). Use pointers rather than duplicating full proofs. A commit cannot contain its own SHA; record the verified resulting commit in the next handoff or external receipt, not a fabricated self-reference. Update after meaningful work and before switching contexts. Preserve older logs.
