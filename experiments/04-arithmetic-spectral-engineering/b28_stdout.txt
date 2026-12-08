@@ -1,0 +1,8 @@
+Reduced common-noise SDE, not exact finite spin or independent noise simulation; paths 8192 steps 2048
+deterministic dark 2.0380073496861772e-13 cubic finite difference 0.17412077953364752
+Euler baseline -0.00022560165620534123
+h=0.04 real_rms=0.022958625 imag_rms=0.11019355 real/h=0.573966 imag/sqrt(h)=0.550968
+h=0.02 real_rms=0.011365647 imag_rms=0.077795558 real/h=0.568282 imag/sqrt(h)=0.550098
+h=0.01 real_rms=0.0057650903 imag_rms=0.055375699 real/h=0.576509 imag/sqrt(h)=0.553757
+h=0.005 real_rms=0.0028975125 imag_rms=0.038979246 real/h=0.579503 imag/sqrt(h)=0.55125
+PASS four loose scaling checks; no convergence certification
