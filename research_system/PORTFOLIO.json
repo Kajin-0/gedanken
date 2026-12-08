@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "d5ef3f08729d42f455808ca7ef820d4f8f26de3a",
+      "observed_commit": "b8ad62703f5f21074095c6bfca43451866e088e9",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A31 causal Hardy lower: quadratic effort diverges at fixed delay as fidelity->1; log at t=0, stretched exponential in sqrt(log inverse infidelity) at fixed t>0, exact joint bound. Relaxed source matching orders only, physical upper open. Conditional S4 M3/N2, A30 scoped M4 same-model audit. Next hostile A31 proof, bounded-suffix upper/gap and priority; no manuscript.",
+      "next": "A32 exact convex physical recovery for one logical excitation, one-memory sufficiency, minimum local generator norm via projected tangent and pseudoinverse, finite-horizon attained quadratic optimum; locally reciprocal-integrable interval gives strict peak-capped near-perfect gap even at zero delay. Conditional S4–S5 M3/N2; A31 scoped M4 audit. Next hostile A32 reconstruction, convex dual/certified discretization and closest-priority audit; matching physical upper still open; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {

@@ -9640,7 +9640,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For any bounded H with nonzero AC measure at a single port, vacuum/boundary qubit Bell fidelity approaching 1 requires divergent quadratic control cost even at fixed t: at least logarithmic in inverse infidelity for t>=0, and stretched exponential in sqrt(log inverse infidelity) for fixed t>0. Explicit harmonic-measure delay–accuracy bound. Relaxed causal source energy has matching orders for bounded pure AC compact support, by rational Taylor synthesis, without physical bounded-suffix constraint.",
       "scope": "Single-port boundary code, vacuum-fixing excitation-preserving finite-duration continuous local generator, arbitrary finite memories and decoder. Physical lower only, relaxed source upper not a physical protocol. No uniform fixed-error late-time exponential claim, or matching physical duration bound.",
-      "evidence": "Reverse source, Plancherel, Poisson-Jensen, conditional Jensen, rational Taylor synthesis. Primary Olevskii proof text rechecked, screenshot failed. Actual 9705 finite diagnostics, source 14deed5752f5b36f03235a5802eec83ea4180039, raw output 9dbb0dd7a43d2fa3aa677f41cc3cce6ccd230a23. No physical synthesis or infinite witness simulation.",
+      "evidence": "Reverse source, Plancherel, Poisson-Jensen, conditional Jensen, rational Taylor synthesis. Primary Olevskii proof text rechecked, screenshot failed. Actual 9705 finite diagnostics, source 14deed5752f5b36f03235a5802eec83ea4180039, raw output 9dbb0dd7a43d2fa3aa677f41cc3cce6ccd230a23. No physical synthesis or infinite witness simulation. A32 sec1 records scoped hostile reconstruction at b8ad62703f5f21074095c6bfca43451866e088e9.",
       "depends_on": [
         "predictability.a30-sharp-lp-control-resource-threshold",
         "predictability.a28-arbitrary-timing-bv-classification"
@@ -9653,18 +9653,68 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete scoped analytic derivation with finite diagnostic receipt; adjacent causal extrapolation/analytic continuation literature screened, full priority not cleared.",
-        "next_step": "Hostile A31 reconstruction; bounded-suffix physical upper or strict gap, closest-priority comparison.",
+        "basis": "Complete scoped analytic derivation with finite diagnostic receipt; adjacent causal extrapolation/analytic continuation literature screened, full priority not cleared. A32 scoped same-model hostile reconstruction passed: Poisson-Jensen constants, delay-accuracy balance, causal rational Taylor upper and finite-support truncation. Physical upper still open; no independent proof or priority clearance.",
+        "next_step": "Use exact A32 physical convex cost; seek matching physical upper or quantitative gap.",
         "blocker": "Physical upper remains open; no independent proof, explicit infinite witness or comprehensive priority clearance.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile A31 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a32-exact-convex-physical-recovery",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "b8ad62703f5f21074095c6bfca43451866e088e9",
+        "path": "experiments/06-arithmetic-physical-predictability/A32_EXACT_CONVEX_PHYSICAL_RECOVERY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For vacuum plus one logical excitation and arbitrary finite port, one reusable memory mode exactly suffices for optimal decoded fidelity under any common pointwise generator norm budget, preserving duration and reverse chain path. With realified x=E_u* S, q=1-||S_perp||², Q=qI-xx^T, exact local minimum squared norm k²=d^T Q^+d on range(Q), infinity otherwise, equals convex supremum over test vectors. Therefore finite-horizon physical quadratic and peak constrained recovery is an exact convex optimization, with attained optimum in measurable class. Finite peak obstruction for reciprocal-integrable AC interval even at zero delay and unlimited duration.",
+      "scope": "Single logical excitation, bounded H, finite port, vacuum-preserving local Hermitian generator, arbitrary memory-only decoder, measurable integrable controls; no multi-logical excitation or restricted hardware claim. Peak obstruction single-port boundary code. Matching physical quadratic upper on full-recovery witness remains open.",
+      "evidence": "Projected tangent minimum norm, norm compression, singular pseudoinverse epigraph, convexity, weak compactness; weak-* causal limit and Schwarz reflection. Actual 42000 finite diagnostics, source 584e5f2032fefdee5e020d00cee15c12fdbf1129, raw output fa577afd10ea80a80378e07e5fb70270c13e9ee9. No convex solver or physical global numerical optimization; prior art abstracts screened.",
+      "depends_on": [
+        "predictability.a31-causal-quadratic-accuracy-bounds",
+        "predictability.a30-sharp-lp-control-resource-threshold",
+        "predictability.a28-arbitrary-timing-bv-classification"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: exact global physical recovery variational law and ancillary compression, converts a special nonlinear quantum optimal-control problem to convex optimization without relaxation; known prescribed tangent control and convex control literature require full priority comparison.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 4,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped complete analytic argument and actual finite diagnostics; no independent audit; adjacent primary abstracts only.",
+        "next_step": "Hostile A32 reconstruction, certified convex discretization/duality, physical resource upper and closest-priority comparison.",
+        "blocker": "No independent proof, comprehensive priority clearance, multi-code generalization or matching physical upper; no solver available locally.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A32 reconstruction and certified discretization",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11283,6 +11333,24 @@
       "to": "predictability.a28-arbitrary-timing-bv-classification",
       "type": "depends_on",
       "note": "Uses exact decoder Bell upper and reverse capture geometry."
+    },
+    {
+      "from": "predictability.a32-exact-convex-physical-recovery",
+      "to": "predictability.a31-causal-quadratic-accuracy-bounds",
+      "type": "generalizes",
+      "note": "Exact physical variational formulation separates bounded causal path from relaxed source."
+    },
+    {
+      "from": "predictability.a32-exact-convex-physical-recovery",
+      "to": "predictability.a30-sharp-lp-control-resource-threshold",
+      "type": "generalizes",
+      "note": "Exact minimum pointwise generator norm, ancillary compression, finite-peak obstruction."
+    },
+    {
+      "from": "predictability.a32-exact-convex-physical-recovery",
+      "to": "predictability.a28-arbitrary-timing-bv-classification",
+      "type": "depends_on",
+      "note": "Uses reverse emission and optimal single-excitation decoder law."
     }
   ]
 }
