@@ -1,0 +1,26 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+phase coefficient C=0.208260137726, return time=2.22144146908, critical M/sqrt(N)=3.88393417
+critical N=256 M=62 density=0.2421875 phase=3.07671813 return_prob=0.911646145 D=0.998366666 asymptote_error=0.060497962
+critical N=1024 M=124 density=0.12109375 phase=3.10193713 return_prob=0.960022904 D=0.999504463 asymptote_error=0.0284565315
+critical N=4096 M=249 density=0.0607910156 phase=3.13976563 return_prob=0.980968961 D=0.999970722 asymptote_error=0.0138968711
+critical N=16384 M=497 density=0.0303344727 phase=3.13346088 return_prob=0.990857975 D=0.999975863 asymptote_error=0.00677341681
+critical N=65536 M=994 density=0.0151672363 phase=3.13661961 return_prob=0.995509911 D=0.999992413 asymptote_error=0.00335265107
+subcritical N=256 M=4 D=0.00488571602 bound=0.154212569
+subcritical N=4096 M=8 D=0.00142372907 bound=0.0385531422
+subcritical N=65536 M=16 D=0.000381336699 bound=0.00963828555
+phase-window N=4096 M=64 D=0.102314115 ideal_Kerr_D=0.102323633
+phase-window N=4096 M=128 D=0.401368963 ideal_Kerr_D=0.401602706
+Kerr-window N=4096 M=147 phase=1.09123024 asymptote_error=0.00281163373
+phase-window N=65536 M=256 D=0.103533684 ideal_Kerr_D=0.103537426
+phase-window N=65536 M=512 D=0.403772987 ideal_Kerr_D=0.403836597
+Kerr-window N=65536 M=776 phase=1.91112742 asymptote_error=0.00159167359
+mean budget=1 N=1024: coherent_D_lower*N^1/4=1.00123027 number_D*sqrt(N)=0.257936636
+mean budget=1 N=4096: coherent_D_lower*N^1/4=1.00706508 number_D*sqrt(N)=0.257020587
+mean budget=1 N=65536: coherent_D_lower*N^1/4=1.01332059 number_D*sqrt(N)=0.257543318
+inhomogeneous M=1 leakage_norm=0 beta=0.214081347 field_D=0 bound=0.0224571033
+inhomogeneous M=2 leakage_norm=0.509795795 beta=0.509795795 field_D=0.0199762954 bound=0.127346959
+inhomogeneous M=3 leakage_norm=1.11055424 beta=1.17792065 field_D=0.0657652347 bound=0.679873558
+sum rule a=0.5 spectral=0.0745164848 commutator=0.0745164848 bound=0.45 chi_i=0.0332777074
+sum rule a=0.25 spectral=0.00234363756 commutator=0.00234363756 bound=0.0140625 chi_i=0.000464154953
+sum rule a=0.125 spectral=7.32421682e-05 commutator=7.32421682e-05 bound=0.000439453125 chi_i=4.94873656e-06
+PASS 5 critical, 3 subcritical, 6 Kerr-window, 3 mean-budget, 3 inhomogeneous and 3 sum-rule diagnostics
