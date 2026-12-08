@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "chains": 400,
+  "checks": 5600,
+  "maxQuadraticFormError": 4.163336342344337e-17,
+  "maxSampledOutputNorm": 0.21460769690478093,
+  "operatorNormCeiling": 0.25,
+  "maxDifferenceRowBoundRatio": 0.9796803598672685,
+  "minBondBoundRatio": 1,
+  "scope": "finite synthetic tridiagonal splice checks; not a simulation or construction of the Olevskii weight"
+}
