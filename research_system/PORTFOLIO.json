@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "a09f6b9428babe287e1be19a12956cc0165039b9",
+      "observed_commit": "7eb812df30b66b14fc937a32f737cf5a226b1d60",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Real coherent non-SOS overhead exact polynomial exponent one (logarithmic gap), no phase dephasing, direct normalized linear pure iid analogue; concurrent sharp high-contact restricted-path rate preserved. Seek log-free lower or coherent improvement, or pivot to full-ball high-contact/closest singular priority. No routine variants or manuscript.",
+      "next": "Sharp coherent and EB Theta(1/(r log r)) for strictly angular-positive non-SOS quadratic marks; stronger arbitrary CPTP lower includes angular zeros and normalized linear pure finite iid. Inverse-r converse false in coherent subclass; no asymptotic EB separation there. Hostile audit, priority, matching angular-zero or finite iid upper; no manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     },
     {

@@ -8030,11 +8030,59 @@
         "falsifiability": 3,
         "confidence": "medium",
         "basis": "Scoped same-model analytical derivation and actual finite diagnostics, literature search on coherent conversion and Bernstein inequalities, no independent reconstruction.",
-        "next_step": "Seek log-free lower or coherent converter improving inverse overhead; weighted Bernstein or analytic continuation only with substantive gain, otherwise pivot.",
-        "blocker": "Exact logarithmic factor and closest priority unresolved; no general pure-source claim.",
+        "next_step": "Sharp logarithmic rate resolved for strictly angular-positive coherent subclass; see rank-boundary.sharp-log-coherent-eb-conversion. Remaining matching upper for angular zeros and finite iid.",
+        "blocker": "Broader exact logarithmic rate outside strictly positive coherent subclass and closest priority unresolved; no general pure-source claim.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Resolve logarithmic gap or demonstrate coherent advantage",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "rank-boundary.sharp-log-coherent-eb-conversion",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "7eb812df30b66b14fc937a32f737cf5a226b1d60",
+        "path": "experiments/07-rank-boundary-realizability/SHARP_LOG_COHERENT_EB_CONVERSION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For real coherent source |sqrt(r)u> and fixed strictly angular-positive homogeneous quadratic non-SOS F, on any fixed positive-radius ball, both optimal arbitrary CPTP and entanglement-breaking uniform half-trace deficiencies to ordered marked Poisson Pi_F are Theta(1/(r log r)). Arbitrary-channel lower extends to every non-SOS F and exact normalized-linear pure finite iid source to block-diagonal quadratic iid target.",
+      "scope": "Finite d, mark space, fixed R; angular positivity (possibly on fixed common support) required for matching EB upper; no auxiliary resource, conditional-only metric, or full complex coherent parameter claim. Microscopic matching upper and angular-zero upper unresolved. No asymptotic order separation between CPTP and EB in proved class; constant-factor advantage unresolved.",
+      "evidence": "Normalized analytic amplitude on expanding Bernstein ellipse, polynomial division, non-SOS Gram gap. Explicit independent gate, momentum-filtered rare successful homodyne, failure vacuum, signed Laplacian debiasing with PSD repair and factorial tails. Executed two exact filter constants, 20 FFT/filter checks, 4812 ellipse checks, 160 Laplacian checks and six scale illustrations; remote exact hashes verified.",
+      "depends_on": [
+        "rank-boundary.real-coherent-nonsos-overhead"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Resolves exact logarithmic law and rejects inverse-r lower conjecture for strictly positive non-SOS class; deterministic EB attains order, so sub-inverse-r performance alone does not establish coherence advantage. Broader applicability and priority not settled.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped same-agent analytical derivation, exact symbolic and sampled numerical receipts, nearest priority unresolved; no independent reconstruction or global optimum computation.",
+        "next_step": "Hostile independent-style proof reconstruction and closest-literature audit; angular-zero or direct finite-copy matching upper; test distinct models for genuine EB separation.",
+        "blocker": "No independent verification, novelty clearance, general angular-zero upper, finite-copy matching upper or practical resource analysis.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve a remaining scope boundary or audit the sharp theorem",
           "horizon": "next bounded research cycle; duration unknown",
           "rationale": "No calibrated forecast."
         },
@@ -9377,6 +9425,18 @@
       "to": "rank-boundary.faithful-source-overhead",
       "type": "analogizes",
       "note": "Complementary pure identifiable source, same polynomial exponent but logarithmic gap; shared averaged-state upper mechanism."
+    },
+    {
+      "from": "rank-boundary.sharp-log-coherent-eb-conversion",
+      "to": "rank-boundary.real-coherent-nonsos-overhead",
+      "type": "generalizes",
+      "note": "Sharp logarithmic lower for all prior source/target scope and matching deterministic EB upper for strictly positive coherent subclass; angular-zero and finite iid upper not strengthened."
+    },
+    {
+      "from": "rank-boundary.sharp-log-coherent-eb-conversion",
+      "to": "rank-boundary.choi-precision-obstruction",
+      "type": "implies",
+      "note": "Strictly angular-positive regularized non-SOS Choi example now has sharp coherent and EB rate; no inverse-r lower or asymptotic EB separation in that model."
     }
   ]
 }
