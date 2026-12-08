@@ -30,4 +30,22 @@ if __name__ == "__main__":
     g["claims"][0].update(status="invalidated")
     assert validate(P, g)[3] == ["a"]
     print("PASS analogy does not propagate invalidity")
-    print("8 adversarial structural checks passed")
+    sig = dict(potential=6, achieved=None, rationale="Landmark target; proof incomplete", assessed_on="2026-12-08")
+    g = deepcopy(G)
+    g["claims"][0]["significance"] = sig.copy()
+    assert validate(P, g) == (1, 3, 1, [])
+    print("PASS optional significance; unknown achievement")
+    g["claims"][0]["significance"].update(achieved=2)
+    assert validate(P, g) == (1, 3, 1, [])
+    print("PASS separate achieved tier")
+    for key, value, msg in [
+        ("potential", 7, "invalid potential"),
+        ("potential", True, "invalid potential"),
+        ("achieved", -1, "invalid achieved"),
+        ("achieved", "S5", "invalid achieved"),
+        ("rationale", "  ", "missing significance rationale"),
+        ("assessed_on", "2026-02-30", "invalid significance date"),
+    ]:
+        reject("significance " + key + " " + str(value),
+               lambda p,g: g["claims"][0].update(significance={**sig, key:value}), msg)
+    print("16 structural checks passed")

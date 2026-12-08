@@ -3,14 +3,16 @@ Updated: YYYY-MM-DD HH:MM TZ (actual timestamp; do not invent)
 Campaign ID / repository / branch:
 Observed HEAD (at start) / latest verified remote commit (if known):
 Task ID / role / status (open, blocked, complete, parked):
-Question and significance (2-4 sentences):
+Question and significance (potential S0–S6; achieved S0–S6 or unknown; rationale):
 Exact scope, assumptions and definitions:
 Last established result (claim IDs + source references; distinguish reported from checked):
 Changes since previous handoff (positive and negative):
 Load-bearing evidence (proof path; command, version, source hash, raw output path, exit status, timestamp; mark missing/not run):
 Unresolved objections, novelty collisions and known failures:
 Next decisive action (exact file/command/equation + expected falsifier):
-Alternatives (advance, backtrack, spin-off, synthesize) and selection rationale:
+Alternatives (advance, backtrack, spin-off, synthesize, new frontier) and selection rationale:
+Serendipitous findings/parked leads (pinned evidence + next falsifier; omit if none):
+Cross-theory bridge (source/target, proposed map and scope limits; omit if none):
 Stop/pivot criterion and allowed budget:
 Recovery read order (only necessary files, pinned refs when needed):
 Remote verification or local-only limitation:

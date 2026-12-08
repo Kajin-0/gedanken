@@ -1,6 +1,7 @@
 """Offline schema and dependency checks; not a scientific proof verifier."""
 import json
 import re
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -28,6 +29,17 @@ def validate(portfolio, graph):
         require(all(n[k] for k in ("kind", "statement", "scope", "correctness", "novelty", "evidence")), "missing claim field")
         require(SHA.fullmatch(n["source"]["commit"]) and n["source"]["path"], "invalid source")
         require(isinstance(n["depends_on"], list) and len(set(n["depends_on"])) == len(n["depends_on"]), "invalid dependencies")
+        if "significance" in n:
+            s = n["significance"]
+            require(isinstance(s, dict), "invalid significance object")
+            require(type(s.get("potential")) is int and 0 <= s["potential"] <= 6, "invalid potential significance")
+            require("achieved" in s and (s["achieved"] is None or (type(s["achieved"]) is int and 0 <= s["achieved"] <= 6)), "invalid achieved significance")
+            require(isinstance(s.get("rationale"), str) and bool(s["rationale"].strip()), "missing significance rationale")
+            day = s.get("assessed_on")
+            try:
+                require(isinstance(day, str) and date.fromisoformat(day).isoformat() == day, "invalid significance date")
+            except ValueError:
+                raise ValueError("invalid significance date") from None
         nodes[n["id"]] = n
     for e in graph["relationships"]:
         require(e["from"] in nodes and e["to"] in nodes, "dangling edge")
