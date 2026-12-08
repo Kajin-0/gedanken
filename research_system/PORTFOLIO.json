@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "e7797aa2b1e156f40f7adaa489df9a664727ded5",
+      "observed_commit": "253d97130b20ff6df027e73b08ce3b0e10769421",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A20 ordered finite-deadline recovery law (S4 potential, M3) separates pure point from singular continuous without A15 tail hypothesis; BC fractal-tail sufficient condition extends unrestricted A19 law (S3 potential). A19 general arbitrary-duration ac upper remains open; seek theorem/counterexample and quantitative deadline growth. Prior A17 scoped M4 unchanged. No manuscript.",
+      "next": "A21 spectral-dimension deadline bound R=Omega(T^alpha), matrix dimension-profile fidelity ceiling, sublinear-deadline ac suppression without A15 tail hypothesis (S4 potential, M3); explicit dimension-one SC witness with R=Omega(T/log T) (S3). Next unrestricted ac upper/counterexample or constructive quantitative SC capture and transport–controllability gap. No manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
