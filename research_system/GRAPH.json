@@ -7698,6 +7698,155 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a22-constructive-fractal-recovery",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "0790173ab2b28ca2dbf799aea266924b05971e3a",
+        "path": "experiments/06-arithmetic-physical-predictability/A22_CONSTRUCTIVE_RECOVERY_AND_LOCAL_NONIDENTIFIABILITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For pure singular boundary spectral measure with compact support tube bound m(E_delta)<=C delta^(1-D), D<1, and alpha-Frostman concentration, coherent full-swap residual after m stored and N extraction steps satisfies 1-q<=min(1,C*(1+m)^(2-alpha) N^-((1-D)/(2-D))). Gives pointwise constructive polynomial duration upper R=O_H((1+t)^((2-alpha)(2-D)/(1-D)) eta^(-(2-D)/(1-D))) for Bell infidelity eta.",
+      "scope": "Known bounded irreducible Jacobi H, boundary vacuum/e1 qubit, fixed injective clock step, ideal local swaps and known memory decoder, N memory bins. Model-dependent constants, no mixed-spectrum or matching exponent, D=1 excluded.",
+      "evidence": "A22 analytic proof and 1060 finite coherent-capture/radial/Poisson/cover checks, executed source d51c9af0c30a19223d1eb47d3f6fbccb6ccf8bc9 with matching remote blob. Not infinite SC simulation.",
+      "depends_on": [
+        "predictability.a19-weak-capture-singular-projection",
+        "predictability.a21-spectral-dimension-deadline"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Constructive complement to A21 deadline lower bound via Schur tail and support geometry; recurrence itself known.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Monitored recurrence prior explicitly excluded; candidate quantitative delayed-capture bound and tube-dependent upper.",
+        "next_step": "Sharpen constructive upper using model-space geometry; compare lower/upper quantifiers and closest prior.",
+        "blocker": "Upper conservative, no matching exponent or independent audit.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Sharpen constructive upper using model-space geometry; compare lower/upper quantifiers and closest prior.",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast; new proof required."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a22-exact-prefix-reversibility-nonidentifiability",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "0790173ab2b28ca2dbf799aea266924b05971e3a",
+        "path": "experiments/06-arithmetic-physical-predictability/A22_CONSTRUCTIVE_RECOVERY_AND_LOCAL_NONIDENTIFIABILITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Any finite prefix of bounded irreducible half-line Jacobi H with compact spectral enclosure has a purely AC completion and a purely SC completion of any prescribed exact dimension alpha in (0,1), matching first n diagonals and bonds including outgoing bond by exact moment correction through 2n. AC piecewise polynomial positive density meets A15 tail hypothesis, so unrestricted late boundary-qubit Bell F=1/4, while SC F_inf(t)=1 for each finite t. No finite deterministic coefficient/moment-query certificate to abs error<3/8 across the promised class; opposite extremes dense in exact-prefix topology.",
+      "scope": "Boundary qubit, known H in each optimization, fixed head, free quadratic tail; no direct global spectroscopy, uniform lower bond or norm closeness. Does not preclude convergent algorithms in infinite limits or promised structural classes.",
+      "evidence": "A22 analytic proof and 108 exact Fraction checks of moment reweighting positivity, exact moments and Jacobi prefixes, executed source 71683efcb831d20aa37c1f1d5b0e59d27a5e9870 with matching blob.",
+      "depends_on": [
+        "predictability.a19-finite-code-spectral-loss",
+        "predictability.a15-spectral-weight-recovery-law",
+        "predictability.a21-dimension-one-sc-witness"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Exact operational reversibility nonidentifiability despite identical local parameters; known spectral-type and moment nonidentifiability distinguished from physical optimal-fidelity consequence.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Truncated moment spectral-type ambiguity and Colbrook spectral computing lower bounds expressly excluded as novelty. Candidate exact-prefix opposite optimal recovery limits with prescribed SC dimension.",
+        "next_step": "Strengthen under uniformly positive hopping or physical structural constraints and perform full priority audit.",
+        "blocker": "No uniform lower bond or actual experiment; A19 dependency M3, originality unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Strengthen under uniformly positive hopping or physical structural constraints and perform full priority audit.",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast; new proof required."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a22-no-uniform-singular-recovery-deadline",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "0790173ab2b28ca2dbf799aea266924b05971e3a",
+        "path": "experiments/06-arithmetic-physical-predictability/A22_CONSTRUCTIVE_RECOVERY_AND_LOCAL_NONIDENTIFIABILITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For each alpha in (0,1), fixed head L, and small epsilon>0, there is one finite storage t0 such that for every finite R a pure SC Jacobi model of exact dimension alpha, common norm<=1 and common Frostman bound has F_R(t0)<=1/4+epsilon but F_inf(t0)=1. Models match arbitrarily long prefix of uniform-measure AC reference; arbitrary-control channel difference bounded by 2(e_store+e_rec) via A21 weighted cone. No uniform finite recovery deadline across this class.",
+      "scope": "Model changes with R; no uniform lower hopping, tube constant or fixed-H arbitrarily slow scaling. Boundary qubit, ideal arbitrary local post-storage control, fixed head, free tail/link, controller knows H.",
+      "evidence": "A22 proof uses executed 108 exact moment/prefix checks and A21 scoped finite-cone comparison, no new many-body arbitrary-control simulation.",
+      "depends_on": [
+        "predictability.a22-exact-prefix-reversibility-nonidentifiability",
+        "predictability.a22-constructive-fractal-recovery",
+        "predictability.a21-spectral-dimension-deadline"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Operational nonuniformity even with known perfect eventual reversibility and fixed dimension/concentration; finite-data impossibility for uniform recovery certification.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Exact prefix and finite-cone channel comparison, uniformly concentrated tiled Cantor construction; standard weak-link and spectral-instability results not novelty.",
+        "next_step": "Test whether obstruction survives uniform lower hopping, fixed support tube bounds or stronger structural promises; compare full spectral computation priority.",
+        "blocker": "No uniform lower bond or same-H rate; proof priority and independent reconstruction open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Test whether obstruction survives uniform lower hopping, fixed support tube bounds or stronger structural promises; compare full spectral computation priority.",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast; new proof required."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -8948,6 +9097,42 @@
       "to": "rank-boundary.positive-map-rare-event-overhead",
       "type": "analogizes",
       "note": "Both sharp inverse-overhead laws, complementary faithful vs sparse pure-mark source regimes."
+    },
+    {
+      "from": "predictability.a22-constructive-fractal-recovery",
+      "to": "predictability.a19-weak-capture-singular-projection",
+      "type": "generalizes",
+      "note": "Quantifies pure singular full-swap delayed capture using Schur coefficient tail and support tube bound."
+    },
+    {
+      "from": "predictability.a22-constructive-fractal-recovery",
+      "to": "predictability.a21-spectral-dimension-deadline",
+      "type": "suggests",
+      "note": "Constructive upper complements necessary time-window lower, not matching exponents."
+    },
+    {
+      "from": "predictability.a22-exact-prefix-reversibility-nonidentifiability",
+      "to": "predictability.a19-finite-code-spectral-loss",
+      "type": "depends_on",
+      "note": "Pure SC and smooth-density AC completions yield opposite operational limits."
+    },
+    {
+      "from": "predictability.a22-no-uniform-singular-recovery-deadline",
+      "to": "predictability.a22-exact-prefix-reversibility-nonidentifiability",
+      "type": "depends_on",
+      "note": "Exact shared prefixes make bounded-time controlled channels indistinguishable."
+    },
+    {
+      "from": "predictability.a22-no-uniform-singular-recovery-deadline",
+      "to": "predictability.a21-spectral-dimension-deadline",
+      "type": "depends_on",
+      "note": "Weighted finite-cone comparison controls errors independent of head drive."
+    },
+    {
+      "from": "predictability.a22-no-uniform-singular-recovery-deadline",
+      "to": "predictability.a22-constructive-fractal-recovery",
+      "type": "restricts",
+      "note": "No uniform rate based only on Frostman dimension/concentration, consistent with upper depending on tube content."
     }
   ]
 }
