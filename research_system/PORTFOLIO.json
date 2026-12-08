@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "89b6cc44e30991869d4425f325a20e02a73d3f3d",
+      "observed_commit": "300370a5e47565f55d0dd3a173876834dc4de09a",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T03 full-density fixed-error extensive memory witness (disconnected asymmetric Hubbard dimers), bounded-band block-Krylov compression, moment identity. Classical ingredients; novelty unresolved. Next: local commutator/spectral-tail closure for connected lattices without bounded many-body band; no manuscript.",
+      "next": "T04 microscopic locality yields uniform-in-volume O(d log^2(1/eps)) positive response states at fixed physical linewidth, including thermal equilibrium; exact KS kernel closure requires conditioning. Pursue particle-conservation relative moments and graph/f-sum metric; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
