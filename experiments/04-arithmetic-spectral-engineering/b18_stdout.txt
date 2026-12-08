@@ -1,0 +1,18 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+PASS 12 loss-count estimator moment checks
+affinity tau=0.35 h=1: B=0.792470168, CLT=0.792832853
+affinity tau=0.35 h=2: B=0.393676564, CLT=0.395117761
+affinity tau=0.8 h=1: B=0.969173877, CLT=0.969233234
+affinity tau=0.8 h=2: B=0.882063783, CLT=0.882496903
+PASS 4 binomial affinity asymptotic checks
+critical N=512 m=64 n=48 D=0.303094281 ideal_Kerr=0.3060302 spin_Kerr_error=0.00374039405 aligned_overlap=0.998504776+0.00670253227j material_p0=0.977468051 limit_mean_b=0.0192765711 population_L1=0.0068799663 asymptotic_D=0.357041208
+critical N=4096 m=256 n=224 D=0.330812636 ideal_Kerr=0.332395409 spin_Kerr_error=0.00201818769 aligned_overlap=0.999635508+0.0037644313j material_p0=0.979300955 limit_mean_b=0.0192765711 population_L1=0.00321415869 asymptotic_D=0.357041208
+critical N=32768 m=1024 n=960 D=0.344121271 ideal_Kerr=0.344930782 spin_Kerr_error=0.00104710743 aligned_overlap=0.99991082+0.00196550213j material_p0=0.980142887 limit_mean_b=0.0192765711 population_L1=0.00153029299 asymptotic_D=0.357041208
+critical N=131072 m=2580 n=2478 D=0.349830186 ideal_Kerr=0.350344261 spin_Kerr_error=0.000669715451 aligned_overlap=0.999964669+0.00125973733j material_p0=0.980443257 limit_mean_b=0.0192694381 population_L1=0.00094354766 asymptotic_D=0.357041208
+PASS 4 critical exact spin/attenuator checks (including material displacement limit)
+PASS 9 nonasymptotic binomial affinity lower bounds
+joint loss r=0.2 r*sqrtN=204.8 m=6036 d=69 ideal_code_D=0.0801350544
+joint loss r=0.00625 r*sqrtN=6.4 m=1901 d=221 ideal_code_D=0.0768214223
+joint loss r=0.0001953125 r*sqrtN=0.2 m=1024 d=410 ideal_code_D=0.0662636419
+joint loss r=6.10351563e-06 r*sqrtN=0.00625 m=1024 d=410 ideal_code_D=0.0665913886
+PASS 4 joint loss-resource crossover code checks
