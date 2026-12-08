@@ -89,6 +89,12 @@ For Experiment 03, every important advance, failed path, architecture change, or
 
 Do not create `manuscript_v1/` until `NOVELTY_GATES.md` is passed.
 
+### Experiment 04 — active equilibrium melting identifiability track
+
+Branch: `research/melting-identifiability`. Directory: `experiments/04-melting-identifiability/`.
+
+Status: GO for rigorous theory; NO-GO for a material prediction or manuscript. Recover using [experiment-specific AGENTS.md](experiments/04-melting-identifiability/AGENTS.md), then [HANDOFF.md](experiments/04-melting-identifiability/HANDOFF.md), RESEARCH_CHARTER.md, CURRENT_STATE.md and RESEARCH_LOG.md. Continuous incremental recording and remote-verified handoff updates are mandatory; never depend on prior chat context. Preserve failed gates and frozen research tracks. The live research branch is authoritative for this isolated experiment; do not merge into or modify main without authorization.
+
 ## 2. Mandatory repository-integrity protocol
 
 Other agents may edit `main` concurrently.
