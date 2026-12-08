@@ -9441,7 +9441,7 @@
       "reproducibility": "analytic_proof_no_independent_replication",
       "statement": "For fixed compact interval I and positive bounded raw spectral densities w in L1, full delayed grid recovery for every finite code is residual; densities bounded below are dense and yield late Bell floor 1/(d+1)^2. Qubit asymptotic fidelity everywhere discontinuous in density topology despite continuous finite-horizon scalar optima and finite head Jacobi coefficients. Reciprocal-integrable intervals protected.",
       "scope": "Fixed grid, ideal local vacuum-fixing one-excitation unitaries, one boundary site, arbitrary finite duration, finite reusable memory, suprema. No continuous-time upper, operator norm topology, uniform drive or finite-duration robustness. Baire category not probability.",
-      "evidence": "A27 analytic proof: domination min(w,Lv), countable strict witnesses, scalar column stitching, Fourier summability erasure, compact finite horizon. No new numerical execution or independent reconstruction. Olevskii theorem statement primary text; finite-chain memory/control comparisons primary HTML.",
+      "evidence": "A27 analytic proof: domination min(w,Lv), countable strict witnesses, scalar column stitching, Fourier summability erasure, compact finite horizon. No new numerical execution or independent reconstruction. Olevskii theorem statement primary text; finite-chain memory/control comparisons primary HTML. A28 proof sec2 records same-model hostile reconstruction at 00198ed05b906b9c760dc4cc2df6fdde0ab1a92c.",
       "depends_on": [
         "predictability.a26-bounded-reverse-path-realization",
         "predictability.a26-pure-ac-perfect-coherent-recovery"
@@ -9454,18 +9454,68 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Archived full analytic derivation, same-model reconstruction of A26 direct existence; no independent audit. Primary Olevskii statement and finite-chain prior comparisons.",
-        "next_step": "Hostile reconstruction of A27; continuous-time BV extension or explicit quantitative recovery witness.",
+        "basis": "Archived full analytic derivation, same-model reconstruction of A26 direct existence; no independent audit. Primary Olevskii statement and finite-chain prior comparisons. A28 scoped same-model hostile reconstruction: density, Baire, stitching, Fourier erasure, reciprocal obstruction, finite-horizon and finite-head continuity passed; primary Olevskii theorem and published proof text retrieved. No independent proof or priority clearance.",
+        "next_step": "Reuse audited grid theorem via A28; classify actual protected spectral subspaces, investigate explicit physical examples and priority.",
         "blocker": "No general continuous-time erasure, physical robustness, constructive efficient weights, independent proof or full priority clearance.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile A27 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a28-arbitrary-timing-bv-classification",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "00198ed05b906b9c760dc4cc2df6fdde0ab1a92c",
+        "path": "experiments/06-arithmetic-physical-predictability/A28_OVERSAMPLED_CONTINUOUS_CONTROL_CLASSIFICATION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For every bounded H and finite port with 2s||H||<1, arbitrary finite timing protocols and fixed-grid protocols have identical limiting scalar support ||P_A g|| and finite-code Bell fidelity (1+Tr sqrt(V*P_A V))²/(d+1)², independent of strictly oversampling clock. Continuous integrable local vacuum-fixing excitation-preserving Hamiltonian controls included in closure. Quantitative transfer bound by grid support and superpolynomial tail.",
+      "scope": "Ideal local one-excitation coherent controls; uniform over finite gate count, duration and memory; no excitation-changing, many-body, fixed drive or finite-horizon equivalence. Strict spectral guard band, bounded H. A27 residuality and dense opposing erasure transfer to arbitrary timing.",
+      "evidence": "Analytic BV lift via smooth spectral interpolation, discrete Hahn–Banach dual, crossing count, exact decoder upper and column stitching. Actual JS 2394 finite checks (697 interpolation, 697 derivative, 1000 crossings); source 9e180a2b94416080c94a0b673ed63cb37da3e46b, raw output 60d9cde68e869684844d2460ef3cd16e7c3c2376. Max interpolation 6.7224e-11, derivative 1.6333e-10. Not independent verification or infinite-dimensional simulation.",
+      "depends_on": [
+        "predictability.a26-bounded-reverse-path-realization",
+        "predictability.a26-bv-coherent-grid-classification",
+        "predictability.a27-generic-recovery-dense-erasure"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: removes grid timing limitation from operational recovery classification, makes arbitrary-timing erasure/genericity theorem possible; sampling itself known; priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Archived analytic proof and actual finite numerical diagnostics; scoped A27 and A26 scalar dual reconstructed; adjacent literature abstract-level only.",
+        "next_step": "Hostile reconstruction of oversampling BV lift and priority audit; explicit protected spectral subspaces or bounded-action resource law.",
+        "blocker": "No exact identification of A for general spectral measures, fixed-strength or duration robustness, independent audit or priority clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A28 reconstruction",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11018,6 +11068,24 @@
       "to": "predictability.a26-pure-ac-perfect-coherent-recovery",
       "type": "generalizes",
       "note": "From one pure AC witness to residual grid recovery and dense opposing erasure."
+    },
+    {
+      "from": "predictability.a28-arbitrary-timing-bv-classification",
+      "to": "predictability.a26-bounded-reverse-path-realization",
+      "type": "depends_on",
+      "note": "Exact Gram realization at arbitrary times."
+    },
+    {
+      "from": "predictability.a28-arbitrary-timing-bv-classification",
+      "to": "predictability.a26-bv-coherent-grid-classification",
+      "type": "generalizes",
+      "note": "Lifts discrete BV certificates to all times; same limiting support and fidelity."
+    },
+    {
+      "from": "predictability.a28-arbitrary-timing-bv-classification",
+      "to": "predictability.a27-generic-recovery-dense-erasure",
+      "type": "generalizes",
+      "note": "Extends residual full recovery and dense opposing erasure to arbitrary timing."
     }
   ]
 }

@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "419bfec5bab07aa1bb7bc30a07f122e1b43b6698",
+      "observed_commit": "00198ed05b906b9c760dc4cc2df6fdde0ab1a92c",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A27 residual full grid recovery and dense erasure in positive bounded AC spectral-density L1 family; asymptotic qubit fidelity everywhere discontinuous, finite-horizon and finite-head continuity, reciprocal-integrable intervals protected. Conditional S4–S5 M3/N2. A26 direct counterexample scoped same-model reconstruction passed; whole graph node M3 retained pending contrast/dependencies/priority. Next hostile A27 reconstruction, continuous-time BV classification or explicit robust model; no manuscript.",
+      "next": "A28 arbitrary-time coherent control shares oversampled grid protected subspace and exact late code Bell law for bounded H; quantitative BV transfer, continuous integrable local number-preserving controls in closure. Conditional S4–S5 M3/N1, A27 grid theorem scoped M4 audit. Next hostile A28 reconstruction, priority, identify actual spectral subspaces or bounded-action law; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
