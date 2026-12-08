@@ -5309,7 +5309,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For the iid binary half-line chain, after uncontrolled storage time sampled from a window of length T, arbitrary head-only recovery of duration at most R on L sites is approximated by a final decoder on n<=L+(2/mu)ln(1+R)+O(1) sites and their bath labels, via a cut comparison bounded by (2pi)^2 J_L J_n R^2 Q_y(L+1,n) independent of head drive strength/count. A10 forces L ln2+(2ln2/mu)ln(1+R)+ln(L+1+(2/mu)ln(1+R))>=alpha ln T-O(1) at fixed positive success and tolerance eta<1/2. At fixed L, R grows at least T^(alpha mu/(2ln2)) divided by (ln T)^(mu/(2ln2)) asymptotically.",
       "scope": "Prepared boundary qubit, others vacuum during uncontrolled wait, iid classical conserved bath and constant hopping; bounded timing selectivity independent of hidden label. Tail free, no remote control or record, arbitrary finite local dilation and head-only controls after wait including excitation-changing operations. Finite-size correction and existential constants. No matching upper bound, pointwise or all-time control claim.",
-      "evidence": "Archived A12 analytic proof, Macera–Sodin theorem and A10 Fourier converse, 336 executed finite full-spin diagnostics with matching source blob. No independent reconstruction.",
+      "evidence": "Archived A12 analytic proof, Macera–Sodin theorem and A10 Fourier converse, 336 executed finite full-spin diagnostics with matching source blob. No independent reconstruction.; cumulative audit research_system/audits/2026-12-08-operational-reversibility/AUDIT.md, A18 223e06eb810281ed57cf8be48798b670866b9e51 (prior evidence), new exact finite checker and receipt.",
       "depends_on": [
         "predictability.a10-quantum-record-converse"
       ],
@@ -5321,25 +5321,32 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent derivation, primary localization theorem statement checked, finite full-spin diagnostics, scoped A8/A10 dependencies. Related zero-velocity LR and slow response literature compared at statement level.",
-        "next_step": "Test fixed-head ensemble controllability or a matching recovery-time construction; distinguish control throughout storage.",
-        "blocker": "No matching upper bound, numeric constants, independent proof, or full priority audit.",
+        "basis": "Scoped cumulative same-model audit: research_system/audits/2026-12-08-operational-reversibility/AUDIT.md; prior A18 pinned 223e06eb810281ed57cf8be48798b670866b9e51 reused for its actual dependencies, new A13–A15 reconstruction, 7660 exact finite checks across audit family. No M5.",
+        "next_step": "Reuse exact audited scope; address closest proof-level priority and genuinely independent verification only as needed.",
+        "blocker": "No independent/formal proof certification or comprehensive originality clearance. Model and control assumptions remain binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Determine fixed-head recovery feasibility under unknown remote binary labels.",
-          "horizon": "next bounded cycle",
-          "rationale": "Requires distinct constructive control or impossibility proof."
+          "milestone": "Closest priority comparison or independent proof reconstruction",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "rev-audit-1",
+            "statement": "A12 cut and prior audited concentration/decoder converse",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -5357,7 +5364,7 @@
       "id": "predictability.a13-finite-ensemble-lie-classification",
       "statement": "For a finite family of M>=2 real irreducible Jacobi matrices with common positive hopping, a shared boundary detuning generates a compact Lie algebra with derived part su(M)^C, where C counts equivalence classes modulo scalar shifts, and center dimension rank span{1,Tr H_y}. Homogeneous binary disorder gives dimension (2^M-1)(M^2-1)+2.",
       "scope": "Finite vacuum/one-excitation sector, number-preserving control, known family but unknown label, no generic spectral assumption; no many-excitation controllability claim.",
-      "evidence": "A13 analytic argument via subdirect simple ideals, automorphisms and boundary Jacobi uniqueness; 13 exact modular rank cases with analytic upper bounds.",
+      "evidence": "A13 analytic argument via subdirect simple ideals, automorphisms and boundary Jacobi uniqueness; 13 exact modular rank cases with analytic upper bounds.; cumulative audit research_system/audits/2026-12-08-operational-reversibility/AUDIT.md, A18 223e06eb810281ed57cf8be48798b670866b9e51 (prior evidence), new exact finite checker and receipt.",
       "depends_on": [],
       "significance": {
         "potential": 3,
@@ -5367,25 +5374,32 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Proof and exact modular rank diagnostics; primary abstract comparisons.",
-        "next_step": "Audit closest full-text ensemble controllability results.",
-        "blocker": "No independent proof or priority audit.",
+        "basis": "Scoped cumulative same-model audit: research_system/audits/2026-12-08-operational-reversibility/AUDIT.md; prior A18 pinned 223e06eb810281ed57cf8be48798b670866b9e51 reused for its actual dependencies, new A13–A15 reconstruction, 7660 exact finite checks across audit family. No M5.",
+        "next_step": "Reuse exact audited scope; address closest proof-level priority and genuinely independent verification only as needed.",
+        "blocker": "No independent/formal proof certification or comprehensive originality clearance. Model and control assumptions remain binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Audit closest full-text ensemble controllability results.",
-          "horizon": "next bounded cycle",
-          "rationale": "Requires a separate proof and priority audit."
+          "milestone": "Closest priority comparison or independent proof reconstruction",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "rev-audit-2",
+            "statement": "A13 Lie algebra classification",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -5403,7 +5417,7 @@
       "id": "predictability.a13-exponential-uniform-recovery-horizon",
       "statement": "Homogeneous finite binary ensemble admits exact common vacuum-relative inverse for every storage time, using a single bounded boundary detuning in uniformly finite time D_M for each fixed M. For fixed head L and tolerance eta<1/2, optimal uniform duration cap over all free storage times satisfies 1+D_M^*(eta)=Omega(exp(mu*kappa*M/(2 ln2))/M^(mu/(2 ln2))) by A12. Finite controllability therefore does not give a uniform-in-size resource bound.",
       "scope": "Homogeneous iid finite binary chain; existence with two fixed distinct control values, lower bound allows arbitrary A12 local post-storage controls; worst case over all storage times, potentially exponential in M. No upper scaling or infinite-chain recovery claim.",
-      "evidence": "A13 compact rational-center group argument and A12 finite-size converse; modular rank tests support Lie classification, not duration or pulse synthesis.",
+      "evidence": "A13 compact rational-center group argument and A12 finite-size converse; modular rank tests support Lie classification, not duration or pulse synthesis.; cumulative audit research_system/audits/2026-12-08-operational-reversibility/AUDIT.md, A18 223e06eb810281ed57cf8be48798b670866b9e51 (prior evidence), new exact finite checker and receipt.",
       "depends_on": [
         "predictability.a13-finite-ensemble-lie-classification",
         "predictability.a12-coupled-tail-recovery-duration"
@@ -5416,25 +5430,42 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent analytical derivation and scoped dependencies; no synthesized controls or numerical constants.",
-        "next_step": "Derive constructive duration upper bound or genuine infinite-chain obstruction; audit prior art.",
-        "blocker": "No matching upper bound, full priority audit or independent proof.",
+        "basis": "Scoped cumulative same-model audit: research_system/audits/2026-12-08-operational-reversibility/AUDIT.md; prior A18 pinned 223e06eb810281ed57cf8be48798b670866b9e51 reused for its actual dependencies, new A13–A15 reconstruction, 7660 exact finite checks across audit family. No M5.",
+        "next_step": "Reuse exact audited scope; address closest proof-level priority and genuinely independent verification only as needed.",
+        "blocker": "No independent/formal proof certification or comprehensive originality clearance. Model and control assumptions remain binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Derive constructive duration upper bound or genuine infinite-chain obstruction; audit prior art.",
-          "horizon": "next bounded cycle",
-          "rationale": "Requires a separate proof and priority audit."
+          "milestone": "Closest priority comparison or independent proof reconstruction",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "rev-audit-1",
+            "statement": "A12 cut and prior audited concentration/decoder converse",
+            "status": "checked"
+          },
+          {
+            "id": "rev-audit-2",
+            "statement": "A13 Lie algebra classification",
+            "status": "checked"
+          },
+          {
+            "id": "rev-audit-3",
+            "statement": "A13 closed compact group reversal and exponential cap",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -5946,7 +5977,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For clean homogeneous half-line chain after uncontrolled boundary-qubit storage time t, any fixed finite head region and arbitrary post-storage local controls with local ancillas have output channel asymptotically close to a constant channel uniformly over all finite recovery durations. F_e<=1/4+o(1), halfdiamond from id>=3/4-o(1). Proof uses outgoing mode norm limit, tail CAR factorization and integrable boundary amplitude.",
       "scope": "Clean half-line, fixed L, vacuum plus one excitation at storage, free tail and fixed link, arbitrary finite local dilation only after storage; no global information destruction, no direct tail access or logical bypass. Homogeneous label is null event in iid disorder.",
-      "evidence": "A14 analytic derivation and 469 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.",
+      "evidence": "A14 analytic derivation and 469 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.; cumulative audit research_system/audits/2026-12-08-operational-reversibility/AUDIT.md, A18 223e06eb810281ed57cf8be48798b670866b9e51 (prior evidence), new exact finite checker and receipt.",
       "depends_on": [],
       "significance": {
         "potential": 4,
@@ -5956,25 +5987,32 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof, finite diagnostics, primary literature at abstract/excerpt level; closest full priority audit incomplete.",
-        "next_step": "Audit closest open-system scattering/control limits and generalize only with verified outgoing-mode conditions.",
-        "blocker": "No full priority audit, independent proof or typical iid implication.",
+        "basis": "Scoped cumulative same-model audit: research_system/audits/2026-12-08-operational-reversibility/AUDIT.md; prior A18 pinned 223e06eb810281ed57cf8be48798b670866b9e51 reused for its actual dependencies, new A13–A15 reconstruction, 7660 exact finite checks across audit family. No M5.",
+        "next_step": "Reuse exact audited scope; address closest proof-level priority and genuinely independent verification only as needed.",
+        "blocker": "No independent/formal proof certification or comprehensive originality clearance. Model and control assumptions remain binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Audit closest open-system scattering/control limits and generalize only with verified outgoing-mode conditions.",
-          "horizon": "next bounded research cycle",
-          "rationale": "Requires separate proof and prior-art comparison."
+          "milestone": "Closest priority comparison or independent proof reconstruction",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "rev-audit-4",
+            "statement": "A14 outgoing-mode erasure",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -5992,7 +6030,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "In iid binary half-line chain, after sufficiently large fixed uncontrolled storage t, any fixed head L and finite recovery deadline R give annealed infidelity and halfdiamond error >=(1-p)^n/2, n=L+1+max(1,ceil(8e pi J(t+R)),ceil(log2(max(1,32(2pi J)^2(1+t+R)^2)))). This excludes exact finite-deadline recovery and yields logarithmic accuracy-time necessity at fixed t.",
       "scope": "A12 local recovery protocol, iid static labels, clean-prefix event, fixed tail coupling. No claim error floor uniform in R, typical iid localization erasure, or impossibility of annealed approximate recovery with unbounded finite duration.",
-      "evidence": "A14 analytic derivation and 469 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.",
+      "evidence": "A14 analytic derivation and 469 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.; cumulative audit research_system/audits/2026-12-08-operational-reversibility/AUDIT.md, A18 223e06eb810281ed57cf8be48798b670866b9e51 (prior evidence), new exact finite checker and receipt.",
       "depends_on": [
         "predictability.a14-outgoing-mode-erasure",
         "predictability.a12-coupled-tail-recovery-duration"
@@ -6005,25 +6043,42 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof, finite diagnostics, primary literature at abstract/excerpt level; closest full priority audit incomplete.",
-        "next_step": "Determine whether actual iid approximate recovery is attainable or prove stronger probabilistic obstruction.",
-        "blocker": "Rare-prefix floor decays with deadline; originality and independent verification open.",
+        "basis": "Scoped cumulative same-model audit: research_system/audits/2026-12-08-operational-reversibility/AUDIT.md; prior A18 pinned 223e06eb810281ed57cf8be48798b670866b9e51 reused for its actual dependencies, new A13–A15 reconstruction, 7660 exact finite checks across audit family. No M5.",
+        "next_step": "Reuse exact audited scope; address closest proof-level priority and genuinely independent verification only as needed.",
+        "blocker": "No independent/formal proof certification or comprehensive originality clearance. Model and control assumptions remain binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Determine whether actual iid approximate recovery is attainable or prove stronger probabilistic obstruction.",
-          "horizon": "next bounded research cycle",
-          "rationale": "Requires separate proof and prior-art comparison."
+          "milestone": "Closest priority comparison or independent proof reconstruction",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "rev-audit-1",
+            "statement": "A12 cut and prior audited concentration/decoder converse",
+            "status": "checked"
+          },
+          {
+            "id": "rev-audit-4",
+            "statement": "A14 outgoing-mode erasure",
+            "status": "checked"
+          },
+          {
+            "id": "rev-audit-5",
+            "statement": "A14 rare-prefix finite-deadline obstruction",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -6210,7 +6265,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For a known bounded Jacobi chain, coherent boundary-ancilla exchange at finitely selected atomic eigenfrequencies followed by sequential rotations captures their total spectral weight q, attaining Bell fidelity arbitrarily close to (1+sqrt(q))^2/4. Operator norm averaging works without an isolated-eigenvalue gap, uniformly in start time; at fixed H and tolerance the finite recovery horizon is independent of storage time.",
       "scope": "Known H, vacuum/e1 qubit, phase-accurate complex exchange with an initially independent local ancillary qubit, arbitrary finite duration. No uniform time bound over H, no common unknown-disorder control or exact finite attainment.",
-      "evidence": "A15 analytical derivation, 855 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.",
+      "evidence": "A15 analytical derivation, 855 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.; cumulative audit research_system/audits/2026-12-08-operational-reversibility/AUDIT.md, A18 223e06eb810281ed57cf8be48798b670866b9e51 (prior evidence), new exact finite checker and receipt.",
       "depends_on": [],
       "significance": {
         "potential": 3,
@@ -6220,25 +6275,32 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof, finite diagnostics, primary literature abstract/statement comparisons; closest full-text novelty audit incomplete.",
-        "next_step": "Audit exact prior infinite-dimensional averaging results and investigate direct-integral unknown-disorder recovery.",
-        "blocker": "Requires known eigenfrequencies, prior art and independent verification unresolved.",
+        "basis": "Scoped cumulative same-model audit: research_system/audits/2026-12-08-operational-reversibility/AUDIT.md; prior A18 pinned 223e06eb810281ed57cf8be48798b670866b9e51 reused for its actual dependencies, new A13–A15 reconstruction, 7660 exact finite checks across audit family. No M5.",
+        "next_step": "Reuse exact audited scope; address closest proof-level priority and genuinely independent verification only as needed.",
+        "blocker": "No independent/formal proof certification or comprehensive originality clearance. Model and control assumptions remain binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Audit exact prior infinite-dimensional averaging results and investigate direct-integral unknown-disorder recovery.",
-          "horizon": "next bounded research cycle",
-          "rationale": "Separate analysis and priority review required."
+          "milestone": "Closest priority comparison or independent proof reconstruction",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "rev-audit-6",
+            "statement": "A15 resonant capture averaging",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -6256,7 +6318,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For known half-line Jacobi chain, if ac tail vectors with L1 boundary amplitude are dense and initial spectral weights are p pure point and a absolutely continuous, (1+sqrt(p))^2/4 <= F_opt(t) and limsup F_opt(t)<=(1+sqrt(1-a))^2/4. If no singular continuous part, exact late-time optimum is (1+sqrt(p))^2/4, in particular for eventually constant Jacobi tails. Upper uniform all finite local recovery durations and arbitrary permitted head controls; lower constructive.",
       "scope": "A14 vacuum/e1 encoding, fixed head including site1, no controls during storage, free tail and fixed link, known H, Bell fidelity optimized over deterministic local recovery with ancillas. Singular continuous not classified, no unknown iid ensemble achievability or exact diamond optimum.",
-      "evidence": "A15 analytical derivation, 855 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.",
+      "evidence": "A15 analytical derivation, 855 executed finite diagnostics with matching source hash; no independent reconstruction or experimental validation.; cumulative audit research_system/audits/2026-12-08-operational-reversibility/AUDIT.md, A18 223e06eb810281ed57cf8be48798b670866b9e51 (prior evidence), new exact finite checker and receipt.",
       "depends_on": [
         "predictability.a14-outgoing-mode-erasure",
         "predictability.a10-optimal-final-decoder",
@@ -6270,25 +6332,42 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof, finite diagnostics, primary literature abstract/statement comparisons; closest full-text novelty audit incomplete.",
-        "next_step": "Audit closest bound-state quantum-memory retrieval and scattering-control literature; test unknown-disorder recovery or singular continuous regime.",
-        "blocker": "Conditional tail integrability, known Hamiltonian, no independent proof or complete novelty audit.",
+        "basis": "Scoped cumulative same-model audit: research_system/audits/2026-12-08-operational-reversibility/AUDIT.md; prior A18 pinned 223e06eb810281ed57cf8be48798b670866b9e51 reused for its actual dependencies, new A13–A15 reconstruction, 7660 exact finite checks across audit family. No M5.",
+        "next_step": "Reuse exact audited scope; address closest proof-level priority and genuinely independent verification only as needed.",
+        "blocker": "No independent/formal proof certification or comprehensive originality clearance. Model and control assumptions remain binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Audit closest bound-state quantum-memory retrieval and scattering-control literature; test unknown-disorder recovery or singular continuous regime.",
-          "horizon": "next bounded research cycle",
-          "rationale": "Separate analysis and priority review required."
+          "milestone": "Closest priority comparison or independent proof reconstruction",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "rev-audit-4",
+            "statement": "A14 outgoing-mode erasure",
+            "status": "checked"
+          },
+          {
+            "id": "rev-audit-6",
+            "statement": "A15 resonant capture averaging",
+            "status": "checked"
+          },
+          {
+            "id": "rev-audit-7",
+            "statement": "A15 spectral-weight upper and matching optimum",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -6420,7 +6499,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For unknown classical binary Jacobi chain with known common parameters, one local off-band ancillary spin and repeated Ramsey measurement identify every finite prefix with arbitrarily small error while the conditional joint chain/record instrument is arbitrarily close in half-diamond to an outcome-independent chain unitary times an input-independent record. Single shot error <=2g/Delta uniformly in duration; prefix resolvent separation d_k=h/[2(Omega+B)^2]*(J²/(Omega+B)^2)^(k-1).",
       "scope": "Quadratic XY chain, static binary labels, ideal local ancillary preparation/measurement/reset, exact phase reference; arbitrary conditional chain/reference state, no chain reset or copies. Unitary depends on unknown entire H and sensing time; not unconditional coherence preservation, identity or local retrieval.",
-      "evidence": "A16 analytic derivation and 3309 executed exact-rational/finite Fock diagnostics, matching archived source. No independent proof or experiment.",
+      "evidence": "A16 analytic derivation and 3309 executed exact-rational/finite Fock diagnostics, matching archived source. No independent proof or experiment.; cumulative audit research_system/audits/2026-12-08-operational-reversibility/AUDIT.md, A18 223e06eb810281ed57cf8be48798b670866b9e51 (prior evidence), new exact finite checker and receipt.",
       "depends_on": [],
       "significance": {
         "potential": 3,
@@ -6430,25 +6509,32 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof, exact rational interval checks, finite Fock simulations, primary prior-art statements including tomography without initialization. Full priority audit incomplete.",
-        "next_step": "Audit closest tomography proof and seek compensation of unknown conditional calibration dynamics.",
-        "blocker": "No proof that uncountable iid ensemble can be recovered after calibration, no noise model or priority clearance.",
+        "basis": "Scoped cumulative same-model audit: research_system/audits/2026-12-08-operational-reversibility/AUDIT.md; prior A18 pinned 223e06eb810281ed57cf8be48798b670866b9e51 reused for its actual dependencies, new A13–A15 reconstruction, 7660 exact finite checks across audit family. No M5.",
+        "next_step": "Reuse exact audited scope; address closest proof-level priority and genuinely independent verification only as needed.",
+        "blocker": "No independent/formal proof certification or comprehensive originality clearance. Model and control assumptions remain binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Audit closest tomography proof and seek compensation of unknown conditional calibration dynamics.",
-          "horizon": "next bounded research cycle",
-          "rationale": "Requires a separate proof and prior-art comparison."
+          "milestone": "Closest priority comparison or independent proof reconstruction",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "rev-audit-8",
+            "statement": "A16 nondestructive sensing and exponential depth",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -6466,7 +6552,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "At fixed sufficiently small identification error and conditional instrument tolerance, minimum sensing duration for first k labels in iid binary localized half-line chain obeys log(1+R_min(k))=Theta(k) for fixed controlled head. Constructive Ramsey upper R=O(d_k^-6) uniformly over labels; A12 cut comparison and binary testing force R>c exp(mu(k-L-2)/2) even allowing arbitrary destructive head sensing when mean prefix error<min(p,1-p)/4.",
       "scope": "Known iid law, static binary labels, fixed local head and no pre-storage intervention/remote target bit record; identification guarantee includes vacuum input; arbitrary finite local dilation for lower bound. Constants and exponential coefficients not matched; ideal coherence/readout for upper.",
-      "evidence": "A16 analytic derivation and 3309 executed exact-rational/finite Fock diagnostics, matching archived source. No independent proof or experiment.",
+      "evidence": "A16 analytic derivation and 3309 executed exact-rational/finite Fock diagnostics, matching archived source. No independent proof or experiment.; cumulative audit research_system/audits/2026-12-08-operational-reversibility/AUDIT.md, A18 223e06eb810281ed57cf8be48798b670866b9e51 (prior evidence), new exact finite checker and receipt.",
       "depends_on": [
         "predictability.a16-dispersive-prefix-identification",
         "predictability.a12-coupled-tail-recovery-duration"
@@ -6479,25 +6565,37 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof, exact rational interval checks, finite Fock simulations, primary prior-art statements including tomography without initialization. Full priority audit incomplete.",
-        "next_step": "Test sensing–recovery compatibility or conduct full prior-art audit.",
-        "blocker": "Conservative upper, no numerical localization exponent or unconditional retrieval theorem.",
+        "basis": "Scoped cumulative same-model audit: research_system/audits/2026-12-08-operational-reversibility/AUDIT.md; prior A18 pinned 223e06eb810281ed57cf8be48798b670866b9e51 reused for its actual dependencies, new A13–A15 reconstruction, 7660 exact finite checks across audit family. No M5.",
+        "next_step": "Reuse exact audited scope; address closest proof-level priority and genuinely independent verification only as needed.",
+        "blocker": "No independent/formal proof certification or comprehensive originality clearance. Model and control assumptions remain binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Test sensing–recovery compatibility or conduct full prior-art audit.",
-          "horizon": "next bounded research cycle",
-          "rationale": "Requires a separate proof and prior-art comparison."
+          "milestone": "Closest priority comparison or independent proof reconstruction",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "rev-audit-1",
+            "statement": "A12 cut and prior audited concentration/decoder converse",
+            "status": "checked"
+          },
+          {
+            "id": "rev-audit-8",
+            "statement": "A16 nondestructive sensing and exponential depth",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -6653,7 +6751,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For bounded half-line Jacobi H with purely singular boundary spectral measure, choose fixed step with ||I-U||<1 and K=(I-P1)U. Imported monitored recurrence plus cyclicity imply K^N strongly tends to zero. Coherent repeated swaps capture any fixed vacuum/one-excitation state in local memory; for iid pure-point H_y, E sup_t ||K_y^N exp(-2pi itH_y)e1||² tends to zero, so capture size at fixed tolerance is independent of storage time.",
       "scope": "Purely singular (including purely singular continuous) known or unknown fixed H; compact pure-point orbit used for uniform-time average over iid law; decoder basis still depends on H, no mixed ac/singular classification or worst-case all-y guarantee.",
-      "evidence": "A17 analytical derivation and 720 executed finite diagnostics, archived matching source; primary protocol and monitored recurrence theorem compared at page level. No independent reconstruction.",
+      "evidence": "A17 analytical derivation and 720 executed finite diagnostics, archived matching source; primary protocol and monitored recurrence theorem compared at page level. No independent reconstruction.; cumulative audit research_system/audits/2026-12-08-operational-reversibility/AUDIT.md, A18 223e06eb810281ed57cf8be48798b670866b9e51 (prior evidence), new exact finite checker and receipt.",
       "depends_on": [],
       "significance": {
         "potential": 3,
@@ -6663,25 +6761,32 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 3,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof using A12, A16 and imported localization/monitored recurrence; direct prior overlap with 2006–2007 finite memory downloading, actual primary pages checked; comprehensive audit incomplete.",
-        "next_step": "Audit infinite-memory download and monitored recurrence literature.",
-        "blocker": "Imported recurrence and localization, no numeric capture size or complete priority review.",
+        "basis": "Scoped cumulative same-model audit: research_system/audits/2026-12-08-operational-reversibility/AUDIT.md; prior A18 pinned 223e06eb810281ed57cf8be48798b670866b9e51 reused for its actual dependencies, new A13–A15 reconstruction, 7660 exact finite checks across audit family. No M5.",
+        "next_step": "Reuse exact audited scope; address closest proof-level priority and genuinely independent verification only as needed.",
+        "blocker": "No independent/formal proof certification or comprehensive originality clearance. Model and control assumptions remain binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Audit infinite-memory download and monitored recurrence literature.",
-          "horizon": "next bounded cycle",
-          "rationale": "Requires hostile integrated audit and closest prior-art comparison."
+          "milestone": "Closest priority comparison or independent proof reconstruction",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "rev-audit-9",
+            "statement": "A17 singular capture and pure-point compact orbit",
+            "status": "checked"
+          }
+        ]
       }
     },
     {

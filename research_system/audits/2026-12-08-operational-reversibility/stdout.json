@@ -1,0 +1,32 @@
+{
+  "lie_cases": [
+    {
+      "M": 2,
+      "kind": "homogeneous",
+      "expected": 11,
+      "actual": 11
+    },
+    {
+      "M": 2,
+      "kind": "inhomogeneous",
+      "expected": 14,
+      "actual": 14
+    },
+    {
+      "M": 3,
+      "kind": "homogeneous",
+      "expected": 58,
+      "actual": 58
+    },
+    {
+      "M": 3,
+      "kind": "inhomogeneous",
+      "expected": 66,
+      "actual": 66
+    }
+  ],
+  "car": 6900,
+  "last_mode_factorization": 516,
+  "capture_telescoping": 240,
+  "total": 7660
+}
