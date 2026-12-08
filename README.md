@@ -2,6 +2,8 @@
 
 ## Research operating system
 
+**Agent startup:** [AGENTS.md](AGENTS.md) is the standing research brief. An authorized agent launched for research should recover context and begin its default scientific mission without a separate prompt or a campaign choice from the owner. `proceed` is sufficient if the host requires a message.
+
 Start with [the autonomous discovery directive](research_system/AUTONOMY.md), then [the research protocol](research_system/README.md) and [branch-aware campaign index](research_system/PORTFOLIO.json). One agent is sufficient; the same workflow supports multiple independent workers later. The original research tracks below are preserved; active research may also live on separate branches indexed in the portfolio.
 
 
