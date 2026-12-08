@@ -1,0 +1,7 @@
+start 2026-12-08T17:20:19.409176+00:00 Python 3.13.5 numpy 2.3.5 mpmath 1.3.0
+product beta 1.0 N 512 gap 0.08235064957 tail 1.2346738e-37 bound 0.008704753965
+product beta 2.0 N 512 gap 0.1155326983 tail 1.2346738e-37 bound 0.0157077641
+product beta 5.0 N 512 gap 0.1500643982 tail 1.2346738e-37 bound 0.03135831597
+product checks 12 min conservative bound 0.008704753965
+dense cases 12 positive gap 12 max violation 5.551115123125783e-17
+end 2026-12-08T17:20:19.574940+00:00
