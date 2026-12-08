@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "e786fa12841da4152fa2b21c52ead8759d66789b",
+      "observed_commit": "014f9edf55100b2a4a8f664a914d1dc62c1c2067",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A23 fixed-hopping binary onsite pure SC residual set: single fixed H defeats any prescribed deadline schedule on arbitrarily late whole windows; diverging schedules also have near-perfect recovery windows (S4 potential, M3); fixed-J local certification and no uniform deadline (S3). Baire not probabilistic; no fixed dimension. Next unrestricted AC erasure without L1-density or counterexample, structural robustness and full priority/proof audit. No manuscript.",
+      "next": "A24 exact unrestricted-duration spectral law within sector-passive fresh-memory extraction (common sector constant, separated gates); no L1 tail hypothesis; arbitrary coherent feedback requires cumulative port action and two-mode echo refutes naive energy-only bound. General arbitrary-control AC upper remains open. Next fixed-AC feedback counterexample or AC-specific causal reachability bound; full priority/proof audit. S3 potential M3; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
