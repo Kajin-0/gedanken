@@ -1,0 +1,3 @@
+PASS: 24 finite-window Lorentzian variance checks (quadrature + bound)
+PASS: 4 covariance positivity, trace, and finite-window norm checks
+PASS: 4 finite-dimensional kinetic equipartition trace checks
