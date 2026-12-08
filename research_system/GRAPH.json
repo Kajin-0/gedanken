@@ -7019,6 +7019,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.reversible-hybrid-fingerprint",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "8158f6ef3489369a722a94457874ab549310ef16",
+        "path": "experiments/07-rank-boundary-realizability/REVERSIBLE_HYBRID_FINGERPRINT_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For shared-control fixed-covariance bosonic Gaussian plus ordered quadratic Poisson product experiments, mutual exact conversion iff pure coherent complex tangent Gram agrees, marked intensities are mutually CPTP-convertible on active supports, and faithful Gaussian normalized shift T=V^-1/2 M and normalized skew commutator J=V^-1/2 Omega V^-1/2/2 have equal moments T^T J^n T for every n. Finite check through summed real dimensions minus one; equivalently match frequency-resolved complex Grams. Equal SLD/RLD scalar information alone insufficient.",
+      "scope": "Finite modes/marks/real parameters; exact mutual conversion or both zero deficiencies; fixed covariance, conditional product, same shared parameters; depends on primary bosonic shared-control theorem. No classical-degenerate extension, general correlated outputs, near-reversible or microscopic LAN claim.",
+      "evidence": "Analytic sector-rigidity and Krylov intertwining proof, exact rational Fisher counterexample, 200 bidirectional Gaussian constructions and 100 sector-rigidity Gram checks; source/output hashes verified. Separate supplemental shared-control reconstruction and 801 diagnostic cases preserved, not duplicate discovery.",
+      "depends_on": [
+        "rank-boundary.shared-control-gaussian-poisson"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Combined sector rigidity and finite reversible spectral fingerprint, with substantial established modular sufficiency and D-invariance prior-art overlap; conditional S3–S4.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped same-model derivation and executed diagnostics; shared-control dependency reconstructed separately; prior literature search identifies significant overlap.",
+        "next_step": "Closest theorem-level sufficiency/D-invariance and CP03 reversible comparison; quantify near-reversible leakage or microscopic transfer only where meaningful.",
+        "blocker": "Priority and independent proof unresolved; underlying shared-control theorem candidate.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest prior-art comparison and scope audit",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -8185,6 +8233,18 @@
       "to": "predictability.a17-singular-coherent-capture",
       "type": "analogizes",
       "note": "Mixed spectrum requires weak partial swaps and ordered limits, unlike strong swap stability for entirely singular spectrum."
+    },
+    {
+      "from": "rank-boundary.reversible-hybrid-fingerprint",
+      "to": "rank-boundary.shared-control-gaussian-poisson",
+      "type": "depends_on",
+      "note": "Reversible sector rigidity uses exact one-way shared-control LMI and zero-deficiency closure."
+    },
+    {
+      "from": "rank-boundary.reversible-hybrid-fingerprint",
+      "to": "rank-boundary.coherent-poisson-gram-conversion",
+      "type": "analogizes",
+      "note": "Pure coherent/mark reversibility recovers earlier resource-budget structure; no new dependency asserted beyond shared-control theorem."
     }
   ]
 }
