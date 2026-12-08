@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "d20a5fc0b70bce68fbdd9c2b39db2998cf0e8427",
+      "observed_commit": "15342c3a9cbfb1ba07ac431713026352be71d981",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A3: compare interacting commuting locality and arithmetic rank, detailed-balance reachability, calibration query resources; novelty unresolved, no manuscript.",
+      "next": "A4: compare local accessible-gap graph of noncommuting nominal dynamics, open-system exact vs finite-margin reachability, and spectral-information bridge. A3 scoped S3 potential, achieved unknown; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     }
   ]
