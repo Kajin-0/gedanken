@@ -21,25 +21,62 @@
       "disposition": "Frozen flagship; use for synthesis, do not reopen without substantive defect.",
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": null,
         "leverage": null,
         "falsifiability": null,
         "confidence": "low",
-        "basis": "Prior dated historical review and pinned checkpoint summaries, not independent proof or priority audit.",
-        "next_step": "Compare singular E(u) with kernel Hessian and unitary cost.",
-        "blocker": "Hybrid extraction, degeneracy and closest theorem priority audit.",
+        "basis": "Scoped core main/rank-split/array mathematical reconstruction; 7 obligations pass, 4276 exact BigInt checks; published LAN theorem statement and conventions directly checked. Central record research_system/audits/2026-12-08-gaussian-poisson-core/AUDIT.md. Same-model, not independent/formal. Other manuscript sections not audited.",
+        "next_step": "Reuse audited core; separately audit arbitrary-channel conversion and scalar minimax if needed, and perform closest-lineage priority comparison.",
+        "blocker": "Priority and independent verification unresolved; remaining manuscript sections not covered by core audit.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Compare singular E(u) with kernel Hessian and unitary cost.",
-          "horizon": "next authorized bounded investigation; duration unknown",
-          "rationale": "No calibrated outcome data."
+          "milestone": "Closest-lineage priority or separately scoped operational-theorem audit",
+          "horizon": "next authorized bounded cycle; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "gp-core-audit-1",
+            "statement": "Schur normal form",
+            "status": "checked"
+          },
+          {
+            "id": "gp-core-audit-2",
+            "statement": "Matched purifications and mark preservation",
+            "status": "checked"
+          },
+          {
+            "id": "gp-core-audit-3",
+            "statement": "Detector branching and concentration",
+            "status": "checked"
+          },
+          {
+            "id": "gp-core-audit-4",
+            "statement": "Two-way channel errors",
+            "status": "checked"
+          },
+          {
+            "id": "gp-core-audit-5",
+            "statement": "Published LAN import and baseline-exact bridge",
+            "status": "checked"
+          },
+          {
+            "id": "gp-core-audit-6",
+            "statement": "Closing-gap classicalization",
+            "status": "checked"
+          },
+          {
+            "id": "gp-core-audit-7",
+            "statement": "Fixed-reference array and cone scaling",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
