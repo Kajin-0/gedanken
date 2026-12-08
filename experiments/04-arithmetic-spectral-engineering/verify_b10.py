@@ -45,6 +45,7 @@ for n,eta in ((8192,.5),(65536,.1),(100000,.5),(1000000,.01)):
 def resources(x,y,z):
     r=min(1,x/(1+z))*min(1,y/(1+z)); m=1+z+min(x,y)
     return r,m
+
 def env(r,m,xy,k): return min(r,r*m/k,xy/k**2)
 def design(x,y,z,k):
     x,y=sorted((x,y)); yp=min(y,max(x,1+z,k)); delta=(x+yp+z)/2
