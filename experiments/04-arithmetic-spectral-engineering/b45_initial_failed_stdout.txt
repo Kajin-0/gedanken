@@ -1,0 +1,7 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+T 0.9 loss eigenvalues [0.47985714 0.658303  ] lift compression error 4.718828816481121e-16
+Traceback (most recent call last):
+  File "/mnt/data/b45/verify_b45.py", line 56, in <module>
+    comm=norm(comp[1]@comp[2]-comp[2]@comp[1]);assert comm>1e-6
+                                                      ^^^^^^^^^
+AssertionError
