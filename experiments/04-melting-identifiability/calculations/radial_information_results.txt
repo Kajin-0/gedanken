@@ -1,0 +1,13 @@
+start UTC 2026-12-08T18:32:55.359525+00:00 Python 3.13.5 numpy 2.3.5 scipy 1.17.0
+exact envelope area 1/32 peak 1/16 energy-only single cell parabola area 1/12 dual sign checks 153
+clamped/noisy pointwise LP cases 68 max violation 2.0816681711721685e-17 max slack 0.010058593750000011
+uniform energy-only integral LP checks 5
+m 4 scaled uniform 0.657196044922 scaled adapted 0.496119388684 ratio 1.3246732
+m 8 scaled uniform 0.66234588623 scaled adapted 0.490555805098 ratio 1.3501948
+m 16 scaled uniform 0.663633346558 scaled adapted 0.488889533434 ratio 1.3574301
+m 32 scaled uniform 0.663955211639 scaled adapted 0.488436962481 ratio 1.3593468
+m 64 scaled uniform 0.66403567791 scaled adapted 0.488320445759 ratio 1.3598359
+m 128 scaled uniform 0.664055794477 scaled adapted 0.488291066573 ratio 1.3599589
+limiting scaled constants 0.48828125 0.6640625 uniform/adapted ratio 1.36
+force-only exact integral checks 6
+end UTC 2026-12-08T18:32:55.522687+00:00
