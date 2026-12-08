@@ -1,0 +1,4 @@
+300 random contractions; 900 thermal probability bounds; max quadratic residual/s^2= 1.2742417946231437
+1000 scalar exact-feasibility / used-budget identities
+correlated inactive mode: cost 0.08999999999999998 vs 0.25 contraction norm squared 0.41000000000000003
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T18:33:58.933392+00:00 PASS
