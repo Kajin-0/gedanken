@@ -1,0 +1,13 @@
+factorial tail checks 99
+ratio 100 degree 9 r-scaled lower shape 0.012345679
+ratio 1e+04 degree 12 r-scaled lower shape 0.00694444444
+ratio 1e+08 degree 15 r-scaled lower shape 0.00444444444
+ratio 1e+16 degree 22 r-scaled lower shape 0.0020661157
+ratio 1e+32 degree 34 r-scaled lower shape 0.000865051903
+ratio 1e+64 degree 54 r-scaled lower shape 0.000342935528
+ratio 1e+128 degree 89 r-scaled lower shape 0.000126246686
+ratio 1e+256 degree 151 r-scaled lower shape 4.38577255e-05
+finite-product coefficient checks 226 maximum ratio 1
+polynomial division localization checks 240 max sampled norm ratio 1.00075352
+one-mark multiplier checks 149 max difference/t² 1.71692393
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T20:53:20.964808+00:00 PASS
