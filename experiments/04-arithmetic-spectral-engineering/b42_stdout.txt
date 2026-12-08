@@ -1,0 +1,14 @@
+/mnt/data/b42/verify_b42.py:44: DeprecationWarning: `trapz` is deprecated. Use `trapezoid` instead, or one of the numerical integration functions in `scipy.integrate`.
+  ident=-np.trapz(np.interp(dense,t,j)*np.sum(H*H,axis=1)/np.sin(dense)**2,dense) if hasattr(np,'trapz') else -np.trapezoid(np.interp(dense,t,j)*np.sum(H*H,axis=1)/np.sin(dense)**2,dense)
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+dimensionless T 1.5707963267948966 d 0.3 kappa 0.6
+cosine B=4 J*(1+B)^1.5=3.1370264 local_min/(J L^2)=0.020275854 cross_max=1.03e-21
+cosine B=16 J*(1+B)^1.5=5.1091038 local_min/(J L^2)=0.020276009 cross_max=1.38e-23
+cosine B=64 J*(1+B)^1.5=9.3821843 local_min/(J L^2)=0.020276182 cross_max=4.94e-25
+early  B=4 J*(1+B)^1.5=2.500991 local_min/(J L^2)=0.019823278 cross_max=2.42e-22
+early  B=16 J*(1+B)^1.5=2.3032827 local_min/(J L^2)=0.019808816 cross_max=2.74e-24
+early  B=64 J*(1+B)^1.5=2.2210244 local_min/(J L^2)=0.019807917 cross_max=3.02e-26
+late   B=4 J*(1+B)^1.5=7.7086949 local_min/(J L^2)=0.020270768 cross_max=2.34e-22
+late   B=16 J*(1+B)^1.5=24.324255 local_min/(J L^2)=0.020270755 cross_max=7.94e-24
+late   B=64 J*(1+B)^1.5=89.986648 local_min/(J L^2)=0.020270739 cross_max=1.24e-25
+PASS: 9 physical profiles, 36 local sign-definite witnesses, 54 cross-block checks, 12 resource-exponent checks; diagnostic only
