@@ -1,0 +1,2 @@
+# Sharp conversion mathematical housekeeping — 2026-12-08 UTC
+Base cb945e8089449fb71cd95eb0738e7a8980752649, observed campaign 44c483579b5340feb8b5a06ef50ea1147316e377. Six scoped M4 upgrades, eleven analytical obligations (one harmless constant erratum), 1612 exact finite test cases/identities. Audit research_system/audits/2026-12-08-sharp-conversion/AUDIT.md. No source proof changes; preserve historic weaker bounds and route to sharper successors. No M5 or novelty/achieved promotion. Concurrent graph work preserved; tests separate. Zero extra spend.

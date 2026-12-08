@@ -7188,7 +7188,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For every m>=0, two finite faithful scalar thermal Gaussian displacement experiments exist with identical SLD and RLD information and normalized commutator moments through degree 2m+1, distinct at 2m+2. Explicit Lagrange signed weights yield quantum affinity coefficients a<b and arbitrary-CPTP uniform half-trace deficiency from A to B at least [exp(-a L²)-exp(-b L²)]²/8>0 for any allowed L>0.",
       "scope": "Faithful product thermal modes, one real displacement parameter on fixed [-R,R], unrestricted finite mode counts; does not rely on shared-control LMI. Not optimal error, reverse-direction no-go, all-metric equivalence, or fixed-dimension impossibility.",
-      "evidence": "Analytic interpolation and strict divided-difference sign, thermal affinity formula, Petz DPI and Powers-Stormer; exact rational checks m=0..8 and Decimal100 numerical examples, executed hashes verified.",
+      "evidence": "Analytic interpolation and strict divided-difference sign, thermal affinity formula, Petz DPI and Powers-Stormer; exact rational checks m=0..8 and Decimal100 numerical examples, executed hashes verified.; 2026-12-08 cumulative audit research_system/audits/2026-12-08-sharp-conversion/AUDIT.md, exact finite checker/receipt; same-model M4.",
       "depends_on": [],
       "significance": {
         "potential": 3,
@@ -7198,25 +7198,32 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped same-agent analytic proof and actual exact-rational diagnostics. Prior sufficiency, Gaussian affinity and DPI literature identified; precise joint construction novelty not cleared.",
-        "next_step": "Avoid routine hierarchy variants; microscopic LAN transfer or witnesses sensitive to odd symplectic orientation and noncommuting marks.",
-        "blocker": "Independent proof and comprehensive priority review absent; numerical lower bounds not interval-certified or optimal.",
+        "basis": "Scoped same-model hostile reconstruction, pinned source blobs and new exact finite checker; research_system/audits/2026-12-08-sharp-conversion/AUDIT.md. No independent/formal proof or priority clearance.",
+        "next_step": "Reuse audited scoped proof; closest priority and independent verification as warranted.",
+        "blocker": "No independent/formal verification or comprehensive originality clearance; exact scope and audit errata binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Microscopic operational transfer or new witness",
-          "horizon": "next bounded research cycle; duration unknown",
-          "rationale": "No calibrated outcome data."
+          "milestone": "Reuse audited scoped proof; closest priority and independent verification as warranted.",
+          "horizon": "next authorized bounded cycle; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "sharp-audit-11",
+            "statement": "Thermal moment and affinity witness",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -7666,7 +7673,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For each integer m>=1, a pair of strictly positive commuting normalized quadratic mark models in real parameter dimension 2(m+1) has target fiber-identifiability and exact recovery Holder exponent 2^-m, yet uniform finite microscopic and Poisson conversion errors satisfy c_m r^-1/[2(2^m-1)] <= delta <= C_m r^-1/2^(m+1) for r>=1. Therefore no dimension-independent positive exponent holds for all target-identifiable quadratic rare-mark models. Each fixed identifiable quadratic pair has some positive polynomial upper exponent by compact semialgebraic Lojasiewicz.",
       "scope": "Finite-dimensional commuting source and target marks, real controls, fixed ball including zero, identical unknown quadratic event intensity and N-to-M iid conversion, no additional informative sectors. Source not projectively injective. No exact optimal statistical exponent, no assertion of subpolynomial convergence for a fixed quadratic pair. Constants model dependent.",
-      "evidence": "Explicit repeated-squaring rank-two kernel and rational secants; global minors-based Holder bound; classical affinity/product contraction lower; frequency estimation and trial allocation upper. 88 exact rational constructions (m=1..8, contact orders 2..256), remote source/output hashes match local execution. Standard SDP degeneracy and Lojasiewicz geometry credited.",
+      "evidence": "Explicit repeated-squaring rank-two kernel and rational secants; global minors-based Holder bound; classical affinity/product contraction lower; frequency estimation and trial allocation upper. 88 exact rational constructions (m=1..8, contact orders 2..256), remote source/output hashes match local execution. Standard SDP degeneracy and Lojasiewicz geometry credited.; 2026-12-08 cumulative audit research_system/audits/2026-12-08-sharp-conversion/AUDIT.md, exact finite checker/receipt; same-model M4.",
       "depends_on": [
         "rank-boundary.mixed-mark-stable-identifiability"
       ],
@@ -7678,25 +7685,37 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete scoped same-agent proof and exact rational execution. Sremac/Woerdeman/Wolkowicz arXiv:1908.04357 p2 Eq1.3 screenshot inspected; standard repeated-squaring/SDP geometry not credited as new. No comprehensive nearest operational priority or independent audit.",
-        "next_step": "Hostile proof and priority audit; sharp operational exponent using bounded decision probabilities and positive approximation, not routine larger contact examples.",
-        "blocker": "Exact statistical exponent unresolved; no independent verification or comprehensive priority; Coste primary PDF inaccessible, classical semialgebraic inequality cited from indexed statement.",
+        "basis": "Scoped same-model hostile reconstruction, pinned source blobs and new exact finite checker; research_system/audits/2026-12-08-sharp-conversion/AUDIT.md. No independent/formal proof or priority clearance.",
+        "next_step": "Reuse geometric and lower proof; sharp full-ball successor supersedes generic upper for m>=2.",
+        "blocker": "No independent/formal verification or comprehensive originality clearance; exact scope and audit errata binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Sharp modulus-based operational comparison or integrated audit",
-          "horizon": "next bounded research cycle, duration unknown",
-          "rationale": "No calibrated outcome data."
+          "milestone": "Reuse geometric and lower proof; sharp full-ball successor supersedes generic upper for m>=2.",
+          "horizon": "next authorized bounded cycle; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "sharp-audit-1",
+            "statement": "High-contact fiber and operational lower",
+            "status": "checked"
+          },
+          {
+            "id": "sharp-audit-2",
+            "statement": "Geometric Holder and fixed-model upper",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -7965,7 +7984,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For the commuting quadratic high-contact family restricted to unknown two-branch paths v_s(t)=(q,sq)/sqrt(2S), t in [0,1/2], s=±1 and unknown event intensity lambda on fixed local ball, uniform finite microscopic and Poisson conversion error has sharp exponent Theta(r^-1/[2(p-1)]), p=2^m. Independent regular magnitude estimation and majority-bias calibration attain the previous two-setting lower bound without reliably estimating branch sign.",
       "scope": "Restricted high-contact paths, not full parameter ball; fixed m,R, no auxiliary informative resource, common unknown event intensity, r>=1. No optimal prefactor or general modulus-only rate theorem.",
-      "evidence": "Explicit categorical-to-coin reduction, majority derivative and elasticity, uniform Hoeffding calibration bound, disjoint-group preparation and exact count moments. Actual 2872 rational checks and nine finite-grid numerical cases; first larger quadrature timed out and is recorded. Remote hashes verified. No numerical asymptotic fit.",
+      "evidence": "Explicit categorical-to-coin reduction, majority derivative and elasticity, uniform Hoeffding calibration bound, disjoint-group preparation and exact count moments. Actual 2872 rational checks and nine finite-grid numerical cases; first larger quadrature timed out and is recorded. Remote hashes verified. No numerical asymptotic fit.; 2026-12-08 cumulative audit research_system/audits/2026-12-08-sharp-conversion/AUDIT.md, exact finite checker/receipt; same-model M4.",
       "depends_on": [
         "rank-boundary.no-universal-conversion-exponent"
       ],
@@ -7977,25 +7996,42 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped same-agent derivation and exact rational diagnostics, numerical finite-sample calibration not asymptotic. Nacu/Peres and related Bernoulli factory abstracts inspected, full priority incomplete.",
-        "next_step": "Full-ball robust normalization or multipoint converse; pivot if no concrete route.",
-        "blocker": "No independent proof, no exact full-ball exponent, incomplete nearest priority, large constants.",
+        "basis": "Scoped same-model hostile reconstruction, pinned source blobs and new exact finite checker; research_system/audits/2026-12-08-sharp-conversion/AUDIT.md. No independent/formal proof or priority clearance.",
+        "next_step": "Reuse audited scoped proof; closest priority and independent verification as warranted.",
+        "blocker": "No independent/formal verification or comprehensive originality clearance; exact scope and audit errata binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Full-ball upper/converse or scoped audit",
-          "horizon": "next bounded research cycle; duration unknown",
-          "rationale": "No calibrated outcome data."
+          "milestone": "Reuse audited scoped proof; closest priority and independent verification as warranted.",
+          "horizon": "next authorized bounded cycle; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "sharp-audit-1",
+            "statement": "High-contact fiber and operational lower",
+            "status": "checked"
+          },
+          {
+            "id": "sharp-audit-3",
+            "statement": "Unknown-magnitude path calibration",
+            "status": "checked"
+          },
+          {
+            "id": "sharp-audit-5",
+            "statement": "Exact count allocation",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -8013,7 +8049,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For real coherent source |sqrt(r)u> on a fixed positive-radius ball and any fixed PSD quadratic non-SOS mark target Pi_F(u), optimal uniform half-trace deficiency over arbitrary normal parameter-independent channels is bounded below by c/[r(log r/log log r)^2] and above by C/r at sufficiently large r. Exact polynomial exponent one; same direct bounds for N-copy normalized linear pure microscopic source to M-copy block-diagonal quadratic target, r=N/M and sufficiently large r,M.",
       "scope": "Finite real parameter dimension and finite mark dimension; full real coherent displacements or specified exact normalized linear pure family; no phase dephasing or arbitrary-channel restriction. No additional informative sectors, arbitrary analytic pure-source extension, log-free sharp rate, moving-support target, or uniform growing-neighborhood LAN.",
-      "evidence": "Finite-direction closed Gram gap, factorial amplitude truncation, polynomial division/interior Bernstein localization and averaged density Taylor upper. Actual 99 factorial-tail,8 cutoff,226 coefficient,240 sampled localization and149 multiplier checks; source/stdout remote hashes matched. No numerical channel optimization or independent proof.",
+      "evidence": "Finite-direction closed Gram gap, factorial amplitude truncation, polynomial division/interior Bernstein localization and averaged density Taylor upper. Actual 99 factorial-tail,8 cutoff,226 coefficient,240 sampled localization and149 multiplier checks; source/stdout remote hashes matched. No numerical channel optimization or independent proof.; 2026-12-08 cumulative audit research_system/audits/2026-12-08-sharp-conversion/AUDIT.md, exact finite checker/receipt; same-model M4.",
       "depends_on": [],
       "significance": {
         "potential": 3,
@@ -8023,25 +8059,37 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped same-model analytical derivation and actual finite diagnostics, literature search on coherent conversion and Bernstein inequalities, no independent reconstruction.",
-        "next_step": "Sharp logarithmic rate resolved for strictly angular-positive coherent subclass; see rank-boundary.sharp-log-coherent-eb-conversion. Remaining matching upper for angular zeros and finite iid.",
-        "blocker": "Broader exact logarithmic rate outside strictly positive coherent subclass and closest priority unresolved; no general pure-source claim.",
+        "basis": "Scoped same-model hostile reconstruction, pinned source blobs and new exact finite checker; research_system/audits/2026-12-08-sharp-conversion/AUDIT.md. No independent/formal proof or priority clearance.",
+        "next_step": "Reuse historical general upper; sharp-log successor supersedes converse and strictly-positive coherent upper.",
+        "blocker": "No independent/formal verification or comprehensive originality clearance; exact scope and audit errata binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Resolve logarithmic gap or demonstrate coherent advantage",
-          "horizon": "next bounded research cycle; duration unknown",
+          "milestone": "Reuse historical general upper; sharp-log successor supersedes converse and strictly-positive coherent upper.",
+          "horizon": "next authorized bounded cycle; duration unknown",
           "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "sharp-audit-6",
+            "statement": "Finite-direction Gram and old coherent converse",
+            "status": "checked"
+          },
+          {
+            "id": "sharp-audit-7",
+            "statement": "General coherent and finite-copy upper",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -8059,7 +8107,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For real coherent source |sqrt(r)u> and fixed strictly angular-positive homogeneous quadratic non-SOS F, on any fixed positive-radius ball, both optimal arbitrary CPTP and entanglement-breaking uniform half-trace deficiencies to ordered marked Poisson Pi_F are Theta(1/(r log r)). Arbitrary-channel lower extends to every non-SOS F and exact normalized-linear pure finite iid source to block-diagonal quadratic iid target.",
       "scope": "Finite d, mark space, fixed R; angular positivity (possibly on fixed common support) required for matching EB upper; no auxiliary resource, conditional-only metric, or full complex coherent parameter claim. Microscopic matching upper and angular-zero upper unresolved. No asymptotic order separation between CPTP and EB in proved class; constant-factor advantage unresolved.",
-      "evidence": "Normalized analytic amplitude on expanding Bernstein ellipse, polynomial division, non-SOS Gram gap. Explicit independent gate, momentum-filtered rare successful homodyne, failure vacuum, signed Laplacian debiasing with PSD repair and factorial tails. Executed two exact filter constants, 20 FFT/filter checks, 4812 ellipse checks, 160 Laplacian checks and six scale illustrations; remote exact hashes verified.",
+      "evidence": "Normalized analytic amplitude on expanding Bernstein ellipse, polynomial division, non-SOS Gram gap. Explicit independent gate, momentum-filtered rare successful homodyne, failure vacuum, signed Laplacian debiasing with PSD repair and factorial tails. Executed two exact filter constants, 20 FFT/filter checks, 4812 ellipse checks, 160 Laplacian checks and six scale illustrations; remote exact hashes verified.; 2026-12-08 cumulative audit research_system/audits/2026-12-08-sharp-conversion/AUDIT.md, exact finite checker/receipt; same-model M4.",
       "depends_on": [
         "rank-boundary.real-coherent-nonsos-overhead"
       ],
@@ -8071,25 +8119,47 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete scoped same-agent analytical derivation, exact symbolic and sampled numerical receipts, nearest priority unresolved; no independent reconstruction or global optimum computation.",
-        "next_step": "Moving-support decomposable subclass now has genuine CPTP versus EB separation; investigate nondecomposable angular zeros, direct finite-copy matching upper and hostile audit.",
-        "blocker": "General angular-zero upper and microscopic CPTP matching upper remain open; moving support and fixed-support decompositions give distinct EB rates in scoped classes. Priority and independent verification unresolved.",
+        "basis": "Scoped same-model hostile reconstruction, pinned source blobs and new exact finite checker; research_system/audits/2026-12-08-sharp-conversion/AUDIT.md. No independent/formal proof or priority clearance.",
+        "next_step": "Reuse audited coherent sharp rate; angular-zero and finite-copy upper remain open; priority comparison.",
+        "blocker": "No independent/formal verification or comprehensive originality clearance; exact scope and audit errata binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Resolve a remaining scope boundary or audit the sharp theorem",
-          "horizon": "next bounded research cycle; duration unknown",
+          "milestone": "Reuse audited coherent sharp rate; angular-zero and finite-copy upper remain open; priority comparison.",
+          "horizon": "next authorized bounded cycle; duration unknown",
           "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "sharp-audit-6",
+            "statement": "Finite-direction Gram and old coherent converse",
+            "status": "checked"
+          },
+          {
+            "id": "sharp-audit-8",
+            "statement": "Sharp logarithmic converse",
+            "status": "checked"
+          },
+          {
+            "id": "sharp-audit-9",
+            "statement": "Rare filtered near upper",
+            "status": "checked"
+          },
+          {
+            "id": "sharp-audit-10",
+            "statement": "Far repair and independent gate",
+            "status": "checked"
+          }
+        ]
       }
     },
     {
@@ -8204,7 +8274,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For the commuting quadratic high-contact family in d=2(m+1) real parameters, p=2^m, m>=2, fixed ball and unknown common local event intensity, uniform finite microscopic and Poisson conversion error is Theta(r^-1/[2(p-1)]) on the entire parameter ball. A robust calibrated converter estimates the diagonal block factors up to signs; strong nonterminal constraint violations permit sign testing, otherwise approximate repeated-squaring forces sufficiently large terminal factors and permits relative bias calibration.",
       "scope": "Fixed m>=2 and radius, earlier explicit F/G hierarchy, arbitrary block norms and directions, no informative auxiliary sectors; exact exponent not prefactor. m=1 full ball open. No universal rate formula for other families.",
-      "evidence": "Analytic reconstruction concentration, near-chain coordinate lower bounds, relative terminal calibration and exact count allocation, earlier arbitrary-channel lower. 5600 asymmetric factor recovery,108 exact normalized chain,3000 near-chain perturbation,6000 numerical calibration and19 exact exponent checks. Local/remote source/output hashes match.",
+      "evidence": "Analytic reconstruction concentration, near-chain coordinate lower bounds, relative terminal calibration and exact count allocation, earlier arbitrary-channel lower. 5600 asymmetric factor recovery,108 exact normalized chain,3000 near-chain perturbation,6000 numerical calibration and19 exact exponent checks. Local/remote source/output hashes match.; 2026-12-08 cumulative audit research_system/audits/2026-12-08-sharp-conversion/AUDIT.md, exact finite checker/receipt; same-model M4.",
       "depends_on": [
         "rank-boundary.no-universal-conversion-exponent",
         "rank-boundary.high-contact-path-sharp-rate"
@@ -8217,25 +8287,42 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete scoped same-agent analytical derivation and actual deterministic component diagnostics; no full numerical minimax or independent proof; Eldar/Mendelson arXiv:1211.0872 abstract and earlier Bernoulli factory literature checked.",
-        "next_step": "Hostile reconstruction and closest singular-only priority review; generic sharp geometric criterion or substantively distinct coherent extension.",
-        "blocker": "Independent verification and full priority audit absent; m=1 unresolved; constants may be extremely large.",
+        "basis": "Scoped same-model hostile reconstruction, pinned source blobs and new exact finite checker; research_system/audits/2026-12-08-sharp-conversion/AUDIT.md. No independent/formal proof or priority clearance.",
+        "next_step": "Reuse audited m>=2 theorem; m=1 remains open; priority comparison.",
+        "blocker": "No independent/formal verification or comprehensive originality clearance; exact scope and audit errata binding.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Hostile full-ball and coherent logarithmic proof audit",
-          "horizon": "next bounded research cycle; duration unknown",
-          "rationale": "No calibrated outcome data."
+          "milestone": "Reuse audited m>=2 theorem; m=1 remains open; priority comparison.",
+          "horizon": "next authorized bounded cycle; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
           "cpu_minutes": null
-        }
+        },
+        "obligations": [
+          {
+            "id": "sharp-audit-1",
+            "statement": "High-contact fiber and operational lower",
+            "status": "checked"
+          },
+          {
+            "id": "sharp-audit-4",
+            "statement": "Full-ball calibrated factor reconstruction (constant erratum)",
+            "status": "checked"
+          },
+          {
+            "id": "sharp-audit-5",
+            "statement": "Exact count allocation",
+            "status": "checked"
+          }
+        ]
       }
     },
     {

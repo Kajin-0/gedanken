@@ -1,0 +1,9 @@
+{
+  "contact_secant_cases": 42,
+  "exponent_slack_checks": 22,
+  "majority_polynomial_and_elasticity_cases": 120,
+  "hypergeometric_cases": 1360,
+  "filter_exact_identities": 5,
+  "thermal_moment_identities": 63,
+  "total": 1612
+}
