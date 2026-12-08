@@ -1,0 +1,8 @@
+exact noncommuting simplex coordinate checks 441
+N/M, finite grid binary-event lower, plug-in full-count max sampled TV, analytic lower
+4 0.0114469105 0.0578328767 8.45311216e-05
+16 0.00247934949 0.0153122932 2.11327804e-05
+64 0.000597818753 0.00388634591 5.2831951e-06
+256 0.000147882666 0.000975312735 1.32079877e-06
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0 UTC 2026-12-08T20:18:20.327704+00:00
+PASS
