@@ -1,0 +1,5 @@
+exact equal SLD/RLD pair: SLD 1, RLD 4/3, -second moments 1/4 and 11/64
+equivalence constructions 200 max moment difference 1.64313008e-14 max map residual 4.57190445e-15 min CP eig -2.59811593e-15
+sector rigidity Gram checks 100 max null residual 4.63522323e-16
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T19:08:53.386179+00:00
+PASS
