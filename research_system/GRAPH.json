@@ -9194,7 +9194,7 @@
       "evidence": "Nacu–Peres Theorem2 and Proposition21 verified primary PDF; exact race probability/quantum mark algebra, joint continuation-cost mgf, pooled hard budget, finite product site mixture and previous sharp bounds. 15493 component checks including toy cost algebra; 3 random CP cases outside positive domain skipped. Remote diagnostic hashes verified. No full factory implementation.",
       "depends_on": [
         "rank-boundary.finite-iid-sharp-log-conversion",
-        "rank-boundary.moving-support-eb-separation"
+        "rank-boundary.moving-support-eb-obstruction"
       ],
       "significance": {
         "potential": 5,
@@ -10690,6 +10690,18 @@
       "to": "arithmetic.b43-continuum-arbitrary-input-harmonic-limit",
       "type": "depends_on",
       "note": "Scoped proof reuses this indexed mathematical result; no blanket transfer of maturity."
+    },
+    {
+      "from": "rank-boundary.finite-moving-support-eb-separation",
+      "to": "rank-boundary.finite-iid-sharp-log-conversion",
+      "type": "depends_on",
+      "note": "Actual load-bearing source: direct finite sharp-log conversion or rotating-kernel EB obstruction; source section 1–2. Registry identifier reconciliation, not proof audit."
+    },
+    {
+      "from": "rank-boundary.finite-moving-support-eb-separation",
+      "to": "rank-boundary.moving-support-eb-obstruction",
+      "type": "depends_on",
+      "note": "Actual load-bearing source: direct finite sharp-log conversion or rotating-kernel EB obstruction; source section 1–2. Registry identifier reconciliation, not proof audit."
     }
   ]
 }
