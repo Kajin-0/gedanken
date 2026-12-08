@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "ccee784ff809335a63654ee6ac332a704fdd1cd5",
+      "observed_commit": "e786fa12841da4152fa2b21c52ead8759d66789b",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A22 constructive polynomial SC recovery upper (S3) and exact-prefix opposite AC/SC operational recovery limits, no uniform SC deadline even at fixed dimension/Frostman bound (S4 potential, M3). Earlier scoped A12–A17 M4 audit retained; A19–A22 not promoted. Next remove A15 tail assumption or counterexample, sharper capture upper, or obstruction under uniformly positive hopping/stronger structural promises. No manuscript.",
+      "next": "A23 fixed-hopping binary onsite pure SC residual set: single fixed H defeats any prescribed deadline schedule on arbitrarily late whole windows; diverging schedules also have near-perfect recovery windows (S4 potential, M3); fixed-J local certification and no uniform deadline (S3). Baire not probabilistic; no fixed dimension. Next unrestricted AC erasure without L1-density or counterexample, structural robustness and full priority/proof audit. No manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
