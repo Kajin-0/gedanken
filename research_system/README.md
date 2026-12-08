@@ -2,6 +2,8 @@
 2026-12-07. Default: one agent, zero additional spend, Git + Markdown + JSON. No daemon, paid API, orchestration service or mandatory second model. Existing scientific files and publication freezes are preserved. The initial index is intentionally small; expand only as research requires.
 
 ## Autonomous entrypoint
+
+**Historical research:** Consult [the dated cross-repository significance review](HISTORICAL_SIGNIFICANCE_REVIEW_2026-12-08.md) during frontier selection and synthesis; the local campaign registry does not include the whole historical portfolio. Candidate significance is conditional, not established. Preserve all source-repository freezes.
 Read [AUTONOMY.md](AUTONOMY.md) for the discovery-first decision policy and bounded autonomous loop. Run `python3 research_system/recover.py` from a local clone for live branch routing; `--campaign ID` retrieves the selected pinned entrypoint. If the script cannot recover an entrypoint, use direct branch-pinned reads. It is not a scheduler or a proof checker. Existing science and freezes are unchanged.
 
 ## Inference quality and compute boundary
