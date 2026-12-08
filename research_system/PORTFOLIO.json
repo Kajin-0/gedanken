@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "6511f6005f2f8df87a1c8bb11ba02b90473d5f7e",
+      "observed_commit": "ffd7f71c66f55519ffb251353506f499b7500b37",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B12: adversarial proof/priority audit, physically normalized finite-band to Markov crossover with spatial detector, or weak-local-loss spin closure. Single-mode all-q abstract entropy matched; no manuscript.",
+      "next": "B13: audit bandwidth resource upper and quantitative crossover; choose localized field signalling or controlled nonlinear finite-band convergence with hard saturation. No manuscript.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
-      "active_frontier": "Continuum and hard excitation quantum information, microscopic spin and electromagnetic port constraints, finite-band Hamiltonian latency; O1–O4 closed"
+      "active_frontier": "Microscopic excitation and port resources, non-Markov bandwidth/latency and physically localized electromagnetic information; O1–O4 closed"
     },
     {
       "id": "quantum-thermalization",
