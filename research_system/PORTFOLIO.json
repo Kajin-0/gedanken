@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "dbc550ee69e8a4584399452a3635d71be2e43bfc",
+      "observed_commit": "23118b1dc5ac1c040d673f81880bd313e0741243",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A29 uniformly connected pure AC witness (a_j->1/8,b_j->0); exact-spectrum eventually-free norm approximants preserve finite head, force late erasure. Norm discontinuity at positive-excess H, fixed-radius uncertainty minimax floor, finite-horizon stability; conditional S4–S5 M3/N2. A28 scoped M4 same-model audit. Next hostile A29 and priority, structured uncertainty or quantitative tail/action; no manuscript.",
+      "next": "A30 weak smooth exchange-only realization under any positive peak cap; sharp integrated Lp cost threshold p=2 on fixed pure AC witness (bounded p<=2 late erasure, arbitrarily small p>2 cost perfect supremum), quadratic effort/duration correlation-tail lower. Conditional S5 M3/N2; A29 scoped M4 same-model audit. Next hostile A30 proof/priority, duration/precision and broader spectral criteria; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {

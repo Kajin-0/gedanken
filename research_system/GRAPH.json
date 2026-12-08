@@ -9540,7 +9540,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "The pure AC full-recovery Jacobi witness has uniformly positive bonds and asymptotically free coefficients. Every pure AC positive-a.e. interval-supported Jacobi H is operator-norm approximable by pure AC eventually-free H_N of exactly identical spectrum, positive uniform bonds and exact finite prefixes, with full asymptotic erasure. At every positive-excess H limiting recovery is norm-discontinuous; any fixed positive norm uncertainty and finite exact head gives minimax late Bell floor, even model-specific oracle. Finite-horizon common-control channel stability <=2pi T||H-H'||.",
       "scope": "A28 ideal local vacuum-fixing single-excitation coherent control, arbitrary timing, finite memory and duration, pure AC interval spectral class, fixed finite code. No dense full recovery in operator norm, finite-time uniform onset, bounded drive or multiparticle assertion.",
-      "evidence": "Denisov–Rakhmanov Cor1.7 Remling Annals 2011 p132 screenshot verified; eventually-free measure theorem Webb–Olver CMP 2021 Theorems 4.14, 4.22 HTML; direct norm-preserving cosine/sine taper and Weyl recursion, Duhamel and minimax. Actual 5600 finite synthetic checks; source a77bd04d0e34cae2b9bcf8bc4d3f0919a24b88c4, raw output c52c92997e46649e893ee86f21bf2f1e8772ff43; max form error 4.16334e-17. Not actual infinite witness simulation.",
+      "evidence": "Denisov–Rakhmanov Cor1.7 Remling Annals 2011 p132 screenshot verified; eventually-free measure theorem Webb–Olver CMP 2021 Theorems 4.14, 4.22 HTML; direct norm-preserving cosine/sine taper and Weyl recursion, Duhamel and minimax. Actual 5600 finite synthetic checks; source a77bd04d0e34cae2b9bcf8bc4d3f0919a24b88c4, raw output c52c92997e46649e893ee86f21bf2f1e8772ff43; max form error 4.16334e-17. Not actual infinite witness simulation. A30 proof sec1 records same-model hostile reconstruction at 23118b1dc5ac1c040d673f81880bd313e0741243.",
       "depends_on": [
         "predictability.a26-pure-ac-perfect-coherent-recovery",
         "predictability.a27-generic-recovery-dense-erasure",
@@ -9554,18 +9554,68 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped analytical proof, primary spectral theorem statements verified, actual finite diagnostic receipt, same-model audit only. A30 scoped same-model hostile reconstruction: actual Remling Cor1.7 screenshot, exact band splice, interior and edge spectral type, Duhamel and minimax verified; no independent proof or priority clearance.",
+        "next_step": "Use norm discontinuity and minimax in unified resource theorem; complete priority audit and independent verification.",
+        "blocker": "Nonconstructive full-recovery weight, no explicit finite recovery duration or precision scaling, independent verification and priority unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A29 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a30-sharp-lp-control-resource-threshold",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "23118b1dc5ac1c040d673f81880bd313e0741243",
+        "path": "experiments/06-arithmetic-physical-predictability/A30_SHARP_LP_CONTROL_THRESHOLD.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For every bounded H in A28, any fixed positive control strength suffices for same late code fidelity law using smooth exchange-only local coupling. For one fixed bounded-density pure AC Olevskii Jacobi witness, every finite integrated Lp control budget with 1<=p<=2 forces late Bell floor, while every arbitrarily small positive Lp budget p>2 permits perfect fidelity supremum at every finite wait under simultaneous positive peak cap. Necessary quadratic effort and duration lower bounds from free port-correlation tail.",
+      "scope": "Vacuum-plus-single-excitation, finite port and memory, known H, smooth complex exchange controls for lower, arbitrary excitation-preserving local generator for upper, arbitrary finite duration, no fixed time/noise/precision guarantee. Integrated generator norm not thermodynamic energy. Same witness for all p>2, not all AC densities.",
+      "evidence": "Exact smoothing of bounded suffix paths, backward invertible memory ODE, Olevskii X_p open mapping and disjoint blocks, Holder and Plancherel. Olevskii primary text theorem continuation p280 and proof p281 retrieved, screenshots failed. Actual 93624 finite ODE checks; source 07887e6e2872b6837593fe96cb78f10c999ed1c1, raw output a7a9baf0b92d48a4deb722674b503aef83bfcfe5; max Gram error 5.302e-11, reverse column error 1.11e-16. No infinite witness simulation.",
+      "depends_on": [
+        "predictability.a26-pure-ac-perfect-coherent-recovery",
+        "predictability.a28-arbitrary-timing-bv-classification",
+        "predictability.a29-operator-norm-discontinuity-robust-erasure"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S5: sharp same-H control-resource threshold plus elimination of infinite-strength requirement, physically interpretable quantum realization of established weighted prediction theorem; originality and verification unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
         "maturity": 3,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete scoped analytical proof, primary spectral theorem statements verified, actual finite diagnostic receipt, same-model audit only.",
-        "next_step": "Hostile A29 reconstruction and closest-priority audit; structured uncertainty or quantitative tail/control resource threshold.",
-        "blocker": "Nonconstructive full-recovery weight, no explicit finite recovery duration or precision scaling, independent verification and priority unresolved.",
+        "basis": "Scoped complete analytic argument, primary Olevskii statement verified, finite diagnostic receipt, same-model audit only.",
+        "next_step": "Hostile A30 proof reconstruction and closest-priority audit; quantify recovery time/precision and broader spectral classes.",
+        "blocker": "Nonconstructive witness, no constructive duration or noise bound, no independent verification or comprehensive priority clearance.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Hostile A29 reconstruction",
+          "milestone": "Hostile A30 reconstruction",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11154,6 +11204,24 @@
       "to": "predictability.a28-arbitrary-timing-bv-classification",
       "type": "depends_on",
       "note": "Arbitrary timing erasure upper from audited classification."
+    },
+    {
+      "from": "predictability.a30-sharp-lp-control-resource-threshold",
+      "to": "predictability.a26-pure-ac-perfect-coherent-recovery",
+      "type": "generalizes",
+      "note": "Replaces ideal gates with weak smooth controls; imports stronger ell^p expansion."
+    },
+    {
+      "from": "predictability.a30-sharp-lp-control-resource-threshold",
+      "to": "predictability.a28-arbitrary-timing-bv-classification",
+      "type": "depends_on",
+      "note": "Same asymptotic reducing subspace under peak cap, exact lower via suffix smoothing and ODE."
+    },
+    {
+      "from": "predictability.a30-sharp-lp-control-resource-threshold",
+      "to": "predictability.a29-operator-norm-discontinuity-robust-erasure",
+      "type": "generalizes",
+      "note": "Uniform positive hopping witness with separate integrated control cost obstruction."
     }
   ]
 }
