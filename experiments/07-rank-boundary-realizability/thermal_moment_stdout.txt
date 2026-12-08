@@ -1,0 +1,11 @@
+m=0 modes=2/1 equal powers=0..1 next even gap=1/8 affinity gap=3.72134465E-3 deficiency lower=1.73105075E-6
+m=1 modes=2/2 equal powers=0..3 next even gap=3/125 affinity gap=5.26761731E-4 deficiency lower=3.46847402E-8
+m=2 modes=3/2 equal powers=0..5 next even gap=1/216 affinity gap=1.06654513E-4 deficiency lower=1.42189815E-9
+m=3 modes=3/3 equal powers=0..7 next even gap=15/16807 affinity gap=2.63180186E-5 deficiency lower=8.65797627E-11
+m=4 modes=4/3 equal powers=0..9 next even gap=45/262144 affinity gap=7.37173724E-6 deficiency lower=6.79281375E-12
+m=5 modes=4/4 equal powers=0..11 next even gap=35/1062882 affinity gap=2.25567054E-6 deficiency lower=6.36006200E-13
+m=6 modes=5/4 equal powers=0..13 next even gap=63/10000000 affinity gap=7.36726863E-7 deficiency lower=6.78458088E-14
+m=7 modes=5/5 equal powers=0..15 next even gap=2835/2357947691 affinity gap=2.52988399E-7 deficiency lower=8.00039127E-15
+m=8 modes=6/5 equal powers=0..17 next even gap=175/764411904 affinity gap=9.03936127E-8 deficiency lower=1.02137565E-15
+prior example: c_A=0.133974596216, c_B=0.132147527520, affinity B-A=1.599437418349E-3, lower B->A=3.197750069019E-7
+Python 3.13.5 UTC 2026-12-08T19:12:26.241061+00:00 PASS
