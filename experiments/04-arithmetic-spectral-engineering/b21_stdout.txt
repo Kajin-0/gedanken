@@ -1,0 +1,15 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+independent product-space implementation max error 5.160802341031001e-17
+g,kappa,T,s 1.0 0.4 1.2 0.65 u (0.24346387315763798+0j) v -0.828851098679673j wa (0.14427197145944198+0j) wb 0.05150372877467327j eta 0.05927465753291844
+critical photon-count TV limit 0.060266847064924134
+small-time coefficient ratio 0.01 0.997167692805837
+small-time coefficient ratio 0.02 0.9942711919869509
+small-time coefficient ratio 0.04 0.9882880000115061
+N 64 q 10.399999999999999 cap 37 tail 3.5107910096476056e-11 TV exact 0.07237430443924554 TV coherent approximation 0.06316703412298025 spin-to-trial count TV 0.012820202920269197 seconds 0.2662724660000322
+N 216 q 23.399999999999995 cap 60 tail 7.203845082311532e-11 TV exact 0.0652925433491687 TV coherent approximation 0.06191365822227822 spin-to-trial count TV 0.008720342154973046 seconds 1.361822253000014
+N 512 q 41.599999999999994 cap 89 tail 5.5201325005257434e-11 TV exact 0.06348425238749089 TV coherent approximation 0.06118324714876972 spin-to-trial count TV 0.006536728022775379 seconds 4.366056831000037
+dark-port time 1.4780376623747749 u (1.6433902849666282e-14+0j) wa (0.22952974346972124+0j) limit click probability 0.014364153762320133
+dark port N 64 cap 37 exact spin click 0.01914166298974069 harmonic click -9.163618363651269e-17
+dark port N 216 cap 60 exact spin click 0.016616097449801585 harmonic click -2.605405131863526e-18
+dark port N 512 cap 89 exact spin click 0.015718516767648117 harmonic click -1.3157092068834639e-16
+PASS: independent small model, orbit leading term, normalization, positivity tolerance, harmonic attenuation and dark-port checks
