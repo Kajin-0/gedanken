@@ -1,0 +1,14 @@
+{
+  "chart_cases": 1440,
+  "branch_cases_empty_mixed_full": [
+    480,
+    960,
+    0
+  ],
+  "schur_max_relative_residual": 1.6717685115534378e-16,
+  "max_residual_over_tau": 0.8667450639246377,
+  "max_sampled_scaled_second_derivative": 2.8284271247463355,
+  "amplification_cases": 1000,
+  "max_count_error": 1.1102230246251565e-16,
+  "result": "PASS"
+}
