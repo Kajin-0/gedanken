@@ -1,0 +1,22 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+weak Bs=0.01 Br=0.01 p/scale=0.249999105 HS2/scale=0.249999105
+weak Bs=0.1 Br=0.1 p/scale=0.249970223 HS2/scale=0.249970223
+weak Bs=1 Br=1 p/scale=0.247634115 HS2/scale=0.247635437
+weak Bs=10 Br=10 p/scale=0.289221556 HS2/scale=0.299321913
+weak Bs=100 Br=100 p/scale=0.393503188 HS2/scale=0.479238869
+weak Bs=0.01 Br=100 p/scale=0.326147504 HS2/scale=0.326147529
+weak Bs=0.1 Br=100 p/scale=0.326128969 HS2/scale=0.326131487
+weak Bs=1 Br=100 p/scale=0.324530833 HS2/scale=0.324781159
+weak Bs=100 Br=0.01 p/scale=0.326616675 HS2/scale=0.3266167
+weak Bs=100 Br=1 p/scale=0.324957454 HS2/scale=0.325207851
+PASS 10 weak crossover cases; min p/scale=0.247634115
+both-narrow: exponent=3.99999592 expected=4 coefficient_ratio_at_L1=0.999990991
+source-narrow: exponent=3.00155951 expected=3 coefficient_ratio_at_L1=0.996586111
+receiver-narrow: exponent=3.00218021 expected=3 coefficient_ratio_at_L1=0.998076374
+both-wide: exponent=2.00184926 expected=2 coefficient_ratio_at_L1=0.994908474
+PASS 16 latency cases with three distinct exponents
+B=10 survival_sup_error=0.0729217453 projected_HS_error=0.0109838191 full_HS_error=0.151417919 gain_ratio=0.841144763
+B=40 survival_sup_error=0.0204985545 projected_HS_error=0.00319187985 full_HS_error=0.0742115 gain_ratio=0.974369597
+B=160 survival_sup_error=0.00530082984 projected_HS_error=0.000807887347 full_HS_error=0.0369101498 gain_ratio=0.993484654
+B=640 survival_sup_error=0.00133709131 projected_HS_error=0.000202297548 full_HS_error=0.018404436 gain_ratio=0.99837278
+PASS 4 finite-band to Markov comparisons
