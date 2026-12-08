@@ -1,5 +1,8 @@
 # CONTEXT_HANDOFF.md — Live Agent Continuity Pointer
 
+> **Historical / Experiment 03-specific handoff:** This is not the portfolio's active-task pointer. For current campaigns, first read [research_system/README.md](research_system/README.md) and [research_system/PORTFOLIO.json](research_system/PORTFOLIO.json) on live main, resolve the intended branch, and recover its latest campaign state and handoff. The material below is preserved unchanged as historical Experiment 03 provenance.
+
+
 **Repository:** `Kajin-0/gedanken`  
 **Active experiment:** `experiments/03-superconducting-photon-flux-transduction/`  
 **Updated:** 2026-08-15  
