@@ -6899,20 +6899,20 @@
       "significance": {
         "potential": 4,
         "achieved": null,
-        "rationale": "Complete scoped fixed-covariance bosonic Gaussian/Poisson comparison for shared real parameters, removing informational-completeness restriction. Broad LAN application and originality require proof; S5 program goal not achieved.",
+        "rationale": "Complete scoped fixed-covariance bosonic Gaussian/Poisson comparison for shared real parameters, removing informational-completeness restriction. Broad LAN application and originality require proof; S5 program goal not achieved. Gaussian-only classification/rate or regular moments already covered or implied by Yamaguchi–Tajima arXiv:2609.11926v3; potential refers only to joint singular extension.",
         "assessed_on": "2026-12-08"
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete same-agent scoped analytic derivation and actual diagnostic execution; Yang/Chiribella/Hayashi D-invariant covariance-projection equations inspected and distinguished; standard Gaussian CP, Poisson processing reused. No independent proof or closest comprehensive priority clearance.",
-        "next_step": "Hostile reconstruction, unbounded truncation and degenerate CCR normality, closest proof priority, equivalence invariants and microscopic transfer.",
-        "blocker": "Independent and full priority verification absent; hybrid extension not diagnostically checked, general microscopic LAN and finite-error rate not proved.",
+        "basis": "Complete same-agent scoped analytic derivation and actual diagnostic execution; Yang/Chiribella/Hayashi D-invariant covariance-projection equations inspected and distinguished; standard Gaussian CP, Poisson processing reused. No independent proof or closest comprehensive priority clearance. Integrated same-model hostile reconstruction, 2026-12-08, proof 5000e7c9e2d000744ccb916c6153cde8431b74dd; scoped obligations A–G, no fatal defect, standard CCR/LAN/Haar imports not independently re-proved. No M5. Yamaguchi–Tajima arXiv:2609.11926v3 H.1/H.343–345 directly covers Gaussian-only comparison; regular moment fingerprint follows from resolvent equality. No standalone Gaussian-only novelty or priority clearance for joint singular extension.",
+        "next_step": "Focused priority audit of genuinely rank-changing marked-Poisson extension; preserve verified scope.",
+        "blocker": "Independent reconstruction and singular-sector closest-prior-art clearance outstanding; Gaussian-only results excluded from standalone novelty.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile proof and nearest priority audit",
@@ -7042,20 +7042,20 @@
       "significance": {
         "potential": 4,
         "achieved": null,
-        "rationale": "Combined sector rigidity and finite reversible spectral fingerprint, with substantial established modular sufficiency and D-invariance prior-art overlap; conditional S3–S4.",
+        "rationale": "Combined sector rigidity and finite reversible spectral fingerprint, with substantial established modular sufficiency and D-invariance prior-art overlap; conditional S3–S4. Gaussian-only classification/rate or regular moments already covered or implied by Yamaguchi–Tajima arXiv:2609.11926v3; potential refers only to joint singular extension.",
         "assessed_on": "2026-12-08"
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
-        "novelty_evidence": 1,
+        "maturity": 4,
+        "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped same-model derivation and executed diagnostics; shared-control dependency reconstructed separately; prior literature search identifies significant overlap.",
-        "next_step": "Closest theorem-level sufficiency/D-invariance and CP03 reversible comparison; quantify near-reversible leakage or microscopic transfer only where meaningful.",
-        "blocker": "Priority and independent proof unresolved; underlying shared-control theorem candidate.",
+        "basis": "Scoped same-model derivation and executed diagnostics; shared-control dependency reconstructed separately; prior literature search identifies significant overlap. Integrated same-model hostile reconstruction, 2026-12-08, proof 5000e7c9e2d000744ccb916c6153cde8431b74dd; scoped obligations A–G, no fatal defect, standard CCR/LAN/Haar imports not independently re-proved. No M5. Yamaguchi–Tajima arXiv:2609.11926v3 H.1/H.343–345 directly covers Gaussian-only comparison; regular moment fingerprint follows from resolvent equality. No standalone Gaussian-only novelty or priority clearance for joint singular extension.",
+        "next_step": "Focused priority audit of genuinely rank-changing marked-Poisson extension; preserve verified scope.",
+        "blocker": "Independent reconstruction and singular-sector closest-prior-art clearance outstanding; Gaussian-only results excluded from standalone novelty.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Closest prior-art comparison and scope audit",
@@ -7234,20 +7234,20 @@
       "significance": {
         "potential": 4,
         "achieved": null,
-        "rationale": "Optimal microscopic sample overhead with singular mark obstruction and intrinsic spectral data; elementary rescaling depends on substantive preceding comparison and LAN results, novelty unresolved.",
+        "rationale": "Optimal microscopic sample overhead with singular mark obstruction and intrinsic spectral data; elementary rescaling depends on substantive preceding comparison and LAN results, novelty unresolved. Gaussian-only classification/rate or regular moments already covered or implied by Yamaguchi–Tajima arXiv:2609.11926v3; potential refers only to joint singular extension.",
         "assessed_on": "2026-12-08"
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
-        "novelty_evidence": 1,
+        "maturity": 4,
+        "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped same-model derivation and actual component diagnostics, frozen core M4 audit reviewed; no independent proof or full generic SDP solve.",
-        "next_step": "Integrated hostile proof audit including degenerate CCR normality and closest operational comparison/sufficiency priority.",
-        "blocker": "Candidate shared-control dependency; no comprehensive originality or independent proof, no whole-LAN quantitative rate.",
+        "basis": "Scoped same-model derivation and actual component diagnostics, frozen core M4 audit reviewed; no independent proof or full generic SDP solve. Integrated same-model hostile reconstruction, 2026-12-08, proof 5000e7c9e2d000744ccb916c6153cde8431b74dd; scoped obligations A–G, no fatal defect, standard CCR/LAN/Haar imports not independently re-proved. No M5. Yamaguchi–Tajima arXiv:2609.11926v3 H.1/H.343–345 directly covers Gaussian-only comparison; regular moment fingerprint follows from resolvent equality. No standalone Gaussian-only novelty or priority clearance for joint singular extension.",
+        "next_step": "Focused priority audit of genuinely rank-changing marked-Poisson extension; preserve verified scope.",
+        "blocker": "Independent reconstruction and singular-sector closest-prior-art clearance outstanding; Gaussian-only results excluded from standalone novelty.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Integrated proof and priority assessment",
@@ -7285,15 +7285,15 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete scoped same-agent proof, actual rational/LP diagnostics; Brzic et al arXiv:2603.23628 Theorem1 Eqs1–3 full HTML inspected, fixed-count formula attributed, joint random-count priority unresolved.",
-        "next_step": "Integrated hostile proof/priority audit, then non-SOS/mixed marks overhead only with substantive consequence.",
-        "blocker": "Independent proof and comprehensive priority absent. Numerical LP not interval-certified. General comparison dependencies remain separate.",
+        "basis": "Complete scoped same-agent proof, actual rational/LP diagnostics; Brzic et al arXiv:2603.23628 Theorem1 Eqs1–3 full HTML inspected, fixed-count formula attributed, joint random-count priority unresolved. Integrated same-model hostile reconstruction, 2026-12-08, proof 5000e7c9e2d000744ccb916c6153cde8431b74dd; scoped obligations A–G, no fatal defect, standard CCR/LAN/Haar imports not independently re-proved. No M5. Yamaguchi–Tajima arXiv:2609.11926v3 H.1/H.343–345 directly covers Gaussian-only comparison; regular moment fingerprint follows from resolvent equality. No standalone Gaussian-only novelty or priority clearance for joint singular extension.",
+        "next_step": "Focused priority audit of genuinely rank-changing marked-Poisson extension; preserve verified scope.",
+        "blocker": "Independent reconstruction and singular-sector closest-prior-art clearance outstanding; Gaussian-only results excluded from standalone novelty.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile reconstruction and closest prior-art audit",
@@ -7445,6 +7445,52 @@
           "milestone": "Independent-style proof reconstruction and nearest priority comparison",
           "horizon": "next bounded cycle, duration unknown",
           "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "rank-boundary.faithful-source-overhead",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "5000e7c9e2d000744ccb916c6153cde8431b74dd",
+        "path": "experiments/07-rank-boundary-realizability/INTEGRATED_AUDIT_FAITHFUL_OVERHEAD_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For any fixed C² finite-dimensional faithful source rho(x) and target diag(1-Tr F(x),F(x)) with nonzero PSD quadratic F, local iid conversion at x=u/sqrt M on fixed ball has uniform half-trace deficiency >=c min(1,M/N) for all N and sufficiently large M. Injective source tangent suffices for matching upper C min(1,M/N), including non-SOS F. Thus vanishing error iff diverging input/output ratio in this scope.",
+      "scope": "Faithful source or fixed support faithful on that support; injective tangent for upper; pure-reference block-diagonal quadratic target, fixed local radius, arbitrary deterministic collective channels. No general rank-changing source, target with coherent motion, or uniform sharp constant claim. Independent of LAN or comparison SDP.",
+      "evidence": "Direct three-setting likelihood bound via finite positive simplex mixture; smooth local inverse tomography and averaged-state second-order trace-norm estimate. Actual 441 exact rational simplex checks and four binary-event grid LPs with sampled plug-in full-count errors; remote source/output hashes matched. Not certified numerical optimization or independent proof.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Sharp inverse overhead law for all quadratic marked targets from identifiable faithful microscopic sources; direct finite-copy result beyond finite ratio LAN, standard ingredients and originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped derivation and actual local diagnostic execution, no independent proof. Complementary to concurrent positive-map sparse-mark theorem, different source class.",
+        "next_step": "Hostile reconstruction, singular-sector priority comparison, and non-phase-invariant coherent real-control extension only if substantive.",
+        "blocker": "Priority and independent proof unresolved; no universal rank-changing source exponent.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Complete singular-only closest-prior-art and proof audit",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
         },
         "cost": {
           "inference_minutes": null,
@@ -8689,6 +8735,18 @@
       "to": "predictability.a19-finite-code-spectral-loss",
       "type": "depends_on",
       "note": "Unrestricted spectral recovery distinguishes same-dimension SC and AC examples."
+    },
+    {
+      "from": "rank-boundary.faithful-source-overhead",
+      "to": "rank-boundary.microscopic-sample-conversion-rate",
+      "type": "generalizes",
+      "note": "Resolves diverging sample overhead for faithful identifiable source and arbitrary quadratic rare-mark target, by direct proof independent of finite-ratio LAN."
+    },
+    {
+      "from": "rank-boundary.faithful-source-overhead",
+      "to": "rank-boundary.positive-map-rare-event-overhead",
+      "type": "analogizes",
+      "note": "Both sharp inverse-overhead laws, complementary faithful vs sparse pure-mark source regimes."
     }
   ]
 }
