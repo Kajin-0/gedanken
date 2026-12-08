@@ -41,10 +41,10 @@
       "title": "Microscopic identifiability of equilibrium melting",
       "repository": "Kajin-0/gedanken",
       "branch": "research/melting-identifiability",
-      "observed_commit": "783186beffccfd0923b017fc612adb5bddccc7ff",
+      "observed_commit": "31cab590c2f829ee1d02302e61779b296f6d9895",
       "state": "experiments/04-melting-identifiability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Order recognition: effective joint periodic-field pressure versus integrated Coulomb proof/priority audit; no more equality toy variants; no manuscript.",
+      "next": "Structural pressure exclusion (S3): actual uniform periodic-field gap, positive phase-selection witness or integrated Coulomb proof audit; no material prediction/manuscript.",
       "entrypoint": "experiments/04-melting-identifiability/HANDOFF.md"
     },
     {
@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "8273df51800f31991cc7c13e0ecf3990de95b305",
+      "observed_commit": "37ed65d957adedb51dfad566f04ec1525f200bb3",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B21 concurrent optical leakage: compare independent local atomic decay, nonsymmetric sectors and monitored/retained bath resources; audit exact microscopic threshold; no manuscript.",
-      "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
-      "active_frontier": "Microscopic concurrent dissipation, nonlinear identifiability and causality; B19–B21 indexed."
+      "next": "B23 sharp dark-port threshold with local atomic amplitude decay: read canonical CURRENT_STATE and B22–B23 proof (handoff still B21); compare bright-port all-input, local dephasing, passive-network dark-mode generalization.",
+      "entrypoint": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
+      "active_frontier": "B22–B23 independent atomic relaxation; dark threshold S4 candidate, bright upper open."
     },
     {
       "id": "quantum-thermalization",

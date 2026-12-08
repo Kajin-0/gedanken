@@ -4683,6 +4683,134 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "arithmetic.b22-local-relaxation-coherent-witness",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "B22 archived 5 trial ODE and 3 small distinguishable-spin Lindblad cases; source/output recovered with recorded hashes. Large-N trial not exact simulation.",
+      "source": {
+        "commit": "2f4902143a1669d83c255cd38fd07417ee79be8d",
+        "path": "experiments/04-arithmetic-spectral-engineering/B23_LOCAL_RELAXATION_DARK_PORT_THRESHOLD_2026-12-08.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped checkpoint potential; Closest prior art and independent audit open.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live checkpoint and recorded evidence review; no independent proof or priority audit. B22 archived 5 trial ODE and 3 small distinguishable-spin Lindblad cases; source/output recovered with recorded hashes. Large-N trial not exact simulation.",
+        "next_step": "Test bright-output all-input comparison or local dephasing.",
+        "blocker": "Closest prior art and independent audit open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Test bright-output all-input comparison or local dephasing.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "arithmetic.b23-local-relaxation-dark-threshold",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "40 finite Fock-input diagnostics after corrected projected Hamiltonian; initial failure recorded; not optimized diamond or independent asymptotic proof.",
+      "source": {
+        "commit": "2f4902143a1669d83c255cd38fd07417ee79be8d",
+        "path": "experiments/04-arithmetic-spectral-engineering/B23_LOCAL_RELAXATION_DARK_PORT_THRESHOLD_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b22-local-relaxation-coherent-witness"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Scoped checkpoint potential; Known Lindblad identities; priority and independent proof audit unresolved; dark-time calibration essential.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live checkpoint and recorded evidence review; no independent proof or priority audit. 40 finite Fock-input diagnostics after corrected projected Hamiltonian; initial failure recorded; not optimized diamond or independent asymptotic proof.",
+        "next_step": "Compare bright-output all-input, local dephasing and general passive-network dark modes.",
+        "blocker": "Known Lindblad identities; priority and independent proof audit unresolved; dark-time calibration essential.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare bright-output all-input, local dephasing and general passive-network dark modes.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "melting.structural-pressure-exclusion",
+      "campaign": "melting",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "12 product transverse-spin and 12 dense transverse-Ising diagnostics reported, not continuum or interval certification.",
+      "source": {
+        "commit": "64bbd25ebb1f000ee3c9bcf55b1ed61579f630aa",
+        "path": "experiments/04-melting-identifiability/STRUCTURAL_RESPONSE_CERTIFICATE.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped checkpoint potential; Gap not established for a physical material; closest quantum concentration comparison open.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live checkpoint and recorded evidence review; no independent proof or priority audit. 12 product transverse-spin and 12 dense transverse-Ising diagnostics reported, not continuum or interval certification.",
+        "next_step": "Prove actual uniform periodic-source pressure gap in a physically meaningful Coulomb regime, or pivot to integrated proof audit.",
+        "blocker": "Gap not established for a physical material; closest quantum concentration comparison open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Prove actual uniform periodic-source pressure gap in a physically meaningful Coulomb regime, or pivot to integrated proof audit.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -5513,6 +5641,12 @@
       "to": "thermalization.arbitrary-memory-horizons",
       "type": "analogizes",
       "note": "Contrasting spectral regularity and memory horizons in distinct models. Independent nondegenerate binary disorder supplies a uniform rate absent in engineered deterministic reservoirs; no logical contradiction or proof dependency."
+    },
+    {
+      "from": "arithmetic.b23-local-relaxation-dark-threshold",
+      "to": "arithmetic.b22-local-relaxation-coherent-witness",
+      "type": "depends_on",
+      "note": "Uses the recorded coherent critical witness for the lower bound."
     }
   ]
 }
