@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "da03d642993e56c23797605a9086a28e94ce0430",
+      "observed_commit": "19ef710df96c210409d3ea51185d47836946184f",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Finite microscopic non-SOS rotating-support separation for H+SOS G: CPTP Theta(1/(r log r)), EB Theta(1/r), using marked analytic Bernoulli factory and pooled hard input cap, exact independent site mixture. Preserve concurrent angular-zero coherent result. Hostile finite proof/nearest priority audit; nondecomposable finite angular-zero upper or general classification if substantive. No manuscript.",
+      "next": "Universal sharp real coherent-to-quadratic-Poisson CPTP rate: SOS exact, all non-SOS Theta(1/(r log r)), no angular assumptions. Preserve finite moving-support factory. Hostile proof/priority audit, finite iid universal upper or EB classification. No manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     },
     {
