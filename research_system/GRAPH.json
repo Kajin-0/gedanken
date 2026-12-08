@@ -8662,6 +8662,101 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "0f4eb20e8a65f10a6712a8f9afd4997c04fddf98",
+        "path": "experiments/07-rank-boundary-realizability/ANGULAR_ZERO_COHERENT_CONVERSION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "rank-boundary.isolated-rank-drop-eb-obstruction",
+      "statement": "For a PSD quadratic mark F, a nonzero support-to-kernel derivative Q DF(u0)[w] P at an interior parameter implies sharp uniform EB error Theta(1/r) for coherent input and direct normalized-linear pure finite iid source. Does not require persistent moving kernel: common measurement law yields |c1|<=sqrt(a0)+sqrt(D a1) for off-diagonal output c1 and kernel probabilities a_i, with D source half-trace distance.",
+      "scope": "Fixed ball, finite marks, real coherent input or specified pure iid source and sufficiently large M. Nonzero cross derivative sufficient; converse not proved. All measurement failures included.",
+      "evidence": "Common-law Cauchy-Schwarz and two-point scaling, previously audited O(1/r) averaged-state upper. Exact Choi cross derivative and 1000 finite classical two-law tests; no independent proof.",
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Extends geometric EB obstruction to isolated rank drops; prior pure-state benchmarking and matrix positivity ingredients known, exact priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped derivation and actual symbolic/numerical receipts.",
+        "next_step": "Hostile audit and characterize absence of cross derivative.",
+        "blocker": "No converse or full priority/independent verification.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile audit and characterize absence of cross derivative.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "0f4eb20e8a65f10a6712a8f9afd4997c04fddf98",
+        "path": "experiments/07-rank-boundary-realizability/ANGULAR_ZERO_COHERENT_CONVERSION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "rank-boundary.smooth-angular-coherent-conversion",
+      "statement": "For any PSD quadratic mark F with a finite C³ degree-one homogeneous amplitude L off the origin, F=LL*, coherent CPTP conversion error is O(1/(r log r)); non-SOS lower matches. Original unregularized Choi F0 admits smooth angular Gram factorization via local Schur complements and partition of unity, is outside prior fixed positive support plus SOS decomposition, and has EB Theta(1/r) by isolated rank-drop criterion, so CPTP/EB ratio Theta(1/log r).",
+      "scope": "Fixed finite real coherent source, mark dimension and ball. No general smooth-angular factorization theorem, finite iid angular-singular CPTP upper, apparatus or optimal constants.",
+      "evidence": "Three-leg independent gate and rare filter; conditional affine coherent amplitude using independent homodyne v, derivative DL(v) and Laplacian correction; averaged Taylor error O(1/(s log s)). Exact Choi determinant and Hessian, 1000 local Gram, 45 illustrative scalar amplitude quadratures, 1000 two-law tests. Local/remote diagnostic hashes verified.",
+      "depends_on": [
+        "rank-boundary.sharp-log-coherent-eb-conversion",
+        "rank-boundary.isolated-rank-drop-eb-obstruction"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Sharp quantum advantage in intrinsic unregularized Choi tensor, without additional sector or strict-positive decomposition. Broader angular classification could be significant but not established.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped same-agent proof using prior M4 converse/near upper; actual diagnostic receipts, not full channel simulation.",
+        "next_step": "Hostile audit, angular factor existence or finite angular-singular upper.",
+        "blocker": "General smooth-angular existence, finite angular-singular CPTP upper, closest priority and independent verification unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile audit, angular factor existence or finite angular-singular upper.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -10074,6 +10169,24 @@
       "to": "predictability.a19-finite-code-spectral-loss",
       "type": "generalizes",
       "note": "Retains arbitrary-control upper for protected AC subspace even when full density fails."
+    },
+    {
+      "from": "rank-boundary.isolated-rank-drop-eb-obstruction",
+      "to": "rank-boundary.moving-support-eb-obstruction",
+      "type": "generalizes",
+      "note": "Support-kernel derivative gives same EB lower even at isolated rank drops without a persistent kernel."
+    },
+    {
+      "from": "rank-boundary.smooth-angular-coherent-conversion",
+      "to": "rank-boundary.sharp-log-coherent-eb-conversion",
+      "type": "depends_on",
+      "note": "Uses audited arbitrary-channel non-SOS lower and near filtered upper; new far quantum amplitude synthesis avoids positivity repair."
+    },
+    {
+      "from": "rank-boundary.smooth-angular-coherent-conversion",
+      "to": "rank-boundary.isolated-rank-drop-eb-obstruction",
+      "type": "depends_on",
+      "note": "Choi intrinsic isolated rank drop yields sharp EB lower."
     }
   ]
 }

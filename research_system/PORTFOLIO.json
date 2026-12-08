@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "fbc2e8b1b294e1b163246d18880b0453c0f41e46",
+      "observed_commit": "0f4eb20e8a65f10a6712a8f9afd4997c04fddf98",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Direct finite normalized-linear pure iid sharp Theta(1/(r log r)) for strictly angular-positive fixed-support non-SOS marks, EB upper with capped rare output and multinomial bias correction; preserve central six-claim M4 audit and rotating-support coherent separation. Hostile finite proof/priority audit; seek finite moving-support upper without naive Poisson superposition or angular-zero classification. No manuscript.",
+      "next": "Smooth angular amplitude CPTP sharp log upper including unregularized Choi; isolated rank-drop cross derivative implies EB Theta(1/r). Concurrent finite iid strictly positive sharp log and six-claim M4 audit preserved. Next hostile proof/priority audit, general angular factorization or finite angular-singular upper; no manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     },
     {
