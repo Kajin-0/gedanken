@@ -7545,6 +7545,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.no-universal-conversion-exponent",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "217da41659a1c3e41012584a12473eab0035f102",
+        "path": "experiments/07-rank-boundary-realizability/HIGH_CONTACT_NO_UNIVERSAL_EXPONENT_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For each integer m>=1, a pair of strictly positive commuting normalized quadratic mark models in real parameter dimension 2(m+1) has target fiber-identifiability and exact recovery Holder exponent 2^-m, yet uniform finite microscopic and Poisson conversion errors satisfy c_m r^-1/[2(2^m-1)] <= delta <= C_m r^-1/2^(m+1) for r>=1. Therefore no dimension-independent positive exponent holds for all target-identifiable quadratic rare-mark models. Each fixed identifiable quadratic pair has some positive polynomial upper exponent by compact semialgebraic Lojasiewicz.",
+      "scope": "Finite-dimensional commuting source and target marks, real controls, fixed ball including zero, identical unknown quadratic event intensity and N-to-M iid conversion, no additional informative sectors. Source not projectively injective. No exact optimal statistical exponent, no assertion of subpolynomial convergence for a fixed quadratic pair. Constants model dependent.",
+      "evidence": "Explicit repeated-squaring rank-two kernel and rational secants; global minors-based Holder bound; classical affinity/product contraction lower; frequency estimation and trial allocation upper. 88 exact rational constructions (m=1..8, contact orders 2..256), remote source/output hashes match local execution. Standard SDP degeneracy and Lojasiewicz geometry credited.",
+      "depends_on": [
+        "rank-boundary.mixed-mark-stable-identifiability"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Explicit operational no-universal-exponent theorem for quadratic probability models, even commuting faithful conditional marks; established high-order SDP error-bound geometry is prior art, originality of statistical conversion embedding not cleared.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped same-agent proof and exact rational execution. Sremac/Woerdeman/Wolkowicz arXiv:1908.04357 p2 Eq1.3 screenshot inspected; standard repeated-squaring/SDP geometry not credited as new. No comprehensive nearest operational priority or independent audit.",
+        "next_step": "Hostile proof and priority audit; sharp operational exponent using bounded decision probabilities and positive approximation, not routine larger contact examples.",
+        "blocker": "Exact statistical exponent unresolved; no independent verification or comprehensive priority; Coste primary PDF inaccessible, classical semialgebraic inequality cited from indexed statement.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Sharp modulus-based operational comparison or integrated audit",
+          "horizon": "next bounded research cycle, duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
