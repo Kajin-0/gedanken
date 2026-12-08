@@ -1,0 +1,4 @@
+finite band quadrature n=12, coefficient=0.368809108, exponent=3.99926284, smallest-time ratio=0.999974575
+finite band quadrature n=48, coefficient=0.368809108, exponent=3.99926284, smallest-time ratio=0.999974575
+hard cap M=3, material K=1, discrete reservoirs exponent=3.99813485, smallest-time ratio=0.999935669
+PASS 12 finite-band/discrete-reservoir time points; no physical detector propagation simulated
