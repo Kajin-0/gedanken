@@ -6876,6 +6876,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.shared-control-gaussian-poisson",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "193d2ae5441966c28c67c48d338f71620038270a",
+        "path": "experiments/07-rank-boundary-realizability/SHARED_CONTROL_GAUSSIAN_POISSON_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For shared real controls, a fixed covariance Gaussian source (vacuum coherent modes and faithful displaced thermal modes) tensor ordered quadratic quantum Poisson marks converts exactly to fixed covariance Gaussian target tensor quadratic marks iff zero uniform deficiency iff finite SDP: mark CP subchannels with R=Psi*(I), G=Phi(F)+Psi((Zu)(Zu)*), M'=X_r M+2Re(CZ), and joint complex covariance Gram [[K_o,X_r K_r,C],[K_r X_r^T,K_r,0],[C*,0,I-R]] PSD. Arbitrary normal channels cannot exceed passive coherent split plus residual Gaussian and mark processing.",
+      "scope": "Finite mode, parameter and mark spaces; fixed covariance and fixed positive-radius local ball, independent Gaussian/mark registers conditional on same parameter, homogeneous quadratic PSD intensities, no independent full-complex controls required. Classical–quantum hybrid degenerate CCR extension separately requires extra normality audit; no microscopic LAN theorem or finite-error bound.",
+      "evidence": "Faithful vacuum support annihilation, one-mark jets and joint quadrature Gram of same channel; thermal KMS and Gaussian SLD with bounded truncation, exact Gaussian sufficiency, faithful-mixture compactness. 80 KMS/score, 300 Gram completion, 500 scalar gain optimization checks; exact Git hashes verified.",
+      "depends_on": [
+        "rank-boundary.faithful-sector-nonactivation"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Complete scoped fixed-covariance bosonic Gaussian/Poisson comparison for shared real parameters, removing informational-completeness restriction. Broad LAN application and originality require proof; S5 program goal not achieved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete same-agent scoped analytic derivation and actual diagnostic execution; Yang/Chiribella/Hayashi D-invariant covariance-projection equations inspected and distinguished; standard Gaussian CP, Poisson processing reused. No independent proof or closest comprehensive priority clearance.",
+        "next_step": "Hostile reconstruction, unbounded truncation and degenerate CCR normality, closest proof priority, equivalence invariants and microscopic transfer.",
+        "blocker": "Independent and full priority verification absent; hybrid extension not diagnostically checked, general microscopic LAN and finite-error rate not proved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile proof and nearest priority audit",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -8018,6 +8066,12 @@
       "to": "predictability.a17-unknown-localized-recovery",
       "type": "depends_on",
       "note": "Improves sufficient sensing and total recovery-time exponent in established capture-before-identification construction; does not match converse."
+    },
+    {
+      "from": "rank-boundary.shared-control-gaussian-poisson",
+      "to": "rank-boundary.faithful-sector-nonactivation",
+      "type": "depends_on",
+      "note": "Faithful regular reference kills nonvacuum mark output from singular-vacuum input; same-channel joint quadrature projection supplies remaining budget."
     }
   ]
 }

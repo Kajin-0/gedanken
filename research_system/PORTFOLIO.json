@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "83477387518ecbfe1d7c6f5de1ae9b617ec018ec",
+      "observed_commit": "4403af07e1402290e6901b4026ebaac5d8f4542c",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Exact mixed quantum Gaussian/marked-Poisson product conversion by no-mark filter (S4 conditional) for independently controlled full complex displacements and independent incoming marks. Concurrent classical three-sector result preserved. Hostile proof/priority audit, then shared real controls or tied marks only if substantive. No manuscript.",
+      "next": "Shared-real-control fixed-covariance Gaussian/marked-Poisson exact conversion and zero-deficiency finite SDP (S4 conditional); phase-sensitive scalar gain law. Classical–quantum degenerate CCR extension requires additional audit. Hostile reconstruction, closest priority, equivalence invariants and microscopic transfer. No manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]
