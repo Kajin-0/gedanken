@@ -1384,6 +1384,58 @@
       "depends_on": [],
       "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b16-common-field-paths",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "For finite bounded quantum sites coupled linearly to one shared free bosonic field, exact site-deletion dressing bounds intersite commutators by a finite sum over self-avoiding retarded paths, with two time integrations per leg. A classical local Weyl source drives all sites and the detector directly; interpolation converts the path bound into source-dependent detector trace distance.",
+      "scope": "Finite local tensor factors and bounded local operators; exact full Hermitian free-field coupling, no direct spin bonds, arbitrary common initial state. No field partition, hard total number or full interacting matter claim. Prior spin-boson retarded recursions and irreducible path bounds known.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_shared_oscillator_diagnostics",
+      "source": {
+        "commit": "dedbe0a78eb8ece399f2a79fa4e7bf5b445ff3e7",
+        "path": "experiments/04-arithmetic-spectral-engineering/B16_SHARED_FIELD_CONTINUUM_CAUSALITY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b14-two-hop-causal-bound"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Retains exact temporal kernels without independent field assumption; closest spin-boson and irreducible-path prior art must be compared.",
+        "assessed_on": "2026-12-08"
+      }
+    },
+    {
+      "id": "arithmetic.b16-maxwell-light-shell-refinement",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "For separated radius-a bounded dipole cells with squared dipole strengths O(a^3), uniform scaled smooth profiles and fixed source/detector, the 3D vacuum Maxwell light-shell row kernel is bounded by C(a+tau)/a². At fixed positive spacelike gap G, all source-to-detector paths require at least ceil(G/(2a)) relays and the Laplace-weighted path tail gives D_R<=exp(-c_G/a) for sufficiently small a.",
+      "scope": "Dimensionless fixed reference units, shared free Maxwell electric field, no instantaneous intersite bonds, bounded region, fixed endpoint supports and dimension. Bounded oscillator-strength density at bounded transition frequencies; not uniform polarization-density cap, full gauge-complete QED, existence or nontriviality of continuum dynamics. Any convergent limiting detector channel is causal off the front.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_shell_packing_and_conditional_tail_diagnostics",
+      "source": {
+        "commit": "dedbe0a78eb8ece399f2a79fa4e7bf5b445ff3e7",
+        "path": "experiments/04-arithmetic-spectral-engineering/B16_SHARED_FIELD_CONTINUUM_CAUSALITY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b16-common-field-paths"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "May close an important artificial rigid-cell spacelike-signalling loophole under oscillator-strength-density refinement, but not interacting continuum existence; originality and full proof audit pending.",
+        "assessed_on": "2026-12-08"
+      }
     }
   ],
   "relationships": [
@@ -2028,6 +2080,30 @@
       "to": "arithmetic.b15-serial-hybrid-commutator",
       "type": "restricts",
       "note": "Shared fields or long-range cross-cut terms invalidate serial support assumptions."
+    },
+    {
+      "from": "arithmetic.b16-common-field-paths",
+      "to": "arithmetic.b14-two-hop-causal-bound",
+      "type": "depends_on",
+      "note": "Uses exact Weyl source removal and detector distinguishability mechanism."
+    },
+    {
+      "from": "arithmetic.b16-maxwell-light-shell-refinement",
+      "to": "arithmetic.b16-common-field-paths",
+      "type": "depends_on",
+      "note": "Uses retarded path envelope, exact support and source interpolation."
+    },
+    {
+      "from": "arithmetic.b16-common-field-paths",
+      "to": "arithmetic.b15-serial-hybrid-commutator",
+      "type": "generalizes",
+      "note": "Removes independent field link assumption for field-only finite-site model; does not generalize bounded direct bonds."
+    },
+    {
+      "from": "arithmetic.b16-maxwell-light-shell-refinement",
+      "to": "arithmetic.b15-shared-field-bypass",
+      "type": "suggests",
+      "note": "Accounts for bypasses in shared field while controlling accumulated rigid-cell shortcuts under a specific refinement."
     }
   ]
 }
