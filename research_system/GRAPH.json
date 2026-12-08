@@ -6690,6 +6690,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.three-sector-conversion",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "a3ddc0528295a2a452c67169aa71d70cd9eb3fcd",
+        "path": "experiments/07-rank-boundary-realizability/CLASSICAL_COHERENT_POISSON_CONVERSION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Exact arbitrary normal CPTP conversion (equivalently zero uniform deficiency) between fixed local product experiments of classical Gaussian shifts, pure coherent states and ordered quadratic quantum Poisson marks iff pure-hybrid CP03 resource constraints hold jointly with residual complex Gram H and real B, complex C satisfying M'=BM+2Re C and [[I,B,C],[B^T,I,0],[C*,0,H]] PSD. Finite SDP; exact constructive passive split, mark processing and homodyne/classical Gaussian mixing.",
+      "scope": "Finite dimensions of parameter, classical, one-particle and mark spaces, fixed positive-radius ball, whitened nonsingular classical covariance, homogeneous quadratic PSD marks, product conditional on parameter. No general quantum thermal sector or finite-error bound.",
+      "evidence": "Joint vacuum-output POVM score and complex Gram necessity, exact constructive sufficiency, finite output partition/compactness zero-def closure; 200 conditional POVM Gram checks, 5 quadrature checks, 1000 scalar allocation checks, exact diagnostic Git hashes.",
+      "depends_on": [
+        "rank-boundary.faithful-sector-nonactivation"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Complete scoped three-resource operational conversion criterion for mixed classical-quantum singular experiments, simultaneous retained information and phase incompatibility; old pure-hybrid comparison and Gaussian measurement ingredients not new.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped same-agent analytic proof, actual component diagnostics, Matsumoto/Holevo/LAN primary abstract/indexed statement comparison, frozen CP03 reused; no closest full proof comparison or independent reconstruction.",
+        "next_step": "Closest theorem-level priority audit; genuine quantum thermal output/input comparison or robust finite-error witness.",
+        "blocker": "Full priority clearance and independent reconstruction absent; quantum thermal conversion not solved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest proof-level comparison and next quantum-thermal classification",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -7796,6 +7844,12 @@
       "to": "predictability.a15-resonant-point-spectrum-capture",
       "type": "analogizes",
       "note": "Coherent swaps provide a different capture route for purely singular spectra; no implication for mixed ac/singular."
+    },
+    {
+      "from": "rank-boundary.three-sector-conversion",
+      "to": "rank-boundary.faithful-sector-nonactivation",
+      "type": "depends_on",
+      "note": "Faithful source support argument and averaged pure hybrid jet extraction supply the simultaneous singular-sector constraints."
     }
   ]
 }
