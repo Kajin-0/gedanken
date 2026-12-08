@@ -9590,7 +9590,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For every bounded H in A28, any fixed positive control strength suffices for same late code fidelity law using smooth exchange-only local coupling. For one fixed bounded-density pure AC Olevskii Jacobi witness, every finite integrated Lp control budget with 1<=p<=2 forces late Bell floor, while every arbitrarily small positive Lp budget p>2 permits perfect fidelity supremum at every finite wait under simultaneous positive peak cap. Necessary quadratic effort and duration lower bounds from free port-correlation tail.",
       "scope": "Vacuum-plus-single-excitation, finite port and memory, known H, smooth complex exchange controls for lower, arbitrary excitation-preserving local generator for upper, arbitrary finite duration, no fixed time/noise/precision guarantee. Integrated generator norm not thermodynamic energy. Same witness for all p>2, not all AC densities.",
-      "evidence": "Exact smoothing of bounded suffix paths, backward invertible memory ODE, Olevskii X_p open mapping and disjoint blocks, Holder and Plancherel. Olevskii primary text theorem continuation p280 and proof p281 retrieved, screenshots failed. Actual 93624 finite ODE checks; source 07887e6e2872b6837593fe96cb78f10c999ed1c1, raw output a7a9baf0b92d48a4deb722674b503aef83bfcfe5; max Gram error 5.302e-11, reverse column error 1.11e-16. No infinite witness simulation.",
+      "evidence": "Exact smoothing of bounded suffix paths, backward invertible memory ODE, Olevskii X_p open mapping and disjoint blocks, Holder and Plancherel. Olevskii primary text theorem continuation p280 and proof p281 retrieved, screenshots failed. Actual 93624 finite ODE checks; source 07887e6e2872b6837593fe96cb78f10c999ed1c1, raw output a7a9baf0b92d48a4deb722674b503aef83bfcfe5; max Gram error 5.302e-11, reverse column error 1.11e-16. No infinite witness simulation. A31 sec1 records scoped hostile reconstruction at d5ef3f08729d42f455808ca7ef820d4f8f26de3a.",
       "depends_on": [
         "predictability.a26-pure-ac-perfect-coherent-recovery",
         "predictability.a28-arbitrary-timing-bv-classification",
@@ -9604,18 +9604,67 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped complete analytic argument, primary Olevskii statement verified, finite diagnostic receipt, same-model audit only. A31 scoped same-model hostile reconstruction passed: joint backward ODE, smoothing, ell^p block cost, Holder converse and primary Olevskii proof text. No independent proof or priority clearance.",
+        "next_step": "Reuse audited threshold; investigate quantitative resource bounds and complete priority audit.",
+        "blocker": "Nonconstructive witness, no constructive duration or noise bound, no independent verification or comprehensive priority clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A30 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a31-causal-quadratic-accuracy-bounds",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "d5ef3f08729d42f455808ca7ef820d4f8f26de3a",
+        "path": "experiments/06-arithmetic-physical-predictability/A31_CAUSAL_QUADRATIC_ACCURACY_BOUNDS.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For any bounded H with nonzero AC measure at a single port, vacuum/boundary qubit Bell fidelity approaching 1 requires divergent quadratic control cost even at fixed t: at least logarithmic in inverse infidelity for t>=0, and stretched exponential in sqrt(log inverse infidelity) for fixed t>0. Explicit harmonic-measure delay–accuracy bound. Relaxed causal source energy has matching orders for bounded pure AC compact support, by rational Taylor synthesis, without physical bounded-suffix constraint.",
+      "scope": "Single-port boundary code, vacuum-fixing excitation-preserving finite-duration continuous local generator, arbitrary finite memories and decoder. Physical lower only, relaxed source upper not a physical protocol. No uniform fixed-error late-time exponential claim, or matching physical duration bound.",
+      "evidence": "Reverse source, Plancherel, Poisson-Jensen, conditional Jensen, rational Taylor synthesis. Primary Olevskii proof text rechecked, screenshot failed. Actual 9705 finite diagnostics, source 14deed5752f5b36f03235a5802eec83ea4180039, raw output 9dbb0dd7a43d2fa3aa677f41cc3cce6ccd230a23. No physical synthesis or infinite witness simulation.",
+      "depends_on": [
+        "predictability.a30-sharp-lp-control-resource-threshold",
+        "predictability.a28-arbitrary-timing-bv-classification"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S4: universal causality-based accuracy obstruction and relaxed sharp order, quantifies duration under weak-control budgets; analytic continuation and causal prediction prior may overlap, physical achievability open.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
         "maturity": 3,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped complete analytic argument, primary Olevskii statement verified, finite diagnostic receipt, same-model audit only.",
-        "next_step": "Hostile A30 proof reconstruction and closest-priority audit; quantify recovery time/precision and broader spectral classes.",
-        "blocker": "Nonconstructive witness, no constructive duration or noise bound, no independent verification or comprehensive priority clearance.",
+        "basis": "Complete scoped analytic derivation with finite diagnostic receipt; adjacent causal extrapolation/analytic continuation literature screened, full priority not cleared.",
+        "next_step": "Hostile A31 reconstruction; bounded-suffix physical upper or strict gap, closest-priority comparison.",
+        "blocker": "Physical upper remains open; no independent proof, explicit infinite witness or comprehensive priority clearance.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Hostile A30 reconstruction",
+          "milestone": "Hostile A31 reconstruction",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11222,6 +11271,18 @@
       "to": "predictability.a29-operator-norm-discontinuity-robust-erasure",
       "type": "generalizes",
       "note": "Uniform positive hopping witness with separate integrated control cost obstruction."
+    },
+    {
+      "from": "predictability.a31-causal-quadratic-accuracy-bounds",
+      "to": "predictability.a30-sharp-lp-control-resource-threshold",
+      "type": "generalizes",
+      "note": "Adds fixed-delay near-perfect quadratic effort divergence and duration lower under p>2 cap."
+    },
+    {
+      "from": "predictability.a31-causal-quadratic-accuracy-bounds",
+      "to": "predictability.a28-arbitrary-timing-bv-classification",
+      "type": "depends_on",
+      "note": "Uses exact decoder Bell upper and reverse capture geometry."
     }
   ]
 }
