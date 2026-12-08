@@ -1,0 +1,11 @@
+PASS: 125 asymmetric rate/loss scalar cases; minimum lower/scale = [0.05479085 0.03914032]
+PASS: 32 passive random networks; max top/r=2.37182053, max HS^2/(r m)=0.954660132
+chain length=1: observed photon-transmission exponent=1.99262267, expected=2
+chain length=2: observed photon-transmission exponent=3.99387676, expected=4
+chain length=3: observed photon-transmission exponent=5.99480554, expected=6
+chain length=4: observed photon-transmission exponent=7.99544169, expected=8
+eta=0.0001 phase-pair normalized coefficient=0.27716396
+eta=1e-06 phase-pair normalized coefficient=0.268095803
+eta=1e-08 phase-pair normalized coefficient=0.263571704
+eta=1e-10 phase-pair normalized coefficient=0.260857363
+PASS: four latency orders and weak-phase coefficient
