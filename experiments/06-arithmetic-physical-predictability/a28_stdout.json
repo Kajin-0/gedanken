@@ -1,0 +1,25 @@
+{
+  "kernel": {
+    "a": 0.4,
+    "b": 0.02,
+    "K": 4,
+    "N": 512,
+    "spectralBand": [
+      -0.3,
+      0.3
+    ],
+    "plateau": [
+      -0.32,
+      0.32
+    ]
+  },
+  "interpolationChecks": 697,
+  "derivativeChecks": 697,
+  "maxInterpolationError": 6.722400414105327e-11,
+  "maxDerivativeError": 1.6333076762451397e-10,
+  "crossingChecks": 1000,
+  "maxCrossingRatio": 0.9879841366498736,
+  "seed": 20261208,
+  "status": "PASS",
+  "scope": "finite deterministic floating-point sampling and finite combinatorial crossing checks, not proof of infinite-dimensional theorem"
+}
