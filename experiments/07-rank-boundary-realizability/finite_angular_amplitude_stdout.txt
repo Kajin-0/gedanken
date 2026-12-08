@@ -1,0 +1,8 @@
+affine complex marked factory identities 1200 max residual 6.431404757743626e-17
+exact affine race probabilities 605
+chart Jacobian and inverse checks 600 max finite-difference residual 2.4207524873531838e-11
+unregularized Choi axis Gram checks 1000 max residual 1.342590800402315e-15
+illustrative scalar amplitude exact accepted-mass M=16 n=24: mass=0.553124 raw conditional bias=-0.327004 corrected conditional bias=0.011097
+illustrative scalar amplitude exact accepted-mass M=16 n=48: mass=0.725159 raw conditional bias=-0.18661 corrected conditional bias=-0.0223007
+illustrative scalar amplitude exact accepted-mass M=64 n=48: mass=0.886405 raw conditional bias=-0.358101 corrected conditional bias=0.0739754
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T21:51:37.878278+00:00 PASS
