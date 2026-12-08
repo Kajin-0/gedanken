@@ -3989,6 +3989,101 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a6-prepared-bath-exponential",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "dc3e2dd5f3b98fda669bc452bdd2298adb900039",
+        "path": "experiments/06-arithmetic-physical-predictability/A6_PREPARED_BATH_OBSERVABILITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For fixed full-support bath distribution and only one boundary qubit input, continuous robust recurrence calibration exponent is between (L+1)/2 and (p+1)/2, L=2^M and p=(M-1)L+M+1. Known single sector generic exact exponent (M+1)/2. Retiming cancels first-order nominal phase but clock uncertainty still costs O(eta/t).",
+      "scope": "A5 finite chain, fixed conserved bath probabilities, other active spins vacuum, coherent phase reference, arbitrary boundary input and ancilla, common fractional timing error. Almost every physical parameter, fixed M and weights.",
+      "evidence": "A6 archived analytic derivation and 1200 executed floating-point diagnostics; no independent proof reconstruction.",
+      "depends_on": [
+        "predictability.a5-bounded-degree-exponential",
+        "predictability.a2-calibration-exponents"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Removes arbitrary/adversarial preparation assumption while retaining exponential asymptotic obstruction.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent A6 proof and executed finite diagnostics; prior art at statement/abstract level.",
+        "next_step": "Derive finite-resolution or thermodynamic spectral-measure criterion.",
+        "blocker": "No uniform-in-size result, independent audit or priority clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Derive finite-resolution or thermodynamic spectral-measure criterion.",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast; substantive proof and priority obligations remain."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a6-spectral-measure-obstruction",
+      "campaign": "arithmetic-predictability",
+      "kind": "bound",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "dc3e2dd5f3b98fda669bc452bdd2298adb900039",
+        "path": "experiments/06-arithmetic-physical-predictability/A6_PREPARED_BATH_OBSERVABILITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Under the prepared amplitude-damping channel representation, omitting bath sectors of mass epsilon changes channel by half-diamond at most epsilon uniformly in time. For an infinite spectral probability measure, absolutely continuous mass a gives liminf recurrence error >=a/2; pure point permits arbitrarily late approximate recurrences.",
+      "scope": "Fixed preparation and spectral channel representation; no proof actual A5 thermodynamic spectral type, singular continuous not classified.",
+      "evidence": "A6 archived analytic derivation and 1200 executed floating-point diagnostics; no independent proof reconstruction.",
+      "depends_on": [],
+      "significance": {
+        "potential": 1,
+        "achieved": null,
+        "rationale": "Known convexity and Fourier ingredients yield reusable operational distinction between finite-weight and asymptotic spectral constraints.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent A6 proof and executed finite diagnostics; prior art at statement/abstract level.",
+        "next_step": "Determine averaged spectral type for a specified infinite disordered chain.",
+        "blocker": "Spectral limit and finite-resolution quantitative bounds open; standard ingredients may imply S0 standalone novelty.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine averaged spectral type for a specified infinite disordered chain.",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast; substantive proof and priority obligations remain."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -4735,6 +4830,18 @@
       "to": "thermalization.local-memory",
       "type": "analogizes",
       "note": "Shared endpoint Jacobi path structure and finite-time/local spectral invisibility; no proof dependence or equilibration claim."
+    },
+    {
+      "from": "predictability.a6-prepared-bath-exponential",
+      "to": "predictability.a5-bounded-degree-exponential",
+      "type": "restricts",
+      "note": "Restricts preparation and observation access; nominal error becomes quadratic after retiming, but exponential lower exponent remains."
+    },
+    {
+      "from": "predictability.a6-spectral-measure-obstruction",
+      "to": "thermalization.local-memory",
+      "type": "analogizes",
+      "note": "Spectral measure and late recurrence/relaxation distinction; no proof of ETH or transfer of spectral type."
     }
   ]
 }
