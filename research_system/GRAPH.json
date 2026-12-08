@@ -354,6 +354,173 @@
         "arithmetic.b4-scalar-crossover"
       ],
       "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication",
+      "followup": {
+        "source": {
+          "commit": "5c8dbc64d95ec73049f65a423a4ed8a02efac478",
+          "path": "experiments/04-arithmetic-spectral-engineering/B5B_DETUNED_SUBSPACE_SHARPNESS_2026-12-07.md"
+        },
+        "note": "Historical open uniform-crossover statement at B4; B5b derives a candidate restricted matched Maxwell resolution. Original source and statement retained."
+      }
+    },
+    {
+      "id": "arithmetic.b5-inverse-moment",
+      "campaign": "arithmetic-spectra",
+      "kind": "mechanism",
+      "statement": "The Lorentz scattering POVM has inverse second moment T0<=s/Omega_min² I; T and T/z are finite projected Cauchy measures, the latter with a signed zero-frequency atom.",
+      "scope": "Uniform positive restoring-frequency floor, local Lorentz palette, bounded occupied domain, gamma>0; static moment sum rule explicitly established prior art.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "established_ingredient",
+      "evidence": "analytic_derivation_and_equation_level_prior_art",
+      "source": {
+        "commit": "e01e2ca29f97303839ad15b713c64d71ffc2aee8",
+        "path": "experiments/04-arithmetic-spectral-engineering/B5_JOINT_LATENCY_MATERIAL_ENERGY_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b1-oscillator-measure"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b5-uniform-joint-upper",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Smooth separated causal Maxwell modes obey s_n(H_L)<=K1 V L/n; real Gaussian rate <=min(C1 P V² L²,C2 P^(1/3)V^(2/3)); divergence-free source additionally gives C3 P V²/gamma².",
+      "scope": "Fixed smooth separated modes, zero direct path, initially zero state, local Lorentz floor, finite supplied net work plus insertion, external noise floor; damping term not general charged-source bound.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_uniform_in_duration_loss_no_maxwell_simulation",
+      "source": {
+        "commit": "e01e2ca29f97303839ad15b713c64d71ffc2aee8",
+        "path": "experiments/04-arithmetic-spectral-engineering/B5_JOINT_LATENCY_MATERIAL_ENERGY_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b5-inverse-moment",
+        "arithmetic.b4-measure-convolution"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b5-material-energy",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Material mean energy density cap gives I_L/L<=s b_inf² u_* V²/(nu Omega_min² ln2); stationary V^(2/3) rate requires mean density Omega(V^-4/3) and mean total stored material energy Omega(V^-1/3).",
+      "scope": "Fixed separated smooth receiver, no direct path, positive Lorentz restoring-frequency floor, external real Gaussian noise; peak polarization cap also bounds nonlinear polarization readout, no peak electric-field equivalence.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_receiver_energy_and_relative_entropy",
+      "source": {
+        "commit": "e01e2ca29f97303839ad15b713c64d71ffc2aee8",
+        "path": "experiments/04-arithmetic-spectral-engineering/B5_JOINT_LATENCY_MATERIAL_ENERGY_2026-12-07.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b5-scalar-state-cap",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Scalar causal single-pole channel with output-signal energy cap has I_L=Theta(min{xi/(1+delta²),xi^(1/3),eta}) uniformly in dimensionless resources.",
+      "scope": "Complex white noise, zero initial state, mean input energy, eta=signal-output energy cap/noise; state interpretation only with proportional output; not a Maxwell or power-port theorem.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_derivation_no_new_numerical_run",
+      "source": {
+        "commit": "e01e2ca29f97303839ad15b713c64d71ffc2aee8",
+        "path": "experiments/04-arithmetic-spectral-engineering/B5_JOINT_LATENCY_MATERIAL_ENERGY_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b4-scalar-crossover"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b5-charge-pole",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "A charged impressed-current mode at fixed positive damping can attain V^(2/3) rate through reversible slow charging; universal damping-only bound fails for unrestricted current modes.",
+      "scope": "Original parity geometry, zero net charge change per pulse, ideal net-work recovery and unrestricted low frequency; gross supply, fixed positive optical band or peak charge constraint can exclude construction.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_counterexample_candidate",
+      "source": {
+        "commit": "e01e2ca29f97303839ad15b713c64d71ffc2aee8",
+        "path": "experiments/04-arithmetic-spectral-engineering/B5_JOINT_LATENCY_MATERIAL_ENERGY_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b5-uniform-joint-upper",
+        "arithmetic.b5-material-energy"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b5b-detuned-window",
+      "campaign": "arithmetic-spectra",
+      "kind": "mechanism",
+      "statement": "Local detuned spectral density and finite-window diagonal averaging control startup uniformly in loss; trace/Frobenius mode count and cost-eigenspace trimming retain order L V^(2/3) modes with gain order V^(1/3).",
+      "scope": "Homogeneous sphere, smooth solenoidal source/parity receiver, gamma<=c_d R², detuned band width d~R², Ld sufficiently large; no reset or assumption of all-mode radiative decay.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_finite_window_and_cost_subspace",
+      "source": {
+        "commit": "5c8dbc64d95ec73049f65a423a4ed8a02efac478",
+        "path": "experiments/04-arithmetic-spectral-engineering/B5B_DETUNED_SUBSPACE_SHARPNESS_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b5-inverse-moment"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b5b-sharp-four-resource",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Matched Maxwell rate is Theta(min{P V² L²,P^(1/3)V^(2/3),P V²/gamma²,u_* V²}); upper mean net resources, lower hard gross supplied work and hard per-message time-averaged material cap.",
+      "scope": "Fixed solenoidal loop/parity geometry, local Lorentz palette and positive restoring floor, zero initial state, real white external noise for lower; small V, P in fixed positive compact interval, L>=L0, 0<gamma<=gamma0, arbitrary u_*; not peak or FDT/quantum or finite-error operational claim.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_matched_all_loss_sectors_no_full_wave_test",
+      "source": {
+        "commit": "5c8dbc64d95ec73049f65a423a4ed8a02efac478",
+        "path": "experiments/04-arithmetic-spectral-engineering/B5B_DETUNED_SUBSPACE_SHARPNESS_2026-12-07.md"
+      },
+      "depends_on": [
+        "arithmetic.b5-uniform-joint-upper",
+        "arithmetic.b5-material-energy",
+        "arithmetic.b5b-detuned-window"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b5b-peak-fdt-question",
+      "campaign": "arithmetic-spectra",
+      "kind": "open_question",
+      "statement": "Does the sharp four-resource law survive hard pointwise material or electric-field limits, physically coupled fluctuation-dissipation noise, or finite-error operational coding?",
+      "scope": "Open; mean time-volume energy and hard gross work do not bound crest factors or quantum/thermal receiver noise; no extrapolation.",
+      "status": "candidate",
+      "correctness": "open_question",
+      "novelty": "unverified",
+      "evidence": "explicit_limitation",
+      "source": {
+        "commit": "5c8dbc64d95ec73049f65a423a4ed8a02efac478",
+        "path": "experiments/04-arithmetic-spectral-engineering/B5B_DETUNED_SUBSPACE_SHARPNESS_2026-12-07.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
@@ -495,6 +662,96 @@
       "to": "arithmetic.b4-fixed-time-volume",
       "type": "analogizes",
       "note": "Conditional finite-time HS area argument uses actual admitted causal full-spectrum transfer, not unrestricted gravity theorem."
+    },
+    {
+      "from": "arithmetic.b5-inverse-moment",
+      "to": "arithmetic.b1-oscillator-measure",
+      "type": "depends_on",
+      "note": "Static inverse moment follows from positive oscillator measure and coercivity."
+    },
+    {
+      "from": "arithmetic.b5-uniform-joint-upper",
+      "to": "arithmetic.b5-inverse-moment",
+      "type": "depends_on",
+      "note": "Finite projected measures yield causal weak trace bounds after exact delay expansion."
+    },
+    {
+      "from": "arithmetic.b5-uniform-joint-upper",
+      "to": "arithmetic.b4-measure-convolution",
+      "type": "depends_on",
+      "note": "Scalar finite-measure convolution theorem applied to projected responses."
+    },
+    {
+      "from": "arithmetic.b5-uniform-joint-upper",
+      "to": "arithmetic.b4-fixed-time-volume",
+      "type": "generalizes",
+      "note": "Uniform in observation duration under strengthened restoring floor and smooth modes; upper only."
+    },
+    {
+      "from": "arithmetic.b5-scalar-state-cap",
+      "to": "arithmetic.b4-scalar-crossover",
+      "type": "depends_on",
+      "note": "Exact singular spectrum and lossless envelope yield constrained order."
+    },
+    {
+      "from": "arithmetic.b5-charge-pole",
+      "to": "arithmetic.b5-uniform-joint-upper",
+      "type": "depends_on",
+      "note": "Constructed charged source excludes universal damping term; uses joint upper for sharp order."
+    },
+    {
+      "from": "arithmetic.b5-charge-pole",
+      "to": "arithmetic.b5-material-energy",
+      "type": "depends_on",
+      "note": "Material-energy cap supplies charged-geometry third upper term."
+    },
+    {
+      "from": "arithmetic.b5b-detuned-window",
+      "to": "arithmetic.b5-inverse-moment",
+      "type": "depends_on",
+      "note": "Projected spectral TV controls far resonances and startup."
+    },
+    {
+      "from": "arithmetic.b5b-sharp-four-resource",
+      "to": "arithmetic.b5-uniform-joint-upper",
+      "type": "depends_on",
+      "note": "Uniform upper bounds all admitted profiles."
+    },
+    {
+      "from": "arithmetic.b5b-sharp-four-resource",
+      "to": "arithmetic.b5-material-energy",
+      "type": "depends_on",
+      "note": "Independent energy-density upper is fourth limiting term."
+    },
+    {
+      "from": "arithmetic.b5b-sharp-four-resource",
+      "to": "arithmetic.b5b-detuned-window",
+      "type": "depends_on",
+      "note": "Detuned subspace closes ultra-low-loss long-time lower gap."
+    },
+    {
+      "from": "arithmetic.b4-latency-limitation",
+      "to": "arithmetic.b5b-sharp-four-resource",
+      "type": "suggests",
+      "note": "B4 historical unresolved crossover now has restricted candidate resolution; not universal."
+    },
+    {
+      "from": "arithmetic.b3-finite-duration-question",
+      "to": "arithmetic.b5b-sharp-four-resource",
+      "type": "suggests",
+      "note": "Partial resolution under fixed matched geometry, external noise, hard averaged state cap; peak/FDT remain open."
+    },
+    {
+      "from": "arithmetic.b5b-sharp-four-resource",
+      "to": "arithmetic.b5b-peak-fdt-question",
+      "type": "suggests",
+      "note": "Next physical constraint boundary, not proof dependence."
+    },
+    {
+      "from": "gravity-throughput.spectral-budget",
+      "to": "arithmetic.b5-material-energy",
+      "type": "analogizes",
+      "note": "A readout energy norm could yield a conditional Gaussian information bound; frozen gravity sector theorem not extended."
     }
   ]
 }
