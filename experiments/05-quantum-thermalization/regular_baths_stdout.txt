@@ -1,0 +1,7 @@
+Python 3.13.5 mpmath 1.3.0 dps 60
+exact reservoir moments 41/41
+imaginary resolvent cases 15 m32 max error 8.37497138385e-21
+real-axis log-survival quadratures 12 m16 max error 3.1206301813e-11
+finite-tail resolvent/density pairs 500 range y/yfree 0.02205946324227453 94.96860789399918 max density/bound 0.0003104466281804901
+half-plateau scaled log horizon 2.20913899932317
+PASS
