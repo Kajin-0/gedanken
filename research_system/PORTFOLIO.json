@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "0f4eb20e8a65f10a6712a8f9afd4997c04fddf98",
+      "observed_commit": "da03d642993e56c23797605a9086a28e94ce0430",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Smooth angular amplitude CPTP sharp log upper including unregularized Choi; isolated rank-drop cross derivative implies EB Theta(1/r). Concurrent finite iid strictly positive sharp log and six-claim M4 audit preserved. Next hostile proof/priority audit, general angular factorization or finite angular-singular upper; no manuscript.",
+      "next": "Finite microscopic non-SOS rotating-support separation for H+SOS G: CPTP Theta(1/(r log r)), EB Theta(1/r), using marked analytic Bernoulli factory and pooled hard input cap, exact independent site mixture. Preserve concurrent angular-zero coherent result. Hostile finite proof/nearest priority audit; nondecomposable finite angular-zero upper or general classification if substantive. No manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     },
     {
