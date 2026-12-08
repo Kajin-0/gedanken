@@ -1,0 +1,5 @@
+Python 3.13.5 start 2026-12-08T18:19:40.157193+00:00
+exact geometric subsets 530
+direct scalar partition cases 180 upper bounds 144 lower bounds 135
+padded gates small 45 hot 51 cold 6 max positive violation 0.0
+end 2026-12-08T18:19:40.228691+00:00
