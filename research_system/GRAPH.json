@@ -5102,6 +5102,100 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "thermalization.reservoir-regularity-crossover",
+      "campaign": "quantum-thermalization",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "eb7beae2507d9d57818d38bea0765466de219cc9",
+        "path": "experiments/05-quantum-thermalization/REGULARITY_MEMORY_CROSSOVER_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Explicit marginal reservoir with squared hopping pairs 1+1/(2k+3),1-1/(2k+3) yields triangular averaged boundary return W_m(exp(x 4^m)) -> (9/16)/(1+3x/16)^2. Uniform bounded sum |log b_j| <= S instead forces W_m(T_m)->0 for T_m/4^m->infinity and retains plateau below that scale.",
+      "scope": "Zero-diagonal noninteracting half-line, dimensionless time; joint m,T limit. No generic interacting thermalization, necessity of l1, or fixed-m decay theorem for arbitrary summable tails.",
+      "evidence": "Analytic proof and executed 41 moment, 15 imaginary resolvent, 12 real-axis quadrature, 500 finite-tail comparisons, archived hashes. No actual astronomical-time simulation.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Quantitative distinction between summable and square-summable reservoir perturbations with actual averaged time-domain crossover; known Jacobi and pseudogap ingredients.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent full derivation, numerical diagnostics and preliminary literature.",
+        "next_step": "Audit closest prior art and finite cutoff result.",
+        "blocker": "No independent proof or priority clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest-prior-art comparison and targeted perturbation test",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "thermalization.finite-reservoir-spatial-cost",
+      "campaign": "quantum-thermalization",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "48e306c1d21b02f5ed66fa7455416e4220dc4411",
+        "path": "experiments/05-quantum-thermalization/FINITE_RESERVOIR_SPATIAL_COST_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Truncate explicit marginal reservoir after L pairs into infinite uniform lead; d=4^-m, w=d/(L+1), d log(L+1)->beta finite, P=.75/(1+3beta/16), a=P/4. W_m,L(v/w)->P^2 F(2av), F(z)=2(z-1+exp(-z))/z^2; W->0 when Tw->infinity. For 0<x<beta retain infinite marginal log-time curve, for x>beta W->0.",
+      "scope": "Specific chiral nearest-neighbor free-fermion profile and infinite free tail, dimensionless time. Joint m,L,T limit; no universal spatial lower bound for other designs, no independent verification or fixed-m exterior atom exclusion.",
+      "evidence": "Complete analytic candidate and actual executed script/output with verified blob hashes: 100 rational products, 400 envelope assertions, 6 windows, 15 finite-beta proxy comparisons, 5 quadratures. Positive fixed beta asymptotic not numerically simulated.",
+      "depends_on": [
+        "thermalization.reservoir-regularity-crossover"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Explicit spatial resource law and two-scale spectral/time crossover, restricting physical interpretation of infinite marginal bath; originality not cleared.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent full proof and executed finite-tail diagnostics; finite-Jacobi literature preliminary.",
+        "next_step": "Probe coherent hopping errors and onsite detuning or pivot to a more significant frontier.",
+        "blocker": "Engineered profile, prior-art priority and independent reconstruction unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Closest-prior-art comparison and targeted perturbation test",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -5980,6 +6074,24 @@
       "to": "predictability.a10-quantum-record-converse",
       "type": "restricts",
       "note": "Active Hamiltonian reversal evades the no-intervention protocol; does not contradict scoped final-recovery bound."
+    },
+    {
+      "from": "thermalization.reservoir-regularity-crossover",
+      "to": "thermalization.arbitrary-memory-horizons",
+      "type": "analogizes",
+      "note": "Explicit asymptotically uniform tail and summability restriction sharpen the earlier engineered reservoir example."
+    },
+    {
+      "from": "thermalization.finite-reservoir-spatial-cost",
+      "to": "thermalization.reservoir-regularity-crossover",
+      "type": "depends_on",
+      "note": "Uses the infinite marginal log-time limit and spectral facts for the pre-cutoff regime."
+    },
+    {
+      "from": "thermalization.finite-reservoir-spatial-cost",
+      "to": "predictability.a6-spectral-measure-obstruction",
+      "type": "analogizes",
+      "note": "Spatial cutoff changes finite-resolution spectral visibility; different operational observables."
     }
   ]
 }
