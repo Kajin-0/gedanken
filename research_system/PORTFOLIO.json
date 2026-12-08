@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "bad1e75923f7c2e4ef91ccf92434c0ca192b2191",
+      "observed_commit": "89b6cc44e30991869d4425f325a20e02a73d3f3d",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T02 scalar finite-resolution quantile upper bound and sharp broad-band degree lower bound; symmetric Hubbard array witness is only coarse-grained memory, not intrinsic full-density memory. Pursue matrix compression and asymmetric dimer rank witness; no manuscript.",
+      "next": "T03 full-density fixed-error extensive memory witness (disconnected asymmetric Hubbard dimers), bounded-band block-Krylov compression, moment identity. Classical ingredients; novelty unresolved. Next: local commutator/spectral-tail closure for connected lattices without bounded many-body band; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
