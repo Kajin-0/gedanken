@@ -1,0 +1,7 @@
+symbolic pencil determinant, perturbed determinant and norm: PASS
+injective projection example: exact linear relation, target norm 4, gap 1
+3000 secant/6000 positivity checks: min secant ratio 0.5011836938070383 min mark eigenvalue 0.20833333355045217
+100 exact cubic root brackets and eigenvalue bounds: PASS
+100 cubic secants: max determinant 7.135498936481663e-18 max ||Fdiff||/t^3 0.6123864153936662 min ||Gdiff||_1/t 1.3760698976545702 max sqrt diff/t^3 0.5774588948454793
+exact hypergeometric l^2/k cases 2109
+Python 3.13.5 NumPy 2.3.5 SymPy 1.14.0 UTC 2026-12-08T20:26:00.315313+00:00 PASS
