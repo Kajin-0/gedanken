@@ -41,10 +41,10 @@
       "title": "Microscopic identifiability of equilibrium melting",
       "repository": "Kajin-0/gedanken",
       "branch": "research/melting-identifiability",
-      "observed_commit": "d1178946202218c1089935a7fb5b197e50a53e0f",
+      "observed_commit": "783186beffccfd0923b017fc612adb5bddccc7ff",
       "state": "experiments/04-melting-identifiability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Constructive solid-liquid phase-sector enclosure; activation route parked.",
+      "next": "Order recognition: effective joint periodic-field pressure versus integrated Coulomb proof/priority audit; no more equality toy variants; no manuscript.",
       "entrypoint": "experiments/04-melting-identifiability/HANDOFF.md"
     },
     {
@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "1639073e27a22aec7d797027be71fb6396447fcb",
+      "observed_commit": "8273df51800f31991cc7c13e0ecf3990de95b305",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B18: audit loss-resource threshold and microscopic critical fluctuation; compare in-interaction loss, unknown linear phase nuisance, and lateral spectral-identifiability. Potential S4, achieved unknown, no manuscript.",
+      "next": "B21 concurrent optical leakage: compare independent local atomic decay, nonsymmetric sectors and monitored/retained bath resources; audit exact microscopic threshold; no manuscript.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
-      "active_frontier": "Loss-dependent operational saturation, microscopic fluctuation and causal continuum boundaries; O1–O4 closed"
+      "active_frontier": "Microscopic concurrent dissipation, nonlinear identifiability and causality; B19–B21 indexed."
     },
     {
       "id": "quantum-thermalization",

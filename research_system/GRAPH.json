@@ -4084,6 +4084,321 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "arithmetic.b19-common-phase-identifiability",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Single-signal unknown linear phase twirl eliminates guaranteed ideal Kerr discrimination; two identical signals sharing the phase and a counted branch tag recover the B18 hard-resource threshold.",
+      "scope": "Ideal single-use Kerr, fixed total signal number, shared phase, independent post-loss and lossless tag; independent phases restore obstruction. Microscopic transfer conditional, no exact-spin simulation.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "13 ideal diagnostics reported, exact remote hashes checked; common-phase symmetry and prior metrology known.",
+      "source": {
+        "commit": "817f0fdb672b36764df8ef248a1d05f5cbf1244d",
+        "path": "experiments/04-arithmetic-spectral-engineering/B19_COMMON_PHASE_IDENTIFIABILITY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b18-lossy-kerr-resource"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Conditional scoped potential from recorded checkpoint; upper end of S2–S3 range used where reported. No independent proof or closest full-text priority audit; not arbitrary linear mixing.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live checkpoint reconciliation, recorded same-agent derivations and evidence; not independent proof or priority audit. 13 ideal diagnostics reported, exact remote hashes checked; common-phase symmetry and prior metrology known.",
+        "next_step": "Audit nuisance group and microscopic extension; compare concurrent loss.",
+        "blocker": "No independent proof or closest full-text priority audit; not arbitrary linear mixing.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit nuisance group and microscopic extension; compare concurrent loss.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "arithmetic.b20-joint-diffusion-loss",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Two ideal Kerr signals sharing unknown phase, with differential Gaussian phase diffusion and post-loss, have sharp onset scale max(sqrt N,(rN²)^(1/3),N sigma); nonzero diffusion imposes a uniform discrimination ceiling.",
+      "scope": "Bounded diffusion, fixed theta=C/N, tau>=tau0, counted tags; asymptotic perfect discrimination only for vanishing diffusion, no general extensive microscopic limit.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "12 variance assertions, 8 witness diagnostics and 3 B19 values reported; no independent audit.",
+      "source": {
+        "commit": "ea6a879f6aad7c5d33d22e6838fbd84c8a05717e",
+        "path": "experiments/04-arithmetic-spectral-engineering/B20_JOINT_DIFFUSION_LOSS_THRESHOLD_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b19-common-phase-identifiability",
+        "arithmetic.b18-lossy-kerr-resource"
+      ],
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Conditional scoped potential from recorded checkpoint; upper end of S2–S3 range used where reported. Prior noisy metrology strong; microscopic extension restricted.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 2,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live checkpoint reconciliation, recorded same-agent derivations and evidence; not independent proof or priority audit. 12 variance assertions, 8 witness diagnostics and 3 B19 values reported; no independent audit.",
+        "next_step": "Reuse as scoped noisy reference model; compare microscopic concurrent loss and deterministic nuisance.",
+        "blocker": "Prior noisy metrology strong; microscopic extension restricted.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Reuse as scoped noisy reference model; compare microscopic concurrent loss and deterministic nuisance.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "arithmetic.b20-concurrent-kerr-loss",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Ideal Kerr with vacuum Markov loss DURING interaction retains sharp hard-cap threshold max(sqrt N,(rN²)^(1/3)); trajectory loss times alter the critical phase and finite-resource dephasing.",
+      "scope": "One ideal oscillator, known linear phase, tau>=tau0, unobserved bath, counted lossless bypass; not microscopic spin dynamics.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "60 exact-formula/Lindblad comparisons and 5 critical convergence sizes reported; maximum difference 1.998e-15.",
+      "source": {
+        "commit": "adb3e9fcc9cb9946dbfeefa0d97fbc7af86aa62e",
+        "path": "experiments/04-arithmetic-spectral-engineering/B20_CONCURRENT_LOSS_KERR_THRESHOLD_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b18-lossy-kerr-resource"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Conditional scoped potential from recorded checkpoint; upper end of S2–S3 range used where reported. Kerr master equation and metrology exponent prior art; proof priority open.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live checkpoint reconciliation, recorded same-agent derivations and evidence; not independent proof or priority audit. 60 exact-formula/Lindblad comparisons and 5 critical convergence sizes reported; maximum difference 1.998e-15.",
+        "next_step": "Compare to B21 exact microscopic concurrent optical loss and local material loss.",
+        "blocker": "Kerr master equation and metrology exponent prior art; proof priority open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare to B21 exact microscopic concurrent optical loss and local material loss.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "arithmetic.b21-microscopic-concurrent-loss",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Exact symmetric N-spin RWA cavity with fixed concurrent vacuum optical leakage has uniform all-input harmonic comparison error O(M^(3/2)/N+M³/N²), and a sharp N^(2/3) threshold under a nondegenerate coherent/count witness.",
+      "scope": "Fixed g, detuning, positive optical leakage and T; ground spin, hard photon cap, known harmonic comparator. No local atomic decay, monitored bath, nonlinear jumps, variable loss or arbitrary degenerate times.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "Same-agent independent implementation difference 5.16e-17; three small-time checks and six paired simulations reported; N512 bright TV .06348 vs .06027 limit.",
+      "source": {
+        "commit": "bb3074fdd1fc806d8f710d4eff4598feae833e77",
+        "path": "experiments/04-arithmetic-spectral-engineering/B21_MICROSCOPIC_CONCURRENT_DISSIPATION_2026-12-08.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional scoped potential from recorded checkpoint; upper end of S2–S3 range used where reported. No independent reconstruction or priority clearance; restricted symmetric cavity.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live checkpoint reconciliation, recorded same-agent derivations and evidence; not independent proof or priority audit. Same-agent independent implementation difference 5.16e-17; three small-time checks and six paired simulations reported; N512 bright TV .06348 vs .06027 limit.",
+        "next_step": "Test independent local atomic decay and nonsymmetric sector leakage.",
+        "blocker": "No independent reconstruction or priority clearance; restricted symmetric cavity.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Test independent local atomic decay and nonsymmetric sector leakage.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "melting.coulomb-computability",
+      "campaign": "melting",
+      "kind": "theorem",
+      "statement": "Scoped candidate effective quantum Coulomb pressure/free energy and computability of positive enthalpy kinks, with designated jump uniformly locatable under unique known threshold promise; normalized variable-width localization derived from fixed-width theorem.",
+      "scope": "Neutral quantum Coulomb continuum with fixed species/composition and stated thermodynamic promises; existence of fixed universal majorants, not explicit solver; no positional melting recognition, arbitrary materials or efficiency.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "Reported analytical closure of localization normalization; HLS fixed-width lemma inspected, earlier dependencies not fully reaudited; no numerical run.",
+      "source": {
+        "commit": "3c9776b0655e9519fff17ce290c59d4ced97810f",
+        "path": "experiments/04-melting-identifiability/COULOMB_LOCALIZATION_CLOSURE.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional scoped potential from recorded checkpoint; upper end of S2–S3 range used where reported. Imported results and unextracted constants; proof dependencies and priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 2,
+        "confidence": "medium",
+        "basis": "Live checkpoint reconciliation, recorded same-agent derivations and evidence; not independent proof or priority audit. Reported analytical closure of localization normalization; HLS fixed-width lemma inspected, earlier dependencies not fully reaudited; no numerical run.",
+        "next_step": "Integrated hostile proof audit and effective periodic-source pressure test.",
+        "blocker": "Imported results and unextracted constants; proof dependencies and priority unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Integrated hostile proof audit and effective periodic-source pressure test.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "melting.order-coincidence-obstruction",
+      "campaign": "melting",
+      "kind": "counterexample",
+      "statement": "Three bounded q=10 Potts layers give a known primary thermal kink above a fixed jump threshold; deciding exact coincidence of tagged ordering transition with the primary kink is uniformly undecidable for Cauchy-named coupling parameters.",
+      "scope": "Classical nearest-neighbor fixed 1000-state sites; exact equality representation, no uniform isolation from all weaker kinks. Not rational-encoded input, continuum structural melting, or finite-margin undecidability.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "5 exact rational product brackets and 6 dyadic parameter checks reported; Potts phase theory imported.",
+      "source": {
+        "commit": "015c5ef43b7b32742a36755ce98c83409bb9fe42",
+        "path": "experiments/04-melting-identifiability/ORDER_RECOGNITION_CERTIFICATE.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Conditional scoped potential from recorded checkpoint; upper end of S2–S3 range used where reported. Ordinary computable-real equality and exact Potts facts known; priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 2,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live checkpoint reconciliation, recorded same-agent derivations and evidence; not independent proof or priority audit. 5 exact rational product brackets and 6 dyadic parameter checks reported; Potts phase theory imported.",
+        "next_step": "Seek finite-margin structural recognition rather than further equality examples.",
+        "blocker": "Ordinary computable-real equality and exact Potts facts known; priority unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Seek finite-margin structural recognition rather than further equality examples.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "melting.joint-pressure-order-certificate",
+      "campaign": "melting",
+      "kind": "theorem",
+      "statement": "Computable joint convex pressure supports rational outer subgradient certificates; with a projected-segment and positive width promise, coexistence slope and intercept are computable even if endpoints need not be.",
+      "scope": "Explicit convex geometric promises; rank-one projection fails generic symmetry mixtures. Does not establish effective periodic-field Coulomb pressure.",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "evidence": "Reported scoped analytic criterion and exact witness arithmetic, not independent reconstruction.",
+      "source": {
+        "commit": "015c5ef43b7b32742a36755ce98c83409bb9fe42",
+        "path": "experiments/04-melting-identifiability/ORDER_RECOGNITION_CERTIFICATE.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Conditional scoped potential from recorded checkpoint; upper end of S2–S3 range used where reported. Joint-pressure oracle and rank-one promise not generally established; novelty uncertain.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 2,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Live checkpoint reconciliation, recorded same-agent derivations and evidence; not independent proof or priority audit. Reported scoped analytic criterion and exact witness arithmetic, not independent reconstruction.",
+        "next_step": "Determine effective joint pressure under periodic density pinning for neutral quantum Coulomb systems.",
+        "blocker": "Joint-pressure oracle and rank-one promise not generally established; novelty uncertain.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine effective joint pressure under periodic density pinning for neutral quantum Coulomb systems.",
+          "horizon": "next authorized bounded investigation; duration unknown",
+          "rationale": "No calibrated outcome forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -4842,6 +5157,30 @@
       "to": "thermalization.local-memory",
       "type": "analogizes",
       "note": "Spectral measure and late recurrence/relaxation distinction; no proof of ETH or transfer of spectral type."
+    },
+    {
+      "from": "arithmetic.b19-common-phase-identifiability",
+      "to": "arithmetic.b18-lossy-kerr-resource",
+      "type": "depends_on",
+      "note": "Proof uses the pinned predecessor estimate or witness as reported; not independent certification."
+    },
+    {
+      "from": "arithmetic.b20-joint-diffusion-loss",
+      "to": "arithmetic.b19-common-phase-identifiability",
+      "type": "depends_on",
+      "note": "Proof uses the pinned predecessor estimate or witness as reported; not independent certification."
+    },
+    {
+      "from": "arithmetic.b20-joint-diffusion-loss",
+      "to": "arithmetic.b18-lossy-kerr-resource",
+      "type": "depends_on",
+      "note": "Proof uses the pinned predecessor estimate or witness as reported; not independent certification."
+    },
+    {
+      "from": "arithmetic.b20-concurrent-kerr-loss",
+      "to": "arithmetic.b18-lossy-kerr-resource",
+      "type": "depends_on",
+      "note": "Proof uses the pinned predecessor estimate or witness as reported; not independent certification."
     }
   ]
 }
