@@ -5341,6 +5341,101 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "23cfc1d7cad7c4818ee04bd693b2196dee5e6a7b",
+        "path": "experiments/06-arithmetic-physical-predictability/A13_ENSEMBLE_CONTROLLABILITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "predictability.a13-finite-ensemble-lie-classification",
+      "statement": "For a finite family of M>=2 real irreducible Jacobi matrices with common positive hopping, a shared boundary detuning generates a compact Lie algebra with derived part su(M)^C, where C counts equivalence classes modulo scalar shifts, and center dimension rank span{1,Tr H_y}. Homogeneous binary disorder gives dimension (2^M-1)(M^2-1)+2.",
+      "scope": "Finite vacuum/one-excitation sector, number-preserving control, known family but unknown label, no generic spectral assumption; no many-excitation controllability claim.",
+      "evidence": "A13 analytic argument via subdirect simple ideals, automorphisms and boundary Jacobi uniqueness; 13 exact modular rank cases with analytic upper bounds.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Exact shift-equivalence criterion for common boundary control; known single-system and simultaneous control ingredients, originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Proof and exact modular rank diagnostics; primary abstract comparisons.",
+        "next_step": "Audit closest full-text ensemble controllability results.",
+        "blocker": "No independent proof or priority audit.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit closest full-text ensemble controllability results.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires a separate proof and priority audit."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "23cfc1d7cad7c4818ee04bd693b2196dee5e6a7b",
+        "path": "experiments/06-arithmetic-physical-predictability/A13_ENSEMBLE_CONTROLLABILITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "id": "predictability.a13-exponential-uniform-recovery-horizon",
+      "statement": "Homogeneous finite binary ensemble admits exact common vacuum-relative inverse for every storage time, using a single bounded boundary detuning in uniformly finite time D_M for each fixed M. For fixed head L and tolerance eta<1/2, optimal uniform duration cap over all free storage times satisfies 1+D_M^*(eta)=Omega(exp(mu*kappa*M/(2 ln2))/M^(mu/(2 ln2))) by A12. Finite controllability therefore does not give a uniform-in-size resource bound.",
+      "scope": "Homogeneous iid finite binary chain; existence with two fixed distinct control values, lower bound allows arbitrary A12 local post-storage controls; worst case over all storage times, potentially exponential in M. No upper scaling or infinite-chain recovery claim.",
+      "evidence": "A13 compact rational-center group argument and A12 finite-size converse; modular rank tests support Lie classification, not duration or pulse synthesis.",
+      "depends_on": [
+        "predictability.a13-finite-ensemble-lie-classification",
+        "predictability.a12-coupled-tail-recovery-duration"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Candidate separation of exact ensemble reversibility from scalable worst-case control duration, established ingredients; priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-agent analytical derivation and scoped dependencies; no synthesized controls or numerical constants.",
+        "next_step": "Derive constructive duration upper bound or genuine infinite-chain obstruction; audit prior art.",
+        "blocker": "No matching upper bound, full priority audit or independent proof.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Derive constructive duration upper bound or genuine infinite-chain obstruction; audit prior art.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires a separate proof and priority audit."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -6273,6 +6368,18 @@
       "to": "predictability.a11-logarithmic-spatial-reversal",
       "type": "analogizes",
       "note": "Allows continued coupling and arbitrary post-wait local controls, yielding a spatial–temporal tradeoff rather than isolated block inversion. Distinct protocols; storage-time control remains excluded."
+    },
+    {
+      "from": "predictability.a13-exponential-uniform-recovery-horizon",
+      "to": "predictability.a13-finite-ensemble-lie-classification",
+      "type": "depends_on",
+      "note": "Rational center and classified Lie algebra yield exact finite common reversal existence."
+    },
+    {
+      "from": "predictability.a13-exponential-uniform-recovery-horizon",
+      "to": "predictability.a12-coupled-tail-recovery-duration",
+      "type": "depends_on",
+      "note": "Finite-size saturation at exponential observation windows yields worst-case recovery-duration growth in M."
     }
   ]
 }
