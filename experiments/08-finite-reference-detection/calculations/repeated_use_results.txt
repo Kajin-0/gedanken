@@ -1,0 +1,5 @@
+start_utc 2026-12-08T21:05:04.829187+00:00
+1000 rational arbitrary zero-miss effects: covariance and loss checks PASS
+1000 floating arbitrary finite-miss effects PASS; max positive violation 0; min loss slack 0
+61 full joint-state binomial QFI diagonalizations PASS; max abs error 2.37e-14
+end_utc 2026-12-08T21:05:05.679685+00:00
