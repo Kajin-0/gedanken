@@ -1,0 +1,11 @@
+Python 3.13.5 mpmath 1.3.0
+uniform-tail checks 12 m=32 max crossover error 2.081782756e-20
+marginal-tail checks 12 m=32 max crossover error 9.442898875e-21
+true zero atom checks 6
+arbitrary-horizon proxy m= 4 log10(log(1/eta))= 4 B lower= 0.67635402906209
+arbitrary-horizon proxy m= 8 log10(log(1/eta))= 8 B lower= 0.74942394666575
+arbitrary-horizon proxy m= 16 log10(log(1/eta))= 16 B lower= 0.74999998334533
+arbitrary-horizon proxy m= 32 log10(log(1/eta))= 32 B lower= 0.75
+exact rational shared/first-different moment assertions 184
+exact normalization/edge Schur checks 4; uniform bond lower 0.0758447622092
+PASS
