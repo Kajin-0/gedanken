@@ -1,0 +1,12 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+XY ell=1: amplitude exponent=0.999763158, leading ratio=0.999991833
+XY ell=2: amplitude exponent=1.99947314, leading ratio=0.999981833
+XY ell=3: amplitude exponent=2.9995389, leading ratio=0.9999841
+XY ell=4: amplitude exponent=3.99959401, leading ratio=0.999986
+overlap ell=0: trace-distance exponent=3.97175735, predicted=4, largest-time D/bound=0.939569067, Fock-cutoff difference=3.57e-17
+overlap ell=1: trace-distance exponent=4.97155006, predicted=5, largest-time D/bound=0.469570809, Fock-cutoff difference=3.61e-18
+overlap ell=2: trace-distance exponent=5.97124119, predicted=6, largest-time D/bound=0.234625438, Fock-cutoff difference=2.47e-19
+PASS 16 XY time points and 15 overlapping field/probe evolutions (including cutoff comparisons)
+serial field m=1: trace-distance exponent=5.84419605, predicted=6, largest-time D/bound=0.867414077, Fock-cutoff difference=4.95e-13
+serial field m=2: trace-distance exponent=7.80887094, predicted=8, largest-time D/bound=0.839881722, Fock-cutoff difference=1.41e-15
+PASS 10 serial-field evolutions including cutoff comparisons
