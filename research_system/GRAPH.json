@@ -643,6 +643,100 @@
       "depends_on": [],
       "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b8-microscopic-photon-bound",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Single resonant Tavis-Cummings readout of N two-level emitters with hard K excitations and initially vacuum cavity has mean output photons <=min(K,(g tau)² NK), even entangled; unequal couplings replace g²N by sum |g_i|².",
+      "scope": "Prepared spin-to-single-cavity unitary, no drive/loss during readout, no prep or collection cost, not continuum or stationary capacity.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_derivation_executed_finite_hamiltonian_diagnostics",
+      "source": {
+        "commit": "6019323f2f30ebd6a38ccf8dccb48b3cbc5f1549",
+        "path": "experiments/04-arithmetic-spectral-engineering/B8_MICROSCOPIC_HARD_EXCITATION_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b8-hard-support-separation",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Uniform weak collective readout gives optimized Holevo Theta(mu log(1/mu)) with mu=(g tau)² NK for arbitrary material inputs, versus mu_sep=(g tau)² K² for initially separable hard-support inputs.",
+      "scope": "Hard initial excitation support, vacuum cavity, phase reference, small g tau sqrt(NK), single-readout Holevo not operational rate; initial state prep uncharged, no all-time separability assumption.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_80_exact_finite_hamiltonian_diagnostics",
+      "source": {
+        "commit": "6019323f2f30ebd6a38ccf8dccb48b3cbc5f1549",
+        "path": "experiments/04-arithmetic-spectral-engineering/B8_MICROSCOPIC_HARD_EXCITATION_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b8-microscopic-photon-bound"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b8-dipole-entropy-coefficient",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Fixed N,K weak-time Holevo leading coefficient is ensemble variance of coherent dipole alpha=<J_->; optimized all-state coefficient d_NK², largest eigenvalue squared of truncated symmetric Jx, separable K²/4.",
+      "scope": "Fixed finite N,K then g tau->0, vacuum single mode and external phase reference; no uniform remainder for large N; spontaneous intensity cancels in leading entropy increment.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_no_optimal_coefficient_numerical_test",
+      "source": {
+        "commit": "6019323f2f30ebd6a38ccf8dccb48b3cbc5f1549",
+        "path": "experiments/04-arithmetic-spectral-engineering/B8_MICROSCOPIC_HARD_EXCITATION_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b8-hard-support-separation"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b8-mean-cap-counterexample",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "Mean-only excitation cap permits N product spins with mean K and coherent dipole squared K(N-K); hard-support entanglement separation cannot be inferred from mean energy. Zero mean dipole also does not exclude quantum radiation.",
+      "scope": "Two-level finite model; no claim of actual prep under finite power; deterministic mean polarization bound not arbitrary quantum field entropy bound.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "explicit_analytic_counterexamples",
+      "source": {
+        "commit": "6019323f2f30ebd6a38ccf8dccb48b3cbc5f1549",
+        "path": "experiments/04-arithmetic-spectral-engineering/B8_MICROSCOPIC_HARD_EXCITATION_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b8-preparation-question",
+      "campaign": "arithmetic-spectra",
+      "kind": "open_question",
+      "statement": "Does hard-support collective readout advantage survive end-to-end material preparation, finite supplied work, propagation, decoherence and phase-reference cost?",
+      "scope": "Open; B8 encodes in preprepared stored state, unlike initially zero coherent B5/B7; fixed density prevents literal V->0 at fixed atom size.",
+      "status": "candidate",
+      "correctness": "open_question",
+      "novelty": "unverified",
+      "evidence": "explicit_limitation",
+      "source": {
+        "commit": "6019323f2f30ebd6a38ccf8dccb48b3cbc5f1549",
+        "path": "experiments/04-arithmetic-spectral-engineering/B8_MICROSCOPIC_HARD_EXCITATION_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
   "relationships": [
@@ -945,6 +1039,42 @@
       "to": "arithmetic.b6-thermal-robustness",
       "type": "suggests",
       "note": "Conditional equilibrium classical noise resolution, hard peaks still open."
+    },
+    {
+      "from": "arithmetic.b8-hard-support-separation",
+      "to": "arithmetic.b8-microscopic-photon-bound",
+      "type": "depends_on",
+      "note": "Universal photon bound and first-action expansion control arbitrary input upper."
+    },
+    {
+      "from": "arithmetic.b8-dipole-entropy-coefficient",
+      "to": "arithmetic.b8-hard-support-separation",
+      "type": "depends_on",
+      "note": "Refines weak-time order with exact fixed-size entropy coefficient and hard-support optimization."
+    },
+    {
+      "from": "arithmetic.b7-quantum-latency-peak-question",
+      "to": "arithmetic.b8-microscopic-photon-bound",
+      "type": "suggests",
+      "note": "Finite microscopic dipoles motivate a separate exact quantum readout model."
+    },
+    {
+      "from": "arithmetic.b7-outgoing-holevo",
+      "to": "arithmetic.b8-hard-support-separation",
+      "type": "analogizes",
+      "note": "Photon-starved entropy logarithm in different prepared-state model; not continuum proof."
+    },
+    {
+      "from": "arithmetic.b8-hard-support-separation",
+      "to": "arithmetic.b8-mean-cap-counterexample",
+      "type": "restricts",
+      "note": "Hard support must not be replaced by mean energy or dipole amplitude alone."
+    },
+    {
+      "from": "arithmetic.b8-hard-support-separation",
+      "to": "arithmetic.b8-preparation-question",
+      "type": "suggests",
+      "note": "Need charge preparation and propagation before end-to-end comparison."
     }
   ]
 }
