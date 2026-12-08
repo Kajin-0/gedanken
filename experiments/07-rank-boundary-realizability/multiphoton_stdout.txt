@@ -1,0 +1,10 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+multiparticle loss-effect checks 50 max absolute error 2.44249065e-15
+constructed passive channel count-TV checks 96 max baseline error 4.83554169e-17
+equal mean occupation coefficient, eta=.5, k 1 0.5
+equal mean occupation coefficient, eta=.5, k 2 0.375
+equal mean occupation coefficient, eta=.5, k 4 0.234375
+equal mean occupation coefficient, eta=.5, k 8 0.1245117188
+equal mean occupation coefficient, eta=.5, k 16 0.06249904633
+equal mean occupation coefficient, eta=.5, k 100 0.01
+PASS
