@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "0bc91366a439c77db167404d8c42ccbbdc26650e",
+      "observed_commit": "7523bd8f160b6959e1559df46fe4f19e8fe14e55",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Faithful regular-sector nonactivation and sharp weak-thermal-noise hybrid conversion coefficient (S4 conditional). Audit closest Gaussian purification/dilution proofs, then mixed-target conversion or quantitative faithful-sector gap. Earlier coherent criterion overlaps frozen CP03; no manuscript.",
+      "next": "Full complex multiphoton noise conversion penalty (S3 candidate), faithful-sector nonactivation and thermal hybrid law preserved (S4 conditional). CP03 overlap reconciled. Stop routine noise variants; audit closest proofs or investigate genuinely mixed-target operational conversion. No manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]
