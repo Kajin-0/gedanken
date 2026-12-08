@@ -1,0 +1,10 @@
+exact rational orthogonal secants, feature residuals, positivity and kernel relations: 88
+m=1 d=4 p=2 lower exponent=1/2 upper exponent=1/4
+m=2 d=6 p=4 lower exponent=1/6 upper exponent=1/8
+m=3 d=8 p=8 lower exponent=1/14 upper exponent=1/16
+m=4 d=10 p=16 lower exponent=1/30 upper exponent=1/32
+m=5 d=12 p=32 lower exponent=1/62 upper exponent=1/64
+m=6 d=14 p=64 lower exponent=1/126 upper exponent=1/128
+m=7 d=16 p=128 lower exponent=1/254 upper exponent=1/256
+m=8 d=18 p=256 lower exponent=1/510 upper exponent=1/512
+Python 3.13.5 UTC 2026-12-08T20:34:36.027747+00:00 PASS
