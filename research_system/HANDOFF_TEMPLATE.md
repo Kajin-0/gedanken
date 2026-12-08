@@ -4,6 +4,7 @@ Campaign ID / repository / branch:
 Observed HEAD (at start) / latest verified remote commit (if known):
 Task ID / role / status (open, blocked, complete, parked):
 Question and significance (potential S0–S6; achieved S0–S6 or unknown; rationale):
+Assessment delta if material (M/N/T/L/F, confidence, proof obligations, next milestone and bounded forecast or unknown; see ASSESSMENT.md):
 Exact scope, assumptions and definitions:
 Last established result (claim IDs + source references; distinguish reported from checked):
 Changes since previous handoff (positive and negative):

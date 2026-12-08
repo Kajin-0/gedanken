@@ -15,7 +15,35 @@
         "commit": "cda8da80af2489c217f2365fed706ae4f0370b1c",
         "path": "experiments/04-melting-identifiability/CURRENT_STATE.md"
       },
-      "depends_on": []
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Classical pair-potential counterexample limits static local information for coexistence prediction under phase hypotheses.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": null,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Inspect differentiable coexistence and off-shell pair contrast hypotheses; compare inverse statistical mechanics literature.",
+        "blocker": "Conditional phase hypotheses and unverified novelty.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.recurrence",
@@ -47,7 +75,35 @@
         "commit": "afa6339e82852f033136dd3d5578c02a834911fc",
         "path": "experiments/05-quantum-thermalization/CURRENT_STATE.md"
       },
-      "depends_on": []
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Finite local moments fail to distinguish persistent memory from relaxation; known SSH and moment machinery limit priority.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 3,
+        "falsifiability": 2,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Compare full seed proof with finite moment, SSH resonance and local equilibration literature; attempt interacting extension.",
+        "blocker": "Known ingredients and unresolved standalone novelty.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "gravity-throughput.spectral-budget",
@@ -96,7 +152,35 @@
         "commit": "5da0f3f19068f205582c540d52cc0be5cb5441eb",
         "path": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md"
       },
-      "depends_on": []
+      "depends_on": [],
+      "significance": {
+        "potential": 0,
+        "achieved": null,
+        "rationale": "Registry records a more general public equivalent; standalone original contribution is not claimed.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": null,
+        "novelty_evidence": 0,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Reuse the known optimizer as an ingredient only; do not reopen standalone priority route.",
+        "blocker": "Recorded direct novelty collision.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b1-oscillator-measure",
@@ -114,7 +198,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 0,
+        "achieved": null,
+        "rationale": "Established oscillator-measure ingredient; useful mathematical infrastructure, not standalone novelty.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 0,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Use pinned measure identity in admissible downstream capacity arguments.",
+        "blocker": "Established ingredient; no standalone novelty claim.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b2-loss-exponent",
@@ -541,7 +653,35 @@
         "arithmetic.b1-oscillator-measure"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 1,
+        "achieved": null,
+        "rationale": "Useful explicit continuum energy caveat built on established equipartition; standalone innovation limited.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 0,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Check finite-cutoff and excess-energy distinction in downstream thermal channel claims.",
+        "blocker": "Established equipartition ingredient; priority of scoped caveat unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b6-thermal-robustness",
@@ -718,7 +858,35 @@
       },
       "depends_on": [],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 1,
+        "achieved": null,
+        "rationale": "Simple product-state counterexample prevents transferring a hard-support separation to mean-only bounds.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": 2,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Use explicit product spin state to falsify any proposed mean-cap extension.",
+        "blocker": "Counterexample reported, novelty unverified.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b8-preparation-question",
@@ -1028,7 +1196,35 @@
         "arithmetic.b11-sharp-active-throughput"
       ],
       "empirical": "not_tested",
-      "reproducibility": "proof_archived_no_independent_replication"
+      "reproducibility": "proof_archived_no_independent_replication",
+      "significance": {
+        "potential": 1,
+        "achieved": null,
+        "rationale": "Vacuum/high-count mixture is a useful scope obstruction, not a broad new principle.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": 2,
+        "falsifiability": 2,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Test whether pure codeword or constructive conditional variance bounds avoid mixture obstruction.",
+        "blocker": "Does not exclude specially constructed low-noise codewords.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     },
     {
       "id": "arithmetic.b12-all-q-single-mode-information",
@@ -1409,6 +1605,28 @@
         "achieved": null,
         "rationale": "Retains exact temporal kernels without independent field assumption; closest spin-boson and irreducible-path prior art must be compared.",
         "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Read pinned derivation and closest primary literature; identify the load-bearing proof obligations.",
+        "blocker": "Full independent proof and priority audit not performed in this assessment.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     },
     {
@@ -1435,6 +1653,28 @@
         "achieved": null,
         "rationale": "May close an important artificial rigid-cell spacelike-signalling loophole under oscillator-strength-density refinement, but not interacting continuum existence; originality and full proof audit pending.",
         "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Read pinned derivation and closest primary literature; identify the load-bearing proof obligations.",
+        "blocker": "Full independent proof and priority audit not performed in this assessment.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     },
     {
@@ -1459,6 +1699,28 @@
         "achieved": null,
         "rationale": "Uniform field-channel rather than low-order-observable error; exact priority unverified.",
         "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Read pinned derivation and closest primary literature; identify the load-bearing proof obligations.",
+        "blocker": "Full independent proof and priority audit not performed in this assessment.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     },
     {
@@ -1485,6 +1747,28 @@
         "achieved": null,
         "rationale": "Sharp operational distinction at vanishing excited fraction despite harmonic low-order response; HP and 1/N shifts known, exact growing-resource channel law requires novelty audit.",
         "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Read pinned derivation and closest primary literature; identify the load-bearing proof obligations.",
+        "blocker": "Full independent proof and priority audit not performed in this assessment.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     },
     {
@@ -1512,6 +1796,28 @@
         "achieved": null,
         "rationale": "Mean-energy and hard-support resource distinction operationally quantified; phase coherence and rare tails materially alter convergence.",
         "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Read pinned derivation and closest primary literature; identify the load-bearing proof obligations.",
+        "blocker": "Full independent proof and priority audit not performed in this assessment.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     },
     {
@@ -1536,6 +1842,28 @@
         "achieved": null,
         "rationale": "Identifies incompatible hard density and local energy-norm refinement assumptions for nonzero response; model-specific and novelty unverified.",
         "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Read pinned derivation and closest primary literature; identify the load-bearing proof obligations.",
+        "blocker": "Full independent proof and priority audit not performed in this assessment.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     },
     {
@@ -1560,6 +1888,28 @@
         "achieved": null,
         "rationale": "Explicit finite hard-cap discrimination crossover; strong prior art on Kerr metrology exponent and purification method.",
         "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Read pinned derivation and closest primary literature; identify the load-bearing proof obligations.",
+        "blocker": "Full independent proof and priority audit not performed in this assessment.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     },
     {
@@ -1586,6 +1936,28 @@
         "achieved": null,
         "rationale": "Controls the material remainder at the first scale where the previous Kerr approximation cannot establish uniform convergence; originality unverified.",
         "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Read pinned derivation and closest primary literature; identify the load-bearing proof obligations.",
+        "blocker": "Full independent proof and priority audit not performed in this assessment.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     },
     {
@@ -1614,6 +1986,28 @@
         "achieved": null,
         "rationale": "Potential sharp microscopic operational boundary under joint loss and resource scaling, not just ideal Kerr sensitivity; exact priority and proof independent audit pending.",
         "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": null,
+        "leverage": null,
+        "falsifiability": null,
+        "confidence": "low",
+        "basis": "Retrospective registry metadata triage only; reported proof stage, not a fresh full-proof or literature audit. Source is the node's pinned provenance.",
+        "next_step": "Read pinned derivation and closest primary literature; identify the load-bearing proof obligations.",
+        "blocker": "Full independent proof and priority audit not performed in this assessment.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve the next stated proof or novelty obligation",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome history or task-cost estimate."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
       }
     }
   ],

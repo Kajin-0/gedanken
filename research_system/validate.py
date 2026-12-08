@@ -3,6 +3,7 @@ import json
 import re
 from datetime import date
 from pathlib import Path
+from assessment import validate_assessment
 
 ROOT = Path(__file__).resolve().parent
 SHA = re.compile(r"[0-9a-f]{40}")
@@ -40,6 +41,8 @@ def validate(portfolio, graph):
                 require(isinstance(day, str) and date.fromisoformat(day).isoformat() == day, "invalid significance date")
             except ValueError:
                 raise ValueError("invalid significance date") from None
+        if "assessment" in n:
+            validate_assessment(n["assessment"])
         nodes[n["id"]] = n
     for e in graph["relationships"]:
         require(e["from"] in nodes and e["to"] in nodes, "dangling edge")

@@ -6,6 +6,9 @@
 **Historical research:** Consult [the dated cross-repository significance review](HISTORICAL_SIGNIFICANCE_REVIEW_2026-12-08.md) during frontier selection and synthesis; the local campaign registry does not include the whole historical portfolio. Candidate significance is conditional, not established. Preserve all source-repository freezes.
 Read [AUTONOMY.md](AUTONOMY.md) for the discovery-first decision policy and bounded autonomous loop. Run `python3 research_system/recover.py` from a local clone for live branch routing; `--campaign ID` retrieves the selected pinned entrypoint. If the script cannot recover an entrypoint, use direct branch-pinned reads. It is not a scheduler or a proof checker. Existing science and freezes are unchanged.
 
+## Scientific assessment
+Use [ASSESSMENT.md](ASSESSMENT.md) for all significance tiers, proof maturity, novelty evidence, tractability, leverage, falsifiability, forecast uncertainty and cost. Run `python3 research_system/assessment.py` for coverage and next-step inventory. Score meaningful lower-tier claims as well as flagship candidates, progressively as evidence is inspected. Unknown is not zero; no manufactured likelihood or proof completion percentage.
+
 ## Inference quality and compute boundary
 The mandatory frontier-inference policy in AUTONOMY.md applies portfolio-wide. Only owner-authorized frontier models perform research reasoning or scientific judgment. No Ollama or weaker fallback. Deterministic mathematical computation is encouraged; quota exhaustion triggers checkpoint/suspension of model-dependent work, not substitution. Provider choice, costs and unattended execution require the relevant owner authorization.
 
