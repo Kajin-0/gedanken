@@ -8419,6 +8419,201 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a25-causal-source-duality",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "1e48e4d516bcb03d9949fb5438be99d6d0a3dd28",
+        "path": "experiments/06-arithmetic-physical-predictability/A25_CAUSAL_SOURCE_DUALITY_AND_AC_OBSTRUCTION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For bounded selfadjoint H, unit port e, M=closure{g: integral_0^infinity |<e,U(s)g>| ds finite}, bounded additive causal-source endpoints R_t={integral_t^(t+R) U(-s)e a(s)ds: |a|<=a0, finite R} satisfy intersection_t closure R_t=M^perp. With endpoint norm<=L0 the same intersection is M^perp cap B_L0; lim_t sup |<g,D>|=L0||P_Mperp g||. M reduces H and, for cyclic e, is contained in AC by sampling and F&M Riesz.",
+      "scope": "Relaxed additive complex sources; intermediate trajectory norm and physical unitary self-consistency not constrained. Arbitrary bounded duration per source, no uniform duration.",
+      "evidence": "A25 analytical derivation, primary Limani Theorem 2.5 checked in arXiv HTML; 920 finite diagnostics executed, source 18fa50f3fc1e0dddf0d85b5060f1f249a7a58f07 matching local/remote blob. Tests concern support functions, atomic endpoints and auxiliary entropy/smooth-tail examples; not numerical validation of nonconstructive AC set or physical recovery.",
+      "depends_on": [
+        "predictability.a24-coherent-feedback-action-obstruction"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Exact characterization of what bounded source amplitude and endpoint norm alone can imply about late escape; separates physical constraints.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Convex support function and Hahn–Banach, time-shift invariance, compact-spectrum sampling and F&M Riesz; known mathematical ingredients.",
+        "next_step": "Determine causal-source reachability with uniformly bounded intermediate displacements and physically admissible local unitary feedback, or prove arbitrary-control AC escape using these stronger constraints.",
+        "blocker": "Bounded intermediate displacement and physical feedback realizability unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine causal-source reachability with uniformly bounded intermediate displacements and physically admissible local unitary feedback, or prove arbitrary-control AC escape using these stronger constraints.",
+          "horizon": "next bounded cycle",
+          "rationale": "New physical realizability or impossibility proof required."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a25-pure-ac-no-integrable-vectors",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "1e48e4d516bcb03d9949fb5438be99d6d0a3dd28",
+        "path": "experiments/06-arithmetic-physical-predictability/A25_CAUSAL_SOURCE_DUALITY_AND_AC_OBSTRUCTION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "There exists fixed bounded positive-bond irreducible half-line Jacobi H with purely AC boundary measure equal normalized Lebesgue measure on compact E of positive measure, for which every nonzero boundary amplitude is L²(R) but not L^q(0,infinity) for any 1<=q<2. For every finite head cut, tail D1={0} despite nonzero AC sector. Thus A15's integrability-density hypothesis is not universal. On full H no nonzero amplitude has positive-order weighted L² or polynomial L² tail-energy decay.",
+      "scope": "Existence via Limani Theorem 2.5 and countable compact intersections; norm<=1/4, strictly positive but not uniformly lower-bounded hopping. No numerical realization of E, no physical quantum feedback counterexample.",
+      "evidence": "A25 analytical derivation, primary Limani Theorem 2.5 checked in arXiv HTML; 920 finite diagnostics executed, source 18fa50f3fc1e0dddf0d85b5060f1f249a7a58f07 matching local/remote blob. Tests concern support functions, atomic endpoints and auxiliary entropy/smooth-tail examples; not numerical validation of nonconstructive AC set or physical recovery.",
+      "depends_on": [
+        "predictability.a19-finite-code-spectral-loss",
+        "predictability.a24-sector-passive-spectral-law"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Falsifies the universal density route to unrestricted spectral recovery law; precise fixed AC stress test with sharp L² threshold.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Established simultaneous approximation/removability explicitly credited to Limani and Kahane–Katznelson–Nestoridis; candidate contribution is Jacobi counterexample and persistence under all finite cuts.",
+        "next_step": "Determine causal-source reachability with uniformly bounded intermediate displacements and physically admissible local unitary feedback, or prove arbitrary-control AC escape using these stronger constraints.",
+        "blocker": "Published theorem supplies nonconstructive E; no independent audit or proof of unrestricted AC recovery/erasure.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine causal-source reachability with uniformly bounded intermediate displacements and physically admissible local unitary feedback, or prove arbitrary-control AC escape using these stronger constraints.",
+          "horizon": "next bounded cycle",
+          "rationale": "New physical realizability or impossibility proof required."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a25-small-source-budget-reachability",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "1e48e4d516bcb03d9949fb5438be99d6d0a3dd28",
+        "path": "experiments/06-arithmetic-physical-predictability/A25_CAUSAL_SOURCE_DUALITY_AND_AC_OBSTRUCTION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For the fixed pure AC witness, for every finite start t, every positive amplitude cap and positive L^p source norm budget, p>2, additive causal-source endpoints are norm dense in entire Hilbert space, also dense in endpoint ball under its norm cap. For common L² budget all fixed outgoing overlaps vanish as t->infinity. Exact L² threshold for terminal relaxation.",
+      "scope": "External classical additive source, no intermediate displacement bound, no physical controller synthesis, no unknown quantum-information recovery.",
+      "evidence": "A25 analytical derivation, primary Limani Theorem 2.5 checked in arXiv HTML; 920 finite diagnostics executed, source 18fa50f3fc1e0dddf0d85b5060f1f249a7a58f07 matching local/remote blob. Tests concern support functions, atomic endpoints and auxiliary entropy/smooth-tail examples; not numerical validation of nonconstructive AC set or physical recovery.",
+      "depends_on": [
+        "predictability.a25-causal-source-duality",
+        "predictability.a25-pure-ac-no-integrable-vectors"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Sharp relaxed resource dichotomy exposes why terminal boundedness and amplitude caps cannot establish physical AC escape.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "L^q extremizers with truncated normalization and vanishing sup amplitude, convex separation; L² contrast by Cauchy–Schwarz.",
+        "next_step": "Determine causal-source reachability with uniformly bounded intermediate displacements and physically admissible local unitary feedback, or prove arbitrary-control AC escape using these stronger constraints.",
+        "blocker": "Actual intermediate trajectories may be large; source budget not physical work, energy, or unitary control.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine causal-source reachability with uniformly bounded intermediate displacements and physically admissible local unitary feedback, or prove arbitrary-control AC escape using these stronger constraints.",
+          "horizon": "next bounded cycle",
+          "rationale": "New physical realizability or impossibility proof required."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a25-partial-protected-spectral-upper",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "1e48e4d516bcb03d9949fb5438be99d6d0a3dd28",
+        "path": "experiments/06-arithmetic-physical-predictability/A25_CAUSAL_SOURCE_DUALITY_AND_AC_OBSTRUCTION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For general bounded Jacobi H, let M_B be closure of tail integrable boundary-amplitude vectors, W outgoing AC wave operator, P_prot=W*P_MB W extended zero on singular sector. For finite code Q_prot=V*(I-P_prot)V, every late arbitrary local recovery is uniformly o(1) close to CPTP postprocessing of L_Qprot; limsup F_inf<=f(Q_prot). A19 lower f(Q_s) unchanged. When M_B=AC recovers A19, when M_B=0 upper trivial.",
+      "scope": "A19 physical setting, arbitrary finite-duration post-storage local controls; partial protected AC subspace, no exact general law.",
+      "evidence": "A25 analytical derivation, primary Limani Theorem 2.5 checked in arXiv HTML; 920 finite diagnostics executed, source 18fa50f3fc1e0dddf0d85b5060f1f249a7a58f07 matching local/remote blob. Tests concern support functions, atomic endpoints and auxiliary entropy/smooth-tail examples; not numerical validation of nonconstructive AC set or physical recovery.",
+      "depends_on": [
+        "predictability.a25-causal-source-duality",
+        "predictability.a19-finite-code-spectral-loss"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Quantifies the part of AC spectrum that existing arbitrary-control argument protects even without full density.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A19 outgoing-mode isolation restricted to protected reducing subspace; tail-only CAR comparison unchanged.",
+        "next_step": "Determine causal-source reachability with uniformly bounded intermediate displacements and physically admissible local unitary feedback, or prove arbitrary-control AC escape using these stronger constraints.",
+        "blocker": "No upper improvement for pure AC witness with M_B=0; independent proof audit pending.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine causal-source reachability with uniformly bounded intermediate displacements and physically admissible local unitary feedback, or prove arbitrary-control AC escape using these stronger constraints.",
+          "horizon": "next bounded cycle",
+          "rationale": "New physical realizability or impossibility proof required."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -9801,6 +9996,36 @@
       "to": "rank-boundary.faithful-source-overhead",
       "type": "analogizes",
       "note": "Inverse-overhead EB penalty from moving support differs from earlier faithful-input arbitrary-channel vacuum-positivity obstruction."
+    },
+    {
+      "from": "predictability.a25-causal-source-duality",
+      "to": "predictability.a24-coherent-feedback-action-obstruction",
+      "type": "generalizes",
+      "note": "Characterizes relaxed source endpoint geometry beyond energy-only inequality."
+    },
+    {
+      "from": "predictability.a25-pure-ac-no-integrable-vectors",
+      "to": "predictability.a19-finite-code-spectral-loss",
+      "type": "restricts",
+      "note": "Counterexample to universal tail L1 density, not to conditional recovery law."
+    },
+    {
+      "from": "predictability.a25-small-source-budget-reachability",
+      "to": "predictability.a25-pure-ac-no-integrable-vectors",
+      "type": "depends_on",
+      "note": "One-sided Lq nonintegrability implies unbounded support function for p>2 source caps."
+    },
+    {
+      "from": "predictability.a25-small-source-budget-reachability",
+      "to": "predictability.a25-causal-source-duality",
+      "type": "depends_on",
+      "note": "Convex endpoint duality and endpoint-ball rescaling."
+    },
+    {
+      "from": "predictability.a25-partial-protected-spectral-upper",
+      "to": "predictability.a19-finite-code-spectral-loss",
+      "type": "generalizes",
+      "note": "Retains arbitrary-control upper for protected AC subspace even when full density fails."
     }
   ]
 }
