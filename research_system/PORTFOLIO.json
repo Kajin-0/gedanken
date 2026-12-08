@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "indexed_on": "2026-12-07",
+  "scope": "Initial Gedanken inventory; not exhaustive of other repositories or unmerged/local work. Observed commits are immutable snapshots, not live branch heads. Resolve the named branch before resuming.",
+  "campaigns": [
+    {
+      "id": "gravity-link",
+      "title": "Source-resolved quantum link budget for linearized gravity",
+      "repository": "Kajin-0/gedanken",
+      "branch": "main",
+      "observed_commit": "100866c085c467778d98d618c8d071bea4b42e93",
+      "state": "experiments/01-causal-quantum-branch-information/CURRENT_STATE_REVIEW_CLOSED_V7.md",
+      "status": "frozen",
+      "next": "Submission/editorial only unless substantive defect."
+    },
+    {
+      "id": "gravity-throughput",
+      "title": "Passive gravitational transduction",
+      "repository": "Kajin-0/gedanken",
+      "branch": "main",
+      "observed_commit": "100866c085c467778d98d618c8d071bea4b42e93",
+      "state": "experiments/02-passive-gravitational-throughput/CURRENT_STATE.md",
+      "status": "frozen",
+      "next": "Retain science and manuscript SHA distinctions."
+    },
+    {
+      "id": "photon-flux",
+      "title": "Superconducting photon-to-flux transduction",
+      "repository": "Kajin-0/gedanken",
+      "branch": "main",
+      "observed_commit": "100866c085c467778d98d618c8d071bea4b42e93",
+      "state": "experiments/03-superconducting-photon-flux-transduction/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "Check live commits and campaign-specific frontier; no manuscript."
+    },
+    {
+      "id": "melting",
+      "title": "Microscopic identifiability of equilibrium melting",
+      "repository": "Kajin-0/gedanken",
+      "branch": "research/melting-identifiability",
+      "observed_commit": "cda8da80af2489c217f2365fed706ae4f0370b1c",
+      "state": "experiments/04-melting-identifiability/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "Read current state plus latest dated log/handoff; state alone can be stale."
+    },
+    {
+      "id": "arithmetic-spectra",
+      "title": "Arithmetic spectral engineering",
+      "repository": "Kajin-0/gedanken",
+      "branch": "research/04-arithmetic-spectral-engineering",
+      "observed_commit": "5da0f3f19068f205582c540d52cc0be5cb5441eb",
+      "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "Check B1 and latest frontier selection; do not force arithmetic advantage."
+    },
+    {
+      "id": "quantum-thermalization",
+      "title": "Quantum equilibration and irreversibility",
+      "repository": "Kajin-0/gedanken",
+      "branch": "research/quantum-thermalization",
+      "observed_commit": "afa6339e82852f033136dd3d5578c02a834911fc",
+      "state": "experiments/05-quantum-thermalization/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "Seed only; audit novelty and verification; no ETH or general thermalization claim."
+    }
+  ]
+}
