@@ -7997,6 +7997,52 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.real-coherent-nonsos-overhead",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "43cb86119645162556c3a3a8da73d079d9e74c36",
+        "path": "experiments/07-rank-boundary-realizability/REAL_COHERENT_NONSOS_OVERHEAD_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For real coherent source |sqrt(r)u> on a fixed positive-radius ball and any fixed PSD quadratic non-SOS mark target Pi_F(u), optimal uniform half-trace deficiency over arbitrary normal parameter-independent channels is bounded below by c/[r(log r/log log r)^2] and above by C/r at sufficiently large r. Exact polynomial exponent one; same direct bounds for N-copy normalized linear pure microscopic source to M-copy block-diagonal quadratic target, r=N/M and sufficiently large r,M.",
+      "scope": "Finite real parameter dimension and finite mark dimension; full real coherent displacements or specified exact normalized linear pure family; no phase dephasing or arbitrary-channel restriction. No additional informative sectors, arbitrary analytic pure-source extension, log-free sharp rate, moving-support target, or uniform growing-neighborhood LAN.",
+      "evidence": "Finite-direction closed Gram gap, factorial amplitude truncation, polynomial division/interior Bernstein localization and averaged density Taylor upper. Actual 99 factorial-tail,8 cutoff,226 coefficient,240 sampled localization and149 multiplier checks; source/stdout remote hashes matched. No numerical channel optimization or independent proof.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Fixes polynomial overhead exponent despite real coherent number-sector interference, with logarithmic gap; standard polynomial tools, scope and novelty limitations. Broader S4 conditional.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped same-model analytical derivation and actual finite diagnostics, literature search on coherent conversion and Bernstein inequalities, no independent reconstruction.",
+        "next_step": "Seek log-free lower or coherent converter improving inverse overhead; weighted Bernstein or analytic continuation only with substantive gain, otherwise pivot.",
+        "blocker": "Exact logarithmic factor and closest priority unresolved; no general pure-source claim.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Resolve logarithmic gap or demonstrate coherent advantage",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -9313,6 +9359,24 @@
       "to": "predictability.a15-resonant-point-spectrum-capture",
       "type": "depends_on",
       "note": "Pure point dense references give uniformly high windows once deadline diverges."
+    },
+    {
+      "from": "rank-boundary.real-coherent-nonsos-overhead",
+      "to": "rank-boundary.sharp-smoothness-cost",
+      "type": "analogizes",
+      "note": "Both use non-SOS finite-direction Gram obstruction; present proof uses factorial truncation with growing source intensity and is self-contained."
+    },
+    {
+      "from": "rank-boundary.real-coherent-nonsos-overhead",
+      "to": "rank-boundary.positive-map-rare-event-overhead",
+      "type": "generalizes",
+      "note": "Treats real coherent interference without input number dephasing, for non-SOS targets; logarithmic gap remains, and scopes differ."
+    },
+    {
+      "from": "rank-boundary.real-coherent-nonsos-overhead",
+      "to": "rank-boundary.faithful-source-overhead",
+      "type": "analogizes",
+      "note": "Complementary pure identifiable source, same polynomial exponent but logarithmic gap; shared averaged-state upper mechanism."
     }
   ]
 }
