@@ -1,0 +1,23 @@
+Galerkin d=0 N=512 max_rel_first10=0.000283172049
+Galerkin d=0.1 N=512 max_rel_first10=0.000283172032
+Galerkin d=1 N=512 max_rel_first10=0.000283172643
+Galerkin d=10 N=512 max_rel_first10=0.00028360242
+lossless xi=0.0001 modes=1 I=5.846904285e-05 I/xi^(1/3)=0.00125967734
+lossless xi=0.01 modes=1 I=0.005835206138 I/xi^(1/3)=0.0270846277
+lossless xi=1 modes=1 I=0.4908624746 I/xi^(1/3)=0.490862475
+lossless xi=10 modes=1 I=2.337096595 I/xi^(1/3)=1.08478415
+lossless xi=100 modes=3 I=6.148177476 I/xi^(1/3)=1.32458468
+lossless xi=10000 modes=12 I=32.17429727 I/xi^(1/3)=1.49339859
+lossless xi=1e+06 modes=53 I=152.9814529 I/xi^(1/3)=1.52981453
+long T=1 modes=1 I/T=0.4008219356 stationary=1.155793673
+long T=4 modes=2 I/T=0.981385084 stationary=1.155793673
+long T=16 modes=9 I/T=1.112022021 stationary=1.155793673
+long T=64 modes=34 I/T=1.144863147 stationary=1.155793673
+long T=256 modes=137 I/T=1.153061504 stationary=1.155793673
+long T=512 modes=273 I/T=1.154427641 stationary=1.155793673
+fixed T V=0.1 I/V^2=0.5386400131
+fixed T V=0.03 I/V^2=0.5705987786
+fixed T V=0.01 I/V^2=0.5799754275
+fixed T V=0.003 I/V^2=0.5832815765
+fixed T V=0.001 I/V^2=0.5842284599
+PASS: 4 Galerkin, 7 exact water-fills, 6 stationary-limit, 5 small-volume cases
