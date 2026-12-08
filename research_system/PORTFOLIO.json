@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "3d96be0ff26bd04ef0bad741d357b7984911c4e6",
+      "observed_commit": "419bfec5bab07aa1bb7bc30a07f122e1b43b6698",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A26 candidate S5 breakthrough: fixed purely AC Jacobi with perfect unrestricted coherent recovery supremum for every finite t/code (Olevskii norm-convergent expansion + contractive suffix stitching + physical local unitary gates); refutes universal AC-erasure conjecture, conditional A15/A19 and A24 passive retained. Exact BV protected-subspace grid classification S4. M3 N2 achieved unknown. Immediate hostile reconstruction, priority audit, then assess manuscript readiness; A25 specific E unresolved, no manuscript yet.",
+      "next": "A27 residual full grid recovery and dense erasure in positive bounded AC spectral-density L1 family; asymptotic qubit fidelity everywhere discontinuous, finite-horizon and finite-head continuity, reciprocal-integrable intervals protected. Conditional S4–S5 M3/N2. A26 direct counterexample scoped same-model reconstruction passed; whole graph node M3 retained pending contrast/dependencies/priority. Next hostile A27 reconstruction, continuous-time BV classification or explicit robust model; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {

@@ -9389,7 +9389,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "There exists one fixed bounded irreducible positive-bond half-line Jacobi H with purely AC spectrum and bounded positive-a.e. density on [-1/4,1/4], for which F_grid(t)=F_inf(t)=1 as supremum over finite protocols for every finite storage time and every vacuum+finite one-excitation code. Olevskii 2002 norm-convergent analytic expansion property, arc restriction, open mapping uniform prefix bound and shifted block stitching yield contractive suffix paths approximating any code isometry; local Gram-unitary realization uses one site and d reusable memories. Refutes universal unrestricted AC-erasure conjecture; smooth uniform AC on same interval has late fidelity floor despite same spectral type/support/a.e. dimension.",
       "scope": "Existence from published nonconstructive weight; fixed H, known H/t/V, ideal instantaneous deterministic local coherent gates, no physical inverse drift, no pre-storage access or postselection. Finite protocol fidelity approaches 1, exact attainment or uniform deadline not proved. A15/A19 conditional upper and A24 sector-passive classification remain valid. Not A25 specific E or A23 constant-hopping class.",
-      "evidence": "A26 analytical proof and actual 3654 finite deterministic diagnostics; corrected executable source a368ab5ed454302f6fe177bd376a8383301ccb2b, remote blob 99171da8eeb3dc005cb479a35b51825b88b2f719 matches executed local bytes. Finite unitary Gram and capture checks, not infinite pure AC simulation. Primary Olevskii theorem PDF text/HTML metadata inspected, screenshot failed.",
+      "evidence": "A26 analytical proof and actual 3654 finite deterministic diagnostics; corrected executable source a368ab5ed454302f6fe177bd376a8383301ccb2b, remote blob 99171da8eeb3dc005cb479a35b51825b88b2f719 matches executed local bytes. Finite unitary Gram and capture checks, not infinite pure AC simulation. Primary Olevskii theorem PDF text/HTML metadata inspected, screenshot failed. A27 same-model hostile reconstruction of direct existence proof found no fatal defect; full A26 dual/classification and contrast dependencies not independently audited. See experiments/06-arithmetic-physical-predictability/A27_GENERIC_RECOVERY_AND_DENSE_ERASURE.md at 419bfec5bab07aa1bb7bc30a07f122e1b43b6698.",
       "depends_on": [
         "predictability.a26-bounded-reverse-path-realization",
         "predictability.a25-pure-ac-no-integrable-vectors",
@@ -9411,14 +9411,63 @@
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Olevskii primary Theorem(i) p279, continuation p280 and proof text pp281–282, DOI10.1016/S1631-073X(02)02205-7; established harmonic analysis excluded from novelty. Direct open-mapping + block stitching proof independent of BV classification. Primary quantum control comparisons at statement level; no closest comprehensive priority audit.",
-        "next_step": "Hostile proof reconstruction of Olevskii import, bounded prefix open mapping, block stitching, physical adjoint gate ordering and finite-code realization; closest-priority audit before any manuscript decision.",
+        "basis": "Olevskii primary Theorem(i) p279, continuation p280 and proof text pp281–282, DOI10.1016/S1631-073X(02)02205-7; established harmonic analysis excluded from novelty. Direct open-mapping + block stitching proof independent of BV classification. Primary quantum control comparisons at statement level; no closest comprehensive priority audit. A27 direct-existence scope reconstructed, primary theorem statement verified, additional finite-chain control comparisons; retain whole-node M3 pending contrast dependencies and priority.",
+        "next_step": "Audit remaining contrast and classification dependencies; compare closest infinite-dimensional boundary-control priority and explicit physical models.",
         "blocker": "Nonconstructive H, potentially huge gate count/duration, no uniform lower hopping, finite strength/noise robustness, independent proof, or novelty clearance.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile proof reconstruction of Olevskii import, bounded prefix open mapping, block stitching, physical adjoint gate ordering and finite-code realization; closest-priority audit before any manuscript decision.",
           "horizon": "next bounded cycle",
           "rationale": "Requires hostile reconstruction and full comparison with closest prior."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a27-generic-recovery-dense-erasure",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "419bfec5bab07aa1bb7bc30a07f122e1b43b6698",
+        "path": "experiments/06-arithmetic-physical-predictability/A27_GENERIC_RECOVERY_AND_DENSE_ERASURE.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "no_execution_required_analytic",
+      "statement": "For fixed compact interval I and positive bounded raw spectral densities w in L1, full delayed grid recovery for every finite code is residual; densities bounded below are dense and yield late Bell floor 1/(d+1)^2. Qubit asymptotic fidelity everywhere discontinuous in density topology despite continuous finite-horizon scalar optima and finite head Jacobi coefficients. Reciprocal-integrable intervals protected.",
+      "scope": "Fixed grid, ideal local vacuum-fixing one-excitation unitaries, one boundary site, arbitrary finite duration, finite reusable memory, suprema. No continuous-time upper, operator norm topology, uniform drive or finite-duration robustness. Baire category not probability.",
+      "evidence": "A27 analytic proof: domination min(w,Lv), countable strict witnesses, scalar column stitching, Fourier summability erasure, compact finite horizon. No new numerical execution or independent reconstruction. Olevskii theorem statement primary text; finite-chain memory/control comparisons primary HTML.",
+      "depends_on": [
+        "predictability.a26-bounded-reverse-path-realization",
+        "predictability.a26-pure-ac-perfect-coherent-recovery"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: qualitative operational discontinuity and residual full recovery with dense opposing erasure in fixed AC class; harmonic analytic genericity itself known; physical novelty and proof audit pending.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Archived full analytic derivation, same-model reconstruction of A26 direct existence; no independent audit. Primary Olevskii statement and finite-chain prior comparisons.",
+        "next_step": "Hostile reconstruction of A27; continuous-time BV extension or explicit quantitative recovery witness.",
+        "blocker": "No general continuous-time erasure, physical robustness, constructive efficient weights, independent proof or full priority clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A27 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
         },
         "cost": {
           "inference_minutes": null,
@@ -10957,6 +11006,18 @@
       "to": "predictability.a24-sector-passive-spectral-law",
       "type": "restricts",
       "note": "Same model passive floor versus perfect coherent-feedback supremum; not violation of scoped passive theorem."
+    },
+    {
+      "from": "predictability.a27-generic-recovery-dense-erasure",
+      "to": "predictability.a26-bounded-reverse-path-realization",
+      "type": "depends_on",
+      "note": "Exact local gate realization of bounded scalar and stitched matrix paths."
+    },
+    {
+      "from": "predictability.a27-generic-recovery-dense-erasure",
+      "to": "predictability.a26-pure-ac-perfect-coherent-recovery",
+      "type": "generalizes",
+      "note": "From one pure AC witness to residual grid recovery and dense opposing erasure."
     }
   ]
 }
