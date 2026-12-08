@@ -1,0 +1,32 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+200 exact-product floating checks and 200 envelope pairs; max product relative error 4.66294e-15
+systematic
+4 16 S_L 1 max window error 0.0003382148
+6 64 S_L 1 max window error 7.012398e-05
+8 256 S_L 1 max window error 7.240121e-06
+10 1024 S_L 1 max window error 6.271656e-07
+common
+4 16 S_L -6.661338e-16 max window error 0.0006058636
+6 64 S_L 4.440892e-16 max window error 9.157142e-05
+8 256 S_L 6.661338e-16 max window error 7.762576e-06
+10 1024 S_L -3.108624e-15 max window error 6.201741e-07
+iid
+4 16 S_L -1.2 max window error 0.0005504084
+6 64 S_L -0.15 max window error 6.470782e-05
+8 256 S_L -0.075 max window error 1.247998e-05
+10 1024 S_L -1.875 max window error 5.908667e-07
+detuned Cauchy window: scaled interval [-1,1]
+4 -2.0 0.06785483019 7.611398e-05
+4 0.0 0.6610503567 0.000452516
+4 3.0 0.02179536203 8.278966e-06
+6 -2.0 0.06778938071 1.066449e-05
+6 0.0 0.6614392277 6.364502e-05
+6 3.0 0.02178824054 1.157479e-06
+8 -2.0 0.06777976145 1.045238e-06
+8 0.0 0.6614966328 6.239883e-06
+8 3.0 0.02178719651 1.134478e-07
+10 -2.0 0.06777880536 8.915203e-08
+10 0.0 0.6615023405 5.322368e-07
+10 3.0 0.02178709274 9.676425e-09
+terminal log-product CLT diagnostic samples 100000 mean 0.00225768 sd 0.84861 target 0.848528
+PASS
