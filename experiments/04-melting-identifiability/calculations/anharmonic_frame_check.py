@@ -32,7 +32,7 @@ def cyclic(n,tau,dx):
     return -log(ratio)
 
 def graph(n,edges,tau,order):
-    B=np.zeros((len(edges),n))
+    B=np.zeros((len(edges),n));
     for e,(i,j) in enumerate(edges):B[e,i]=1;B[e,j]=-1
     S=null_space(np.ones((1,n)));K=(B@S).T@(B@S)
     U=(B@S)@np.linalg.inv(np.linalg.cholesky(K).T)
