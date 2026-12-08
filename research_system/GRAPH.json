@@ -7113,6 +7113,103 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a20-deadline-spectral-law",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "1a535b370dc304d0af790e095cf37b9a9b3f607d",
+        "path": "experiments/06-arithmetic-physical-predictability/A20_DEADLINE_SPECTRAL_RECOVERY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "analytic_proof_no_independent_replication",
+      "statement": "For fixed recovery duration R, every late local recovery channel is close in half-diamond to a postprocessing of matrix loss L_(Q_pp) outside a density-zero set at any fixed tolerance. A finite uniform-in-storage-time horizon approximates that loss arbitrarily. Ordered lim_R limsup_T and lim_R liminf_T Cesaro Bell fidelities equal (1+Tr sqrt Q_pp)^2/(d+1)^2 without tail L1 hypothesis. Pure SC code has unrestricted fidelity supremum 1 at every t but any fixed R has Cesaro fidelity floor 1/(d+1)^2.",
+      "scope": "Known bounded half-line positive-bond Jacobi H, finite code vacuum plus single excitation, fixed head, arbitrary finite local controls and independent ancillas, free tail/link. No pointwise SC escape or uniform rate; no arbitrary-duration ac upper.",
+      "evidence": "A20 archived analytic derivation, same-agent limiting-case checks; no new computational tests, CI or independent reconstruction.",
+      "depends_on": [
+        "predictability.a19-finite-code-spectral-loss"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Operational noncommutation of recovery and storage limits separates pure point and singular continuous spectra; novelty unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Wiener/RAGE, finite-list alignment and bounded-duration CAR comparison; An–Cao–Cui arXiv:2608.12803 sections I–II access model compared, finite-window benchmark prior explicitly excluded.",
+        "next_step": "Unrestricted-duration ac erasure without tail hypothesis or physically admissible counterexample; quantitative deadline growth and primary priority audit.",
+        "blocker": "Unrestricted duration general ac case open; independent reconstruction and comprehensive priority audit outstanding.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Unrestricted-duration ac erasure without tail hypothesis or physically admissible counterexample; quantitative deadline growth and primary priority audit.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires new proof or broader primary audit."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a20-fractal-tail-integrability",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "1a535b370dc304d0af790e095cf37b9a9b3f607d",
+        "path": "experiments/06-arithmetic-physical-predictability/A20_DEADLINE_SPECTRAL_RECOVERY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "analytic_proof_no_independent_replication",
+      "statement": "A15 one-sided L1 boundary-amplitude density holds if ac support is covered modulo null sets by countably many compact Beurling–Carleson sets on which density is bounded above and below. Smooth Cauchy transform approximation plus sampled-to-continuous one-sided convolution implies A19 unrestricted law, including an explicit nowhere-dense fat Cantor tail where two-sided L1 class is zero.",
+      "scope": "Fixed free Jacobi tail, injective compact spectral arc; no claim for arbitrary measurable supports or full assumption removal.",
+      "evidence": "A20 archived analytic derivation, same-agent limiting-case checks; no new computational tests, CI or independent reconstruction.",
+      "depends_on": [
+        "predictability.a19-finite-code-spectral-loss",
+        "predictability.a15-spectral-weight-recovery-law"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Strictly extends smooth-band sufficient condition to fractal spectra; uses established harmonic analysis.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Limani–Malman CJM 76 (2024) 319–344 Prop 3.1 and proof inspected; candidate physical application only.",
+        "next_step": "Unrestricted-duration ac erasure without tail hypothesis or physically admissible counterexample; quantitative deadline growth and primary priority audit.",
+        "blocker": "Unrestricted duration general ac case open; independent reconstruction and comprehensive priority audit outstanding.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Unrestricted-duration ac erasure without tail hypothesis or physically admissible counterexample; quantitative deadline growth and primary priority audit.",
+          "horizon": "next bounded cycle",
+          "rationale": "Requires new proof or broader primary audit."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -8291,6 +8388,24 @@
       "to": "rank-boundary.coherent-poisson-gram-conversion",
       "type": "analogizes",
       "note": "Pure coherent/mark reversibility recovers earlier resource-budget structure; no new dependency asserted beyond shared-control theorem."
+    },
+    {
+      "from": "predictability.a20-deadline-spectral-law",
+      "to": "predictability.a19-finite-code-spectral-loss",
+      "type": "depends_on",
+      "note": "Uses A19 matrix-loss optimization and weak-capture lower; finite deadline replaces tail-integrability upper by density escape."
+    },
+    {
+      "from": "predictability.a20-fractal-tail-integrability",
+      "to": "predictability.a15-spectral-weight-recovery-law",
+      "type": "generalizes",
+      "note": "Extends sufficient tail-integrability conditions to positive-measure fractal supports using one-sided Cauchy transforms."
+    },
+    {
+      "from": "predictability.a20-fractal-tail-integrability",
+      "to": "predictability.a19-finite-code-spectral-loss",
+      "type": "depends_on",
+      "note": "Supplies A19 upper hypothesis for new irregular spectral class."
     }
   ]
 }
