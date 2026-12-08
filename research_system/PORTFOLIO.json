@@ -102,6 +102,17 @@
       "status": "explore",
       "next": "Exact narrow-span (<2Delta) adaptive detection frontier and attainable lifetime recurrence, N=1/(4a²)-ln(1/(4a²))+O(1) for weak advantage; S2–S3 M3/N2, achieved unknown. General degeneracy-independent exponential width upper and quadratic sufficient construction retained; seek genuine polynomial upper or superquadratic witness, no narrow variants or manuscript.",
       "entrypoint": "experiments/08-finite-reference-detection/HANDOFF.md"
+    },
+    {
+      "id": "tddft-memory",
+      "title": "Fundamental memory limits of time-dependent density functional theory",
+      "repository": "Kajin-0/gedanken",
+      "branch": "research/tddft-memory-complexity",
+      "observed_commit": "36eafba98ee6544a3d539aa9480edd7c34e2c17a",
+      "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "T01 baseline scalar/matrix exact realization and finite-error Loewner certificates. Classical ingredients, novelty unresolved. Derive direct response bound, physically realizable finite-resolution scaling and constructive comparison; no manuscript.",
+      "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
 }
