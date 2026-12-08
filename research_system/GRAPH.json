@@ -7949,6 +7949,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.high-contact-path-sharp-rate",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "5a03dbc617a64c83609c21e2867f131e12961d3a",
+        "path": "experiments/07-rank-boundary-realizability/HIGH_CONTACT_PATH_SHARP_RATE_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For the commuting quadratic high-contact family restricted to unknown two-branch paths v_s(t)=(q,sq)/sqrt(2S), t in [0,1/2], s=±1 and unknown event intensity lambda on fixed local ball, uniform finite microscopic and Poisson conversion error has sharp exponent Theta(r^-1/[2(p-1)]), p=2^m. Independent regular magnitude estimation and majority-bias calibration attain the previous two-setting lower bound without reliably estimating branch sign.",
+      "scope": "Restricted high-contact paths, not full parameter ball; fixed m,R, no auxiliary informative resource, common unknown event intensity, r>=1. No optimal prefactor or general modulus-only rate theorem.",
+      "evidence": "Explicit categorical-to-coin reduction, majority derivative and elasticity, uniform Hoeffding calibration bound, disjoint-group preparation and exact count moments. Actual 2872 rational checks and nine finite-grid numerical cases; first larger quadrature timed out and is recorded. Remote hashes verified. No numerical asymptotic fit.",
+      "depends_on": [
+        "rank-boundary.no-universal-conversion-exponent"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Closes operational exponent gap for the actual hard subexperiment and identifies calibrated randomized output as distinct from estimating hidden parameter. Full-ball classification open; standard Bernoulli factory methods prior art.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped same-agent derivation and exact rational diagnostics, numerical finite-sample calibration not asymptotic. Nacu/Peres and related Bernoulli factory abstracts inspected, full priority incomplete.",
+        "next_step": "Full-ball robust normalization or multipoint converse; pivot if no concrete route.",
+        "blocker": "No independent proof, no exact full-ball exponent, incomplete nearest priority, large constants.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Full-ball upper/converse or scoped audit",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [

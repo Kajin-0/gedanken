@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "72f5dd283e4ed9e65440ddccbf209013b2ce45b0",
+      "observed_commit": "5a03dbc617a64c83609c21e2867f131e12961d3a",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "High-contact no universal exponent theorem preserved; alternate block-diagonal reconstruction and explicit double-exponential fixed-accuracy dimension lower bound archived, no duplicate claim. Exact statistical exponent open; pursue sharp modulus-based operational comparison or closest proof/priority audit, no routine examples or manuscript.",
+      "next": "Sharp Theta(r^-1/[2(p-1)]) on explicit high-contact two-branch paths via calibrated randomized output; full-ball upper gap remains. Investigate robust full-ball normalization or multipoint converse, otherwise coherent interference/closest singular-only priority audit. No routine path variants or manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]
