@@ -7305,6 +7305,106 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a21-spectral-dimension-deadline",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "aa768b3265544aac23db3f186902f0a70baba09f",
+        "path": "experiments/06-arithmetic-physical-predictability/A21_SPECTRAL_DIMENSION_RECOVERY_SPEED.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Under uniform alpha-Hölder boundary spectral concentration, probability of attaining a fixed above-floor Bell fidelity in a time window T with bounded timing selectivity A is at most min(1,A n B_mu(T)/q_*), n=L+v_a R+O(log(2+R)), B_mu(T)=O(T^-alpha). Hence R=Omega(T^alpha) for fixed L and nonvanishing success. For any finite code, deadlines of exponent beta<1 have time-density fidelity ceiling f(Q_beta), Q_beta=V*P_H({lower local dimension<=beta})V, f(Q)=(1+Tr sqrt Q)^2/(d+1)^2. Any sublinear R=o(T) gives ceiling f(Q_s) without ac-tail L1 assumption.",
+      "scope": "Known bounded half-line positive-bond Jacobi, vacuum+finite one-excitation code, fixed head arbitrary deterministic local post-storage recovery, independent ancillas, free tail and link. Translated window averages/time fractions; no pointwise or matching upper-duration claim.",
+      "evidence": "A21 analytic derivation and 1240 finite diagnostics, executed check_a21.py commit ff5075c567f570dcd47893a79064742036d8b899, verified matching blob; no infinite-spectrum numerical proof, independent replication or CI.",
+      "depends_on": [
+        "predictability.a20-deadline-spectral-law",
+        "predictability.a19-finite-code-spectral-loss",
+        "predictability.a9-information-timing-converse"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Dimension-profile operational recovery ceiling combines spectral transport with arbitrary-control finite-cone matrix loss; not novelty for standard GCL or Lieb-Robinson bounds.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Established GCL transport and LR information propagation compared at statement/abstract level; exact operational combination candidate.",
+        "next_step": "Compare unrestricted-duration ac erasure or counterexample, constructive SC weak capture time upper, explicit transport versus controllability gap; proof-level priority audit.",
+        "blocker": "Unrestricted ac erasure, matching boundary-only recovery time upper and priority remain open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare unrestricted-duration ac erasure or counterexample, constructive SC weak capture time upper, explicit transport versus controllability gap; proof-level priority audit.",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a21-dimension-one-sc-witness",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "aa768b3265544aac23db3f186902f0a70baba09f",
+        "path": "experiments/06-arithmetic-physical-predictability/A21_SPECTRAL_DIMENSION_RECOVERY_SPEED.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Two-end Cantor intervals of length 2^-n/(n+1) with equal mass 2^-n yield singular continuous exact-dimensional-one measure with ball mass O(r log(e/r)); corresponding bounded Jacobi has necessary R=Omega(T/log(eT)) for positive recovery success and unrestricted Bell fidelity supremum 1 at every storage time. Uniform ac measure on [0,1] also has dimension one but unrestricted late Bell fidelity 1/4 under verified smooth-band tail condition. Same local dimension does not determine unrestricted recovery.",
+      "scope": "Boundary qubit code, bounded positive-bond Jacobi realized from compact spectral measures; no matching SC recovery exponent, measured device or same detailed concentration function claim.",
+      "evidence": "A21 analytic derivation and 1240 finite diagnostics, executed check_a21.py commit ff5075c567f570dcd47893a79064742036d8b899, verified matching blob; no infinite-spectrum numerical proof, independent replication or CI.",
+      "depends_on": [
+        "predictability.a21-spectral-dimension-deadline",
+        "predictability.a19-finite-code-spectral-loss",
+        "predictability.a15-spectral-weight-recovery-law"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Explicit operational difference despite identical local spectral dimension; near-linear necessary deadline for recoverable SC.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Explicit measure construction, concentration proof and previous spectral recovery results; no claim dimension alone determines transport in prior literature.",
+        "next_step": "Compare unrestricted-duration ac erasure or counterexample, constructive SC weak capture time upper, explicit transport versus controllability gap; proof-level priority audit.",
+        "blocker": "Unrestricted ac erasure, matching boundary-only recovery time upper and priority remain open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare unrestricted-duration ac erasure or counterexample, constructive SC weak capture time upper, explicit transport versus controllability gap; proof-level priority audit.",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -8519,6 +8619,30 @@
       "to": "rank-boundary.choi-precision-obstruction",
       "type": "analogizes",
       "note": "Non-SOS mark obstruction gives an infinite finite-ratio sample overhead; no extra proof dependency on specific Choi example."
+    },
+    {
+      "from": "predictability.a21-spectral-dimension-deadline",
+      "to": "predictability.a20-deadline-spectral-law",
+      "type": "generalizes",
+      "note": "Quantitative variable-deadline matrix profile; sublinear AC ceiling without tail hypothesis."
+    },
+    {
+      "from": "predictability.a21-spectral-dimension-deadline",
+      "to": "predictability.a9-information-timing-converse",
+      "type": "depends_on",
+      "note": "Uses uniform translated-window spectral Fourier operator concentration."
+    },
+    {
+      "from": "predictability.a21-dimension-one-sc-witness",
+      "to": "predictability.a21-spectral-dimension-deadline",
+      "type": "depends_on",
+      "note": "Logarithmic ball concentration yields near-linear necessary recovery duration."
+    },
+    {
+      "from": "predictability.a21-dimension-one-sc-witness",
+      "to": "predictability.a19-finite-code-spectral-loss",
+      "type": "depends_on",
+      "note": "Unrestricted spectral recovery distinguishes same-dimension SC and AC examples."
     }
   ]
 }
