@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "7eb812df30b66b14fc937a32f737cf5a226b1d60",
+      "observed_commit": "7dc33313365d245622d86a7ed8d9a96626fc34e8",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Sharp coherent and EB Theta(1/(r log r)) for strictly angular-positive non-SOS quadratic marks; stronger arbitrary CPTP lower includes angular zeros and normalized linear pure finite iid. Inverse-r converse false in coherent subclass; no asymptotic EB separation there. Hostile audit, priority, matching angular-zero or finite iid upper; no manuscript.",
+      "next": "Sharp full-ball Theta(r^-1/[2(2^m-1)]) conversion for m>=2 established, m=1 separate. Concurrent sharp coherent 1/(r log r) for strictly angular-positive non-SOS preserved. Hostile integrated proof/priority audit, general geometric criterion or coherent angular-zero/finite-copy upper if substantive. No routine hierarchy variants or manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     },
     {
