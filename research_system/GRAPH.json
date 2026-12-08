@@ -8614,6 +8614,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "rank-boundary.finite-iid-sharp-log-conversion",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "99970319a90f559a407d192516679877f2b42db0",
+        "path": "experiments/07-rank-boundary-realizability/FINITE_IID_SHARP_LOG_CONVERSION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For normalized linear real pure iid source and quadratic vacuum-plus-mark target at physical x=u/sqrt M, strict angular-positive non-SOS F on fixed support, uniform finite-ensemble CPTP and EB deficiencies are both Theta(1/(r log r)), r=N/M, uniformly for sufficiently large M and r. New EB upper uses capped rare-emission filtered measurement after exact occupation embedding and signed multinomial bias correction with uniform positivity repair.",
+      "scope": "Fixed finite dimensions and R; M>=M0 and r>=r0, including fixed sufficiently large M. Strict angular positivity on fixed support; real normalized linear pure source. No general nonlinear source, angular-zero or finite moving-support CPTP/EB separation, no exact prefactors.",
+      "evidence": "Prior audited finite lower; direct finite-to-coherent coefficient estimate multiplied by capped output probability; exact multinomial Taylor and binomial count-block repair. 3322 executed component checks and nine scalar signed-bias comparisons; first diagnostic failure overly tight constant fixed and archived; four remote diagnostic hashes match local files.",
+      "depends_on": [
+        "rank-boundary.sharp-log-coherent-eb-conversion"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Closes sharp microscopic log-rate gap without extending asymptotic equivalence to diverging ratios, using rare-output contraction and finite state-valued bias correction; prior occupation embedding and estimation tools known; exact novelty unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped same-agent analytic derivation and actual deterministic diagnostics. Butucea/Guta/Nussbaum arXiv:1705.03445v2 pp38-39 occupation isometry inspected; standard multinomial bias correction and abstention known. Previous log lower M4; new upper not included in central audit.",
+        "next_step": "Hostile finite upper and nearest priority audit; finite moving-support upper or angular-zero classification only with substantive route.",
+        "blocker": "No independent verification, comprehensive priority, finite moving-support separation or practical onset constants.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile finite-copy upper reconstruction or further angular-zero result",
+          "horizon": "next bounded cycle; duration unknown",
+          "rationale": "No calibrated outcome data."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
