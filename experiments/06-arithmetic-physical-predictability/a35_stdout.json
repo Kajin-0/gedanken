@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "randomCases": 400,
+  "checks": 223570,
+  "maxMomentError": 5.551115123125783e-16,
+  "maxUniformError": 1.2586082522654703e-7,
+  "maxChangedFraction": 0.0625,
+  "maxChangedMass": 0.0000848903285670498,
+  "maxCorrection": 0.0001804837893926159,
+  "minFloorRatio": 0.9998195162106074,
+  "maxRestrictionMomentError": 2.4424906541753444e-15,
+  "maxRestrictionCorrection": 0.10256976125765616,
+  "scope": "finite quadrature localized floor repair and restricted support moment matching; no infinite spectral measure or recovery simulation"
+}
