@@ -8757,6 +8757,424 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "arithmetic.b43-finite-collision-loss-localized-limit",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "statement": "For one loaded cavity mode coupled to N distinguishable ground TLS with finite passive collision losses, bounded phase-modulated exchange and positive optical fraction, if inaccessible fraction is asymptotically tight away from zero, arbitrary hard-cap input/reference half-diamond harmonic error tends to zero for M=o(N^(2/3)). At M=O(N^(2/3)) a random-shift sqrt-number block projection followed by block-dependent passive transfer approximates the spin channel in the stated double limit.",
+      "scope": "Finite collision network, conditional paths averaged, vacuum baths, one interacting input and inert reference. Uniform optical fraction positive and inaccessible-fraction tightness required. No continuum convergence, matching lower or optimal critical constant.",
+      "evidence": "Finite-collision coherent residual, Poisson projection, loss gauge and label comparison reconstructed; section 1–3 audit. research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md; exact new verifier and receipt, 7812 finite cases across audit family; no independent proof.",
+      "source": {
+        "commit": "3acf134516ae28f71e4b817f26e66b8167c443e3",
+        "path": "experiments/04-arithmetic-spectral-engineering/B43_ARBITRARY_INPUT_HARMONIC_LIMIT_2026-12-08.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional scoped contribution; do not double-count nested finite and continuum formulations. No achieved promotion.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-model scoped reconstruction with pinned full proofs and executable exact finite checks; Finite-collision coherent residual, Poisson projection, loss gauge and label comparison reconstructed; section 1–3 audit. See research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md.",
+        "next_step": "Reuse scoped finite collision proof; audit QSDE transfer and B33 lower separately.",
+        "blocker": "Same-model finite-network/collision audit only; independent/formal proof and priority unresolved. Binding model scope and unequal-ensemble cutoff where applicable.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Reuse scoped finite collision proof; audit QSDE transfer and B33 lower separately.",
+          "horizon": "next bounded authorized cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        },
+        "obligations": [
+          {
+            "id": "optical-audit-1",
+            "statement": "Purified coherent product and finite collision residual",
+            "status": "checked"
+          },
+          {
+            "id": "optical-audit-2",
+            "statement": "Poisson projection, common trial and environmental phase gauge",
+            "status": "checked"
+          },
+          {
+            "id": "optical-audit-3",
+            "statement": "Inaccessible-count random-shift localization and critical window",
+            "status": "checked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arithmetic.b44-finite-collision-nonlinear-number-window",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "statement": "For B43 finite collisions the strictly increasing nonlinear lost-count mean x beta_s(x), inverted with clipping, localizes sqrt-number to the same input blocks and gives block-passive channel approximation for M=o(N^(4/5)).",
+      "scope": "Same finite collision and loss fraction assumptions as B43. Double limit at fixed block width before width grows; not continuum, not a harmonic comparison up to N^(4/5) or receiver threshold.",
+      "evidence": "Section 4 proof reconstructed; inverse mean and same-label comparison checked. research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md; exact new verifier and receipt, 7812 finite cases across audit family; no independent proof.",
+      "source": {
+        "commit": "e5abe291c7322dcb53d539cc23fb594c54bb13d2",
+        "path": "experiments/04-arithmetic-spectral-engineering/B44_ARBITRARY_INPUT_RECEIVER_HIERARCHY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b43-finite-collision-loss-localized-limit"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Conditional scoped contribution; do not double-count nested finite and continuum formulations. No achieved promotion.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-model scoped reconstruction with pinned full proofs and executable exact finite checks; Section 4 proof reconstructed; inverse mean and same-label comparison checked. See research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md.",
+        "next_step": "Reuse finite collision approximation and separately audit continuous receiver transfer.",
+        "blocker": "Same-model finite-network/collision audit only; independent/formal proof and priority unresolved. Binding model scope and unequal-ensemble cutoff where applicable.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Reuse finite collision approximation and separately audit continuous receiver transfer.",
+          "horizon": "next bounded authorized cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        },
+        "obligations": [
+          {
+            "id": "optical-audit-4",
+            "statement": "Nonlinear inverse lost-count label and extended block approximation",
+            "status": "checked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arithmetic.b45-multimode-environmental-lift",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "statement": "For a bounded finite passive network of symmetric ensembles, Q=J_E*J_E, beta=min eig Q>0, arbitrary hard-cap input/reference harmonic half-diamond D_M<=min(1,C M²/N,C[M^(3/2)/(N sqrt beta)+M/(N beta)+M³/N²]); beta=0 direct only. Thus M=o(max(sqrt N,(beta N²)^(1/3))) implies convergence.",
+      "scope": "Fixed/bounded interacting dimensions/time/coefficient integrals, symmetric ground ensembles, passive vacuum optical gates, finite dilation. Equal N, or comparable N_j and M<=min_j N_j/2. No independent local material loss/dephasing, continuum transfer, or matching lower for every network.",
+      "evidence": "Sections 6–7 analytic reconstruction including HP Taylor identity, normal-ordered lift, Duhamel and crossover; finite algebraic diagnostics. research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md; exact new verifier and receipt, 7812 finite cases across audit family; no independent proof.",
+      "source": {
+        "commit": "4406fe7c14c1a505100f31d039b6c1cd78e8c2e5",
+        "path": "experiments/04-arithmetic-spectral-engineering/B45_MULTIMODE_ENVIRONMENTAL_POLYNOMIAL_LIFT_2026-12-08.md"
+      },
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional scoped contribution; do not double-count nested finite and continuum formulations. No achieved promotion.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-model scoped reconstruction with pinned full proofs and executable exact finite checks; Sections 6–7 analytic reconstruction including HP Taylor identity, normal-ordered lift, Duhamel and crossover; finite algebraic diagnostics. See research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md.",
+        "next_step": "Reuse audited upper; compare B17/B18 worst-case examples and priority separately.",
+        "blocker": "Same-model finite-network/collision audit only; independent/formal proof and priority unresolved. Binding model scope and unequal-ensemble cutoff where applicable.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Reuse audited upper; compare B17/B18 worst-case examples and priority separately.",
+          "horizon": "next bounded authorized cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        },
+        "obligations": [
+          {
+            "id": "optical-audit-6",
+            "statement": "HP cutoff erratum and compressed noncommuting trial",
+            "status": "checked"
+          },
+          {
+            "id": "optical-audit-7",
+            "statement": "Environmental lift, uniform crossover and creator counting",
+            "status": "checked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arithmetic.b45-higher-body-environmental-lift",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "statement": "For fixed p-body normal-ordered balanced perturbation epsilon H_(2p) of a finite passive network with full-rank loss Q, integrated remainder r_M, half-diamond D<=min(1,C|epsilon| M^p+r_M,C|epsilon| sum_{j=1}^p M^(p-j/2)[1+(beta^-1-1)^(j/2)]+r_M). Fixed beta and negligible remainder require resource of order at least |epsilon|^-1/(p-1/2) for nonvanishing advantage.",
+      "scope": "Finite passive vacuum dilation, fixed p,d, number-preserving bounded-coefficient polynomial, M>=1, no gain or arbitrary microscopic derivation of higher-body interactions. No matching p>2 lower.",
+      "evidence": "Section 7 reconstruction, exact p=2,3 finite compression checks; general creator-count proof. research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md; exact new verifier and receipt, 7812 finite cases across audit family; no independent proof.",
+      "source": {
+        "commit": "4406fe7c14c1a505100f31d039b6c1cd78e8c2e5",
+        "path": "experiments/04-arithmetic-spectral-engineering/B45_MULTIMODE_ENVIRONMENTAL_POLYNOMIAL_LIFT_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b45-multimode-environmental-lift"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Conditional scoped contribution; do not double-count nested finite and continuum formulations. No achieved promotion.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-model scoped reconstruction with pinned full proofs and executable exact finite checks; Section 7 reconstruction, exact p=2,3 finite compression checks; general creator-count proof. See research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md.",
+        "next_step": "Reuse upper as a lemma; matching higher-body lower or physical realization is open.",
+        "blocker": "Same-model finite-network/collision audit only; independent/formal proof and priority unresolved. Binding model scope and unequal-ensemble cutoff where applicable.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Reuse upper as a lemma; matching higher-body lower or physical realization is open.",
+          "horizon": "next bounded authorized cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        },
+        "obligations": [
+          {
+            "id": "optical-audit-7",
+            "statement": "Environmental lift, uniform crossover and creator counting",
+            "status": "checked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arithmetic.b46-critical-fiber-visibility",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "statement": "For fixed deterministic finite B45 network, D=ker Q, L=D-perp, integrated quartic normal symbol v, Delta_v=max |v(z)-v(z')| on unit ball with equal P_L z. If M/sqrt N->c finite, restricted half-diamond tends to sin(min(pi/2,c² Delta_v/2)); if Delta_v=0 then M=o(N^(2/3)) gives convergence.",
+      "scope": "Fixed coefficients, ensemble ratios, loss geometry, finite passive symmetric-ensemble dilation, arbitrary reference. Lower permits two counted bypass modes and fixed total photon number; no near-dark Q_N, continuum Markov extension, or universal matching N^(2/3) lower.",
+      "evidence": "Sections 8–9 reconstructed: time ordering, polynomial norm, midpoint lift, fixed-number cat lower and exact zero criterion. research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md; exact new verifier and receipt, 7812 finite cases across audit family; no independent proof.",
+      "source": {
+        "commit": "bd1220f32afeb0dc0bb5701eb05f5cfa1dd67de3",
+        "path": "experiments/04-arithmetic-spectral-engineering/B46_CRITICAL_NONLINEAR_VISIBILITY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b45-multimode-environmental-lift"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional scoped contribution; do not double-count nested finite and continuum formulations. No achieved promotion.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-model scoped reconstruction with pinned full proofs and executable exact finite checks; Sections 8–9 reconstructed: time ordering, polynomial norm, midpoint lift, fixed-number cat lower and exact zero criterion. See research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md.",
+        "next_step": "Audit priority and investigate near-dark crossover only if warranted.",
+        "blocker": "Same-model finite-network/collision audit only; independent/formal proof and priority unresolved. Binding model scope and unequal-ensemble cutoff where applicable.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit priority and investigate near-dark crossover only if warranted.",
+          "horizon": "next bounded authorized cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        },
+        "obligations": [
+          {
+            "id": "optical-audit-6",
+            "statement": "HP cutoff erratum and compressed noncommuting trial",
+            "status": "checked"
+          },
+          {
+            "id": "optical-audit-7",
+            "statement": "Environmental lift, uniform crossover and creator counting",
+            "status": "checked"
+          },
+          {
+            "id": "optical-audit-8",
+            "statement": "Integrated quartic, semiclassical norm and midpoint upper",
+            "status": "checked"
+          },
+          {
+            "id": "optical-audit-9",
+            "statement": "Fixed-number cat lower and exact zero-visibility criterion",
+            "status": "checked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arithmetic.b43-continuum-arbitrary-input-harmonic-limit",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "Reported B43 continuous Markov optical/atomic-loss limit under inaccessible-fraction tightness gives arbitrary hard-cap harmonic convergence for M=o(N^(2/3)); under its common-noise regime matching coherent lower is reported through B33.",
+      "scope": "Single interacting mode, Markov vacuum baths, classical PSD dephasing with fixed diagonal, fixed rates/time; full optical output. Broader scope depends on fixed-N,M repeated-interaction convergence, lost-fraction argument, and B33 lower. Not audited as a complete continuum theorem.",
+      "evidence": "Finite-collision core audited; primary strong-dilation convergence applicability and B33 lower not fully reconstructed. research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md; exact new verifier and receipt, 7812 finite cases across audit family; no independent proof.",
+      "source": {
+        "commit": "3acf134516ae28f71e4b817f26e66b8167c443e3",
+        "path": "experiments/04-arithmetic-spectral-engineering/B43_ARBITRARY_INPUT_HARMONIC_LIMIT_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b43-finite-collision-loss-localized-limit"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional scoped contribution; do not double-count nested finite and continuum formulations. No achieved promotion.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-model scoped reconstruction with pinned full proofs and executable exact finite checks; Finite-collision core audited; primary strong-dilation convergence applicability and B33 lower not fully reconstructed. See research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md.",
+        "next_step": "Verify published convergence hypotheses and B33 coherent lower; keep continuum scope provisional.",
+        "blocker": "Broader claim depends on unaudited continuous transfer or receiver lower/density proof; no M4 outside finite collision.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Verify published convergence hypotheses and B33 coherent lower; keep continuum scope provisional.",
+          "horizon": "next bounded authorized cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        },
+        "obligations": [
+          {
+            "id": "optical-audit-1",
+            "statement": "Purified coherent product and finite collision residual",
+            "status": "checked"
+          },
+          {
+            "id": "optical-audit-2",
+            "statement": "Poisson projection, common trial and environmental phase gauge",
+            "status": "checked"
+          },
+          {
+            "id": "optical-audit-3",
+            "statement": "Inaccessible-count random-shift localization and critical window",
+            "status": "checked"
+          },
+          {
+            "id": "optical-audit-continuum",
+            "statement": "Check published fixed-N,M Markov dilation convergence hypotheses and retained-mode embedding; B33 lower and receiver-specific latent-TV dependencies where applicable",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arithmetic.b44-arbitrary-input-receiver-hierarchy",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "reported_derivation",
+      "novelty": "unverified",
+      "statement": "Reported B44 common-noise continuous receiver hierarchy transfers latent TV estimates to arbitrary hard-cap inputs: fixed optical subspace Nh, fixed-quintic width-varying two-mode family N^(5/6)sqrt h, full optical N^(2/3), with matching scoped coherent witnesses.",
+      "scope": "One loaded cavity, h=phi N^-b, 1/4<b<1/3, calibrated matched resonance, counted references; specific receiver classes, not arbitrary changing finite-cardinality subspaces, multiprobe, unknown phase, or critical constants. B32/B33/B37/B40/B41/B42 and primary QSDE transfer unresolved in this audit.",
+      "evidence": "Core finite-collision block approximation audited; broader dependent proofs not fully checked. research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md; exact new verifier and receipt, 7812 finite cases across audit family; no independent proof.",
+      "source": {
+        "commit": "e5abe291c7322dcb53d539cc23fb594c54bb13d2",
+        "path": "experiments/04-arithmetic-spectral-engineering/B44_ARBITRARY_INPUT_RECEIVER_HIERARCHY_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b44-finite-collision-nonlinear-number-window",
+        "arithmetic.b43-continuum-arbitrary-input-harmonic-limit"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional scoped contribution; do not double-count nested finite and continuum formulations. No achieved promotion.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Same-model scoped reconstruction with pinned full proofs and executable exact finite checks; Core finite-collision block approximation audited; broader dependent proofs not fully checked. See research_system/audits/2026-12-08-optical-harmonic-limit/AUDIT.md.",
+        "next_step": "Reconstruct B33/B37/B40–B42 and continuum embedding; no promotion until scoped dependencies pass.",
+        "blocker": "Broader claim depends on unaudited continuous transfer or receiver lower/density proof; no M4 outside finite collision.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Reconstruct B33/B37/B40–B42 and continuum embedding; no promotion until scoped dependencies pass.",
+          "horizon": "next bounded authorized cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        },
+        "obligations": [
+          {
+            "id": "optical-audit-4",
+            "statement": "Nonlinear inverse lost-count label and extended block approximation",
+            "status": "checked"
+          },
+          {
+            "id": "optical-audit-continuum",
+            "statement": "Check published fixed-N,M Markov dilation convergence hypotheses and retained-mode embedding; B33 lower and receiver-specific latent-TV dependencies where applicable",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "relationships": [
@@ -10187,6 +10605,42 @@
       "to": "rank-boundary.isolated-rank-drop-eb-obstruction",
       "type": "depends_on",
       "note": "Choi intrinsic isolated rank drop yields sharp EB lower."
+    },
+    {
+      "from": "arithmetic.b44-finite-collision-nonlinear-number-window",
+      "to": "arithmetic.b43-finite-collision-loss-localized-limit",
+      "type": "depends_on",
+      "note": "Scoped proof reuses this indexed mathematical result; no blanket transfer of maturity."
+    },
+    {
+      "from": "arithmetic.b45-higher-body-environmental-lift",
+      "to": "arithmetic.b45-multimode-environmental-lift",
+      "type": "depends_on",
+      "note": "Scoped proof reuses this indexed mathematical result; no blanket transfer of maturity."
+    },
+    {
+      "from": "arithmetic.b46-critical-fiber-visibility",
+      "to": "arithmetic.b45-multimode-environmental-lift",
+      "type": "depends_on",
+      "note": "Scoped proof reuses this indexed mathematical result; no blanket transfer of maturity."
+    },
+    {
+      "from": "arithmetic.b43-continuum-arbitrary-input-harmonic-limit",
+      "to": "arithmetic.b43-finite-collision-loss-localized-limit",
+      "type": "depends_on",
+      "note": "Scoped proof reuses this indexed mathematical result; no blanket transfer of maturity."
+    },
+    {
+      "from": "arithmetic.b44-arbitrary-input-receiver-hierarchy",
+      "to": "arithmetic.b44-finite-collision-nonlinear-number-window",
+      "type": "depends_on",
+      "note": "Scoped proof reuses this indexed mathematical result; no blanket transfer of maturity."
+    },
+    {
+      "from": "arithmetic.b44-arbitrary-input-receiver-hierarchy",
+      "to": "arithmetic.b43-continuum-arbitrary-input-harmonic-limit",
+      "type": "depends_on",
+      "note": "Scoped proof reuses this indexed mathematical result; no blanket transfer of maturity."
     }
   ]
 }

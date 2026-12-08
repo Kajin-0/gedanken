@@ -55,9 +55,9 @@
       "observed_commit": "6f6be9314be418525ddeba9382f3565c3e67bede",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Read B26, B28, B31 pinned proofs directly (handoff stops at B26); directional covariance converse refuted, conditional distribution/bright output/multi-mode next.",
-      "entrypoint": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
-      "active_frontier": "B26–B31 directional correlated-noise resource law and conditional chaos residual."
+      "next": "Resolve live HANDOFF; B43/B44 finite-collision core and B45/B46 finite networks audited M4, wider continuum/receiver hierarchy M3. Audit B33/QSDE and B32/B37/B40–B42 if using those results. B32–B42 indexing remains partial; see audit record.",
+      "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
+      "active_frontier": "Microscopic harmonic-limit resource theory; B43–B46 scoped mathematical audit and rank-deficient critical curve; follow live handoff."
     },
     {
       "id": "quantum-thermalization",

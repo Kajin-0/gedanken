@@ -1,0 +1,10 @@
+{
+  "multimode_compression_cases": 2240,
+  "lift_residual_identities": 84,
+  "quartic_commutator_pairs": 81,
+  "poisson_projection_identities": 1881,
+  "random_shift_label_cases": 3249,
+  "ideal_phase_cat_cases": 192,
+  "loss_crossover_cases": 85,
+  "total": 7812
+}
