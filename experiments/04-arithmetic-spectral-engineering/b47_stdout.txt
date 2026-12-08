@@ -1,0 +1,17 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
+M=3 block formula error=2.22e-16
+M=6 block formula error=2.27e-13
+M=9 block formula error=2.22e-16
+lambda=0 a=1.4 grid_opt=0.644217687 two_branch=0.644217687 gap_diagnostic=1.94e-08 solver_success=True support_gt_1e-4=2
+lambda=1 a=3.14159265 grid_opt=0.905455779 two_branch=0.905455752 gap_diagnostic=2.23e-07 solver_success=True support_gt_1e-4=3
+lambda=3 a=3.14159265 grid_opt=0.813203359 two_branch=0.812326238 gap_diagnostic=6.61e-09 solver_success=True support_gt_1e-4=5
+lambda=5 a=6.28318531 grid_opt=0.973451531 two_branch=0.943320535 gap_diagnostic=7.64e-07 solver_success=True support_gt_1e-4=5
+lambda=10 a=6.28318531 grid_opt=0.940228617 two_branch=0.896822128 gap_diagnostic=1.71e-07 solver_success=True support_gt_1e-4=6
+lambda=30 a=10.9544512 grid_opt=0.980706985 two_branch=0.914273908 gap_diagnostic=1.79e-07 solver_success=True support_gt_1e-4=11
+M=100 finite_fixed_prior=0.807318064 poisson_fixed_prior=0.813203359 error=0.00589
+M=400 finite_fixed_prior=0.811754752 poisson_fixed_prior=0.813203359 error=0.00145
+M=1600 finite_fixed_prior=0.812842592 poisson_fixed_prior=0.813203359 error=0.000361
+M=6400 finite_fixed_prior=0.813113253 poisson_fixed_prior=0.813203359 error=9.01e-05
+PASS: finite block identities, grid optimization and Poisson convergence diagnostics
+explicit prior x= [0.25, 0.48, 0.49, 0.76, 0.77, 1.0] weights= [0.019701970197019702, 0.04050405040504051, 0.12851285128512852, 0.18441844184418443, 0.2822282228222822, 0.34463446344634463] truncated TV= 0.940228611
+continuous pair upper (analytic Lipschitz + numerical grid) 0.904270571 witness margin 0.035958040
