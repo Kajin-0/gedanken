@@ -815,6 +815,120 @@
       ],
       "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b10-nonlinear-photon-budget",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Ground-state passive nonlinear Markov material with all-sector port inequalities C_s*C_s<=k_s Q, C_r*C_r<=k_r Q and intrinsic decay>=gamma Q obeys F_r<=mu_* = min(M,9Mr,k_r K_e L,2 k_r/(k_r+gamma) sqrt(k_s M K_e L)), K_e=min(K,M).",
+      "scope": "Hard incident M photons, finite internal excitation cap K, number-conserving H, identity scattering, all other ports vacuum; arbitrary temporal input correlations; no full Maxwell or nonlinear spectral entropy claim.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_input_output_excitation_balance",
+      "source": {
+        "commit": "cf22aee7be00db30a1afe90685b4b53dd816e564",
+        "path": "experiments/04-arithmetic-spectral-engineering/B10_MANY_PHOTON_RESOURCE_LAW_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b10-finite-mode-entropy",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "D retained output modes give chi<=D g_B(mu_*/D); number-invariant low count gives O(mu_* log2(1+D)); global phase twirl costs at most g_B(mu_*) bits.",
+      "scope": "Same B10 nonlinear model, hard per-message photon cap, finite retained receiver modes, not exact time-bandwidth rank; no matched arbitrary active-saturation lower.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_thermal_entropy_and_number_sector_bounds",
+      "source": {
+        "commit": "cf22aee7be00db30a1afe90685b4b53dd816e564",
+        "path": "experiments/04-arithmetic-spectral-engineering/B10_MANY_PHOTON_RESOURCE_LAW_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b10-nonlinear-photon-budget"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b10-hard-support-bosonic-code",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "k identical vacuum-loss bosonic modes with hard total M input photons have optimized phase-enabled single-block Holevo Theta(k g_B(M eta/k)) uniformly; explicit adjacent-Fock, number-spacing and grouped pulse-position constructions.",
+      "scope": "Exact hard support, eta in (0,1], no unbounded coherent codes, no finite-error sustained rate claim; number-only matching only in specified low-global or high-per-mode regimes.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_36_phase_pairs_four_number_code_diagnostics",
+      "source": {
+        "commit": "cf22aee7be00db30a1afe90685b4b53dd816e564",
+        "path": "experiments/04-arithmetic-spectral-engineering/B10_MANY_PHOTON_RESOURCE_LAW_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b10-linear-many-photon-regimes",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Passive linear ground-state Markov networks under B9 port budgets have eta_n<=C min(r,rm/n,xy/n²) and optimized hard-M Holevo Theta(d g_B(M e(d)/d)), d=min(D,d0), e(t)=min(r,rm/t,xy/t²); d0=m if Mr<=m else max(m,min(sqrt(Mrm),(Mxy)^(1/3))).",
+      "scope": "Optional D retained modes selected by receiver; hard internal cap K>=M for finite oscillator lower. Unrestricted envelope admits photon-starved, square-root and cube-root regimes; nonlinear active saturation and literal finite optical bandwidth not solved.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_2000_scalar_constructions_five_mean_cap_allocations",
+      "source": {
+        "commit": "cf22aee7be00db30a1afe90685b4b53dd816e564",
+        "path": "experiments/04-arithmetic-spectral-engineering/B10_MANY_PHOTON_RESOURCE_LAW_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b9-passive-port-envelope",
+        "arithmetic.b4-measure-convolution",
+        "arithmetic.b10-hard-support-bosonic-code"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b10-dark-ladder-obstruction",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "A passive three-level material with zero ground-sector receiver transition but nonzero upper receiver transition transmits two incident photons via a positive one-received-photon branch; ground-sector-only bounds cannot control nonlinear transfer.",
+      "scope": "One photon remains stored, disjoint incident pulses, no free precharge or direct feedthrough; explicit branch p~a0 a1 b1 T³, not sharp total nonlinear latency law.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_counterexample_four_branch_integral_diagnostics",
+      "source": {
+        "commit": "cf22aee7be00db30a1afe90685b4b53dd816e564",
+        "path": "experiments/04-arithmetic-spectral-engineering/B10_MANY_PHOTON_RESOURCE_LAW_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b10-active-saturation-question",
+      "campaign": "arithmetic-spectra",
+      "kind": "open_question",
+      "statement": "Can the nonlinear photon and finite-mode entropy upper be matched when K<M, and can a physical spectral restriction control unrestricted nonlinear output entropy?",
+      "scope": "Open; linear finite oscillator lower assumes K>=M. Need genuinely active saturation and/or finite-band non-Markov closure.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "explicit_limitation",
+      "source": {
+        "commit": "cf22aee7be00db30a1afe90685b4b53dd816e564",
+        "path": "experiments/04-arithmetic-spectral-engineering/B10_MANY_PHOTON_RESOURCE_LAW_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
   "relationships": [
@@ -1183,6 +1297,54 @@
       "to": "arithmetic.b9-relative-degree",
       "type": "analogizes",
       "note": "Both leading entropy coefficients are variances of encoded coherence; distinct physical channels."
+    },
+    {
+      "from": "arithmetic.b10-finite-mode-entropy",
+      "to": "arithmetic.b10-nonlinear-photon-budget",
+      "type": "depends_on",
+      "note": "Per-message photon bound supplies entropy constraint."
+    },
+    {
+      "from": "arithmetic.b10-linear-many-photon-regimes",
+      "to": "arithmetic.b9-passive-port-envelope",
+      "type": "depends_on",
+      "note": "Gain and HS budgets give first two singular envelopes."
+    },
+    {
+      "from": "arithmetic.b10-linear-many-photon-regimes",
+      "to": "arithmetic.b4-measure-convolution",
+      "type": "depends_on",
+      "note": "Causal dissipative spectral measure and weak trace-class tail give inverse-square gain."
+    },
+    {
+      "from": "arithmetic.b10-linear-many-photon-regimes",
+      "to": "arithmetic.b10-hard-support-bosonic-code",
+      "type": "depends_on",
+      "note": "Hard-support finite-mode lower avoids mean-only coherent-state encoding."
+    },
+    {
+      "from": "arithmetic.b10-nonlinear-photon-budget",
+      "to": "arithmetic.b10-dark-ladder-obstruction",
+      "type": "restricts",
+      "note": "All accessible-sector coupling assumptions necessary."
+    },
+    {
+      "from": "arithmetic.b9-hard-photon-entropy",
+      "to": "arithmetic.b10-linear-many-photon-regimes",
+      "type": "suggests",
+      "note": "Generalized hard incident photon resource in linear subclass."
+    },
+    {
+      "from": "arithmetic.b10-finite-mode-entropy",
+      "to": "arithmetic.b10-active-saturation-question",
+      "type": "suggests",
+      "note": "Active-cap lower remains open."
+    },
+    {
+      "from": "arithmetic.b10-linear-many-photon-regimes",
+      "to": "arithmetic.b10-active-saturation-question",
+      "type": "suggests",
+      "note": "Linear lower cannot silently be used with K<M."
     }
   ]
 }
