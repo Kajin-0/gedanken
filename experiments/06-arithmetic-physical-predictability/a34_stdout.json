@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "filterCases": 250,
+  "momentCases": 200,
+  "checks": 28405,
+  "maxCrossingErrorToBound": 0.8879885544754537,
+  "maxMultiplierNormToBound": 0.8107615412716179,
+  "maxMomentResidual": 5.551115123125783e-16,
+  "maxRelativeCorrection": 0.0010533647852397632,
+  "maxL1ChangeToInitial": 1.000433419723142,
+  "scope": "finite Fourier polynomial crossing and finite quadrature moment matching; not simulation of infinite witness, spectral measure type, or independent proof"
+}
