@@ -4724,7 +4724,9 @@
           "inference_minutes": null,
           "cpu_minutes": null
         }
-      }
+      },
+      "statement": "Independent local amplitude relaxation admits a product-spin/coherent cavity trial with half trace residual <=(4/3)(gT)^(3/2) q/N. At q=sN^(2/3) the optical output has a finite nonlinear coherent displacement; constructive hard-cap count and phase witnesses.",
+      "scope": "Initially ground identical distinguishable TLS, fixed RWA cavity and vacuum optical/atomic damping, coherent input projected to hard cap for witness. No general bright-output all-input upper; no assumption of symmetric state."
     },
     {
       "id": "arithmetic.b23-local-relaxation-dark-threshold",
@@ -4768,7 +4770,9 @@
           "inference_minutes": null,
           "cpu_minutes": null
         }
-      }
+      },
+      "statement": "Exact backward linear observable and commuting amplitude-loss jumps give sqrt(<n_a(T)>)<=|u(T)|sqrt M+C_T M^(3/2)/N. At harmonic dark time and nonzero nonlinear witness, sharp restricted half-diamond threshold M~N^(2/3), including independent local atomic relaxation.",
+      "scope": "Fixed RWA cavity with ground distinguishable TLS, vacuum optical and local atomic amplitude decay, hard total input M, cavity retained and baths/atoms discarded, known comparator; dark output only, not bright output, dephasing or uncalibrated timing."
     },
     {
       "id": "melting.structural-pressure-exclusion",
@@ -4810,7 +4814,9 @@
           "inference_minutes": null,
           "cpu_minutes": null
         }
-      }
+      },
+      "statement": "Noncommuting position density observable with positive tilted-pressure gap g obeys tail <=exp(1-Vg/2)+2 beta C_loc/(g V²) by smooth IMS filters and binary entropy. Uniform gap over compact wavevector annulus/phases gives O(V^-1) probability for above-threshold Fourier order.",
+      "scope": "Schrodinger Gibbs model with stated trace/moment/density assumptions and certified uniform gap. One-sided sufficient exclusion, not positive order, actual continuum gap or material melting prediction."
     },
     {
       "id": "predictability.a9-information-timing-converse",
