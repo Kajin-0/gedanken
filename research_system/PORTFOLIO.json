@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "ffd7f71c66f55519ffb251353506f499b7500b37",
+      "observed_commit": "c58848946739bfd9a9acf6ceabb0310ef895762e",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "B13: audit bandwidth resource upper and quantitative crossover; choose localized field signalling or controlled nonlinear finite-band convergence with hard saturation. No manuscript.",
+      "next": "B14: audit local two-hop bound and prior art; pursue causal internal material and quantitative localization/energy/approximate photon budget tradeoff, not generic no-signalling. No manuscript.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
-      "active_frontier": "Microscopic excitation and port resources, non-Markov bandwidth/latency and physically localized electromagnetic information; O1–O4 closed"
+      "active_frontier": "Localized causal detector information, microscopic excitation and spectral resources; O1–O4 closed"
     },
     {
       "id": "quantum-thermalization",
