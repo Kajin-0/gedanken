@@ -64,10 +64,10 @@
       "title": "Quantum equilibration and irreversibility",
       "repository": "Kajin-0/gedanken",
       "branch": "research/quantum-thermalization",
-      "observed_commit": "0f49b03080c88232caf5c9bb7d656ceb5c76eed5",
+      "observed_commit": "b5d6c6f6e3ca89e91246e3b471d392e4e8f22bad",
       "state": "experiments/05-quantum-thermalization/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Finite structured reservoir spatial/time crossover (S3 candidate) and summability result archived. Compare precision/disorder robustness or pivot to interacting/cross-campaign frontier; audit prior art. No manuscript.",
+      "next": "Correlated hopping precision and boundary detuning result archived (S3 potential). Stop routine variants; compare closest-prior-art and cumulative proof audit, genuinely interacting memory, or higher-significance cross-campaign frontier. No manuscript.",
       "entrypoint": "experiments/05-quantum-thermalization/HANDOFF.md"
     },
     {
