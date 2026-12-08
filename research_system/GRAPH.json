@@ -1228,6 +1228,82 @@
       "depends_on": [],
       "empirical": "not_tested",
       "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b14-two-hop-causal-bound",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "For a local classical Weyl source, bounded material and receiver in two independent free fields, source-dependent receiver half trace distance is bounded by twice the ordered four-time integral of |j| a1 a2 b |Delta1 Delta2|. Exact Weyl reordering and bounded-drive interpolation, no weak coupling expansion.",
+      "scope": "Fixed-frame rigid finite-dimensional material, smooth smeared full field-strength couplings, no direct path, common initial state; d1+d2 path delay not necessarily actual relativistic material propagation, no hard total number conservation.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_three_sequential_Weyl_qubit_checks",
+      "source": {
+        "commit": "517670c29f70751bb2e8af61fb304620e6355d30",
+        "path": "experiments/04-arithmetic-spectral-engineering/B14_LOCAL_CAUSAL_INFORMATION_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b14-smooth-front-obstruction",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "For fixed smooth compact profiles with retarded delays d1,d2, D_R=0 before d1+d2 and D_R<=2 J0 a1 a2 b M_1,n M_2,m delta^(n+m+4)/(n+m+4)! for every n,m. Omitted spectral overlap controls prefront error under band truncation.",
+      "scope": "Same B14 two-hop model, finite spectral moments, fixed profiles, bounded switches; not universal joint shrinking limit or full Maxwell matter. Finite spectral projections generally destroy exact locality.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_compact_derivative_field_diagnostics",
+      "source": {
+        "commit": "517670c29f70751bb2e8af61fb304620e6355d30",
+        "path": "experiments/04-arithmetic-spectral-engineering/B14_LOCAL_CAUSAL_INFORMATION_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b14-two-hop-causal-bound"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b14-local-information-noise",
+      "campaign": "arithmetic-spectra",
+      "kind": "theorem",
+      "statement": "Finite detector Holevo is controlled by source-dependent trace-distance radius; full-rank source-off baseline yields <=4 epsilon²/(lambda_min ln2). Sequential two-qubit Weyl benchmark realizes product-order distinguishability and quadratic information in weak integrated commutators.",
+      "scope": "Common baseline, finite detector, two independent fields, fixed full-rank noise for quadratic order. Source-only field energy supplies conditional drive bound, not full switching/gross apparatus budget.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "evidence": "analytic_candidate_exact_Bloch_formula_and_finite_Fock_diagnostics",
+      "source": {
+        "commit": "517670c29f70751bb2e8af61fb304620e6355d30",
+        "path": "experiments/04-arithmetic-spectral-engineering/B14_LOCAL_CAUSAL_INFORMATION_2026-12-08.md"
+      },
+      "depends_on": [
+        "arithmetic.b14-two-hop-causal-bound"
+      ],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
+    },
+    {
+      "id": "arithmetic.b14-hard-cap-locality-obstruction",
+      "campaign": "arithmetic-spectra",
+      "kind": "negative_result",
+      "statement": "Strict vacuum localization and nontrivial finite global Fock support are incompatible given free-field one-particle cyclicity, including normal mixed states. A hard projection of a local coherent state has only approximate locality with error <=sqrt(Poisson tail).",
+      "scope": "Known Knight/Licht localization theorem and recent mixed-state extension; elementary polynomial argument recorded. Does not forbid globally prepared hard photons, hard material cap, finite mean energy, or approximate local photon preparation.",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "established_prior_art",
+      "evidence": "known_prior_art_and_restricted_analytic_argument",
+      "source": {
+        "commit": "517670c29f70751bb2e8af61fb304620e6355d30",
+        "path": "experiments/04-arithmetic-spectral-engineering/B14_LOCAL_CAUSAL_INFORMATION_2026-12-08.md"
+      },
+      "depends_on": [],
+      "empirical": "not_tested",
+      "reproducibility": "proof_archived_no_independent_replication"
     }
   ],
   "relationships": [
@@ -1806,6 +1882,36 @@
       "to": "arithmetic.b13-nonlinear-bandwidth-resource",
       "type": "analogizes",
       "note": "Same lossless resource form with bandwidth-reduced scales; not a nonlinear convergence proof."
+    },
+    {
+      "from": "arithmetic.b14-smooth-front-obstruction",
+      "to": "arithmetic.b14-two-hop-causal-bound",
+      "type": "depends_on",
+      "note": "Uses source-dependent receiver trace-distance envelope."
+    },
+    {
+      "from": "arithmetic.b14-local-information-noise",
+      "to": "arithmetic.b14-two-hop-causal-bound",
+      "type": "depends_on",
+      "note": "Uses source-dependent receiver trace-distance envelope."
+    },
+    {
+      "from": "arithmetic.b14-hard-cap-locality-obstruction",
+      "to": "arithmetic.b11-sharp-active-throughput",
+      "type": "restricts",
+      "note": "Exact hard incident support is an abstract input resource, not simultaneous strict local vacuum preparation."
+    },
+    {
+      "from": "arithmetic.b14-smooth-front-obstruction",
+      "to": "arithmetic.b13-flat-band-crossover",
+      "type": "restricts",
+      "note": "Global-reservoir latency exponents do not specify local spatial onset."
+    },
+    {
+      "from": "arithmetic.b13-controlled-markov-limit",
+      "to": "arithmetic.b14-two-hop-causal-bound",
+      "type": "suggests",
+      "note": "Localized detector observables require full retarded field commutators, not global receiver mode occupation."
     }
   ]
 }
