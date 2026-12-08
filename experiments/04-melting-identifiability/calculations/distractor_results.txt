@@ -1,0 +1,7 @@
+Python 3.13.5 start UTC 2026-12-08T04:46:46.974018+00:00
+w 1/8 exact stage 5 noisy stage 5 exact calls 77 noisy calls 77
+w 1/32 exact stage 5 noisy stage 5 exact calls 77 noisy calls 77
+w 1/128 exact stage 6 noisy stage 6 exact calls 144 noisy calls 144
+w 1/512 exact stage 8 noisy stage 8 exact calls 534 noisy calls 534
+w 1/2048 exact stage 10 noisy stage 10 exact calls 2076 noisy calls 2076
+end UTC 2026-12-08T04:46:47.049731+00:00
