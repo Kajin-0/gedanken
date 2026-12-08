@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "0897305f72a4c5d6a16dade412e62caecff5afa8",
+      "observed_commit": "8a135511c6996f2fe9551e495685e005d1eeccf5",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "General positive non-CP map rare-event conversion: sharp Theta(M/N) law for finite microscopic and phase-invariant Poisson/coherent sources, mixed target marks and explicit non-SOS Choi example. Hostile full proof/priority audit; extend arbitrary real-slice or mixed input only with substantive route. No manuscript.",
+      "next": "Integrated A–G same-model audit M4; Yamaguchi–Tajima 2609.11926 Gaussian-only priority overlap explicitly excluded. Direct faithful identifiable source to arbitrary quadratic rare target sharp Theta(M/N) theorem M3; concurrent positive-map result preserved. Singular-only closest priority and non-phase-invariant/mixed-source extension if substantive; no manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     }
   ]
