@@ -2929,8 +2929,8 @@
     {
       "from": "predictability.a5-bounded-degree-exponential",
       "to": "predictability.a4-central-spin-separation",
-      "type": "generalizes",
-      "note": "Extends existence of exponential local calibration obstruction to bounded-degree fixed-strength bonds in a different model, with exponent bounds rather than A4 exact exponents."
+      "type": "analogizes",
+      "note": "Parallel constructive local arithmetic obstruction, now with bounded-degree fixed-strength bonds; different model, not logical scope inclusion or a proof dependency."
     },
     {
       "from": "predictability.a5-finite-time-locality",
