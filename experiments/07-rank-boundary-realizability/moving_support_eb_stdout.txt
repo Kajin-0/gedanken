@@ -1,0 +1,13 @@
+random two-setting subchannel cases 1500 maximum bound minus actual error -0.058000950670948744 largest lower bound 0.21523899440379862
+kernel projector sum spectral checks 500 max residual 8.881784197001252e-16
+normalized linear finite iid distance checks 512 maximum distance/bound 0.9998978394115194
+rank-four target PSD/rank checks 200
+rotating-kernel compression checks 24 minimum mass 0.06655913110880372 minimum gamma/angle^2 0.49958347219742333
+noncommuting ordered Poisson superposition checks 120 max residual 3.089447800013351e-16
+ratio 1.0e+00 r times EB witness 0.00171182874 r times certified simple bound 0.000575053219
+ratio 1.0e+01 r times EB witness 0.00173250001 r times certified simple bound 0.000575053219
+ratio 1.0e+02 r times EB witness 0.00173459699 r times certified simple bound 0.000575053219
+ratio 1.0e+04 r times EB witness 0.001734828 r times certified simple bound 0.000575053219
+ratio 1.0e+08 r times EB witness 0.00173483033 r times certified simple bound 0.000575053219
+ratio 1.0e+16 r times EB witness 0.00173483033 r times certified simple bound 0.000575053219
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T21:20:11.769508+00:00 PASS
