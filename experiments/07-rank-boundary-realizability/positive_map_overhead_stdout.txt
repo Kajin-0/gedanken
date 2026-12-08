@@ -1,0 +1,6 @@
+exact hypergeometric moment cases 9920
+exact lower coefficient cases 100
+Choi positivity cases 3000 min eig 0.04348947062454992 trace residual 8.881784197001252e-16 Choi witness -0.3913043478260872 gap lower 0.07826086956521744 overhead lower coefficient 0.00010073624514973647
+tensor Taylor checks 250 max observed / bound 1.000000000000001
+exact estimation moment cases 366
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T20:17:24.283441+00:00 PASS
