@@ -4,6 +4,9 @@
 ## Autonomous entrypoint
 Read [AUTONOMY.md](AUTONOMY.md) for the discovery-first decision policy and bounded autonomous loop. Run `python3 research_system/recover.py` from a local clone for live branch routing; `--campaign ID` retrieves the selected pinned entrypoint. If the script cannot recover an entrypoint, use direct branch-pinned reads. It is not a scheduler or a proof checker. Existing science and freezes are unchanged.
 
+## Inference quality and compute boundary
+The mandatory frontier-inference policy in AUTONOMY.md applies portfolio-wide. Only owner-authorized frontier models perform research reasoning or scientific judgment. No Ollama or weaker fallback. Deterministic mathematical computation is encouraged; quota exhaustion triggers checkpoint/suspension of model-dependent work, not substitution. Provider choice, costs and unattended execution require the relevant owner authorization.
+
 ## Constitution
 Truth over ambition, ambition over completion, discovery over publication volume. Seek fundamental, falsifiable, mathematically rigorous insights and explain their physical meaning. No hypothesis is entitled to survive. Preserve negative results, failed routes, assumptions, citations, evidence and limitations. No artificial disciplinary boundaries: take detours, spin off, reverse course or combine campaigns when prospectively more significant. Do not inflate novelty, mistake an analogy for a theorem, or treat agent agreement as proof. Do not disclose internal identities, checkpoint labels, private links or repository identifiers in external papers. No spending, external actions or publication beyond owner authorization. No human-referee requirement as a completion gate; distinguish internal review from independent external replication.
 

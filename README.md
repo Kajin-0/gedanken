@@ -5,6 +5,8 @@
 Start with [the autonomous discovery directive](research_system/AUTONOMY.md), then [the research protocol](research_system/README.md) and [branch-aware campaign index](research_system/PORTFOLIO.json). One agent is sufficient; the same workflow supports multiple independent workers later. The original research tracks below are preserved; active research may also live on separate branches indexed in the portfolio.
 
 
+Scientific reasoning is frontier-model-only. No local-model research runners or weaker inference fallback; CPU resources are for mathematical computation and orchestration. See the binding policy in the autonomous discovery directive.
+
 First-principles theoretical physics thought experiments developed through explicit derivations, conservation checks, numerical falsification, adversarial review, and prior-art comparison.
 
 ## Research tracks

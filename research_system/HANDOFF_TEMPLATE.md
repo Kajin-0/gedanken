@@ -14,6 +14,7 @@ Alternatives (advance, backtrack, spin-off, synthesize, new frontier) and select
 Serendipitous findings/parked leads (pinned evidence + next falsifier; omit if none):
 Cross-theory bridge (source/target, proposed map and scope limits; omit if none):
 Stop/pivot criterion and allowed budget:
+Frontier model identity (if known), inference availability/blocker, pending bounded deterministic jobs (if any):
 Recovery read order (only necessary files, pinned refs when needed):
 Remote verification or local-only limitation:
 

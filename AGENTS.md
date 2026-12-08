@@ -9,6 +9,8 @@
 
 This is the first operational file a new automated contributor should read.
 
+**Binding owner directive:** frontier-class AI only for scientific reasoning; no Ollama, lightweight local inference, or weaker fallback. VPS is for deterministic scientific computation and orchestration. On inference exhaustion, checkpoint and suspend model-dependent work. See the mandatory frontier-inference policy in `research_system/AUTONOMY.md` on live main.
+
 ## 1. Research tracks
 
 ### Experiment 01 — frozen publication track
