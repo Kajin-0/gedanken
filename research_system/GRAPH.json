@@ -4542,6 +4542,52 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "thermalization.arbitrary-memory-horizons",
+      "campaign": "quantum-thermalization",
+      "kind": "counterexample",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "3e2eed4a1024453831bbe449ecbf05fa22c111a0",
+        "path": "experiments/05-quantum-thermalization/ARBITRARY_MEMORY_HORIZONS_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For any prescribed finite horizons T_m, a single engineered infinite reservoir attached after 2m+1 dimerized bonds yields exact shared boundary spectral moments through 4m+3 with a persistent-memory dimerized chain. All hopping coefficients lie in the fixed interval [sqrt(15 pi/8192),2], independently of m and horizons. The attached chain has purely absolutely continuous boundary measure, but its triangularly averaged return probability remains >=9/16-o(1) uniformly through T_m as m grows.",
+      "scope": "Connected bounded-degree half-line free-fermion/XX model, thermodynamic limit first; one reservoir per prescribed sequence. Engineered spectral structure may have arbitrarily fine scales; not pointwise record indistinguishability, generic interacting thermalization, or ETH.",
+      "evidence": "Complete candidate analytic proof and executed diagnostic receipt: 24 recurrence comparisons, 6 atom, 4 horizon proxies, 184 rational moment and 4 edge/normalization checks; not infinite-tail simulation or independent proof.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Exact local-data and uniform positive bond obstruction to a general equilibration horizon, with fixed reservoir per sequence. Potentially major only if closest prior art does not already supply the combined construction.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Full same-agent derivation and executed finite diagnostics; preliminary literature searches, no independent proof or closest-equation priority clearance.",
+        "next_step": "Audit closest spectral/slow-relaxation literature and the full proof, then test bath regularity or finite-complexity restrictions.",
+        "blocker": "Known pseudogap, slow Fourier decay, and Jacobi ingredients; engineered infinite tail; interacting extension open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Determine whether prior art supplies the exact joint obstruction",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -5342,6 +5388,18 @@
       "to": "predictability.a7-uniform-recurrence-density",
       "type": "analogizes",
       "note": "Continuous boundary disorder gives a stronger pointwise obstruction in a distinct model; does not establish binary absolute continuity."
+    },
+    {
+      "from": "thermalization.arbitrary-memory-horizons",
+      "to": "thermalization.local-memory",
+      "type": "analogizes",
+      "note": "Extends the local-moment obstruction using a different odd-prefix termination and engineered fixed reservoir; no proof dependency."
+    },
+    {
+      "from": "thermalization.arbitrary-memory-horizons",
+      "to": "predictability.a6-spectral-measure-obstruction",
+      "type": "analogizes",
+      "note": "Finite spectral observability and long-time behavior can separate; different models and observables, no implication."
     }
   ]
 }
