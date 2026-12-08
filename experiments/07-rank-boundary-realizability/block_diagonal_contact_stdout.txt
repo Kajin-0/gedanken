@@ -1,0 +1,11 @@
+exact dyadic contact checks 176
+random rank-two secant, recurrence and positivity checks 600 min source eigenvalue 0.060415346 max minor/error 0.366725529
+constructed contact checks 18 max residual excess 2.10419567e-16
+depth 1 dimension 4 contact 2 lower exponent 0.5 upper exponent 0.25
+depth 2 dimension 6 contact 4 lower exponent 0.166666667 upper exponent 0.125
+depth 3 dimension 8 contact 8 lower exponent 0.0714285714 upper exponent 0.0625
+depth 4 dimension 10 contact 16 lower exponent 0.0333333333 upper exponent 0.03125
+depth 5 dimension 12 contact 32 lower exponent 0.0161290323 upper exponent 0.015625
+depth 6 dimension 14 contact 64 lower exponent 0.00793650794 upper exponent 0.0078125
+Python 3.13.5 NumPy 2.3.5 UTC 2026-12-08T20:36:28.083632+00:00
+PASS
