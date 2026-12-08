@@ -1,0 +1,11 @@
+random finite Stinespring covariance diagnostics 100
+maximum thermal regression discrepancy 5.55111512e-16
+maximum projected orthogonality discrepancy 2.30290667e-16
+minimum augmented Gram eigenvalue 0
+minimum residual Gram eigenvalue 0
+maximum thermal SLD commutator discrepancy 1.11022302e-16
+constructed covariance/mean LMI witnesses 500 max identity error 3.55921934e-15 min eigenvalue 0
+sharp real-control gain constructions 200
+shared real coherent-thermal example gain squared 2.5 CP min eigenvalue 6.66133815e-16
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0 UTC 2026-12-08T19:06:17.843781+00:00
+PASS
