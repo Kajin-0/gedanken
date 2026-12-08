@@ -2009,6 +2009,194 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "predictability.a2-calibration-exponents",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "6c0f93d0d7271e0fd3f24bd43a66ed960086a5db",
+        "path": "experiments/06-arithmetic-physical-predictability/A2_ROBUST_CHANNEL_ARITHMETIC.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "analytic_proof_no_independent_replication",
+      "statement": "For fixed affine static phase uncertainty with nonzero relative sensitivity, robust whole-channel recurrence radius has liminf/limsup logarithmic exponents 1+1/w and 1+1/w_hat, from ordinary and uniform simultaneous approximation.",
+      "scope": "Finite fixed spectrum and eigenbasis, predetermined integer time; no adaptive control, dissipative dynamics or uniform-in-size constants.",
+      "evidence": "A2 archived proof and same-agent review; primary comparisons at statement level.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Reusable operational translation of arithmetic hitting times; known ingredients and originality unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A2 archived proof and same-agent review; primary comparisons at statement level.",
+        "next_step": "Audit exact inverse hitting-time and related robust recurrence literature.",
+        "blocker": "Independent reconstruction and priority audit outstanding.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit exact inverse hitting-time and related robust recurrence literature.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast or completed proof of the next obligation."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a4-central-spin-separation",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "fb5b57c9ed3fd7c2205af117d723bf2d54a5c5e5",
+        "path": "experiments/06-arithmetic-physical-predictability/A4_TRANSVERSE_FIELD_ARITHMETIC_COMPLEXITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "reported_receipt_no_independent_replication",
+      "statement": "Bounded-total-coupling central-spin model with dyadic bath couplings has generic calibration exponent 2 at zero transverse field and 2^M+1 discrete or 2^M continuous at nonzero field.",
+      "scope": "Fixed finite M, high-degree star, dyadically weak couplings, arbitrary bath preparation, common clock error, almost every longitudinal field; continuous M=1 has no jump.",
+      "evidence": "A4 archived derivation and reported 2408 numerical diagnostics; no independent verification.",
+      "depends_on": [
+        "predictability.a2-calibration-exponents"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Explicit noncommuting local-output separation, but special geometry and finite-resolution caveats.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A4 archived derivation and reported 2408 numerical diagnostics; no independent verification.",
+        "next_step": "Hostile comparison with exact recurrence literature and finite-resolution protocols.",
+        "blocker": "High-degree star and weak couplings; novelty unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile comparison with exact recurrence literature and finite-resolution protocols.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast or completed proof of the next obligation."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a5-bounded-degree-exponential",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "f89205c43f5214c614853d245e8c5e8e8ff5aed3",
+        "path": "experiments/06-arithmetic-physical-predictability/A5_BOUNDED_DEGREE_ARITHMETIC_COMPLEXITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Two-body degree-three hopping chain with conserved local binary bath spins and all nonzero bonds bounded below has L=2^M analytically affine-independent largest sector eigenvalue functions. For a.e. fixed-box parameters, boundary-output robust calibration logarithmic exponent is between L+1 and p+1 discrete, L and p continuous, p=(M-1)L+M+1. Zero hopping generic exponents 3 and 2.",
+      "scope": "2M total qubits, any fixed J>0 in box, arbitrary full-system input and ancilla, conserved bath sectors, fixed M asymptotics, predetermined time and common fractional clock uncertainty. Exact full spectral rank unresolved.",
+      "evidence": "A5 complete scoped proof, mixed derivative nondegeneracy and KM statement import, actual 6164 floating-point diagnostics with matching source hash; closest literature abstracts only.",
+      "depends_on": [
+        "predictability.a2-calibration-exponents"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Removes unbounded interaction degree and vanishing physical bonds from exponential local arithmetic obstruction. Does not establish generic interacting baths or finite-resolution uniform lower bound.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A5 complete scoped proof, mixed derivative nondegeneracy and KM statement import, actual 6164 floating-point diagnostics with matching source hash; closest literature abstracts only.",
+        "next_step": "Compare fixed-bath versus arbitrary-bath observability and exact spectral affine hull.",
+        "blocker": "Full spectral rank, independent proof audit and comprehensive priority comparison open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Compare fixed-bath versus arbitrary-bath observability and exact spectral affine hull.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast or completed proof of the next obligation."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a5-finite-time-locality",
+      "campaign": "arithmetic-predictability",
+      "kind": "bound",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "f89205c43f5214c614853d245e8c5e8e8ff5aed3",
+        "path": "experiments/06-arithmetic-physical-predictability/A5_BOUNDED_DEGREE_ARITHMETIC_COMPLEXITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For the degree-three chain, boundary-output half-diamond error from cutting the active path after ell sites is <=min(1,6 sum_{k>=ell}(4pi J|t|)^k/k!), uniform in total size and arbitrary full input/ancilla.",
+      "scope": "Fixed conserved bath and quadratic conditional open-chain Hamiltonian; compare full and cut channels on same input, not reinitialized bath. Does not give a thermodynamic recurrence-time lower bound.",
+      "evidence": "A5 analytic Dyson path and CAR row estimate, actual 2016 finite-time row checks (not full diamond SDP).",
+      "depends_on": [],
+      "significance": {
+        "potential": 2,
+        "achieved": null,
+        "rationale": "Explicit operational finite-time counterbalance to asymptotic spectral complexity; standard locality and CAR ingredients; likely limited standalone novelty.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "A5 analytic Dyson path and CAR row estimate, actual 2016 finite-time row checks (not full diamond SDP).",
+        "next_step": "Use weighted endpoint response to compare prepared and worst-case bath protocols.",
+        "blocker": "Need precise novelty distinction from standard local simulation stability and propagation bounds.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Use weighted endpoint response to compare prepared and worst-case bath protocols.",
+          "horizon": "next bounded research cycle; duration unknown",
+          "rationale": "No calibrated forecast or completed proof of the next obligation."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -2737,6 +2925,24 @@
       "to": "arithmetic.b17-hard-core-channel-bound",
       "type": "restricts",
       "note": "Fixed post-interaction loss can raise the threshold in the detuned return example; does not establish the same threshold for all inhomogeneous systems."
+    },
+    {
+      "from": "predictability.a5-bounded-degree-exponential",
+      "to": "predictability.a4-central-spin-separation",
+      "type": "generalizes",
+      "note": "Extends existence of exponential local calibration obstruction to bounded-degree fixed-strength bonds in a different model, with exponent bounds rather than A4 exact exponents."
+    },
+    {
+      "from": "predictability.a5-finite-time-locality",
+      "to": "predictability.a5-bounded-degree-exponential",
+      "type": "restricts",
+      "note": "Finite-time approximation prevents uniform-in-size interpretation of fixed-size asymptotics."
+    },
+    {
+      "from": "predictability.a5-finite-time-locality",
+      "to": "thermalization.local-memory",
+      "type": "analogizes",
+      "note": "Shared endpoint Jacobi path structure and finite-time/local spectral invisibility; no proof dependence or equilibration claim."
     }
   ]
 }
