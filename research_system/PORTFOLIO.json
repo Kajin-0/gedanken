@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "926a059d2ef52f0b99a662b41d93dce79531ecdc",
+      "observed_commit": "cbb3c2c8e66a0595ba8b36f8d1079d2cc359f6d2",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T14 explicit Omega(d min{d^(1/3), log(1/beta)}) observable-negativity memory lower law, arbitrary mixing, stronger fixed coupling and tolerance, real rational x; finite-size cutoff from direct Gram estimate; constants impractical. Stable signed upper attempt unclosed. Next sharpen finite-size estimate and seek stable constructive upper or prioritize audit; no manuscript.",
+      "next": "T15 improves relaxed-passivity lower law to Omega(d min{d,log(1/beta)}); matching Theta(d²) for exponentially small budgets, moderate-budget upper open. Primary 2023 prior-art reduction recorded; exact-reference global passivity scope distinct. v3 reassessment: prioritize 2019 damped oscillator and closest passivity-reduction proof audit, stable upper or decisive scope counterexample, else synthesize/park. No manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
