@@ -1,0 +1,14 @@
+spectral cases 150 max relative Chernoff error beta256 0.035568776197315244 max relative root-fidelity log error beta256 6.661338147750939e-16
+Poisson 20 error 0.012677987581800165 bound 0.2
+Poisson 100 error 0.0024954812107722546 bound 0.04
+Poisson 500 error 0.0004975159224753778 bound 0.008
+Poisson 2500 error 9.9440169747389e-05 bound 0.0016
+Bell 2.0 global scaled 0.16838111598549588 local scaled 0.1242806430415271
+Bell 4.0 global scaled 0.47151153350768427 local scaled 0.30398021456523866
+Bell 8.0 global scaled 0.847527711048031 local scaled 0.4581882591861868
+Bell 12.0 global scaled 0.962314104472277 local scaled 0.4916495413301536
+Bell 16.0 global scaled 0.9909713910219963 local scaled 0.4983289459178065
+volume 1 N lower 34854311 N upper 109814086
+volume 100 N lower 348544 N upper 1098141
+volume 10000 N lower 3486 N upper 10982
+volume 100000000 N lower 1 N upper 2
