@@ -113,6 +113,17 @@
       "status": "explore",
       "next": "T37 hostile same-agent T36 transfer audit scoped M4 proposed; M3 new positive exact M0/M1/M2 uniform-in-V upper prefactor at fixed eps (ordered L threshold may depend on V). At gamma=1, eps=.05, lower density .6599896 and conservative r_z<=2228d. 24 compression cases, 9844 samples, 2 small-ring reserve failures retained; augmentation synthetic. Ising width explicit primary prior art; weight-level comparison incomplete. Conditional S4, N2 provisional. Next independent/formal closure and targeted priority, or genuine simultaneous-limit/finite-V/reference-class leverage; no routine variants or manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
+    },
+    {
+      "id": "excitonic-quantum-geometry",
+      "title": "Finite-momentum excitonic quantum geometry",
+      "repository": "Kajin-0/gedanken",
+      "branch": "research/excitonic-quantum-geometry",
+      "observed_commit": "62d1ef9a00ecc68c8204350e6963ee11c8ba6363",
+      "state": "experiments/10-excitonic-quantum-geometry/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "Owner-approved new constructive frontier; unstarted, no scientific claims. Q-EXC-001/O1: reproduce published vertical excitonic selection rule and finite-q independent-particle benchmark in a gauge-consistent minimal lattice model. Seek a controlled correlation-dependent prompt polarization displacement or precise no-go beyond known photon drag. Stop on direct priority collision or absent analytic leverage; no manuscript.",
+      "entrypoint": "experiments/10-excitonic-quantum-geometry/HANDOFF.md"
     }
   ]
 }
