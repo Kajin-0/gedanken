@@ -1,0 +1,11 @@
+reversible m=3, p=3, cancellations=14, leading derivative=1/180, time exponent=6
+reversible m=4, p=5, cancellations=29, leading derivative=64/84645, time exponent=10
+reversible m=5, p=7, cancellations=48, leading derivative=81/1299200, time exponent=14
+reversible m=6, p=9, cancellations=71, leading derivative=25165824/8283206640625, time exponent=18
+reversible m=7, p=11, cancellations=98, leading derivative=160000/1495686743397, time exponent=22
+reversible m=8, p=13, cancellations=129, leading derivative=978447237120000/302758206213989484131173, time exponent=26
+highest-diagonal shortcut m=4, total polynomial degree=5, mixed word contrast=4/5049 != 0
+highest-diagonal shortcut m=5, total polynomial degree=7, mixed word contrast=9/75776 != 0
+highest-diagonal shortcut m=6, total polynomial degree=9, mixed word contrast=5308416/374903046875 != 0
+highest-diagonal shortcut m=7, total polynomial degree=11, mixed word contrast=800/857061243 != 0
+highest-diagonal shortcut m=8, total polynomial degree=13, mixed word contrast=13589544960000/315926224043896287773 != 0
