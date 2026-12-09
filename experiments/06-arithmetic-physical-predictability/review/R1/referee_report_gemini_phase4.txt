@@ -1,0 +1,141 @@
+# Phase 4: Converse Reduction & Representation Claims (Lemma F & Section 4)
+
+Overall assessment of Phase 4: **Both Lemma F and the Section 4 representation claims are mathematically sound**, with exact constants throughout. Neither contains a fatal defect. However, **Lemma F** omits the proof of $C(D(n)a) \to 0$ and leaves the finite-horizon passivity window and coupling-conjugation convention implicit, while **Section 4** omits three technical conditions needed to make its counterexample and converse rigorous (the range $0 < \varepsilon \le 1/2$, index-plus-precision dovetailing in the delayed-halting construction, and the uniform weak-$L^1$ justification for effective Weyl inversion in measure).
+
+---
+
+## Lemma F: Converse Operational Reduction
+
+### Verified Obligations
+
+1. **Admissibility of the prescribed exchange protocol for peak-only and $p \ge 2$ budgets.**
+* Taking a 1D memory basis vector $m_0 \in \mathcal{H}_{\text{mem}}$ and the Hermitian coupling
+
+$$K(t) = i b(t)\,\vert{}a\rangle\langle m_0\vert{} - i \overline{b(t)}\,\vert{}m_0\rangle\langle a\vert{}, \qquad \Vert{}K(t)\Vert{} = \vert{}b(t)\vert{},$$
+
+
+
+the forward no-jump equations are $\dot{\psi} = (-iJ - \frac{\gamma}{2}P)\psi + b(t)M(t)a$ and $\dot{M} = -\overline{b(t)}\langle a, \psi\rangle$. Setting $b(t) = -\varepsilon q_x(t)$ yields $\dot{M}(t) = \varepsilon \overline{q_x(t)} p_{\text{ctrl}}(t)$.
+* **Peak bound:** Because $D(t)$ is a contraction and $\Vert{}x\Vert{} \le 1$, $\vert{}q_x(t)\vert{} = \vert{}\langle a, D(t)x\rangle\vert{} \le 1$, so $\Vert{}K(t)\Vert{} = \varepsilon\vert{}q_x(t)\vert{} \le \varepsilon \le \kappa$.
+* **$L^p$ budget ($p \ge 2$):** Using $\vert{}q_x(t)\vert{} \le 1$ and $p \ge 2$ gives $\vert{}q_x(t)\vert{}^p \le \vert{}q_x(t)\vert{}^2$, whence
+
+$$\int_0^T \Vert{}K(t)\Vert{}^p\,dt = \varepsilon^p \int_0^T \vert{}q_x(t)\vert{}^p\,dt \le \varepsilon^p \int_0^\infty \vert{}q_x(t)\vert{}^2\,dt = \frac{\varepsilon^p}{\gamma} L_\gamma(x) \le \frac{\varepsilon^p}{\gamma} \le B$$
+
+
+
+whenever $\varepsilon \le (\gamma B)^{1/p}$.
+* *Sharpness of $p \ge 2$:* For $1 \le p < 2$, the linear lower bound $C(x) \gtrsim L_\gamma(x)$ is genuinely false in general: a delocalized wavepacket with $L_\gamma(x) = O(1)$ leaking over duration $L$ at amplitude $\vert{}q_x\vert{} \sim L^{-1/2}$ satisfies $\Vert{}q_x\Vert{}_{L^{p'}} \to 0$ ($p' = p/(p-1) > 2$), forcing $C(x) \to 0$. Thus the restriction to $p \ge 2$ is structurally sharp for this reduction.
+
+
+2. **Passivity perturbation bound and memory amplitude lower bound.**
+* Let $\delta\psi(t) = \psi(t) - D(t)x$, $y(t) = \langle a, \delta\psi(t)\rangle = p_{\text{ctrl}}(t) - q_x(t)$, and $u(t) = b(t)M(t)$. Since $\dot{\delta\psi} = (-iJ - \frac{\gamma}{2}P)\delta\psi + u(t)a$ with $\delta\psi(0) = 0$, integrating $\frac{d}{dt}\Vert{}\delta\psi\Vert{}^2 = -\gamma\vert{}y\vert{}^2 + 2\operatorname{Re}(\overline{y}u)$ on $[0, T]$ gives
+
+$$\gamma\Vert{}y\Vert{}_{L^2(0,T)}^2 \le 2\Vert{}y\Vert{}_{L^2(0,T)}\Vert{}u\Vert{}_{L^2(0,T)} \implies \Vert{}p_{\text{ctrl}} - q_x\Vert{}_{L^2(0,T)} \le \frac{2}{\gamma}\Vert{}u\Vert{}_{L^2(0,T)}.$$
+
+
+* By passivity of the coupled system, $\Vert{}\psi(t)\Vert{}^2 + \vert{}M(t)\vert{}^2 \le \Vert{}x\Vert{}^2 \le 1$, so $\vert{}M(t)\vert{} \le 1$ and $\vert{}u(t)\vert{} \le \varepsilon\vert{}q_x(t)\vert{}$. Hence $\Vert{}p_{\text{ctrl}} - q_x\Vert{}_{L^2(0,T)} \le \frac{2\varepsilon}{\gamma}\Vert{}q_x\Vert{}_{L^2(0,T)}$.
+* Integrating $\dot{M}(t) = \varepsilon\vert{}q_x(t)\vert{}^2 + \varepsilon\overline{q_x(t)}(p_{\text{ctrl}}(t) - q_x(t))$ on $[0, T]$ and applying Cauchy–Schwarz on $[0, T]$ yields
+
+$$\operatorname{Re} M(T) \ge \varepsilon\left(1 - \frac{2\varepsilon}{\gamma}\right)\int_0^T \vert{}q_x(t)\vert{}^2\,dt.$$
+
+
+
+With $\varepsilon \le \gamma/4$, taking $T \to \infty$ gives $C(x) \ge \frac{\varepsilon}{2\gamma} L_\gamma(x)$ with exact constants.
+
+
+3. **Stopping inequality and convergence $C(D(n)a) \to 0$.**
+* For $x_T = D(T)a$, $q_{x_T}(s) = p(s+T)$, so $L_\gamma(x_T) = \gamma\int_T^\infty \vert{}p(t)\vert{}^2\,dt = A_\gamma - (1 - \Vert{}x_T\Vert{}^2) \ge 0$, immediately yielding
+
+$$0 \le A_\gamma - \bigl[1 - \Vert{}x_T\Vert{}^2\bigr] \le \frac{2\gamma}{\varepsilon} C(x_T).$$
+
+
+* **Proof of $C(D(T)a) \to 0$ (missing from sketch, verified here):** By 1-Lipschitzness of $C(\cdot)$ and Lemma C, $C(D(T)a) \le \Vert{}e^{iTJ}D(T)a - Wa\Vert{} + C(e^{-iTJ}Wa)$. For any physical reverse trajectory $R$ on $[0, \tau]$ with $R(\tau) = 0$ and $\Vert{}M(\tau)\Vert{} = 1$, the time-shifted trajectory $\tilde{R}(v) = R(v - T)$ on $[T, T+\tau]$ satisfies all hypotheses of Lemma C's outgoing comparison at $s = T$ (the equation for $Q\tilde{R}$ is autonomous, $\tilde{R}(T+\tau) = 0$, $\Vert{}\tilde{R}(T)\Vert{} \le 1$, and $\gamma\int_T^{T+\tau}\vert{}\langle a, \tilde{R}\rangle\vert{}^2 \le 1$). Therefore
+
+$$\vert{}\langle R(0), e^{-iTJ}Wa\rangle\vert{} = \vert{}\langle Wa, e^{iTJ}\tilde{R}(T)\rangle\vert{} \le \sqrt{2\beta L_f(T)L_j(T)} + \frac{\beta}{\sqrt{\gamma}} L_j(T),$$
+
+
+
+uniformly over all admissible controls and horizons $\tau$. Taking the supremum yields $C(e^{-iTJ}Wa) \to 0$, hence $C(D(n)a) \to 0$.
+* Since $\varepsilon > 0$ and $1 - \Vert{}D(n)a\Vert{}^2$ are computable from the microscopic program and $\gamma$, searching $n = 0, 1, 2, \dots$ until $\frac{2\gamma}{\varepsilon} C(D(n)a)$ is certified below $\eta/2$ terminates and uniformly computes $A_\gamma$ from the sequence $(C(D(n)a))_{n \ge 0}$.
+
+
+
+### Repairable Omissions in Lemma F
+
+1. **Finite-interval passivity norm:** The sketch writes $\Vert{}p_{\text{ctrl}} - q_x\Vert{}_2 \le 2\varepsilon\Vert{}q_x\Vert{}_2/\gamma$ (infinite-horizon $L^2$ norm) and immediately deduces $\operatorname{Re} M(T) \ge \varepsilon(1 - 2\varepsilon/\gamma)\int_0^T \vert{}q_x\vert{}^2 dt$. For finite $T$, one must state the passivity bound on $[0, T]$ (as verified above), since $\Vert{}q_x\Vert{}_{L^2(0,\infty)}$ can exceed $\Vert{}q_x\Vert{}_{L^2(0,T)}$.
+2. **Explicit proof of $C(D(n)a) \to 0$:** Replace the unproved appeal to *"qualitative late erasure of AC states"* with the 6-line time-shift argument above (which works independently of knowing $A_\gamma$ and even provides a quantitative upper bound).
+3. **Coupling sign/conjugation convention:** State explicitly that $K(t) = ib(t)\vert{}a\rangle\langle m_0\vert{} - i\overline{b(t)}\vert{}m_0\rangle\langle a\vert{}$ so that $b(t) = -\varepsilon q_x(t)$ produces $\dot{M} = \varepsilon\overline{q_x}p_{\text{ctrl}}$.
+
+---
+
+## Section 4: Secondary Representation Claims
+
+### Verified Obligations
+
+1. **Absorption stability bound for the atom-vs.-boxcar family.**
+* Let $d\mu_0 = w_0\,dE + \lambda\delta_{E_0}$ (with uniform AC background $w_0$ of mass $1 - \lambda$ and atom $\lambda \in (0, 1)$) and $d\mu_\varepsilon = w_0\,dE + \frac{\lambda}{2\varepsilon}\mathbf{1}_{[E_0-\varepsilon, E_0+\varepsilon]}\,dE$.
+* From Lemma A/C, $1 - A_\gamma(\mu) = \int_{\mathbb{R}} k(E)\,dE$ where $k(E) = w(E)/\vert{}1 - ihm(E+i0)\vert{}^2$. By AM–GM, $0 \le k(E) \le \frac{w(E)}{(1 + \pi h w(E))^2} \le \frac{1}{4\pi h}$ pointwise everywhere, so $\vert{}k_\varepsilon(E) - k_0(E)\vert{} \le \frac{1}{4\pi h}$.
+* Split $\mathbb{R}$ at $r = \sqrt{\varepsilon}$ (requiring $0 < \varepsilon \le 1/2$ so that $\varepsilon < \sqrt{\varepsilon}$ and $\varepsilon - \varepsilon^2 \ge \varepsilon/2$):
+* **Inner window $\vert{}E - E_0\vert{} \le \sqrt{\varepsilon}$:**
+
+$$\left\vert{}\int_{\vert{}E - E_0\vert{} \le \sqrt{\varepsilon}} \bigl(k_\varepsilon(E) - k_0(E)\bigr)\,dE\right\vert{} \le 2\sqrt{\varepsilon}\cdot\frac{1}{4\pi h} = \frac{\sqrt{\varepsilon}}{2\pi h}.$$
+
+
+* **Exterior $\vert{}E - E_0\vert{} > \sqrt{\varepsilon}$:** Here $w_\varepsilon = w_0$. By **symmetry** of the boxcar around $E_0$ (writing $d = E_0 - E$), the first-order term cancels:
+
+$$\vert{}m_\varepsilon(E) - m_0(E)\vert{} = \frac{\lambda}{\varepsilon}\int_0^\varepsilon \frac{u^2}{\vert{}d\vert{}(d^2 - u^2)}\,du \le \frac{\lambda\varepsilon^2}{3\vert{}d\vert{}(d^2 - \varepsilon^2)} \le \frac{2\lambda\sqrt{\varepsilon}}{3} < 2\lambda\sqrt{\varepsilon}.$$
+
+
+
+Using $\vert{}\vert{}c_\varepsilon\vert{}^2 - \vert{}c_0\vert{}^2\vert{} \le 2h\vert{}m_\varepsilon - m_0\vert{}$ and $\int w_0 = 1 - \lambda \le 1$ yields an exterior error bounded by $\frac{4}{3}h\lambda\sqrt{\varepsilon} < 4h\lambda\sqrt{\varepsilon}$.
+
+
+* Summing reproduces $\vert{}A_\gamma(\mu_\varepsilon) - A_\gamma(\mu_0)\vert{} \le [\frac{1}{2\pi h} + 4h\lambda]\sqrt{\varepsilon}$ with exact constants (for $0 < \varepsilon \le 1/2$).
+
+
+2. **Converse $L^1$ reconstruction given $(A_\gamma, \mu_{\text{ac}}(\mathbb{R}))$.**
+* From Lemma A, $n$ is computable in $L^2(\mathbb{R})$, $\vert{}n\vert{} \le 1/h$ a.e., and $k = w\vert{}c\vert{}^2$ is computable in $L^1([-M, M])$.
+* **Route 1 (Author's route — Weyl inversion in measure + truncation):** Because $m(z)$ is the Cauchy transform of a probability measure, the Kolmogorov/Loomis weak-$L^1$ inequality gives $\vert{}\{E : \vert{}m(E+i0)\vert{} > \Lambda\}\vert{} \le C/\Lambda$ with a universal constant $C$, hence $\vert{}\{E \in [-M, M] : \vert{}c(E)\vert{} < \delta\}\vert{} \le Ch\delta/(1 - \delta)$. Thus $w = k/\vert{}c\vert{}^2$ is *effectively* computable in Lebesgue measure on $[-M, M]$. Bounded convergence then makes $\min(w, R)$ computable in $L^1([-M, M])$ for every $R > 0$, and since $0 \le \min(w, R) \uparrow w$ a.e., $\Vert{}w - \min(w, R)\Vert{}_{L^1} = \mu_{\text{ac}}(\mathbb{R}) - \Vert{}\min(w, R)\Vert{}_{L^1} \downarrow 0$ provides a halting search for $R$.
+* **Route 2 (Simpler direct route):** Using $w_\delta = \frac{k}{\max(\vert{}c\vert{}^2, \delta^2)}\mathbf{1}_{[-M, M]}$ (already computable in $L^1$ via the same Lipschitz clamping as Lemma B) satisfies $0 \le w_\delta \uparrow w$ a.e. and $\Vert{}w - w_\delta\Vert{}_{L^1} = \mu_{\text{ac}}(\mathbb{R}) - \Vert{}w_\delta\Vert{}_{L^1} \downarrow 0$, bypassing convergence in measure and weak-$L^1$ constants entirely.
+
+
+
+### Major Repairable Defects / Clarifications in Section 4
+
+1. **Missing small-$\varepsilon$ domain condition and symmetry assumption:**
+* The bound $\vert{}A_\gamma(\mu_\varepsilon) - A_\gamma(\mu_0)\vert{} \le [\frac{1}{2\pi h} + 4h\lambda]\sqrt{\varepsilon}$ fails as $\varepsilon \to 1^-$ (where $\sqrt{\varepsilon} - \varepsilon \to 0$ and the logarithmic singularity of $m_\varepsilon$ enters $\vert{}E - E_0\vert{} > \sqrt{\varepsilon}$) and relies critically on symmetry of the peak around $E_0$ (an asymmetric boxcar produces an $O(\varepsilon/r^2) = O(1)$ exterior error at $r = \sqrt{\varepsilon}$).
+* **Repair:** Explicitly state $0 < \varepsilon \le 1/2$ and note that the peak is centered at $E_0$.
+
+
+2. **Index-plus-precision dovetailing in the delayed-halting Jacobi program:**
+* Because $\sup_{n \in \mathbb{N}} \vert{}\alpha_n(\varepsilon) - \alpha_n(0)\vert{}$ does **not** vanish uniformly in $n$ as $\varepsilon \to 0$, simulating the halting machine for $k$ steps to output $(\alpha_n, \beta_n)$ at precision $2^{-k}$ breaks fast-Cauchy consistency when $n$ exceeds the halting time $s$.
+* **Repair:** Simulate the halting machine for $n + k$ steps when computing the $n$-th coefficient to precision $2^{-k}$, choosing $\varepsilon_s \in (0, 1/2]$ so that $\vert{}A_\gamma(\mu_{\varepsilon_s}) - A_\gamma(\mu_0)\vert{} \le 2^{-(s+1)}$ and $\vert{}\alpha_n(\varepsilon_s) - \alpha_n(0)\vert{}, \vert{}\beta_n(\varepsilon_s) - \beta_n(0)\vert{} \le 2^{-(s+1)}$ for all $n < s$ (with $\operatorname{supp}(\mu_{\varepsilon_s}) \subset [-M, M]$ uniformly).
+
+
+3. **Uniform vs. single-instance non-computability:**
+* A single delayed-halting peak produces, for each fixed machine $e$, either $\mu_0$ or $\mu_{\varepsilon_s}$—both of which individually have computable $L^1$ densities. Thus the construction proves **non-existence of a uniform computable operator** $(J, M, \gamma, A_\gamma) \mapsto w \in L^1$ (equivalently, discontinuity of the map), not the existence of a single computable instance with non-computable AC density.
+* **Repair:** Either state explicitly that the theorem establishes *uniform* non-computability (strict Weihrauch / TTE weakness), or replace the single atom by a countable family of disjoint atoms $\lambda_e = 2^{-e-2}$ controlled by a c.e. non-computable set $K$ to produce a single computable $(J, M, \gamma, A_\gamma)$ with non-computable AC mass $1 - \sum_{e \notin K} \lambda_e$.
+
+
+4. **Missing weak-$L^1$ justification for Weyl inversion in measure:**
+* Computing $m = n/c$ or $w = k/\vert{}c\vert{}^2$ *effectively* in measure from an $L^2$-name of $n$ requires a computable bound on $\vert{}\{\vert{}c\vert{} < \delta\}\vert{}$. Either cite the Kolmogorov/Loomis weak-$L^1$ bound for Cauchy transforms of probability measures, or adopt Route 2 ($w_\delta = k/\max(\vert{}c\vert{}^2, \delta^2)\mathbf{1}_{[-M, M]}$).
+
+
+
+---
+
+### Phase 4 Obligation Ledger
+
+| Section / Lemma | Obligation | Status |
+| --- | --- | --- |
+| **F** | Peak & $L^p$ ($p \ge 2$) admissibility of $b(t) = -\varepsilon q_x(t)$ | **Verified** *(fix explicit coupling convention)* |
+| **F** | Passivity bound & $\operatorname{Re} M(T) \ge \varepsilon(1 - 2\varepsilon/\gamma)\int_0^T \vert{}q_x\vert{}^2 dt$ | **Verified** *(state passivity on $[0, T]$, not $[0, \infty)$)* |
+| **F** | $0 \le A_\gamma - [1 - \Vert{}x_T\Vert{}^2] \le 2\gamma C(x_T)/\varepsilon$ | **Verified** |
+| **F** | Convergence $C(D(n)a) \to 0$ and stopping criterion for $A_\gamma$ | **Verified** *(add 6-line time-shift proof via Lemma C)* |
+| **Sec. 4** | Stability bound $\vert{}A_\gamma(\mu_\varepsilon) - A_\gamma(\mu_0)\vert{} \le [\frac{1}{2\pi h} + 4h\lambda]\sqrt{\varepsilon}$ | **Verified** *(restrict to $0 < \varepsilon \le 1/2$ & centered peak)* |
+| **Sec. 4** | Delayed-halting non-computability of $L^1$ AC density from $A_\gamma$ | **Repairable gap** *(use $n+k$ step simulation; clarify uniform vs. single-instance)* |
+| **Sec. 4** | Converse $L^1$ reconstruction from $(A_\gamma, \mu_{\text{ac}}(\mathbb{R}))$ | **Verified** *(cite weak-$L^1$ bound or use $w_\delta$ directly)* |
+
+---
+
+Ready for **Phase 5 (Final Consolidated Referee Report: Reconciled Verdict, Verified/Unverified Ledger, Originality, Significance 1–10, and Publication Recommendation)** whenever you say **"proceed"** or **"start Phase 5"**.
