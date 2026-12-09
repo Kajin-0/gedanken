@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "610f1b0201d0c149123efab28d939ddf9106bf48",
+      "observed_commit": "c4645e0a3b0654df2c4e18ac6cc7f7b7f5e42c2a",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A72 primary-source qualification: Riberi arXiv2605.08056v4 same passive uniform sink, exact absorption 2-4/pi matched analytically, revised duality asymptotic only; Grunbaum et al Theorem1 spectral recurrence and Collins Thm4.10 robust reachability prior. No direct subsumption of A69 constrained passive-active computational equivalence by inspected results. Priority incomplete, two related primary PDFs inaccessible. No new numerical tests, independent review or full solver. PARK routine duplicate work pending fresh authorized challenge, concrete closest theorem or new defect. Conditional S4–S5/N2, publication NO-GO. Comparison 8e2151c7d4b741fd66504a9cc52dc45ceda63052.",
+      "next": "A73 referee feedback integrated: two attached reports byte-exact preserved, asserted D port-cancellation counterexample violates augmented correction bound, E finite-stage infinity objection resolved by limit satisfying all tests. R2 standalone provisional manuscript (6050 words, exact blob 0e81f2b07851ab2d96e6e7bfceac795811aba740) with direct Herglotz sum-rule W, full escape/memory/closure/finite-grid/converse/representation proofs, targeted reviewer prompt. Review-ready; owner-mediated R2 report pending, no independent/formal verification or score promotion; conditional S4–S5/N2, publication NO-GO. No routine discovery or repeated self-audit. Proof/response commit c4645e0a3b0654df2c4e18ac6cc7f7b7f5e42c2a.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
