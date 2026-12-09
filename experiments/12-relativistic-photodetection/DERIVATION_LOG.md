@@ -16,3 +16,7 @@ Reconstructed RPD02 upper/lower; no fatal defect, M3 conservative. Derived entro
 
 ## 2026-12-09 — RPD-04
 New independent-of-coherent-entropy method: BDL known energy-modular norm bound, Gaussian endpoint on complementary real subspace, graph interpolation gives explicit uniform cutoff bound; split at K~log(1/p) and match RPD02 higher-moment lower. Candidate all s>0 Theta(log^-s), hard cutoff O(p^alpha) alpha<1/2. Scalar M3/N1 scoped S4 conditional, achieved unknown. Maxwell field-strength transfer sketch M2/N1 separately; full source and physical realizability unresolved. Proof and literature in RPD04_MOMENT_HIERARCHY.md. No independent review, tests, new spend or manuscript. Next hostile audit and closest-priority reduction rather than incremental scalar variants.
+
+
+## 2026-12-09 — RPD-05
+Reconstructed RPD04 both fields. Read exact BDL PDF p32 eq(9.7) and Longo–Morinelli–Preta–Rehren pp15–16 screenshots; Maxwell BGL/Wightman identification closed at source level. Re-read Falcone–Conti eqs1–9. Full 2611.35128 PDF and 2610.30473 HTML unavailable; abstracts only. Added optional two-level algebraically local JC probe with eta>=w(1-nu)/(1+nu), no dynamical resource claim. Same-model scoped M4/N2 provisional, achieved unknown. Graduation disposition converge/qualify; standalone RPD05_REVIEW_PACKET.md and bounded reviewer prompt, no manuscript. Independent review requires owner relay, no agent launched. No numerical tests/new spend. Next adjudicate report, priority and physical closure only after core gates.
