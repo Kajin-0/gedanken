@@ -89,6 +89,19 @@ class GitIntegrationTests(unittest.TestCase):
         self.run_tool("live_registry.py","--output-dir",dest,expect=1)
         self.assertEqual(json.loads((dest/"GRAPH.json").read_text())["claims"][1]["id"],"fixture.new")
 
+    def test_compact_changed_handoff_layout(self):
+        self.write(self.origin, self.prefix+"HANDOFF.md", "# New compact title\ncurrent checkpoint\n")
+        head = self.commit(self.origin, "compact new handoff format")
+        refs = self.git(self.clone, "show-ref")
+        out = self.run_tool("recover.py", "--campaign", self.campaign, "--max-chars", 100)
+        self.assertIn("FULL PINNED ENTRYPOINT", out)
+        self.assertIn("current checkpoint", out)
+        self.assertIn(head, out)
+        self.assertNotIn("old marker", out)
+        self.assertEqual(self.git(self.clone, "show-ref"), refs)
+        self.assertEqual(self.git(self.clone, "status", "--porcelain"), "")
+        self.run_tool("recover.py", "--campaign", self.campaign, "--max-chars", 5, expect=1)
+
     def test_real_compiler_conflict(self):
         changed = dict(self.fragment,claims=[dict(self.base,statement="conflicting fixture")])
         self.write(self.origin,self.prefix+"claims/conflict.json",changed)
