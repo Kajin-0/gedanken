@@ -9256,7 +9256,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Every finite-dimensional PSD homogeneous quadratic F on real controls and fixed ball admits uniform real coherent-to-ordered-quantum-Poisson CPTP error O(1/(r log r)), without angular positivity or smooth angular Gram assumptions. Prior non-SOS lower matches Theta(1/(r log r)); SOS targets exact for sufficiently large r. A single smooth angular Gram need not exist (embedded Choi at nonzero base).",
       "scope": "Fixed F, finite real coherent controls, finite mark space and fixed positive radius. Adaptive spectral chart with four independent coherent legs, unrestricted operations and all outcomes included. No finite iid universal upper, general EB classification, complex control extension, model-uniform constants or apparatus result.",
-      "evidence": "Exact local normalized Schur split, scaled derivative bounds, independent localization and bias-corrected affine coherent synthesis, full-count rare-event amplification without clipping, exact Poisson superposition. Actual 1440 real spectral-chart cases and 1000 finite count-amplification algebra cases passed; sampled not uniform/certified. Prior audited non-SOS lower reused.; scoped reconstruction and exact 7415 finite count-algebra diagnostics in pinned audit.",
+      "evidence": "Exact local normalized Schur split, scaled derivative bounds, independent localization and bias-corrected affine coherent synthesis, full-count rare-event amplification without clipping, exact Poisson superposition. Actual 1440 real spectral-chart cases and 1000 finite count-amplification algebra cases passed; sampled not uniform/certified. Prior audited non-SOS lower reused.; scoped reconstruction and exact 7415 finite count-algebra diagnostics in pinned audit.; priority audit and isospectral discriminator at 17cff3c36617ddc69e0039de81ff0aa643828b79:research_system/audits/RANK_BOUNDARY_CLOSEST_PRIORITY_AND_ISOSPECTRAL_WITNESS_2026-12-08.md.",
       "depends_on": [
         "rank-boundary.sharp-log-coherent-eb-conversion",
         "rank-boundary.smooth-angular-coherent-conversion"
@@ -9270,13 +9270,13 @@
       "assessment": {
         "assessed_on": "2026-12-08",
         "maturity": 4,
-        "novelty_evidence": 1,
+        "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped complete same-agent derivation and actual JS diagnostic receipt; previous M4 lower reused. No independent proof or comprehensive closest priority.; 2026-12-08 fresh-session scoped hostile reconstruction PASS of spectral chart, conditional affine synthesis, all-count amplification and noncommuting interleaving; reused pinned M4 non-SOS lower, rechecked exact SOS sufficiency. 7415 finite count-algebra cases passed. No independent verification or priority clearance.",
-        "next_step": "Reuse pinned scoped proof; audit closest quantum conversion/Poisson literature, finite-iid universal upper or experimentally constrained consequences if material.",
+        "basis": "Scoped complete same-agent derivation and actual JS diagnostic receipt; previous M4 lower reused. No independent proof or comprehensive closest priority.; 2026-12-08 fresh-session scoped hostile reconstruction PASS of spectral chart, conditional affine synthesis, all-count amplification and noncommuting interleaving; reused pinned M4 non-SOS lower, rechecked exact SOS sufficiency. 7415 finite count-algebra cases passed. No independent verification or priority clearance.; 2026-12-08 primary theorem-level priority comparison and selected proof reductions against exact public hybrid theorem, Chefles/Jozsa/Winter, Guta/Bowles/Adesso, Butucea/Guta/Nussbaum, Tsang, Jiang/Zhang/Sun and Yamaguchi et al. N2 only; full competing proofs/broader search remain open.",
+        "next_step": "Reuse scoped M4 proof and N2 priority comparison; seek independent/formal verification and closest full competing proof audit; avoid routine variants.",
         "blocker": "Proof-level priority, independent/formal verification, finite-source universal upper and EB classification unresolved.",
         "likelihood": {
           "band": "unknown",
@@ -10729,7 +10729,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For every fixed PSD Hermitian quadratic mark intensity F on a fixed real ball, normalized pure N-iid to M-iid vacuum-mark conversion has universal CPTP upper O(1/(r log r)), r=N/M; matching lower for non-SOS F, uniformly M>=M0 including fixed M and all angular rank changes.",
       "scope": "Known-phase real normalized pure iid, x=u/sqrt M, fixed d,m,R; arbitrary parameter-independent CPTP. No finite exact SOS, mixed or nonlinear model or reference-restricted conclusion.",
-      "evidence": "Direct finite product analytic converse; bounded first derivative spectral chart, covariance correction, uniform marked coin factory, local rotation/occupation error suppression and exact per-site fair selector. Pinned same-model M4 audit.",
+      "evidence": "Direct finite product analytic converse; bounded first derivative spectral chart, covariance correction, uniform marked coin factory, local rotation/occupation error suppression and exact per-site fair selector. Pinned same-model M4 audit.; priority audit and isospectral discriminator at 17cff3c36617ddc69e0039de81ff0aa643828b79:research_system/audits/RANK_BOUNDARY_CLOSEST_PRIORITY_AND_ISOSPECTRAL_WITNESS_2026-12-08.md.",
       "depends_on": [
         "rank-boundary.sharp-log-coherent-eb-conversion",
         "rank-boundary.universal-coherent-sharp-rate",
@@ -10744,13 +10744,13 @@
       "assessment": {
         "assessed_on": "2026-12-08",
         "maturity": 4,
-        "novelty_evidence": 1,
+        "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Fresh-session same-model scoped hostile reconstruction; pinned audit and 2952 shared finite integer diagnostics. No independent or formal verification.",
-        "next_step": "Closest proof-level quantum statistical comparison and EB benchmark priority audit; no routine variants.",
+        "basis": "Fresh-session same-model scoped hostile reconstruction; pinned audit and 2952 shared finite integer diagnostics. No independent or formal verification.; 2026-12-08 primary theorem-level priority comparison and selected proof reductions against exact public hybrid theorem, Chefles/Jozsa/Winter, Guta/Bowles/Adesso, Butucea/Guta/Nussbaum, Tsang, Jiang/Zhang/Sun and Yamaguchi et al. N2 only; full competing proofs/broader search remain open.",
+        "next_step": "Reuse scoped M4 proof and N2 priority comparison; seek independent/formal verification and closest full competing proof audit; avoid routine variants.",
         "blocker": "Comprehensive priority, independent verification, explicit practical onset and full channel realization unresolved.",
         "likelihood": {
           "band": "unknown",
@@ -10783,7 +10783,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For non-SOS F, EB deficiency is Theta(1/(r log r)) iff Q_c DF(c)[h] P_c=0 for all real c,h, otherwise Theta(1/r), for both coherent and finite normalized pure iid models. Universal CPTP rate remains Theta(1/(r log r)).",
       "scope": "Fixed real ball, known phase, finite mark/control dimensions, M>=M0 in finite model; SOS K-holds upper only, no constrained reference or full complex displacement claim.",
-      "evidence": "Two-point common-submeasure EB lower, semialgebraic rank-locus chart, fixed-support bias and positivity repair, rare residual and exact mixing. Pinned same-model M4 audit.",
+      "evidence": "Two-point common-submeasure EB lower, semialgebraic rank-locus chart, fixed-support bias and positivity repair, rare residual and exact mixing. Pinned same-model M4 audit.; priority audit and isospectral discriminator at 17cff3c36617ddc69e0039de81ff0aa643828b79:research_system/audits/RANK_BOUNDARY_CLOSEST_PRIORITY_AND_ISOSPECTRAL_WITNESS_2026-12-08.md.",
       "depends_on": [
         "rank-boundary.universal-finite-iid-sharp-rate",
         "rank-boundary.universal-coherent-sharp-rate",
@@ -10798,13 +10798,13 @@
       "assessment": {
         "assessed_on": "2026-12-08",
         "maturity": 4,
-        "novelty_evidence": 1,
+        "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Fresh-session same-model scoped hostile reconstruction; pinned audit and 2952 shared finite integer diagnostics. No independent or formal verification.",
-        "next_step": "Closest proof-level quantum statistical comparison and EB benchmark priority audit; no routine variants.",
+        "basis": "Fresh-session same-model scoped hostile reconstruction; pinned audit and 2952 shared finite integer diagnostics. No independent or formal verification.; 2026-12-08 primary theorem-level priority comparison and selected proof reductions against exact public hybrid theorem, Chefles/Jozsa/Winter, Guta/Bowles/Adesso, Butucea/Guta/Nussbaum, Tsang, Jiang/Zhang/Sun and Yamaguchi et al. N2 only; full competing proofs/broader search remain open.",
+        "next_step": "Reuse scoped M4 proof and N2 priority comparison; seek independent/formal verification and closest full competing proof audit; avoid routine variants.",
         "blocker": "Comprehensive priority, independent verification, explicit practical onset and full channel realization unresolved.",
         "likelihood": {
           "band": "unknown",
