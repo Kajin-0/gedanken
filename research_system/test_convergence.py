@@ -30,9 +30,16 @@ class ConvergenceTests(unittest.TestCase):
 
     def test_checked_requires_evidence(self):
         q=copy.deepcopy(self.q)
-        q["questions"][0]["obligations"][0]["status"]="checked"
-        with self.assertRaises(ValueError):
-            validate_questions(self.p,self.g,q)
+        obligation=q["questions"][0]["obligations"][0]
+        obligation.pop("evidence",None)
+        for status in ("checked","refuted"):
+            with self.subTest(status=status):
+                obligation["status"]=status
+                with self.assertRaises(ValueError):
+                    validate_questions(self.p,self.g,q)
+        obligation["status"]="checked"
+        obligation["evidence"]="synthetic regression fixture; not scientific evidence"
+        validate_questions(self.p,self.g,q)
 
     def test_blocked_descendants(self):
         g=copy.deepcopy(self.g)
