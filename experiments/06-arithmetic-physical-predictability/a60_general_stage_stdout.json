@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "checks": 10360,
+  "scope": "exact scalar stage-margin checks, toy finite moment repair for nonconstant positive parent, and finite base-four digit decoding; no huge block materialization or infinite construction",
+  "stageCases": [
+    {
+      "n": 1,
+      "endpointOverTolerance": "513/2048",
+      "suffixUpper": "1007/1024",
+      "resourceOverBudget": "15/32"
+    },
+    {
+      "n": 2,
+      "endpointOverTolerance": "1041/4096",
+      "suffixUpper": "4067/4096",
+      "resourceOverBudget": "125/256"
+    },
+    {
+      "n": 3,
+      "endpointOverTolerance": "2097/8192",
+      "suffixUpper": "16331/16384",
+      "resourceOverBudget": "255/512"
+    },
+    {
+      "n": 4,
+      "endpointOverTolerance": "4209/16384",
+      "suffixUpper": "65435/65536",
+      "resourceOverBudget": "515/1024"
+    },
+    {
+      "n": 5,
+      "endpointOverTolerance": "8433/32768",
+      "suffixUpper": "261947/262144",
+      "resourceOverBudget": "1035/2048"
+    },
+    {
+      "n": 6,
+      "endpointOverTolerance": "16881/65536",
+      "suffixUpper": "1048187/1048576",
+      "resourceOverBudget": "2075/4096"
+    },
+    {
+      "n": 7,
+      "endpointOverTolerance": "33777/131072",
+      "suffixUpper": "4193531/4194304",
+      "resourceOverBudget": "4155/8192"
+    },
+    {
+      "n": 8,
+      "endpointOverTolerance": "67569/262144",
+      "suffixUpper": "16775675/16777216",
+      "resourceOverBudget": "8315/16384"
+    },
+    {
+      "n": 9,
+      "endpointOverTolerance": "135153/524288",
+      "suffixUpper": "67105787/67108864",
+      "resourceOverBudget": "16635/32768"
+    },
+    {
+      "n": 10,
+      "endpointOverTolerance": "270321/1048576",
+      "suffixUpper": "268429307/268435456",
+      "resourceOverBudget": "33275/65536"
+    },
+    {
+      "n": 11,
+      "endpointOverTolerance": "540657/2097152",
+      "suffixUpper": "1073729531/1073741824",
+      "resourceOverBudget": "66555/131072"
+    },
+    {
+      "n": 12,
+      "endpointOverTolerance": "1081329/4194304",
+      "suffixUpper": "4294942715/4294967296",
+      "resourceOverBudget": "133115/262144"
+    }
+  ],
+  "momentCases": [
+    {
+      "degree": 0,
+      "coefficientSumBound": "3899201/800000000000",
+      "rawLoss": "3899201/8000000000000"
+    },
+    {
+      "degree": 2,
+      "coefficientSumBound": "11697603/160000000000",
+      "rawLoss": "3899201/8000000000000"
+    },
+    {
+      "degree": 4,
+      "coefficientSumBound": "35092809/160000000000",
+      "rawLoss": "3899201/8000000000000"
+    },
+    {
+      "degree": 8,
+      "coefficientSumBound": "596577753/800000000000",
+      "rawLoss": "3899201/8000000000000"
+    }
+  ],
+  "digitCases": 1024
+}
