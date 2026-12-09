@@ -1,0 +1,15 @@
+{
+  "configurations": 720,
+  "local_cut_checks": 1440,
+  "rank_limited_configurations": 240,
+  "weighted_norm_checks": 720,
+  "schur_row_column_checks": 8160,
+  "max_intertwiner_ratio": 0.10155994633945897,
+  "max_crossing_squared_error": 6.217248937900877e-15,
+  "max_positive_residual_violation": 0,
+  "max_positive_schur_violation": 0,
+  "max_positive_rank_violation": 0,
+  "max_weighted_norm_ratio": 0.18542448077382379,
+  "min_sampled_residual_over_floor": 2952.5515703576475,
+  "status": "PASS"
+}
