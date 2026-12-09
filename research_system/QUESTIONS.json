@@ -23,7 +23,8 @@
         {
           "id": "Q-RANK-001-O3",
           "statement": "Compare nearest quantum experiment conversion results at proof level",
-          "status": "open"
+          "status": "partial",
+          "evidence": "Primary theorem-level and selected proof-step priority comparison: 17cff3c36617ddc69e0039de81ff0aa643828b79:research_system/audits/RANK_BOUNDARY_CLOSEST_PRIORITY_AND_ISOSPECTRAL_WITNESS_2026-12-08.md. Three scoped M4 candidates now N2, no full priority clearance."
         }
       ],
       "claim_ids": [
@@ -32,7 +33,7 @@
         "rank-boundary.universal-finite-iid-sharp-rate",
         "rank-boundary.geometric-eb-rate-classification"
       ],
-      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail. Universal finite-iid sharp rate and geometric EB dichotomy audited M4 in 2d144fec1ef42367c38e4524c383684e62477831; fixed M>=M0 and arbitrary angular rank changes, known phase, no priority or independent clearance. O2 explicit reference-resource tradeoff not changed by this audit; O3 remains open. No routine variants."
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail. Universal finite-iid sharp rate and geometric EB dichotomy audited M4 in 2d144fec1ef42367c38e4524c383684e62477831; fixed M>=M0 and arbitrary angular rank changes, known phase, no priority or independent clearance. O2 explicit reference-resource tradeoff not changed by this audit; O3 remains open. No routine variants. Closest-priority comparison and isospectral EB discriminator archived at 17cff3c36617ddc69e0039de81ff0aa643828b79. Exact SOS foundation already public; N2 only. No further routine variants or repeated same-model audits without material leverage."
     },
     {
       "id": "Q-PRED-001",
