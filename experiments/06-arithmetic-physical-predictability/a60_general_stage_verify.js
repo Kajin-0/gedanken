@@ -44,7 +44,8 @@ function verify(){
   let value=Q(0);for(let i=0;i<10;i++)if((bits>>i)&1)value=add(value,Q(2,4n**BigInt(i+1)));
   for(let i=0;i<10;i++){
    const lam=Q(2,4n**BigInt(i+1)),threshold=mul(Q(2,3),lam),tail=div(lam,Q(3)),err=div(lam,Q(6)),bit=(bits>>i)&1;
-   test(bit?lt(threshold,sub(value,err)):lt(add(add(value,tail),err),threshold)||lt(add(value,err),threshold),"digit separation");
+   const unlistedTail=Q(2,3n*4n**10n);
+   test(bit?lt(threshold,sub(value,err)):lt(add(add(value,unlistedTail),err),threshold),"digit separation with arbitrary unlisted tail");
    if(bit)value=sub(value,lam);
   }
  }
