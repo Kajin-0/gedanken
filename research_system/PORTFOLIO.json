@@ -135,6 +135,17 @@
       "status": "explore",
       "next": "RPI-01 explicit finite periodic multimode transfer bound, T~L^2 log(L/a)/A sufficient at scaled absorption, frozen emitter-only prediction differs. M3/N1 conditional S2–S3, achieved unknown. Next open aperture/edge leakage with local couplings and closest cavity-bus priority comparison. No manuscript.",
       "entrypoint": "experiments/11-retarded-collective-photonic-interface/HANDOFF.md"
+    },
+    {
+      "id": "relativistic-photodetection",
+      "title": "Sharp operational limits of relativistic photodetection",
+      "repository": "Kajin-0/gedanken",
+      "branch": "research/relativistic-photodetection",
+      "observed_commit": "3874dcecb34fb3702c3b9a34eaff44ebb9ad854e",
+      "state": "experiments/12-relativistic-photodetection/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "RPD-01 exact regulated two-mode ROC and nonuniform q->0 baseline (M3/N0; no standalone novelty). Seek uniform bound or counterexample for finite inertial energy and bounded spacetime region, plus local-probe achievability. No manuscript.",
+      "entrypoint": "experiments/12-relativistic-photodetection/HANDOFF.md"
     }
   ]
 }

@@ -290,6 +290,32 @@
       ],
       "claim_ids": [],
       "scope_note": "RPI-01 periodic finite-lattice sufficient bound, not open aperture or Maxwell closure; conditional scoped S2–S3 M3/N1, achieved unknown. Owner-approved pivot, zero new expenditure, no overlap with B48 or TDDFT, no manuscript."
+    },
+    {
+      "id": "Q-RPD-001",
+      "campaign": "relativistic-photodetection",
+      "target": "Characterize the sharp operational efficiency–vacuum false-positive frontier for localized electromagnetic field detection with finite spacetime support, excitation energy and detector resources, including physically attainable instruments.",
+      "potential": 6,
+      "status": "open",
+      "obligations": [
+        {
+          "id": "Q-RPD-001-O1",
+          "statement": "Close a normalized finite-inertial-energy free-field one-particle bound or counterexample under explicit region and continuum limits.",
+          "status": "open"
+        },
+        {
+          "id": "Q-RPD-001-O2",
+          "statement": "Establish sharp matching constructive local-probe and algebraic converse performance, with resource accounting.",
+          "status": "open"
+        },
+        {
+          "id": "Q-RPD-001-O3",
+          "statement": "Extend to gauge-invariant electromagnetic observables and discriminating physical prediction; hostile proof and primary priority audit.",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [],
+      "scope_note": "S6 conditional parent ambition, not achieved. RPD-01 regulated oscillator baseline only, established testing ingredients, M3/N0; no continuum closure. Pinned branch 3874dcecb34fb3702c3b9a34eaff44ebb9ad854e."
     }
   ]
 }
