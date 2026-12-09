@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "cases": 160,
+  "checks": 12171,
+  "maxOneSidedRatio": 0.5174340996015513,
+  "maxTailRatio": 0.9978343019938682,
+  "maxLogIntegralRatio": 0.9941530616300335,
+  "minLogReciprocalShellGrowth": 30.613705638880106,
+  "scope": "finite complex convolution and elementary residual/integral inequalities; no infinite spectral reconstruction or independent proof"
+}
