@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "181708c7e8b2a2cdd2e61094cc37b7f6ec88f73d",
+      "observed_commit": "0fd706bcc945a90fbed412a3bdfd1d3570274a75",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T38 M3 architecture generalization: exact half-density f-sum fixes diag |h-mu|=2c, bounded graph degree forces O(V^-1) reference bandwidth; T36 fixed-error rank density extends to arbitrary reciprocal mass-matched narrow-band references (incl trimer). New noncommuting exact M0/M1/M2 passive upper via scalar residue contraction plus PSD compensating pole, same uniform 2228d bound at 5% gamma=1. 70 reference checks and 12 synthetic matrix cases, 2676 samples. Old quadratic threshold remains reference-specific. Conditional S4, N2 provisional; next hostile audit and independent/formal closure, only scope-changing dense-reference/finite-V/joint-limit investigation; no manuscript.",
+      "next": "T39 M3 enlarged-orbital counterexample: exact density/fsum and output M0/M1/M2, fixed broadband tolerance, additional degree O_V(1) via spectral embedding with O(L²) reference orbitals, memory relocated. Dense one-orbital trace route unresolved (high-energy orbital fraction O(V^-2) does not bound transition rank). T38 algebra scoped M4 proposed. 71 successful scalar deformations, 15 explicit reference cases, 3 small-ring reserve failures; tiny analytic gaps below floating resolution. Conditional S4 principal, T39 S3-S4, N2 provisional. Next hostile/independent proof and priority closure; dense one-orbital only with new leverage. No manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
