@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "3850247b6f504890d83e1296f1baa987c70d7639",
+      "observed_commit": "1ca7cd6ca4410b3093f6eaed917922992bbd98c4",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T30 candidate uniform reserve proof: Var(lambda)=16 V² cos² q+g(q)+O(V^-1), g(pi/2)=34 from exact rational L64 local coefficient, transferred by new uniform spectral-flow Taylor lemma. Removes T29 M2 reserve condition; exact M0,M1,M2 O(d) upper for kappa>16 Lambda/gamma², not sharp constrained coefficient. Exact rational L16/32/64 and 14 Fourier checks, 90 separate physical probes. M3, audit new local Taylor dependency/priority or park; no manuscript.",
+      "next": "T32 candidate matches exact M1 and M2 constrained leading crossover coefficient Lambda/gamma² (vs M0-only 3sqrt3 Lambda/(8gamma²)) via new high-order local Taylor transfer, classical inverse-band concentration, and positive notch filter with high sample coefficient sum o(1). 324 high-precision filter/270 synthetic inverse-moment checks; high-order locality load-bearing unaudited, no independent replication, finite V or priority closure. Next hostile audit and consolidate; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
