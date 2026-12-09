@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "cases": 200,
+  "checks": 24200,
+  "maxSmoothingAmplitudeToBound": 0.3075733482435998,
+  "maxFilterCrossingToBound": 0.1949411346258204,
+  "maxEndpointSmoothingErrorToBound": 0.019878655435289168,
+  "maxSourceVariationToSuffixNorm": 50.380271975405705,
+  "scope": "finite atomic tent smoothing and finite-shift crossing inequalities; not an infinite-chain simulation or independent proof"
+}
