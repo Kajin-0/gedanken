@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": 18,
+  "scope": "exact first event of revised fixed-budget dense-target requirements, target 1, start 1, p=3; not original shrinking-budget U1 or a second event",
+  "center": "uniform w0=1/2 on [-1/4,1/4]",
+  "relativeMomentFiber": "any finite moment degree",
+  "rawL1CenterMovement": "0",
+  "relativeBallRadius": "1/100000",
+  "event1RadiusCap": "1/16",
+  "coefficients": [
+    "91378/100000",
+    "-41394/100000",
+    "-27373/100000",
+    "37630/100000",
+    "5089/100000",
+    "-31595/100000",
+    "9286/100000",
+    "21951/100000",
+    "-17130/100000",
+    "-10993/100000",
+    "22702/100000",
+    "-11385/100000"
+  ],
+  "ell3CubedExact": "485151284382897/500000000000000",
+  "ell3Norm": 0.990001213740577,
+  "endpointSquaredUpper": 0.2391294835637263,
+  "endpointErrorUpper": 0.4890086743236016,
+  "maxSuffixNormUpper": 0.6814119114921539,
+  "ballEndpointSquaredUpper": 0.2398618977430703,
+  "ballSuffixSquaredUpper": 0.4647522825027349,
+  "ballP1Upper": 0.3333433333333333
+}
