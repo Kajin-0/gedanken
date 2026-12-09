@@ -1,0 +1,3 @@
+Python 3.13.5 NumPy 2.3.5
+seed 20261208 {'car': 48, 'cut': 120, 'prepared': 300, 'retime': 300, 'clock': 300} total 1068 PASS
+max full-spin Heisenberg row discrepancy 3.344413754984638e-14
