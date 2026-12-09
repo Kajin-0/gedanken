@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "cases": 27,
+  "max_loss_balance_residual": 6.222913295772514e-10,
+  "max_passive_integral_residual": 3.6541836223591417e-9,
+  "minimum_capture_over_lower": 1.0050238809270602,
+  "maximum_disturbance_over_bound": 0.02621541394456517,
+  "actual_run": "Local container Python/scipy, OPENBLAS_NUM_THREADS=1, 2026-12-09 EST. Summary from actual stdout; all 27 rows reproducible from source.",
+  "scope": "Finite spectral systems and finite-time open-loop matched pulse; numerical ODE and quadrature only. No infinite spectral escape, optimization oracle, independent proof or complete solver executed."
+}
