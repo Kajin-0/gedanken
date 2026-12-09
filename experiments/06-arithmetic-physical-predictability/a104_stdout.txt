@@ -1,0 +1,10 @@
+Krylov determinants: 4*delta**3*(2*delta**2 - 25) 4*delta**3*(2*delta**2 - 25)
+Krylov determinants: delta**2*(2*delta + 3)*(8*delta**2 - 103)/2 delta**2*(2*delta - 3)*(8*delta**2 - 103)/2
+Exact uniform stationarity, fixed activity, second-order correlation contrast: PASS
+Survival contrast coefficient at t=1: 0.000552222750288
+delta 0.10000, survival diff/delta^2 0.000552560721537, relative deviation 0.00061202
+delta 0.05000, survival diff/delta^2 0.000552307227064, relative deviation 0.00015298
+delta 0.02500, survival diff/delta^2 0.000552243867968, relative deviation 3.8241e-05
+delta 0.01250, survival diff/delta^2 0.00055222803006, relative deviation 9.5609e-06
+delta 0.00625, survival diff/delta^2 0.000552224073402, relative deviation 2.396e-06
+Entropy gap: 0.823959216501; maximum edge affinity: 1.09861228867

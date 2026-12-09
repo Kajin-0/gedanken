@@ -1,0 +1,5 @@
+k=1; hidden states=3; exact low-order cancellations=10; first survival derivative coefficient=2/225 > 0; predicted time exponent=4
+k=2; hidden states=4; exact low-order cancellations=25; first survival derivative coefficient=16384/17690805 > 0; predicted time exponent=8
+k=3; hidden states=5; exact low-order cancellations=44; first survival derivative coefficient=729/18838400 > 0; predicted time exponent=12
+k=4; hidden states=6; exact low-order cancellations=67; first survival derivative coefficient=14843406974976/25092210194758984375 > 0; predicted time exponent=16
+k=5; hidden states=7; exact low-order cancellations=94; first survival derivative coefficient=1024000000/210863412770852457 > 0; predicted time exponent=20
