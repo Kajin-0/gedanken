@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "79936d73e5a306c4574406145fbc828b5d67707b",
+      "observed_commit": "a172022cd928192529579c350f345a004c0318ba",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T45 scoped same-agent M4 proposed for T44 normal form and upper after hostile audit: explicit finite-support bounds, wrapped residual comparison, exact separate a0/a1/a2 expansions via L10/12/14 full-sector integer checks and independent-style L64 sparse Python-integer recurrence (54 Fourier coefficient equalities). E y^2=4cos^2(q)+O(V^-1) recovered without two-hop residual; no new exponent. Conditional S4, N2 provisional; priority Eq7 still incomplete. Park routine extensions pending genuinely independent/formal consolidated proof and primary novelty clearance; no manuscript.",
+      "next": "T46 converge/qualify disposition, linked QUALIFICATION_T46.md consolidates minimal gap-free joint total observable degree theorem, proof dependencies, falsifiers and gates. 1664/1664 exact BigInt graph coefficient checks L64 k0..12. Correctness/verification/originality/achieved significance BLOCKED; consequences/reproducibility scoped PASS. Scalar Markov relative approximation prior art; closest matrix H2 and XXZ full equations inaccessible. Conditional S4, N2 provisional, no M promotion. Park discovery variants, next fresh authorized independent/proof-blind reconstruction B/C or full primary priority comparison; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
