@@ -28,6 +28,7 @@ def read_at(sha, path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--campaign", help="Stable portfolio campaign ID")
+    parser.add_argument("--full-governance", action="store_true", help="Print full AUTONOMY directive instead of compact operating contract")
     parser.add_argument("--max-chars", type=int, default=12000, help="Maximum entrypoint routing view length; unrecognized or oversized sections require explicit reads")
     args = parser.parse_args()
     if args.max_chars < 1:
@@ -35,8 +36,9 @@ def main():
     main_sha = remote_head("main")
     portfolio = json.loads(read_at(main_sha, "research_system/PORTFOLIO.json"))
     print("Live governance:", main_sha)
-    print(read_at(main_sha, "research_system/AUTONOMY.md"))
-    print("Also read pinned AGENTS.md, research_system/DIRECTOR.md, research_system/README.md and research_system/QUALIFICATION.md (v4); assigned role, campaign rules and flagship qualification gates remain binding.")
+    governance_path = "research_system/AUTONOMY.md" if args.full_governance else "research_system/START_HERE.md"
+    print(read_at(main_sha, governance_path))
+    print("Also read pinned AGENTS.md, research_system/DIRECTOR.md, research_system/README.md and research_system/QUALIFICATION.md (v4.1); read applicable full rules, including AUTONOMY.md and campaign constraints, before acting; assigned role and qualification gates remain binding.")
     campaigns = portfolio["campaigns"]
     if args.campaign:
         campaigns = [c for c in campaigns if c["id"] == args.campaign]

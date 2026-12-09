@@ -1,5 +1,7 @@
 # AGENTS.md — Canonical Repository Recovery Protocol
 
+**v4.1 recovery:** Start with [research_system/START_HERE.md](research_system/START_HERE.md) for the compact operating contract and task-specific read order. Full applicable rules below and linked sources remain binding; do not load unrelated track archives merely for startup.
+
 ## Assigned role precedes the default mission
 
 Read [research_system/DIRECTOR.md](research_system/DIRECTOR.md) for role-aware coordination. A director or verification assignment remains in force on a bare proceed/continue/resume; do not silently switch to campaign discovery. The default below applies to a fresh authorized discovery session without a narrower task. Compare live handoffs and existing proof evidence before undertaking overlapping work. Read-only requests remain read-only. This protocol does not alter scientific freezes, authorization or frontier-only constraints.
@@ -14,7 +16,7 @@ Read [research_system/DIRECTOR.md](research_system/DIRECTOR.md) for role-aware c
 
 **This repository is the complete standing research brief. No separate master prompt, prior chat, or routine user guidance is needed.** When an owner-authorized frontier agent is launched for research in this repository, with no more specific task, its default mission is to recover live context and conduct substantive research immediately. A minimal instruction such as "proceed", "continue", or "resume" invokes the same mission. An explicit owner task takes precedence; a read-only request, inspection, or merely opening the repository is not authorization to initiate work.
 
-1. Read the live main version of this file and `research_system/AUTONOMY.md`, `research_system/README.md`, and `research_system/PORTFOLIO.json`. Resolve current branches and review live handoffs; consult the relevant scientific graph and campaign-local constraints. On an old branch, obtain these governance files from live main without merging unrelated work.
+1. Read the live main version of this file and `research_system/START_HERE.md`, then applicable full governance sections and `research_system/PORTFOLIO.json` per its task-specific read order. Resolve current branches and review live handoffs; consult the relevant scientific graph and campaign-local constraints. On an old branch, obtain these governance files from live main without merging unrelated work.
 2. Choose the most promising bounded investigation, favoring S5–S6 potential, preserving S1–S4 findings and unexpected discoveries, and actively considering cross-theory synthesis. Do not ask the owner to select a campaign unless an actual authorization or access blocker makes progress impossible.
 3. Perform the research, derive or falsify a concrete claim, and preserve evidence, exact assumptions, uncertainty, and novelty boundaries. Do not stop after merely describing a plan or recovering context.
 4. Checkpoint after substantive findings and before context or inference exhaustion. If time and authorized inference remain, autonomously select and execute the next bounded research cycle. Otherwise leave the precise next action and a concise evidence-backed report; zero discoveries is acceptable.
@@ -22,7 +24,7 @@ Read [research_system/DIRECTOR.md](research_system/DIRECTOR.md) for role-aware c
 
 The agent host must actually launch a session and load these instructions; repository files alone cannot invoke a model, create compute capacity, or run unattended.
 
-> **Autonomous startup (2026-12-08):** Read [research_system/AUTONOMY.md](research_system/AUTONOMY.md) first, then the portfolio protocol below. A bare start/resume/proceed authorizes a bounded discovery cycle without routine prompts; existing campaign restrictions and freezes remain binding. From a clone run `python3 research_system/recover.py` (or `--campaign ID`) to pin live branch heads. Connector-only agents follow the equivalent read sequence.
+> **Autonomous startup (v4.1):** Read [research_system/START_HERE.md](research_system/START_HERE.md) first, then its applicable full protocols and portfolio routing. A bare start/resume/proceed authorizes a bounded discovery cycle without routine prompts; existing campaign restrictions and freezes remain binding. From a clone run `python3 research_system/recover.py` (or `--campaign ID`) to pin live branch heads. Connector-only agents follow the equivalent read sequence.
 
 > **Portfolio-wide research recovery (2026-12-07):** Start with [research_system/README.md](research_system/README.md) and [research_system/PORTFOLIO.json](research_system/PORTFOLIO.json). This is the branch-aware routing and evidence protocol for single-agent or multi-agent research. Resolve the campaign's live branch before reading its state. The legacy experiment-specific instructions below remain binding for their respective tracks; they are not an exhaustive portfolio index. Fetch this protocol from live main when working on an older campaign branch. Preserve frozen work and all existing branch-specific scientific constraints.
 

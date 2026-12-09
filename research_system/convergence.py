@@ -4,6 +4,7 @@ import json
 from collections import Counter
 from pathlib import Path
 from validate import validate, require
+from qualification_view import qualification_view, compare_snapshots
 
 ROOT = Path(__file__).resolve().parent
 ACTIVE = {"explore"}
@@ -91,7 +92,9 @@ def snapshot(portfolio, graph, registry):
         questions.append({"id":q["id"],"campaign":q["campaign"],"target":q["target"],
                           "status":q["status"],"eligible":q["status"]=="open" and campaigns[q["campaign"]]["status"] in ACTIVE,
                           "obligations":q["obligations"],"blocked_claims":sorted(set(q["claim_ids"])&blocked)})
+    qualification = qualification_view(nodes, campaigns, blocked)
     return dict(scope="Indexed snapshot only; live branch coverage unknown; no scientific scores inferred.",
+                qualification=qualification,
                 counts=dict(claims=len(nodes), relationships=len(graph["relationships"]),
                             high_potential=sum(high(n) for n in nodes.values()),
                             m4_plus=sum(mature(n) for n in nodes.values()),
@@ -105,12 +108,31 @@ def main():
     p.add_argument("--graph", default=ROOT/"GRAPH.json", type=Path)
     p.add_argument("--portfolio", default=ROOT/"PORTFOLIO.json", type=Path)
     p.add_argument("--questions", default=ROOT/"QUESTIONS.json", type=Path)
+    p.add_argument("--live-dir", type=Path, help="Read a disposable live_registry output directory and its manifest")
+    p.add_argument("--baseline", type=Path, help="Compare with an earlier v4.1 --json snapshot")
     p.add_argument("--json", action="store_true")
     p.add_argument("--limit", type=int, default=10)
     a = p.parse_args()
     if a.limit < 0:
         p.error("--limit must be nonnegative")
+    manifest = None
+    if a.live_dir is not None:
+        if (a.graph, a.portfolio, a.questions) != (ROOT/"GRAPH.json", ROOT/"PORTFOLIO.json", ROOT/"QUESTIONS.json"):
+            p.error("--live-dir cannot be combined with explicit registry paths")
+        a.graph, a.portfolio, a.questions = (a.live_dir/n for n in ("GRAPH.json", "PORTFOLIO.json", "QUESTIONS.json"))
+        manifest = load(a.live_dir/"manifest.json")
+        if manifest.get("errors") or manifest.get("compiled_claims") is None:
+            p.error("live manifest reports failed/incomplete compilation")
     d = snapshot(load(a.portfolio),load(a.graph),load(a.questions))
+    if manifest is not None:
+        if manifest["compiled_claims"] != d["counts"]["claims"] or sorted(r["campaign"] for r in manifest["campaigns"]) != sorted(r["campaign"] for r in d["coverage"]):
+            p.error("manifest count or campaign coverage does not match supplied registry")
+        d["supplied_pins"] = dict(main=manifest["main"], campaigns=[dict(campaign=r["campaign"], head=r.get("head"), coverage=r["coverage"], matches_index_observation=r.get("matches_index_observation")) for r in manifest["campaigns"]], scope="Supplied manifest, not a cryptographic binding or complete census")
+    if a.baseline is not None:
+        previous = load(a.baseline)
+        if "qualification" not in previous or "questions" not in previous or "counts" not in previous:
+            p.error("baseline must be a v4.1 --json snapshot")
+        d["delta"] = compare_snapshots(previous, d)
     if a.json:
         print(json.dumps(d,indent=2,ensure_ascii=False))
     else:
@@ -120,6 +142,28 @@ def main():
             print(f"\n{k}: {len(d[k])} eligible indexed entries")
             for r in d[k][:a.limit]:
                 print(f"  {r['id']} | M{r['maturity']} N{r['novelty']} S{r['potential']} | high downstream {r['high_potential_descendants']}")
+        v = d["qualification"]
+        print("\nQualification review (advisory only; no gate pass inferred):", len(v["review"]), "review,", len(v["excluded"]), "excluded")
+        print(json.dumps(v["reason_counts"], sort_keys=True))
+        for r in v["review"][:a.limit]:
+            print(f"  {r['id']} | M{r['maturity']} N{r['novelty']} S{r['potential']} | {', '.join(r['reasons'])}")
+        for r in v["excluded"][:a.limit]:
+            print(f"  Excluded {r['id']} | {', '.join(r['reasons'])}")
+        print("\nQuestion obligations (indexed status only):")
+        for q in d["questions"]:
+            print(f"  {q['id']} | {q['status']} | {dict(sorted(Counter(o['status'] for o in q['obligations']).items()))}")
+        if "supplied_pins" in d:
+            print("\nSupplied main pin:", d["supplied_pins"]["main"])
+            for r in d["supplied_pins"]["campaigns"]:
+                print(f"  {r['campaign']} | {r['head']} | {r['coverage']} | matches indexed observation: {r['matches_index_observation']}")
+        if "delta" in d:
+            delta = d["delta"]
+            print("\nRecorded snapshot delta (not a scientific census):", delta["counts"])
+            for key in ("qualification", "obligations"):
+                for kind, ids in delta[key].items():
+                    print(f"  {key} {kind}: {len(ids)} | {', '.join(ids[:a.limit])}")
+            for r in delta["obligation_status_transitions"][:a.limit]:
+                print(f"  {r['id']}: {r['before']} -> {r['after']}")
         print("\nCoverage (not live branch census):")
         for r in d["coverage"]:
             print(f"  {r['campaign']}: {r['indexed_claims']} ({r['coverage']})")

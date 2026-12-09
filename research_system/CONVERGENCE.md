@@ -25,3 +25,6 @@ Existing main GRAPH.json remains authoritative for its indexed snapshot; never r
 
 ## Operating cadence
 Use live main governance and live campaign heads before selection. Prefer actual scientific work; no separate startup prompt. One agent suffices. At meaningful checkpoints choose among discovery, proof/priority audit, synthesis, physical closure, and unconventional exploration based on present evidence. Report resolved obligations, decisive negative results, open blockers and next test; zero breakthroughs is acceptable. Preserve frozen manuscripts and stop conditions.
+
+## v4.1 advisory qualification view
+The convergence tool exposes recorded S4+/M4+ candidates for qualification review even when the original proof and novelty queues no longer route them. Unknown achieved significance, stronger verification, priority, recorded collisions and excluded campaigns remain explicit. It does not infer gate verdicts, authorize manuscripts, or override live handoffs. Use --live-dir for supplied compiled pins and --baseline for comparison of indexed snapshots; absence from a later index is not refutation. Consult START_HERE.md for progressive recovery.

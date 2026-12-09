@@ -1,7 +1,11 @@
-# Gedanken research operating system — v4
+# Gedanken research operating system — v4.1
 2026-12-07. Default: one agent, zero additional spend, Git + Markdown + JSON. No daemon, paid API, orchestration service or mandatory second model. Existing scientific files and publication freezes are preserved. The initial index is intentionally small; expand only as research requires.
 
 ## Autonomous entrypoint
+
+[START_HERE.md](START_HERE.md) is the compact startup contract and progressive read order. All full applicable rules remain binding. Default recover.py emits this contract rather than the full AUTONOMY text; use --full-governance for the previous output. Read applicable full sources before acting. No proof or policy is deleted.
+
+For compact advisory qualification routing, run `python3 research_system/convergence.py --limit 5`. The mature-candidate review list retains M4/N3 and M5/N4 candidates, including explicitly unknown gates, without claiming manuscript readiness. For a disposable live registry, use `python3 research_system/convergence.py --live-dir /tmp/gedanken-live-unique --json` after collection. Save this JSON as a baseline outside the source registry; compare a later view using `--baseline PATH`. These are recorded snapshot differences, not new discoveries or proof closure. The optional manifest identifies supplied pins, not cryptographic linkage or complete coverage. Test the qualification helper with `python3 -m unittest discover -s research_system -p test_qualification_view.py -v`.
 
 [QUALIFICATION.md](QUALIFICATION.md) defines candidate graduation, minimal scientific core, noncompensatory qualification, source-access evidence, manuscript-only review and descriptive director metrics. Use [QUALIFICATION_TEMPLATE.md](QUALIFICATION_TEMPLATE.md) only when a flagship candidate graduates. This is a non-linear scientific lifecycle, not an extra registry or publication quota.
 
