@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "c7ff97b38ab7d9f0b5465f9176db1fa7ac7f04b0",
+      "observed_commit": "3ce4350130d4977f84af5ec4b8b0a1dfa86b663f",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T16 exact undamped reference requires Omega(d²) real-axis cancellation states even with arbitrary damped poles; modified exponentially damped reference admits globally passive O(d) correction at fixed error/linewidth/damping, uniform Herglotz margin and exact oscillator mass. Not exact-KS upper or moderate-negativity closure. 2019 oscillator and Sorensen prior-art reduction recorded. Next master theorem synthesis and physical admissibility/conserving reference or Hermitian gap alignment; park if no material leverage. No manuscript.",
+      "next": "T17 closed finite-range Hermitian flat reference, exact site density/full gauge-free rank, O(d) globally passive correction vs standard KS Theta(d²) for same ordinary target. Changes hopping and uses affine acceleration to match output f-sum; two-energy reference cannot itself match target full f-sum. Number-conserving reset realizes shifted reference but adds local density relaxation; unchanged-current pure-state Markovian dissipator trivial. Next master theorem synthesis, generalized TDDFT high-frequency prior-art audit or multi-energy f-sum-matched reference; park if no leverage. No manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
