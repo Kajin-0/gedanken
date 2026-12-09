@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "66487caa84082b6e4db7f2f03d104db3e8ef1719",
+      "observed_commit": "42cdf9ae06398c5140bb00dd700f4acb2864a7cc",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T19 consolidates exact retained-reference plus correction realization count: Theta(d²) vs O(d) for trimer; final reduced response alone O(d), no runtime claim. General bounded-degree graph with perfect matching, half density and positive bond f-sum has exact mass-matched local O(d)-orbital/observable-degree patch reference and bounded passive O(d) correction given uniform target spectral tails. 48 reference tests/192 inverse checks passed. Next physically meaningful relative tolerance or moderate V certificate and prior-art/independent audit; no minor variants, park if no leverage; no manuscript.",
+      "next": "T20 quadratic vs extensive passive memory separation at 50% absorption-normalized complex relative error over narrow fixed reference-band window; no ordinary relative-error/broadband or moderate-V thermodynamic claim. Matrix perturbation and five finite ED diagnostics; final case timed out. Next only material leverage on ordinary amplitude/phase+loss tolerance or rigorous moderate coupling, else park pending priority/independent audit; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
