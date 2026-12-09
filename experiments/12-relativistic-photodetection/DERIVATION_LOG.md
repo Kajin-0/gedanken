@@ -44,3 +44,7 @@ Gemini independent upper/cutoff audit passes original theorem, all constants and
 
 ## 2026-12-09 — Independent review phase 3/4 receipt
 Gemini matching scalar/Maxwell lower-bound audit passes. Accepted explicit cutoff radius, carrier choice, oscillator form domain; clarify shell labels and form expectation. Raw and adjudication preserved; owner corrected phase count to four. Core scoped correctness favorable, no formal score promotion until consolidated report. Stronger modular input and priority remain unresolved. Phase 4 ancillary probe audit pending. No new spend.
+
+
+## 2026-12-09 — Independent review phase 4/5 receipt
+Owner relayed Gemini ancillary probe PASS with minor phrasing edits. Preserved transcribed report and response. Verified exact excitation-sector argument and third orthogonality; clarify dimensionless carrier, p-dependent coupling, p<=1/2 and limit physical objections to demonstrated scope. Four math phases pass; Phase 5 originality pending. No new spending or proof revision.
