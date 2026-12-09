@@ -1,0 +1,2 @@
+Hamiltonians 30 bond tests 300 max moment residual 2.3092639433304272e-14 max reconstruction residual 2.3259172883267015e-14 max conjugate identity residual 2.2870594307278225e-14
+minimum explicit BL witness margin 0.002159134381051802 max cross energy/gap 0.0004270754536361716 interpolation points 630 min gap-bound margin 0.003199654412742836
