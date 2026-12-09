@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "f127819512002e2925ef095ccd93a8f897318ecd",
+      "observed_commit": "b22d41dbf2d2446223c315e680e7d058dee55adb",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T36 M3 candidate resonance-scale semicircle limit via filtered Taylor locality transfer; fixed-error rank-density lower without approximant passivity, at gamma=1 and 5% tolerance liminf r/d>=0.6599896, positive density sufficient below 9.4265%; earlier passive upper yields Theta(d) at fixed V. 864 defect moment checks, 192 graph resolvents, 160 full-ring Lanczos evaluations, large finite-size bias explicitly separated. Conditional S4, N2 provisional. Next hostile audit of filtered transfer and closest longitudinal Ising prior art, no manuscript.",
+      "next": "T37 hostile same-agent T36 transfer audit scoped M4 proposed; M3 new positive exact M0/M1/M2 uniform-in-V upper prefactor at fixed eps (ordered L threshold may depend on V). At gamma=1, eps=.05, lower density .6599896 and conservative r_z<=2228d. 24 compression cases, 9844 samples, 2 small-ring reserve failures retained; augmentation synthetic. Ising width explicit primary prior art; weight-level comparison incomplete. Conditional S4, N2 provisional. Next independent/formal closure and targeted priority, or genuine simultaneous-limit/finite-V/reference-class leverage; no routine variants or manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
