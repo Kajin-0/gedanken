@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "checks": 450104,
+  "tangentCases": 90000,
+  "nearSingularCases": 20000,
+  "maxIdealRatio": 0.9994149338345277,
+  "maxPerturbRatio": 1.009175017554704,
+  "maxControlRatio": 0.9992524536069269,
+  "maxRelaxedBoundRatio": 0.999257449994102,
+  "rows": [
+    {
+      "rho": 0.05,
+      "epsilon": 0.02961328125,
+      "analyticRatioBound": 0.0511875,
+      "maxTestedRatio": 0.05002964248566532,
+      "maxTestedOverBound": 0.9773800729800307
+    },
+    {
+      "rho": 0.2,
+      "epsilon": 0.024,
+      "analyticRatioBound": 0.21600000000000003,
+      "maxTestedRatio": 0.19987035672723982,
+      "maxTestedOverBound": 0.9253257255890732
+    },
+    {
+      "rho": 0.5,
+      "epsilon": 0.01171875,
+      "analyticRatioBound": 0.5625,
+      "maxTestedRatio": 0.500501029707445,
+      "maxTestedOverBound": 0.8897796083687911
+    },
+    {
+      "rho": 0.8,
+      "epsilon": 0.0022499999999999985,
+      "analyticRatioBound": 0.8640000000000001,
+      "maxTestedRatio": 0.7979306215471411,
+      "maxTestedOverBound": 0.9235308119758577
+    },
+    {
+      "rho": 0.95,
+      "epsilon": 0.0001523437500000002,
+      "analyticRatioBound": 0.9725624999999999,
+      "maxTestedRatio": 0.9485079005513781,
+      "maxTestedOverBound": 0.9752667829074001
+    },
+    {
+      "rho": 0.99,
+      "epsilon": 0.000006218750000000015,
+      "analyticRatioBound": 0.9949005,
+      "maxTestedRatio": 0.9894228747659737,
+      "maxTestedOverBound": 0.9944942984408729
+    },
+    {
+      "rho": 0.999,
+      "epsilon": 6.246874999999921e-8,
+      "analyticRatioBound": 0.9994990005000001,
+      "maxTestedRatio": 0.9954843144382101,
+      "maxTestedOverBound": 0.9959833015743071
+    },
+    {
+      "rho": 0.99999,
+      "epsilon": 6.249968749940527e-12,
+      "analyticRatioBound": 0.9999949999000006,
+      "maxTestedRatio": 0.9992524536069269,
+      "maxTestedOverBound": 0.999257449994102
+    },
+    {
+      "rho": 0.99999999,
+      "epsilon": 6.250000028115021e-18,
+      "analyticRatioBound": 0.9999999949999999,
+      "maxTestedRatio": 0.9978112716765641,
+      "maxTestedOverBound": 0.9978112766656205
+    }
+  ],
+  "cantor": {
+    "moments": [
+      "1/1",
+      "0/1",
+      "1/2",
+      "0/1",
+      "7/20",
+      "0/1",
+      "205/728",
+      "0/1",
+      "10241/42640",
+      "0/1",
+      "26601785/125890336"
+    ],
+    "firstSquaredBonds": [
+      "1/2",
+      "1/5",
+      "333/910",
+      "15286/138047",
+      "86781804775/171156990422",
+      "7959305348979619779/71476058971228349845"
+    ],
+    "positiveOrthogonalNorms": 12
+  },
+  "scope": "Deterministic floating-point adversarial local tangent comparisons and exact rational Cantor moments/Gram-Schmidt. Does not simulate infinite damping or execute the full compact upper solver; no independent proof."
+}
