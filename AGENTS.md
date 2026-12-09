@@ -2,6 +2,8 @@
 
 ## Default mission — autonomous scientific discovery
 
+**Research OS v3:** Read [CONVERGENCE.md](research_system/CONVERGENCE.md) and [QUESTIONS.json](research_system/QUESTIONS.json) alongside the existing autonomy and assessment rules. Use the dependency and novelty queues for evidence-backed frontier selection; central questions guide research, not theorem quotas.
+
 **Historical research:** Consult [the dated cross-repository significance review](research_system/HISTORICAL_SIGNIFICANCE_REVIEW_2026-12-08.md) during frontier selection and synthesis; the local campaign registry does not include the whole historical portfolio. Candidate significance is conditional, not established. Preserve all source-repository freezes.
 
 **This repository is the complete standing research brief. No separate master prompt, prior chat, or routine user guidance is needed.** When an owner-authorized frontier agent is launched for research in this repository, with no more specific task, its default mission is to recover live context and conduct substantive research immediately. A minimal instruction such as "proceed", "continue", or "resume" invokes the same mission. An explicit owner task takes precedence; a read-only request, inspection, or merely opening the repository is not authorization to initiate work.

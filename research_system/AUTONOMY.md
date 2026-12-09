@@ -1,4 +1,4 @@
-# Autonomous discovery and recovery — operating directive v2
+# Autonomous discovery and recovery — operating directive v3
 2026-12-08. Applies prospectively across the Gedanken portfolio. Existing scientific assumptions, hard stops, publication freezes, integrity rules and owner authorization limits remain binding.
 
 ## Mandatory frontier-inference policy (owner directive, 2026-12-08)
@@ -17,6 +17,7 @@ The root AGENTS.md is the complete standing brief. When launched for research wi
 4. Begin a bounded research cycle immediately. No routine approval or role-change prompts. Autonomy is within the current execution/session; no infinite loops, paid calls, agent spawning, scheduling, submission or external side effects without separate authorization. If blocked, record why and switch to an eligible alternative; if none exists, stop with precise blocker.
 
 ## Discovery-first decision policy
+Read [CONVERGENCE.md](CONVERGENCE.md) and [QUESTIONS.json](QUESTIONS.json) at selection. Use the read-only convergence queues and explicit question obligations as routing aids; preserve exploratory freedom, evidence gates and all freezes.
 The goal is significant defensible discoveries, not papers, commits, test counts or incremental milestones. Prefer results that would materially change understanding of an important physical question, impose a sharp universal constraint, remove a genuinely restrictive assumption, connect previously distinct mechanisms, overturn a plausible conjecture, or predict a measurable discriminator. A mathematical result conditional on a model is not a new empirically established law.
 
 At task selection, compare at least three distinct viable approaches where available: direct advance, assumption removal/reverse implication, minimal counterexample, cross-campaign synthesis, or a new frontier. State the consequence if each succeeds, the strongest relevant prior art, the decisive obstruction, what evidence would change the choice, and a bounded cost. Rank by evidence-backed scientific upside and feasibility, not subjective numerical scores. A difficult foundational target may justify a small exploratory probe even if unlikely. Do not require all approaches to receive equal resources.
