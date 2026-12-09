@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "checks": 64,
+  "cases": 12,
+  "gamma": 0.015625,
+  "A": 3.141592653589793,
+  "smallGain": 0.9877281536969149,
+  "viableCaptureLower": 0.9757538523907325,
+  "viableFidelityLower": 0.9759008213092051,
+  "trueCaptureUpper": 0.03125,
+  "trueFidelityUpper": 0.265869140625,
+  "fidelityGap": 0.7100316806842051,
+  "maxBalance": 2.8044152070028083e-8,
+  "maxGramResidual": 4.676610382845295e-8,
+  "maxPortRatio": 0.9944126295313125,
+  "maxGrowthRatio": 0.9528455339204426,
+  "maxDuhamelResidual": 3.3449572732317176e-7,
+  "results": [
+    {
+      "T": 12,
+      "t0": 7,
+      "rate": 0.015625,
+      "portEnergy": 0.05041110248117348,
+      "normSquared": 1.0007876871613335
+    },
+    {
+      "T": 16,
+      "t0": 10,
+      "rate": 0.05,
+      "portEnergy": 0.03390411424562853,
+      "normSquared": 1.0016952241587145
+    },
+    {
+      "T": 20,
+      "t0": 13,
+      "rate": 0.1,
+      "portEnergy": 0.02635103557502484,
+      "normSquared": 1.0026351253996517
+    },
+    {
+      "T": 24,
+      "t0": 16,
+      "rate": 0.2,
+      "portEnergy": 0.022576603283126703,
+      "normSquared": 1.0045153487007774
+    },
+    {
+      "T": 28,
+      "t0": 19,
+      "rate": 0.015625,
+      "portEnergy": 0.016101112956660894,
+      "normSquared": 1.0002515801141147
+    },
+    {
+      "T": 32,
+      "t0": 22,
+      "rate": 0.05,
+      "portEnergy": 0.01395172343526725,
+      "normSquared": 1.00069758484157
+    },
+    {
+      "T": 36,
+      "t0": 25,
+      "rate": 0.1,
+      "portEnergy": 0.012591747056053008,
+      "normSquared": 1.001259170748962
+    },
+    {
+      "T": 40,
+      "t0": 28,
+      "rate": 0.2,
+      "portEnergy": 0.011897365957256012,
+      "normSquared": 1.0023794663405114
+    },
+    {
+      "T": 44,
+      "t0": 31,
+      "rate": 0.015625,
+      "portEnergy": 0.009423207271446857,
+      "normSquared": 1.0001472362353923
+    },
+    {
+      "T": 48,
+      "t0": 34,
+      "rate": 0.05,
+      "portEnergy": 0.008729548393622067,
+      "normSquared": 1.0004364742650942
+    },
+    {
+      "T": 52,
+      "t0": 37,
+      "rate": 0.1,
+      "portEnergy": 0.008255845946594386,
+      "normSquared": 1.0008255792148517
+    },
+    {
+      "T": 56,
+      "t0": 40,
+      "rate": 0.2,
+      "portEnergy": 0.008039658984360907,
+      "normSquared": 1.0016079244232075
+    }
+  ],
+  "scope": "finite spectral-grid RK4/trapezoid anti-damped idle propagation; analytical infinite-time result uses continuum observation, not finite-grid infinite-time simulation or independent proof"
+}
