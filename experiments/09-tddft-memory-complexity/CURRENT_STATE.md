@@ -1242,3 +1242,36 @@ Adjudicator qualifications, not new theorem defects: (i) in localized classical-
 # T54 — R2 adversarial review received, Phase 3/6
 2026-12-09 EST. Owner-relayed Gemini Phase 3 report (Pasted text(20261209-180628).txt, 97 lines). Scoped PASS of Lemma C and Appendix A subject to accepted exposition repairs and runtime certificate closure below. Pinned R2 retrieved and verified blob a195fe50f9af4902f3bcceb8f26773d4b2ebdd29 at 6c814847d74fc402da90b5acdd319551137257bf. No new fatal or material objections. Report reconstructs BCH through cubic, anchored weighted O(s^4) remainder, two-sided buffered scalarity, wrapped remainder estimate, variational u'=O(s^8), local coefficient transfer and W2/tail conclusion. Accept E8 (both buffer endpoints, local particle number and N11-N00 identity, Q(D-dI)Q); E9 (translation-zero projected cat, U>=Qfull and nominal length >=L on wrapped terms); E10 (bare current commutator support <=9 not <=6, exact real-current convention). For safe integrated repair use conservative dressed-current support <=18 through quadratic (9+10-1; two S1 commutators <=15), sufficient for L64 without sharper support assertions. Use large enough physical ring for two buffers and transfer, not all tiny L. Ensure local anchored terms explicitly number-preserving and complement-even, e.g. symmetrize each under occupation complement in the half-filled sector; Fourier projection preserves these symmetries for number-preserving operators (FUF=U+L-2N globally). Finite overlap counting may absorb multiple anchored terms into a constant; no exact numerical convergence radius claimed. Reviewer current sign is reversed: code t=n_(r+1)-n_r implements c_r^dag c_(r+1)-h.c. = -i j_r under E5 convention, not +i j_r; simultaneous sign reversal on bra/ket cancels exactly. E10 includes this correction. No reliance on reviewer informal hand path counts beyond checked integer certificate.
 Runtime obligation CLOSED: transcribed exact pinned Appendix A Python script into local sandbox, executed sparse_certificate(64), exit=0, 2.31 s wall, 120420 KiB peak RSS (117.6 MiB); all assertions passed. Support sizes [2,128,3906,75776], kinetic coefficients [0,2,0,-4]. For r=-4,...,4, all 18 current coefficient vectors match, s^0 coefficient 2 only at r=0 in each array, s^1 zero throughout, s^2 arrays a1=[0,0,-6,-4,0,-4,-6,0,0], a2=[0,0,-4,-8,20,-8,-4,0,0]. Normalization, eigenvector recursion, divisibility checks passed. This is runtime verification of finite coefficient certificate, not numerical proof of uniform analytic estimates. No VPS/new expense. Uniform second moment E[y^2]=4cos²q+O(s), joint W2 and p_low=o(V^-2) survive scoped review, conditional on integrated repairs. Cumulative 0 fatal, 1 material, 10 editorial, 11 accepted objections; 1 runtime obligation closed, 3/6 phases. Conditional S4/N2 provisional/M3 unchanged. No overall correctness, novelty or publication clearance. R2 immutable. Next human-relayed Phase 4 (Lemma D, Appendix B, Lemma E): positive Gram lower, limiting 5% certificate, exact-moment broadband near/far upper. No manuscript or submission.
+
+
+# T55 — R2 adversarial review received, Phase 4/6
+2026-12-09 EST. Owner-relayed Gemini Phase 4 report (Pasted text(20261209-181544).txt, 109 lines). Scoped PASS of Lemmas D,E and Appendix B; no new fatal/material objections. Raw report in owner chat. Accept E11 (fix a=gamma+1, k>=2 equispaced nodes, rename Appendix B square-root component q to q0); E12 (choose identical quadrature for q,-q using equality of exact measures, guaranteeing real symmetric PSD residue matrices in real gauge-free coordinates); E13 (V>11 signed-bin separation, derive reciprocal transform bound). Independently checked the Gram block perturbation and Vandermonde product estimate, central Taylor remainder including large |w|, signed-tail moment cancellation, far high-distance bound and low mass estimate. Use finite spectral multiplication operator T with unit constant vector e, m=<e,Te>, b=(I-ee*)Te and T_perp compressed to e-perp. Schur complement gives 1/G(w)=w-m-b*(w-T_perp)^(-1)b; ||b||²=Var(Y)<=5, |m|<=sqrt(5), so |1/G|<=|w|+sqrt(5)+5/delta for either half-plane without invoking a representation theorem. For central remainder, for bin width H and mean m_b put r=|w-m_b|, t=H/delta<=1/2. Exact Taylor remainder has magnitude <=(H/r)^(2k)/|w-y|; original measure term relative to |Im G_b| <=t^(2k)(1+t), since |w-y|<=r+H and |Im w|>=delta; compressed contribution bounded by t^(2k)(1+t)^3 via equal-mass coupling and |w-y|/|w-yhat|<=1+t. Thus 4.875*2^(-2k) bound valid. Far-region positivity and denominator estimate checked; central mass gives baseline, both low measures share p_low=o(V^-2). For gamma=1, eps=.05, B=100,k=5,n_x<=506d. No sharp coefficient or arbitrary-rational 5% claim.
+Runtime Appendix B obligation CLOSED by independent rational interval reconstruction in local Python, not recovery of missing original script. 200 closed subintervals, precision 10^-30 square root enclosure, all exact comparisons passed, minimum interval lower endpoint >0.0919549094262193 (first interval), error upper <0.0657588290755173, survival margin >0.0261960803507020. Certified >0.09067 and >0.09; wall time about 0.021 s. The following reproducible certificate records exact implementation (decimal display only for reporting):
+```python
+from fractions import Fraction as F
+from math import isqrt
+SCALE=10**30
+def lo(x):
+    assert x>=0
+    return F(isqrt(x.numerator*SCALE**2//x.denominator),SCALE)
+def hi(x):
+    return lo(x)+F(1,SCALE)
+x,a=F(3,2),F(11,10)
+B,S=2*x*a,x*x+a*a
+bounds=[]
+for i in range(200):
+    hl,hu=1+F(i,200),1+F(i+1,200)
+    Al,Au=x*x-a*a-4*hu*hu,x*x-a*a-4*hl*hl
+    Rl,Ru=lo(Au*Au+B*B),hi(Al*Al+B*B)
+    pl=lo((lo(Al*Al+B*B)+Al)/2)
+    pu=hi((hi(Au*Au+B*B)+Au)/2)
+    ql,qu=lo((Rl-Au)/2),hi((Ru-Al)/2)
+    Dl,Du=(x+pl)**2+(a+ql)**2,(x+pu)**2+(a+qu)**2
+    bounds.append(2*(a+ql)/(a*Du)-2/(lo(Dl)*lo(S)))
+err=F(1,20)*(1/a**2+1/(a*lo(S)))
+assert min(bounds)>F(9067,100000)
+assert err<F(6576,100000)
+assert min(bounds)>err
+print(float(min(bounds)),float(err),float(min(bounds)-err))
+```
+Here A<0, sqrt(A²+B²)+A increasing, sqrt(A²+B²)-A decreasing in A, all positive denominators enclosed. In addition, Phase 3 Appendix A script was actually rerun in current local Python session, all assertions passed, ~0.993 s, support sizes [2,128,3906,75776], all arrays exactly as T54; prior T54 performance telemetry not independently verified here. Both runtime obligations closed; Phase 4 report's carried-over Appendix A unchecked item superseded by this rerun. No VPS/new expense. Cumulative 0 fatal, 1 material, 13 editorial, 14 accepted objections, 2 runtime obligations closed, 4/6 phases. Conditional S4/N2 provisional/M3 unchanged. Frozen R2 not modified. Next Phase 5 (Sections 5 and 3): arbitrary complex rational Loewner/Cauchy rank lower bound, paired resonances, and failure-mode counterexample. Full correctness and originality still blocked; no manuscript/submission.
