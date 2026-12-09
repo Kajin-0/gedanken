@@ -1,0 +1,2 @@
+random parents 12 full Fock dim 256 defect sectors 180 moment matrices 144 embedding max error 0.0 ground energy max error 1.9095836023552692e-14 min gap 0.060534490520129935 min defect margin 0.3186880264814147 max normalized imag 6.204604207239032e-15 pair discrepancy 1.2409208414478063e-14 rotated discrepancy 7.114502547079162e-15
+rotation rational denominator 416241604 min onsite,x,y bond numerators [np.int64(96059601), np.int64(155247840), np.int64(148911840)] normalized [np.float64(0.23077847114965472), np.float64(0.37297530690853287), np.float64(0.35775337825192505)]
