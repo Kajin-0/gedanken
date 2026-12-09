@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "2e075ac697824b0a205b1540978139e6a50d49ab",
+      "observed_commit": "600c61bf4a5fda6b32c02c42abf09573dd19c2eb",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Original Gemini review continues in phases; R2 has NOT been reviewed or dispatched. Phase 2 preserved byte-exact and adjudicated; A–C core/constants supported, explicit Lipschitz moduli logged, R2 already fixes Fourier signs and compact spectral support. Phase 3 D/E pending. Consolidate remaining original-review objections before issuing next revision. No score promotion, publication NO-GO. 2e075ac697824b0a205b1540978139e6a50d49ab",
+      "next": "Original Gemini Phase 3 explicitly withdraws BOTH Phase 1 fatal D/E flags; verifies constrained closure, pointwise resources, compactness and finite-prefix upper convergence. Byte-exact report and adjudication pinned, simpler constant-phase tangent bound verified; R2 already covers memory reduction, detunings, Dyson tails and cell-control rounding. Phase 4 pending, R2 NOT reviewed or dispatched. Consolidate after original review completes. No score promotion, publication NO-GO. 600c61bf4a5fda6b32c02c42abf09573dd19c2eb",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
