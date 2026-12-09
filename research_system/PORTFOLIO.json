@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "a425a0b08c027d43e2bbe07bc2358e31e0d52cf4",
+      "observed_commit": "47a5ec93e4601af10e74bc0f4cebc00032b7e221",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A75: owner-mediated Gemini exact R3 re-review PASS, all major objections resolved, significance 8/10 reviewer rating. Four minor corrections applied to R4 (blob 434be2e856011f60342b6e5380408be53be02ad8); raw report byte-exact, R3 unchanged. Scoped correctness/verification PASS, not formal M5 or journal acceptance. Originality/achieved significance and final rendered audit outstanding; next bounded closest-priority reduction, not duplicate mathematical review. No automatic score promotion, freeze or submission. a425a0b08c027d43e2bbe07bc2358e31e0d52cf4",
+      "next": "A76 originality review PASS (Gemini no live sources, 6.5/10); bounded primary-source comparisons establish scoped N3, M4 and achieved S3 specialized theorem (not S4+ flagship). R5 exact source blob b1526fb8ed7933299e37b631001321b8d0acb40a, proof Abstract through Section8 unchanged, 16-page author-neutral PDF local rendered. No direct collision in inspected sources; no absolute priority, no freeze/submission. Recommend conclude bounded candidate and prioritize higher-upside campaigns unless owner chooses specialized publication; then final identity/venue/exact-manuscript audit. 47a5ec93e4601af10e74bc0f4cebc00032b7e221",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
