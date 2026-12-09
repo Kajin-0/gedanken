@@ -10957,6 +10957,52 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "finite-reference.quartic-stationary-lifetime",
+      "campaign": "finite-reference-detection",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "7195c66da215861850a028b4cc9320341b4fe765",
+        "path": "research_system/audits/REFERENCE_QUARTIC_LIFETIME_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For each fixed 0<a<1/2, an explicit fixed nondegenerate K+1-level reference and one repeated covariant binary instrument achieve B=1/2, eta>=1/2+a on every all-null history for Omega(K^4) trials; the specific family has Theta(K^4) lifetime. Universal O(K^2) conjecture false in stated model.",
+      "scope": "Signal gap Delta, W=K Delta, fresh independent |+> vs I/2, stationary disposable ancillary systems, fixed reference, no fresh asymmetry/postselection or growing retained memory. No universal quartic upper, arbitrary actual coherent histories, zero-miss or thermodynamic reset cost bound.",
+      "evidence": "Explicit four Kraus operators; exact null detailed balance and coherence Hellinger loss; polynomial stationary envelope gives weighted loss O(K^-4), C0=1-O(K^-2); matching upper only for this family. 240 direct Kraus steps and seven spectral estimates; primary 2006 and 2007 longevity papers inspected. Same-agent derivation, no independent review.",
+      "depends_on": [],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Physical superquadratic witness separates the universal width-lifetime conjecture from familiar quadratic diffusion; potentially important counterexample to historically stated generality question if priority and proof withstand scrutiny.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Explicit analytic construction and executed full-channel and spectral diagnostics; primary-source comparisons, no exhaustive priority or fresh hostile audit.",
+        "next_step": "Hostile reconstruction of fixed-shift instrument, exact stationarity and all-null lifetime; closest optimized reference/control priority comparison; independent verification before assessing universal quartic upper or publication.",
+        "blocker": "Independent/formal verification, full competing priority, physical control/reset constraints, and universal optimal exponent unknown.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Fresh hostile proof audit and closest priority",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -12915,6 +12961,18 @@
       "to": "finite-reference.width-lifetime-upper",
       "type": "restricts",
       "note": "Sharp narrow-span frontier improves exponential bound only for width <2Delta."
+    },
+    {
+      "from": "finite-reference.quartic-stationary-lifetime",
+      "to": "finite-reference.width-lifetime-upper",
+      "type": "restricts",
+      "note": "New quartic attainable lifetime excludes a universal quadratic upper; existing exponential upper remains consistent."
+    },
+    {
+      "from": "finite-reference.quartic-stationary-lifetime",
+      "to": "finite-reference.dyadic-relaxation-obstruction",
+      "type": "supports",
+      "note": "Actual fixed-width construction moves beyond earlier scalar relaxation obstruction; no claim it realizes that exponential witness."
     }
   ]
 }
