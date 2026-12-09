@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checks": 131226,
+  "stripSamples": 65536,
+  "stripACMass": 0.4444444731585374,
+  "stripAtomExact": 0.5555555555555556,
+  "maxMassResidual": 6.661338147750939e-16,
+  "maxCrossRatio": 0.9999999990275629,
+  "maxTailAtomResidualOverEta": 0.8726637745759547,
+  "maxTailACMassResidual": 2.8714092992210283e-8,
+  "revivalCases": 27,
+  "maxMomentResidual": 1.5292953013022964e-9,
+  "maxRevivalResidual": 2.0386844989950248e-10,
+  "minRevival": 0.24992656921671996,
+  "maxProjBound": 0.0414094858257344,
+  "pulseCases": 5,
+  "minPulseCapture": 0.24697244836214202,
+  "maxPulseBoundViolation": 0,
+  "scope": "finite midpoint/Simpson spectral quadrature, exact analytic boundary formulas and Legendre coefficient recurrences, RK4 finite spectral-grid swap; not certified quadrature, infinite hard-density construction or independent proof"
+}
