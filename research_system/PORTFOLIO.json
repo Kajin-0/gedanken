@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "fd2f2b04e9d1bd9da9a0b32ab945adc10e5c938c",
+      "observed_commit": "567c916f4cc24c95fde9d76a4fc3cfce060af950",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Original Gemini Phase 4 verifies F and representation claims, no fatal defect. Raw report byte-exact and adjudication pinned; R2 already addresses most omissions, finite-moment precision clarification logged. Phase 5 consolidated report pending. R2 NOT reviewed/dispatched; consolidate into R3 after original review complete. No score promotion, publication NO-GO. fd2f2b04e9d1bd9da9a0b32ab945adc10e5c938c",
+      "next": "A74 original five-phase Gemini review complete: MAJOR REVISION, conditional 7.5/10, both preliminary fatal flags withdrawn. R3 standalone manuscript (6565 words, exact blob 8389c88434e324a20f2c783c6f62011e1ed201b7) consolidates uniform Fourier convention, explicit Lipschitz/cutoff, simpler real-memory tangent, grid schedule, dovetailed searches and moment oracle. Phase5 raw and detailed adjudication pinned. R3 targeted review prepared, not dispatched; R2 unchanged/never reviewed. No score promotion, publication NO-GO. Next focused R3 review/repair, not rediscovery. 567c916f4cc24c95fde9d76a4fc3cfce060af950",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
