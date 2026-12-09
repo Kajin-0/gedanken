@@ -12,3 +12,7 @@ Candidate continuum matching logarithmic order for mean-energy-bounded one-parti
 
 ## 2026-12-09 — RPD-03
 Reconstructed RPD02 upper/lower; no fatal defect, M3 conservative. Derived entropy-tightness lemma via two-outcome nondestructive conditioning and lsc, applied to bandlimited coherent data to prove candidate F_cutoff=o(log^-1), strict separation from mean-energy candidate. Proof and scoped limitations in RPD03_CUTOFF_SEPARATION.md. New literature: arXiv:2604.18383 and Shirokov continuity/disturbance (abstracts). Full Marzlin PDF inaccessible. No independent audit, numerics, spending or manuscript. M3/N1, achieved unknown. Next quantitative cutoff rate or sharp falsifier, primary reduction.
+
+
+## 2026-12-09 — RPD-04
+New independent-of-coherent-entropy method: BDL known energy-modular norm bound, Gaussian endpoint on complementary real subspace, graph interpolation gives explicit uniform cutoff bound; split at K~log(1/p) and match RPD02 higher-moment lower. Candidate all s>0 Theta(log^-s), hard cutoff O(p^alpha) alpha<1/2. Scalar M3/N1 scoped S4 conditional, achieved unknown. Maxwell field-strength transfer sketch M2/N1 separately; full source and physical realizability unresolved. Proof and literature in RPD04_MOMENT_HIERARCHY.md. No independent review, tests, new spend or manuscript. Next hostile audit and closest-priority reduction rather than incremental scalar variants.
