@@ -12,3 +12,6 @@ Read RPD11_LOCALITY_STABILITY.md. Exact stationary-effect localization distance 
 
 ## RPD-12 constructive pivot
 Read RPD12_MAXWELL_CONSTITUTIVE_TRANSFER.md. New gauge-invariant compact two-Maxwell constitutive model, subluminal finite propagation; fixed homogeneous time delay yields exact local product-vacuum preservation and source-mode overlap approaching 1/2, conditional log^-s transfer law. Not exact swap or actual material detector. M3/N1 S2–S3 enabling, no independent audit. Next decisive test gauge-reduced CCR/scattering domain and dispersive microscopic/noise robustness; do not claim autonomous or final nonlinear readout closure. No routine norm variants or paper; RPD05 parked.
+
+## RPD-13 dispersive transfer
+Read RPD13_DISPERSIVE_TRANSFER.md. Conditional exact log exponent s+2r for fixed vacuum passive spectral transfer amplitude two-sided E^-r; r=1 temporal two-port example, not finite Maxwell material. High-frequency susceptibility or oscillator-strength integral does not imply this operator estimate without additional proof. Need microscopic gauge-invariant scattering smoothing with explicit resource bounds and vacuum/arrival window closure; otherwise pivot, no routine exponents. M3/N1 S2–S3 conditional, no independent audit, RPD05 parked, no spending.
