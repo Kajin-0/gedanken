@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "aea0c4d5c2e61f649705372bbcd63462fd1ec8a0",
+      "observed_commit": "8fedb5033e496d2706bf36add8770d02a828dccd",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T47 qualification: exact positive-measure counterexample shows weak semicircle plus exact M0/M1 and leading intensity dominance insufficient for broadband relative closeness (50% limiting error from O(V^-2) low mass). PROOF_BLIND_REVIEW.md assumptions-only brief archived, no reviewer launched. 1996 matrix H2 report partial text inspected, 2006 Markov full source unavailable; interrupted XXZ mirror access not durably verified. Gates unchanged, conditional S4/N2 provisional. Park routine discovery; fresh authorized reviewer or complete primary comparison, no manuscript.",
+      "next": "T48 review-ready: standalone REVIEW_PACKET_R1.md with complete bounded adversarial prompt and exact coefficient certificate, pinned blob 42df8fcdaddaa5a86acc322fe97884e63a3ebc46; human relay PREPARED only, no reviewer launched. Pérez Castillo full PDF durable mirror, rendered pp2-3 inspected: two-spinon Eq7 and first-frequency sum rule do not imply joint full-spectrum second-detuning-moment control. MTNS2006 matrix comparator remains inaccessible. Conditional S4, N2 provisional; correctness/verification/originality/significance blocked. Resume on revision-specific review report or substantive new primary evidence; no manuscript/submission.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
