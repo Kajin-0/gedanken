@@ -1,0 +1,58 @@
+# Adversarial Re-Review Report — Revision R3
+
+## 1. Verdict
+
+**PASS** *(subject only to optional minor editorial polish; no fatal or major mathematical defects remain).*
+
+Revision R3 resolves every mathematical defect and load-bearing omission identified in the Phase 5 report. All constants, sign conventions, nonlinear Lipschitz moduli, Banach–Saks trajectory-closure bounds, finite-grid error allocations, passivity bounds, and representation-separation schedules have been re-verified directly against the R3 text and hold as stated.
+
+---
+
+## 2. Remaining Mathematical Defects
+
+No fatal or major mathematical defects remain in R3. Four minor completeness/presentation notes merit brief attention during final copyediting (none invalidates a proof step):
+
+* **Section 1 (input type of $\Omega$):** $\Omega \ge \Vert{}J\Vert{}$ is introduced as a *"known finite norm bound,"* whereas Section 3 invokes a *"known rational upper bound for $\Omega$."* Specifying computable or rational $\Omega > 0$ in Section 1 (and explicitly noting $\Omega = 1$ uniformly for the $[-1,1]$ family in Section 8.3) keeps the input representation completely uniform.
+* **Section 6 (matrix-parameter box and forward-state truncation):** The finite box for the four real parameters of each $2\times 2$ Hermitian cell matrix ($[-\kappa_* - 1, \kappa_* + 1]^4$) and the Frobenius-to-operator rounding step ($\sqrt{6}\,\delta_{\text{param}} < b_m$) are left implicit, as is the trivial contraction bound $\vert{}M_{\text{true}}(T)\vert{} \ge \vert{}M_k(T)\vert{} - \Vert{}x - x_k\Vert{}$ when propagating finite-support norm approximants $x_k$ in the physical lower sequence.
+* **Section 8.2 (signed weak-(1,1) application):** The weak-type estimate is stated first for positive measures $\nu$ and then applied to the signed difference $f = u_{\text{ac},\eta} - u_{\text{ac},\eta'} \in L^1(\mathbb{R})$. Adding one phrase noting that the same constant $C_*$ holds for all real $f \in L^1(\mathbb{R})$ removes any ambiguity.
+* **Section 8.3 (explicit Lipschitz modulus for $w_\delta$):** Unlike $L_f^\delta, L_j^\delta$ in Section 3, the explicit Lipschitz constant on $\mathcal{D}_h$ for $w_\delta(z) = k(z)/\max(\vert{}1+ihz\vert{}^2,\delta^2)$ (bounded by $\frac{3}{\pi\delta^2} + \frac{1}{2\pi\delta^3}$) and the $L^2(I) \to L^1(I)$ factor $\sqrt{2\Omega}$ are left to Section 2's general remark on bounded compositions.
+
+
+
+---
+
+## 3. Resolution Status of Previous Material Objections
+
+| Previous Objection (Phase 5) | R3 Resolution & Verification | Status |
+| --- | --- | --- |
+| **Inner-product & $m(z)$ conventions; outgoing sum rule** *(Secs. 1–2)* | Conjugate-linearity in the first slot and $m(z)=\langle a,(J-z)^{-1}a\rangle$ are fixed explicitly. The Herglotz representing-measure argument (monotone convergence of $y\operatorname{Im}n(iy)\to 1$, uniform bound $\operatorname{Im}n \le 1/h$ forcing AC domination, and Plancherel) rigorously yields $\int_I k = 1 - A_\gamma$. | **Resolved** |
+| **Direct outgoing convergence** *(Sec. 2)* | The vague compactness sketch is replaced by $L^2(I)$ Fourier convergence $\to$ convergence in $w\,dE$-measure $\to$ uniform integrability / weak AC convergence $\to$ full-space strong convergence via norm saturation $\Vert{}g\Vert{}^2 = 1 - A_\gamma = \lim\Vert{}F_t\Vert{}^2$, followed by bounded-generator induction on $B_0^j a$. Both $\Vert{}F_t - g\Vert{}^2 \le 2\sqrt{\gamma}P_t$ and density of $\{J^\ell g\}$ check out exactly. | **Resolved** |
+| **Nemytskii $L^2$-continuity & compact spectral support** *(Secs. 2–3)* | Metric projection onto the convex disk $\mathcal{D}_h = \{\operatorname{Im}z \ge h\vert{}z\vert{}^2\}$ is 1-Lipschitz, $T_\delta(u) = u/\max(\vert{}u\vert{}^2,\delta^2)$ has global Lipschitz constant $1/\delta^2$ and supremum $1/\delta$, and the derived constants $L_f^\delta = \frac{3}{\pi\delta} + \frac{1}{4\pi\delta^2}$ and $L_j^\delta = \beta^{-1}(\frac{3}{\pi\delta} + \frac{1}{4\pi h\delta^2})$ are verified. All regularizations are restricted to $I = [-\Omega,\Omega]$ and zero-extended, making multiplication by $E^\ell$ bounded by $\Omega^\ell$ in $L^2(I)$. | **Resolved** |
+| **Fourier sign/conjugation mismatch & shift argument** *(Sec. 3)* | The Abel-average / norm-saturation derivation of $VP_{\text{ac}}a \leftrightarrow -\beta m\mathbf{1}_A$ is exact (with all signs verified). Both $\phi_{1,\ell}$ and $\phi_{2,\ell}$ now use the uniform negative-exponent convention $\int_I e^{-itE}E^\ell(\cdot)\,dE$ with no conjugation on $E^\ell j$. The shift pairing $\langle z_0(t+u-s),R(u)\rangle$ proves Eq. (1) cleanly for both $t=s$ and $s=0$. | **Resolved** |
+| **Memory-dimension reduction & local detunings** *(Secs. 1, 4)* | Section 1 explicitly permits all bounded measurable Hermitian controls on port plus receiver (including local detunings) and disclaims exchange-only hardware. Section 4 reduces arbitrary finite memory dimension to one mode via $r=\Vert{}M\Vert{}$, $rr' = -\operatorname{Re}(\overline{z}\alpha)$ (including on $\{r=0\}$), and the exact traceless skew-Hermitian generator $G = vu^*-uv^*-\langle u,v\rangle I_2$ with $\Vert{}G\Vert{}=\Vert{}w_0\Vert{}/\Vert{}y\Vert{}$. | **Resolved** |
+| **Constant-phase controller & $\Vert{}\widetilde{K}\Vert{}$ bound** *(Sec. 5)* | The under-specified 3-step phase ODE is replaced by constant-phase $\widetilde{M} = r$ using the jump-invariant isometry Eq. (2) and port-removed norm $\Vert{}y\Vert{}^2 = 1 - \Vert{}\widetilde{R}\Vert{}_{s,\perp}^2 \ge \Vert{}u_0\Vert{}^2 - \rho^2\varepsilon^2/d$. Both $r^2 \ge \lambda^2\vert{}M\vert{}^2 + 13d/16$ and the case split on $\Vert{}u_0\Vert{}^2 \lessgtr d/2$ verify $\Vert{}\widetilde{K}\Vert{} \le \frac{\rho(1+2b_*)}{\sqrt{1-2b_*^2}}\Vert{}K\Vert{} \le \rho(1+3b_*)\Vert{}K\Vert{} \le \frac{1+\rho}{2}\Vert{}K\Vert{}$ for $b_*=\rho\varepsilon/d \le 1/16$. | **Resolved** |
+| **Finite-grid tolerances, spatial cutoffs, $p=1$ closure & strict-slack lower sequence** *(Sec. 6)* | Gridding cell-average *matrices* rather than nodal primitives eliminates the $1/\Delta_m$ snapping penalty. All allocations ($\zeta/2$ control via Eq. (3), $\zeta/4$ adjoint Dyson tail for $N>d_m$ valid under both 0- and 1-based indexing, $\zeta/4$ toward-zero rounding $a_m\sqrt{2(N+1)}E_*V_*$, budget modulus $\omega_p$, preliminary cut $\kappa+3/4$, acceptance thresholds $e_m/4, e_m/2, 3e_m/4$, and $+e_m$ shift) verify exactly. Weak-limit feasibility, $p=1$ closure via $\kappa$-Lipschitz primitives, and strict-slack lower density via shrinking + averaging + rounding + zero-extension are complete. | **Resolved** |
+| **Finite-interval passivity & proof of $C(D(n)a)\to 0$** *(Sec. 7)* | Passivity is proved on $[0,T]$ with explicit coupling $K = i\begin{pmatrix}0&b\\-\bar b&0\end{pmatrix}$; Eq. (1) at $s=0$ yields the quantitative stopping bound $C(x_t)\le (2\sqrt\gamma P_t)^{1/2} + b_0(t)\to 0$; unit-vector normalization uses $\Vert{}D(t)a\Vert{}\ge e^{-\gamma t/2}$; $p<2$ converse is explicitly left open. | **Resolved** |
+| **Uniform separation schedule, Gram–Schmidt & $L^1$ reconstruction** *(Sec. 8.3)* | Restricted to centered boxcars with $0<\varepsilon\le 1/4$ (verifying $\vert{}m_\varepsilon - m_0\vert{}\le 2\lambda\sqrt\varepsilon$ and the absorption bound). The two-argument moment oracle $(d_0,k_0)$ and finite positive-definite Gram–Schmidt reconstruction resolve the previous index-consistency defect and cleanly frame the result as uniform separation. Direct monotone convergence of $w_\delta$ resolves the $L^1$ converse cleanly.
+
+ | **Resolved** |
+
+---
+
+## 4. Assessment of Newly Introduced Material (No New Fatal or Material Objections)
+
+Revision R3 introduces two substantial new proofs in Sections 8.1 and 8.2 (proving the full scope of Theorem 3) and rewrites the separation construction in Section 8.3. Line-by-line audit finds **no new fatal or material defects**:
+
+* **Section 8.1 (loss-rate invariance):** The Möbius map $n_{h'} = n_h/[1 - i(h'-h)n_h]$ satisfies $\operatorname{Re}(1 - i(h'-h)z) \ge \min(1, h'/h) = d'$ on $\mathcal{D}_h$, is $(d')^{-2}$-Lipschitz on $\mathcal{D}_h$, and fixes $0$, preserving effective $L^2(\mathbb{R})$ computability and yielding $A_{\gamma'} = \gamma'\Vert{}n_{h'}\Vert{}_2^2/(2\pi)$ cleanly.
+* **Section 8.2 (effective $L^1$ AC density implies $A_\gamma$):** The sign of $m_\nu(E+i\eta) = \pi(-\mathsf{H}u_\eta + i u_\eta)$ checks out identically on $\nu = \delta_0$; the Poisson tail bound $2\eta/(\pi d)$ is exact; the dovetailed open-cover singular splitting $\mu_s = \phi\mu_s + (1-\phi)\mu_s$ with off-$O_2$ kernel difference $\le (\eta+\eta')/d^2$ and residual weak-type bound $12C_*\varepsilon_s/b < v/3$ yields a genuinely uniform effective Cauchy modulus in measure for $m_+$ without computing singular carriers; and bounded convergence in measure plus $L^1$-clipping of $w$ computes $A_\gamma = 1 - \int_I w\vert{}c\vert{}^2$ rigorously. (The parenthetical Calderón–Zygmund upper bounds $32$ and $256$ also verify comfortably: $2\pi(32+1) \approx 207.3 < 256$.)
+* **Section 8.3 (two-argument moment oracle and finite Gram–Schmidt):** Because $\mu^{(i)} \ge \frac{1-\lambda}{2}dE$ on $[-1,1]$, every Hankel Gram matrix is strictly positive definite, all rational moments differ by at most $\lambda\varepsilon$ uniformly in $d_0 \ge 1$, and $\varepsilon = 2^{-2s-4}$ satisfies both the moment and absorption continuity schedules uniformly in the machine index $i$.
+
+
+
+---
+
+## 5. Updated Significance Assessment and Publication Recommendation
+
+* **Significance Rating:** **8 / 10** *(upgraded from 7.5 / 10 conditionally in Phase 5).*
+The repaired proofs—especially the direct norm-saturation scattering derivation in Sections 2–3, the elementary constant-phase port-removed closure in Section 5, the matrix-grid outer scheme in Section 6, and the self-contained effective Cauchy-in-measure proof of $w \mapsto A_\gamma$ in Section 8.2—substantially elevate the paper's technical clarity and reusability.
+* **Publication Recommendation:** **Accept for publication** (after removing provisional draft disclaimers and incorporating the four minor editorial clarifications in Section 2 above). The manuscript now presents a complete, self-contained, and rigorously verified theorem suite (Theorems 1–3) suitable for a leading venue in mathematical physics or mathematical control/computability theory (such as *Communications in Mathematical Physics*, *Annales Henri Poincaré*, or *SIAM Journal on Control and Optimization*).
