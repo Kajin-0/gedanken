@@ -46,14 +46,14 @@ def select_view(campaign, content, limit):
             if h:
                 headings.append((i, len(h.group(1))))
     matches = [(i, level) for i, level in headings if re.match(pattern, lines[i])]
-    if not matches:
+    if not matches or (direction == "first" and matches[0] != headings[0]):
         return "", 0, 0, "missing_checkpoint"
     start, level = matches[0 if direction == "first" else -1]
     end = next((i for i, d in headings if i > start and d <= level), len(lines))
     # Some prepend-style handoffs have an explicit previous-handoff marker.
     if direction == "first":
-        end = next((i for i in range(start + 1, end)
-                    if lines[i].strip().lower() == "## previous handoff"), end)
+        end = next((i for i, _ in headings if start < i < end
+                    and lines[i].strip().lower() == "## previous handoff"), end)
     view = "".join(lines[start:end])
     if len(view) > limit:
         return "", start + 1, end, "checkpoint_oversize"
@@ -99,6 +99,14 @@ if __name__ == "__main__":
         def test_rank_prepend(self):
             s = "# New\nlatest\n# Old\nolder\n"
             self.assertEqual(select_view("rank-boundary-realizability", s, 100)[0], "# New\nlatest\n")
+
+        def test_unrecognized_new_prepend(self):
+            s = "# New format\nnew\n# Live handoff A50\nold\n"
+            self.assertEqual(select_view("arithmetic-predictability", s, 100)[3], "missing_checkpoint")
+
+        def test_fenced_previous_marker(self):
+            s = "# Live handoff\n```\n## Previous handoff\n```\ncurrent\n"
+            self.assertEqual(select_view("quantum-thermalization", s, 100)[0], s)
 
         def test_unclosed_fence(self):
             self.assertEqual(select_view("tddft-memory", "# T29\n```\n", 100)[3], "unclosed_fence")
