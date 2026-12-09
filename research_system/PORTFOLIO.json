@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "a6ee59d7fe57bb18c2309a166f7f2c81eebbc493",
+      "observed_commit": "1adaad092f563bcd1ca9edeaecd862b4ac224183",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A62 direct scalar Abel norm saturation and integrable overlap derivative remove Kato–Rosenblum from flagship; effective outgoing/loss bound unchanged even stripped singular part. 12 actual local continuum quadrature cases, not certified. Seven-module proof dossier pinned and stale CURRENT_STATE refreshed. Conditional S4–S5/N2 unchanged, publication NO-GO pending independent/formal verification and specialized priority. Stop routine variants; next concrete defect or independent review. Proof 960946eb4405a50623d345faa33f7beceaffb06e.",
+      "next": "A63 removes positivity-a.e. density promise for scalar positive-loss computability; explicit L2 cross-density regularization error squared <=delta/pi, fixed-beta Hölder stability, gapped example with stripped atom6/7. A52 compact proof unchanged. Actual 8 local quadrature cases and 20k scalar checks, not independent proof. Conditional S4–S5/N2 unchanged, publication NO-GO; next concrete proof/priority defect or genuine independent/formal review. Proof 9d17d9d30244112c4be6bba12fba331361c3134c.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
