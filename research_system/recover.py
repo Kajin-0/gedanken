@@ -70,6 +70,9 @@ def main():
                     if disposition != "full":
                         print("PARTIAL ROUTING VIEW ONLY. Read the full relevant proof, dependencies, local rules and earlier context before research.")
                     print(view)
+                elif len(content) <= args.max_chars and disposition in {"missing_checkpoint", "unrecognized_trailing_section"}:
+                    print("Recovery view: FULL PINNED ENTRYPOINT (unrecognized layout; no latest-checkpoint inference)")
+                    print(content)
                 else:
                     print("ENTRYPOINT NOT PRINTED:", disposition, "; inspect pinned source via git show", sha + ":" + path)
                     failures += 1
