@@ -1,0 +1,4 @@
+sampled vector polynomial norming cases 192 max dense/grid ratio 1.0380279195615665 min M*min|node| 1.0
+quadratic recovery cases 96 max relative coefficient error 3.368239280628564e-16
+flat token QFI identities 8 pass
+UTC 2026-12-09T01:39:15.357188+00:00 NumPy 2.3.5
