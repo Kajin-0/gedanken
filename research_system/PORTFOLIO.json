@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "f770218a6687b7c1a863eae24dde1e48999e1272",
+      "observed_commit": "3850247b6f504890d83e1296f1baa987c70d7639",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T29 exact M0,M1 preservation for actual interacting chain via positive centroid compression + untapered retention: asymptotic coefficient bracket [128sqrt3 pi^4/(15 gamma²),1024pi^4/(45 gamma²)], not exact constrained threshold. Conditional exact M2 upper if target inverse mass reserve >= reference outside O(1) channels; uniform reserve unproved. 1200 synthetic and 20810 physical frequency checks, coarse target compression not V^-7. Next only new spectral redistribution/reserve leverage or independent proof/priority; otherwise park. No manuscript.",
+      "next": "T30 candidate uniform reserve proof: Var(lambda)=16 V² cos² q+g(q)+O(V^-1), g(pi/2)=34 from exact rational L64 local coefficient, transferred by new uniform spectral-flow Taylor lemma. Removes T29 M2 reserve condition; exact M0,M1,M2 O(d) upper for kappa>16 Lambda/gamma², not sharp constrained coefficient. Exact rational L16/32/64 and 14 Fourier checks, 90 separate physical probes. M3, audit new local Taylor dependency/priority or park; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
