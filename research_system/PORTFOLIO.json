@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "bbd2933e7ac34736bd2f1badd0f14574c9250869",
+      "observed_commit": "f127819512002e2925ef095ccd93a8f897318ecd",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T35 consolidated same-agent audit, new M3 rank-density lower at epsilon=eta V^-2: liminf r/d >= (2/pi) arccos sqrt(eta/[16(3-2sqrt2)]), eta in (0,2.745166); requires moments only through m4 and leading two-hop coefficient, no approximant passivity. Original strict-side Theta(d²)/Theta(d) retained; T34 linear lower scoped M4. 216 actual resolvent solves with corrected global norm; 5/12 full-rank positive numerical margins. XXZ and structured-feedback primary equation comparisons no direct collision; N2 provisional. Conditional S4 overall. Next only concrete resonance-scale fixed-relative-error breakthrough or park for independent/priority audit; no manuscript.",
+      "next": "T36 M3 candidate resonance-scale semicircle limit via filtered Taylor locality transfer; fixed-error rank-density lower without approximant passivity, at gamma=1 and 5% tolerance liminf r/d>=0.6599896, positive density sufficient below 9.4265%; earlier passive upper yields Theta(d) at fixed V. 864 defect moment checks, 192 graph resolvents, 160 full-ring Lanczos evaluations, large finite-size bias explicitly separated. Conditional S4, N2 provisional. Next hostile audit of filtered transfer and closest longitudinal Ising prior art, no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
