@@ -1,0 +1,9 @@
+m 3 mixed Coulomb energy derivative 0.00299550815786 32/64-node relative difference 4.44089e-16
+m 4 mixed Coulomb energy derivative 0.000493669755997 32/64-node relative difference 8.88178e-16
+m 5 mixed Coulomb energy derivative 9.34982398268e-05 32/64-node relative difference 1.77636e-15
+m 6 mixed Coulomb energy derivative 1.93347615749e-05 32/64-node relative difference 2.33147e-15
+m 7 mixed Coulomb energy derivative 4.24746330724e-06 32/64-node relative difference 2.9976e-15
+m 8 mixed Coulomb energy derivative 9.75129801989e-07 32/64-node relative difference 3.44169e-15
+m 9 mixed Coulomb energy derivative 2.31503067702e-07 32/64-node relative difference 4.10783e-15
+m 10 mixed Coulomb energy derivative 5.64278502543e-08 32/64-node relative difference 4.88498e-15
+cases 8 max relative difference 4.884981308350689e-15
