@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "windowCases": 150,
+  "dilationCases": 200,
+  "checks": 1150,
+  "maxCrossRatio": 0.03383377799173114,
+  "maxQuietRatio": 0.6140902836922615,
+  "maxFarRatio": 0.119311606389189,
+  "maxFourierNormRatio": 0.7115540890254107,
+  "maxDilationError": 6.206335383118183e-17,
+  "scope": "finite angular-frequency grid Gram diagnostics with exact unit-cell Fourier factors, finite cross-block Frobenius bound, elementary unitary damping-step checks; not infinite spectral construction or certified integration"
+}
