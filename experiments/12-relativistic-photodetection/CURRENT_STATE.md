@@ -3,3 +3,7 @@
 
 ## RPD-06 qualification-side dependency
 2026-12-09. New scoped Gaussian readout converse: exact global envelope G(p)=p+2t_p phi(t_p), local Gaussian Theta(p log(1/p)) for finite fixed spectral budgets, versus conditional unrestricted log^-s. Nonadaptive finite-output Gaussian characteristic-function class only; no adaptive theorem. See RPD06_GAUSSIAN_OBSTRUCTION.md. M3/N1, scoped S2–S3 potential, joint separation conditional S4; achieved unknown. Actual publisher HTML FJR and MN checked: tomography not sufficient for binary physical effects; Gaussian scalar POVMs asymptotically realizable but no finite resource rate. RPD05 packet unchanged and independent review pending; do not promote or expand without report/decisive objection.
+
+
+## RPD-07 dependency
+2026-12-09. Wigner-positive binary response converse (finite adaptive Gaussian protocols included under positive joint kernels): eta<=p[1+2 log(1/p)], matching local order p log(1/p). For compressed one-mode bounded symbol depth n=max(0,esssup(-g),esssup(g-1)), eta<=p+2(p+n)log[(1+2n)/(p+n)]. Target eta>=c L^-s requires liminf n L^s log L>=c/(2s). Fair-coin mixing robustness equivalent; no dynamic resource sufficiency. M3/N1, scoped S1–S2, joint separation conditional S4, achieved unknown. RPD05 exact review packet unchanged; independent review still pending. See RPD07_WIGNER_RESOURCE.md.

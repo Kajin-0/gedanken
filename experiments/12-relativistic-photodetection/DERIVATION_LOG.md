@@ -24,3 +24,7 @@ Reconstructed RPD04 both fields. Read exact BDL PDF p32 eq(9.7) and Longo–Mori
 
 ## 2026-12-09 — RPD-06
 Qualification-side physical architecture discriminator: derive exact Gaussian global ROC and local matching p log(1/p) order, independent of spectral moments; conditional separation from RPD05. Characteristic-function proof and source access in RPD06_GAUSSIAN_OBSTRUCTION.md. M3/N1 scoped S2–S3, joint S4 conditional, achieved unknown. FJR and MN full publisher HTML selected sections read; distinguish expectation tomography and single-shot effects, no resource closure. Gulla–Skaar/Marzlin full inaccessible. RPD05 frozen review revision unchanged; independent review still pending. No tests, spending, manuscript or reviewer launched.
+
+
+## 2026-12-09 — RPD-07
+Extend RPD06 converse to finite adaptive positive-kernel Gaussian protocols via occupied-mode compression and exponential vacuum radial distribution. Exact relaxation bound p[1+2log(1/p)], matching asymptotic order; derive worst binary Weyl-symbol depth/fair-coin robustness necessary bound for unrestricted hierarchy. Mari–Eisert arXiv:1208.3660v2 PDF p3 inspected, established positivity formalism. No exact relaxation attainability or resource sufficiency claimed. M3/N1 scoped S1–S2; achieved unknown; no independent reviewer, numerical tests, spending or manuscript. RPD05 review revision unchanged. Details in RPD07_WIGNER_RESOURCE.md.
