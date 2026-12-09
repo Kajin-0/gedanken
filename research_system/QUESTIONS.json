@@ -61,9 +61,10 @@
         "predictability.a17-unknown-localized-recovery",
         "predictability.a39-exact-recovery-computability-hierarchy",
         "predictability.a40-effective-deadline-obstruction",
-        "predictability.a41-direct-continuous-proof-prediction-complexity"
+        "predictability.a41-direct-continuous-proof-prediction-complexity",
+        "predictability.a42-integrated-resource-dual-classification"
       ],
-      "scope_note": "A41 standalone scalar proof compression removes historical BV/sampling dependencies, restricted weighted-prediction complexity; new proof M3 pending hostile audit. A39/A40 scoped M4, not independent/formal. Microscopic sharpness and comprehensive priority open."
+      "scope_note": "A41 scoped M4; A42 candidate exact global resource-dependent classification for 1<p<infinity. Microscopic sufficient condition/sharp Schatten existence, independent proof and comprehensive priority still open."
     },
     {
       "id": "Q-OPT-001",

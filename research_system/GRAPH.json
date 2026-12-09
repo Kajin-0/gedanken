@@ -10168,12 +10168,60 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Standalone scalar continuous-time recovery classification by weak compactness, radial repeated-path amplification, trajectory-controlled smoothing, and direct continuous spectral locality, avoiding sampling/BV and older singular-spectrum dependencies. Reconstructs A39/A40 exact hierarchy and fixed degree 0'' fidelity from published Olevskii theorem plus standard facts. The universal norm-convergent positive-frequency series property on valid computable positive capped arc densities is Pi2-complete, even with exact finite moments.",
       "scope": "Bounded cyclic scalar H, vacuum plus one excitation, local deterministic excitation-preserving control, finite memory, arbitrary finite duration and positive peak. Prediction complexity valid computable density name promise, not arbitrary analytic characterization. No general multicode, interacting, measurement-feedback or practical runtime result. Internal proof only.",
-      "evidence": "Direct weak compactness and radial saturation, integration-by-parts smoothing bound, Schwartz filter crossing, effective nested balls, regional moments, exact finite horizon net. Actual 24200 finite floating-point checks, source 1f8209f46c94609c0f2a220feff206522187b6c8, output a7474897ec805a2710eedd201cceada0cc0ab6ee. Primary Olevskii theorem and remark4.3 text checked (screenshots failed); Burgarth–Giovannetti pp1–2 screenshots passed, Colbrook spectral hierarchy distinguished. No independent verification or full priority clearance.",
+      "evidence": "Direct weak compactness and radial saturation, integration-by-parts smoothing bound, Schwartz filter crossing, effective nested balls, regional moments, exact finite horizon net. Actual 24200 finite floating-point checks, source 1f8209f46c94609c0f2a220feff206522187b6c8, output a7474897ec805a2710eedd201cceada0cc0ab6ee. Primary Olevskii theorem and remark4.3 text checked (screenshots failed); Burgarth–Giovannetti pp1–2 screenshots passed, Colbrook spectral hierarchy distinguished. No independent verification or full priority clearance. A42 scoped audit at adb1abed4f5db5399727d38a2e80cf927ca73fc9.",
       "depends_on": [],
       "significance": {
         "potential": 5,
         "achieved": null,
         "rationale": "Conditional S4–S5: self-contained scalar proof of exact operational noncomputability with fewer load-bearing dependencies and restricted effective weighted-prediction classification. Known mathematical ingredients and closely related prior, full priority pending.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete internal proof compression and actual finite diagnostics, primary prior comparison. New continuous route and prediction classification await hostile audit. A42 scoped same-model hostile reconstruction found no fatal defect, including radial saturation, complex-memory realization, convolution, continuous locality, effective switching and prediction criterion. Primary Olevskii 2002 and 2004 survey text rechecked; screenshot retrieval failed. General open-question status and priority not conclusively determined.",
+        "next_step": "Independent/formal audit and closest priority review; retain standalone scalar core.",
+        "blocker": "No independent/formal proof, comprehensive novelty clearance, explicit practical infinite witness or executed full search.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A41 and closest priority",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a42-integrated-resource-dual-classification",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "adb1abed4f5db5399727d38a2e80cf927ca73fc9",
+        "path": "experiments/06-arithmetic-physical-predictability/A42_RESOURCE_DEPENDENT_DUAL_CLASSIFICATION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For 1<p<infinity and conjugate q, late resource-dependent recoverable subspace A_p is orthogonal complement of closure of limits of BV sequences h_j with port residual E_j*h_j in ell^q. Hahn–Banach on bounded suffixes and ell^p coefficients yields limiting support dist(g,B_p) independent of every positive coefficient budget. Strict-oversampling interpolation, repeated paths and smoothing transfer exactly to continuous physical controls with any positive integrated p-cost and peak ceilings, one logical excitation and finite port. A_p increases with p, all atomic components recover, bounded AC erased for p<=2. Direct clock equivalence also holds for unbudgeted scalar A.",
+      "scope": "Bounded H, finite port, one logical excitation, vacuum-preserving deterministic local excitation-preserving control, arbitrary finite duration/memory. Positive fixed cost and peak ceilings. No p=1 claim, multi-code theorem, singular continuous classification, practical runtime or noise robustness.",
+      "evidence": "Discrete c0+ell^p Hahn–Banach dual; tail Holder/summation by parts; Schwartz interpolation cutoff bound and Lp-to-ell^p estimate; exact atomic smoothing and complex memory reconstruction. Actual 7525 finite diagnostics, source 76cfa57edac925b5e7ca1939d4d90a5a1de74afc, output fef5625b4bdf12d75eb076bbd6ceca07286c7f69. No simulation of infinite witness or independent verification. Standard mathematical tools and adjacent control prior distinguished, full priority pending.",
+      "depends_on": [
+        "predictability.a41-direct-continuous-proof-prediction-complexity"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: exact necessary/sufficient global resource-dependent classification for all 1<p<infinity with physical budget preservation; generalizes prior witness-specific critical exponent. Novelty and independent verification incomplete.",
         "assessed_on": "2026-12-08"
       },
       "assessment": {
@@ -10184,12 +10232,12 @@
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete internal proof compression and actual finite diagnostics, primary prior comparison. New continuous route and prediction classification await hostile audit.",
-        "next_step": "Hostile A41 reconstruction, especially radial saturation and convolution bounds; independent/formal audit and closest weighted prediction priority.",
-        "blocker": "No independent/formal proof, comprehensive novelty clearance, explicit practical infinite witness or executed full search.",
+        "basis": "Complete scoped derivation and executed finite diagnostics, related primary prior screened. Not independent/formal.",
+        "next_step": "Hostile A42 reconstruction, effective simultaneous superquadratic constraints and closest priority; keep scalar core compact.",
+        "blocker": "No independent verification, comprehensive novelty clearance, explicit practical witness or singular continuous classification.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Hostile A41 and closest priority",
+          "milestone": "Hostile A42 and joint resource/computability construction",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11976,6 +12024,24 @@
       "to": "predictability.a36-local-szego-microscopic-obstruction",
       "type": "generalizes",
       "note": "Restricted universal norm-series equivalence yields exact Pi2 classification, not a stronger microscopic obstruction."
+    },
+    {
+      "from": "predictability.a42-integrated-resource-dual-classification",
+      "to": "predictability.a41-direct-continuous-proof-prediction-complexity",
+      "type": "depends_on",
+      "note": "Uses A41 source realization and smoothing."
+    },
+    {
+      "from": "predictability.a42-integrated-resource-dual-classification",
+      "to": "predictability.a30-sharp-lp-control-resource-threshold",
+      "type": "generalizes",
+      "note": "Exact resource-dependent subspaces rather than one critical-exponent witness."
+    },
+    {
+      "from": "predictability.a42-integrated-resource-dual-classification",
+      "to": "predictability.a28-arbitrary-timing-bv-classification",
+      "type": "generalizes",
+      "note": "Adds integrated p-cost and direct continuous/grid transfer."
     }
   ]
 }
