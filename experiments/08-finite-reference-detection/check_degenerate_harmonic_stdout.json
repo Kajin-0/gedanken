@@ -1,0 +1,13 @@
+{
+  "random_physical_recovery_configurations": 480,
+  "zero_loss_cases": 48,
+  "max_raw_potential_drop": 0,
+  "max_negative_mass_loss": 0,
+  "max_positive_stability_violation": 0,
+  "max_raw_mass_error": 4.9960036108132044e-15,
+  "max_sampled_stability_ratio": 0.4876509525174883,
+  "flagged_counterexample_scalar_initial": 0.25,
+  "flagged_counterexample_scalar_final": 0,
+  "flagged_counterexample_operator_initial": 0,
+  "status": "PASS"
+}
