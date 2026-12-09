@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "exact_complex_identity_cases": 150,
+  "exact_damping_cases": 150,
+  "exact_target_multiplier_cases": 144,
+  "numerical_binomial_overlap_cases": 49,
+  "max_trace_to_entropy_bound_ratio": 0.7070655326600713,
+  "max_kl_to_bound_ratio": 0.4999666658306696,
+  "completed_utc": "2026-12-09T17:47:46.615661+00:00"
+}
