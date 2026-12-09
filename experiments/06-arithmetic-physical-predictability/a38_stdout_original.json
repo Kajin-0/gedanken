@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "checks": 22,
+  "stages": [
+    {
+      "stage": 1,
+      "m": 1,
+      "tolerance": 0.5,
+      "radius": 1.1644374353625934e-10,
+      "radiusExact": "2199560130559/18889465966662952943616",
+      "positivityK": "1073741824",
+      "normalizedSquaredErrorUpper": null,
+      "independentSquaredErrorUpper": 0.015630537867880486
+    },
+    {
+      "stage": 2,
+      "m": 2,
+      "tolerance": 0.25,
+      "radius": 1.7465140444976645e-11,
+      "radiusExact": "659814351155/37778931880549347753984",
+      "positivityK": "4294967296",
+      "normalizedSquaredErrorUpper": null,
+      "independentSquaredErrorUpper": 0.0039299837194877885
+    },
+    {
+      "stage": 3,
+      "m": 3,
+      "tolerance": 0.125,
+      "radius": 4.042988166473316e-12,
+      "radiusExact": "305479548999/75557863743506509463552",
+      "positivityK": "8589934592",
+      "normalizedSquaredErrorUpper": null,
+      "independentSquaredErrorUpper": 0.0010317433978091087
+    },
+    {
+      "stage": 4,
+      "m": 4,
+      "tolerance": 0.0625,
+      "radius": 9.632033732696752e-13,
+      "radiusExact": "2474438033695/2568967366980154159005696",
+      "positivityK": "17179869184",
+      "normalizedSquaredErrorUpper": null,
+      "independentSquaredErrorUpper": 0.0003438222468487122
+    }
+  ],
+  "scope": "exact rational Fourier moment and nested certificate checks on a synthetic finite-stage center; not execution of unbounded dense search or construction of the limiting density"
+}
