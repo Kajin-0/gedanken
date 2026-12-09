@@ -41,7 +41,7 @@
         {
           "id": "Q-PRED-001-O1",
           "statement": "Audit computable recovery and undecidability reduction",
-          "status": "open"
+          "status": "checked"
         },
         {
           "id": "Q-PRED-001-O2",
@@ -51,15 +51,17 @@
         {
           "id": "Q-PRED-001-O3",
           "statement": "Determine physical and prior-art boundary",
-          "status": "open"
+          "status": "partial"
         }
       ],
       "claim_ids": [
         "predictability.a38-computable-recovery-undecidability",
         "predictability.a36-local-szego-microscopic-obstruction",
-        "predictability.a17-unknown-localized-recovery"
+        "predictability.a17-unknown-localized-recovery",
+        "predictability.a39-exact-recovery-computability-hierarchy",
+        "predictability.a40-effective-deadline-obstruction"
       ],
-      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+      "scope_note": "A40 scoped same-model recovery/computability audit passes (not independent/formal); closest Colbrook spectral-type hierarchy and digitized control comparisons documented; microscopic sharpness and comprehensive novelty/physical boundary open. Live handoff prevails."
     },
     {
       "id": "Q-OPT-001",

@@ -10053,7 +10053,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "On valid L1-computable bounded positive full-band density names, full recovery is Pi2-complete even binary promise, binary erasure Sigma2-complete, unrestricted erasure Pi3-complete and positive recoverable mass Sigma3-complete. Sharp rational mass threshold classes and uniform 0-double-jump computability upper. A single computable pure AC Jacobi H has limiting Bell fidelity of exact Turing degree 0-double-jump via base-4 spectral mass encoding of INF. All reductions can preserve exact finite moments.",
       "scope": "Promised valid computable L1 names; no complexity claim for deciding validity. Bounded cyclic scalar H, boundary qubit, excitation-preserving vacuum-fixing deterministic controls, arbitrary timing and fixed positive peak, unlimited finite duration/memory. No hypercomputation, finite-dimensional undecidability, runtime bound or practical witness.",
-      "evidence": "Finite strict rational witness quantifiers, event-triggered nested-ball switch, affine open-interval gluing with exact local moments, base-4 separated digits. Actual 303104 exact integer checks, source 4e08fa122f66478684fc68bf2fd3a40410610bf5, output f1465bcf3fd0cdcffc04df77421a5a415c5d78fd. Mock event scheduling and digit decoding only. Primary 2020 digitized-control undecidability article HTML examined, not full priority clearance; independent proof pending.",
+      "evidence": "Finite strict rational witness quantifiers, event-triggered nested-ball switch, affine open-interval gluing with exact local moments, base-4 separated digits. Actual 303104 exact integer checks, source 4e08fa122f66478684fc68bf2fd3a40410610bf5, output f1465bcf3fd0cdcffc04df77421a5a415c5d78fd. Mock event scheduling and digit decoding only. Primary 2020 digitized-control undecidability article HTML examined, not full priority clearance; independent proof pending. A40 scoped dependency and hostile proof reconstruction at 6fd487019819821f9cc5750a5738ddfe4a4dcda4.",
       "depends_on": [
         "predictability.a38-computable-recovery-undecidability",
         "predictability.a34-spectral-locality-calibrated-fidelity",
@@ -10069,18 +10069,69 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 4,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped analytic proof with actual finite diagnostic receipt and closest adjacent primary control article reviewed. No independent verification or complete priority audit.",
-        "next_step": "Hostile A39 reconstruction; closest-priority comparison of physical computability hierarchies and unified scientific synthesis; evaluate paper-worthiness.",
-        "blocker": "No explicit practical spectral witness or full search execution; independent proof, novelty clearance and full microscopic sharpness pending.",
+        "basis": "Scoped analytic proof with actual finite diagnostic receipt and closest adjacent primary control article reviewed. No independent verification or complete priority audit. A40 scoped same-model hostile reconstruction of core A26 scalar/Gram, A27/A28/A30 peak, A34 open locality, A38 effective construction and A39 quantifier/gluing/digit reduction found no fatal defect. Closest Colbrook CMP2021 Theorem 3.2 and sec5.2 compared; two-limit and INF spectral techniques are known, distinct observable on fixed pure AC class. Independent verification and full priority unresolved.",
+        "next_step": "Compress core proof; independent/formal check and closest infinite-dimensional control/prediction priority comparison.",
+        "blocker": "No independent/formal proof, comprehensive priority clearance or practical explicit recovery witness; unrelated broad A26 ancestry not fully audited.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile A39 reconstruction and priority review",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a40-effective-deadline-obstruction",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "6fd487019819821f9cc5750a5738ddfe4a4dcda4",
+        "path": "experiments/06-arithmetic-physical-predictability/A40_EFFECTIVE_DEADLINES_AND_CONSOLIDATION_AUDIT.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Finite-duration peak-bounded boundary-qubit optimal fidelity is uniformly computable solely from valid computable Jacobi coefficient names and known operator-norm bound. All A39 Pi2/Pi3 completeness classifications extend to coefficient-only inputs. Two successive effective limits suffice and one computable limit cannot yield the fixed H_* fidelity of degree 0''. For every computable t_n->infty and finite duration/peak schedule, liminf F_H*(t_n,T_n,kappa_n)<F_* despite limsup<=F_*; 0' schedule suffices, fixed-accuracy nonuniform schedules exist but no uniform vanishing-error schedule.",
+      "scope": "Bounded Jacobi, vacuum+boundary excitation qubit, deterministic local excitation-preserving Hamiltonians, arbitrary finite memories compressed to one, known norm bound. Hardness fixed pure AC full band and optional exact finite calibration. No practical complexity guarantee, unrestricted many-body theorem, universal gap, or hypercomputation.",
+      "evidence": "Uniform first-order cell averaging M0²Th, feasible finite rational control net T delta, certified banded exponential Taylor arithmetic, degree 0'' and Cauchy limit argument. A39 scoped core audit; closest Colbrook spectral decomposition/INF proof compared. Actual 19692 finite floating-point averaging/net diagnostics, source 713129b3c8cd8da48500afa707d91376d0b16cb4, output 1d0d8394dc49f8016f850244f5fe68f4e17b910a. No general optimizer execution or infinite chain simulation.",
+      "depends_on": [
+        "predictability.a39-exact-recovery-computability-hierarchy",
+        "predictability.a32-exact-convex-physical-recovery",
+        "predictability.a28-arbitrary-timing-bv-classification",
+        "predictability.a30-sharp-lp-control-resource-threshold"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S4: removes spectral-density input requirement and yields operational two-limit sharpness and no computable finite deadline convergence for one fixed pure AC chain. Standard numerical and recursion theory ingredients and SCI prior distinguished; priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped analytic derivation and actual finite diagnostic receipt, primary closest spectral computation proof comparison. No independent proof or full priority audit.",
+        "next_step": "Hostile A40 reconstruction; compress unified core and perform closest-priority/independent or formal audit before submission decision.",
+        "blocker": "No practical full spectral search or implemented finite global solver, independent/formal proof or comprehensive novelty clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A40 and unified proof compression",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11831,6 +11882,24 @@
       "to": "predictability.a35-measurable-nonlocality-topology-reversal",
       "type": "depends_on",
       "note": "Exact moment-fiber density and avoidance of false measurable locality."
+    },
+    {
+      "from": "predictability.a40-effective-deadline-obstruction",
+      "to": "predictability.a39-exact-recovery-computability-hierarchy",
+      "type": "generalizes",
+      "note": "Coefficient-only complexity and effective deadline obstruction."
+    },
+    {
+      "from": "predictability.a40-effective-deadline-obstruction",
+      "to": "predictability.a32-exact-convex-physical-recovery",
+      "type": "depends_on",
+      "note": "One-memory compression for fixed peak and duration makes finite control net sufficient."
+    },
+    {
+      "from": "predictability.a40-effective-deadline-obstruction",
+      "to": "predictability.a30-sharp-lp-control-resource-threshold",
+      "type": "depends_on",
+      "note": "Any positive peak cap attains the same unlimited-duration asymptotic fidelity."
     }
   ]
 }
