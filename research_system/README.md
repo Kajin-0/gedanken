@@ -1,7 +1,9 @@
-# Gedanken research operating system — v2
+# Gedanken research operating system — v3
 2026-12-07. Default: one agent, zero additional spend, Git + Markdown + JSON. No daemon, paid API, orchestration service or mandatory second model. Existing scientific files and publication freezes are preserved. The initial index is intentionally small; expand only as research requires.
 
 ## Autonomous entrypoint
+
+[CONVERGENCE.md](CONVERGENCE.md) adds question-centered research, anti-circularity, scientific compression and adversarial novelty reduction. [QUESTIONS.json](QUESTIONS.json) is the initial prospective question map. Run `python3 research_system/convergence.py` for dependency-aware proof and novelty queues and explicit missing-index coverage. `compile_graph.py` combines explicit pinned local fragments per [CLAIM_FRAGMENT.md](CLAIM_FRAGMENT.md), without replacing the existing authoritative snapshot.
 
 **Historical research:** Consult [the dated cross-repository significance review](HISTORICAL_SIGNIFICANCE_REVIEW_2026-12-08.md) during frontier selection and synthesis; the local campaign registry does not include the whole historical portfolio. Candidate significance is conditional, not established. Preserve all source-repository freezes.
 Read [AUTONOMY.md](AUTONOMY.md) for the discovery-first decision policy and bounded autonomous loop. Run `python3 research_system/recover.py` from a local clone for live branch routing; `--campaign ID` retrieves the selected pinned entrypoint. If the script cannot recover an entrypoint, use direct branch-pinned reads. It is not a scheduler or a proof checker. Existing science and freezes are unchanged.

@@ -7,7 +7,7 @@ from assessment import validate_assessment
 
 ROOT = Path(__file__).resolve().parent
 SHA = re.compile(r"[0-9a-f]{40}")
-EDGE_TYPES = {"implies", "contradicts", "generalizes", "depends_on", "restricts", "reproduces", "analogizes", "suggests"}
+EDGE_TYPES = {"implies", "contradicts", "generalizes", "depends_on", "restricts", "reproduces", "analogizes", "suggests", "supports"}
 
 def require(condition, message):
     if not condition:

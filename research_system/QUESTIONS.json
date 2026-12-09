@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-08",
+  "questions": [
+    {
+      "id": "Q-RANK-001",
+      "campaign": "rank-boundary-realizability",
+      "target": "Classify achievable and converse coherent-to-quadratic-Poisson conversion rates under explicit quantum reference resources.",
+      "potential": 5,
+      "status": "open",
+      "obligations": [
+        {
+          "id": "Q-RANK-001-O1",
+          "statement": "Audit universal non-SOS sharp rate and assumptions",
+          "status": "open"
+        },
+        {
+          "id": "Q-RANK-001-O2",
+          "statement": "Determine phase-reference resource tradeoff with matching bounds",
+          "status": "open"
+        },
+        {
+          "id": "Q-RANK-001-O3",
+          "statement": "Compare nearest quantum experiment conversion results at proof level",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [
+        "rank-boundary.universal-coherent-sharp-rate",
+        "rank-boundary.finite-moving-support-eb-separation"
+      ],
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+    },
+    {
+      "id": "Q-PRED-001",
+      "campaign": "arithmetic-predictability",
+      "target": "Characterize operational late recovery of bounded cyclic chains, including computability and physically constrained spectral classes.",
+      "potential": 5,
+      "status": "open",
+      "obligations": [
+        {
+          "id": "Q-PRED-001-O1",
+          "statement": "Audit computable recovery and undecidability reduction",
+          "status": "open"
+        },
+        {
+          "id": "Q-PRED-001-O2",
+          "statement": "Identify sharp microscopic recovery/erasure criterion or impossibility",
+          "status": "open"
+        },
+        {
+          "id": "Q-PRED-001-O3",
+          "statement": "Determine physical and prior-art boundary",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [
+        "predictability.a38-computable-recovery-undecidability",
+        "predictability.a36-local-szego-microscopic-obstruction",
+        "predictability.a17-unknown-localized-recovery"
+      ],
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+    },
+    {
+      "id": "Q-OPT-001",
+      "campaign": "arithmetic-spectra",
+      "target": "Determine operational breakdown of harmonic optical theories under microscopic saturation, correlated noise and explicit receiver resources.",
+      "potential": 5,
+      "status": "open",
+      "obligations": [
+        {
+          "id": "Q-OPT-001-O1",
+          "statement": "Identify common dimensionless controls",
+          "status": "open"
+        },
+        {
+          "id": "Q-OPT-001-O2",
+          "statement": "Match achievable and converse bounds with receiver bandwidth/mode costs",
+          "status": "open"
+        },
+        {
+          "id": "Q-OPT-001-O3",
+          "statement": "Close microscopic assumptions and nearest prior art",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [],
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+    },
+    {
+      "id": "Q-TDDFT-001",
+      "campaign": "tddft-memory",
+      "target": "Determine minimal dynamical memory dimension at finite physical response error for realizable interacting density models.",
+      "potential": 5,
+      "status": "open",
+      "obligations": [
+        {
+          "id": "Q-TDDFT-001-O1",
+          "statement": "Noncollapsing spectral band and physically observable error",
+          "status": "open"
+        },
+        {
+          "id": "Q-TDDFT-001-O2",
+          "statement": "Matching constructive upper and lower bounds under stated passivity/stability",
+          "status": "open"
+        },
+        {
+          "id": "Q-TDDFT-001-O3",
+          "statement": "Compare realization theory and exact-reference TDDFT prior art",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [],
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+    },
+    {
+      "id": "Q-REF-001",
+      "campaign": "finite-reference-detection",
+      "target": "Determine sharp lifetime of a finite quantum time reference under operational detection and reuse constraints.",
+      "potential": 4,
+      "status": "open",
+      "obligations": [
+        {
+          "id": "Q-REF-001-O1",
+          "statement": "Match general width upper and lower scaling or prove separation",
+          "status": "open"
+        },
+        {
+          "id": "Q-REF-001-O2",
+          "statement": "Account for degeneracies, consumption, adaptive protocol and retained modes",
+          "status": "open"
+        },
+        {
+          "id": "Q-REF-001-O3",
+          "statement": "Audit prior resource-theoretic results",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [],
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+    },
+    {
+      "id": "Q-THERM-001",
+      "campaign": "quantum-thermalization",
+      "target": "Identify operational irreversibility constraints surviving interacting open-system dynamics.",
+      "potential": 4,
+      "status": "open",
+      "obligations": [
+        {
+          "id": "Q-THERM-001-O1",
+          "statement": "Derive or falsify a nontrivial interacting-system bound",
+          "status": "open"
+        },
+        {
+          "id": "Q-THERM-001-O2",
+          "statement": "Distinguish finite-time protection from ETH and thermodynamic claims",
+          "status": "open"
+        },
+        {
+          "id": "Q-THERM-001-O3",
+          "statement": "Audit nearest prior art or park",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [],
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+    },
+    {
+      "id": "Q-FLUX-001",
+      "campaign": "photon-flux",
+      "target": "Determine physically realizable single-photon directional fluxoid storage with bounded dark-switching and reset costs.",
+      "potential": 4,
+      "status": "open",
+      "obligations": [
+        {
+          "id": "Q-FLUX-001-O1",
+          "statement": "Exact time-dependent escape and damping model",
+          "status": "open"
+        },
+        {
+          "id": "Q-FLUX-001-O2",
+          "statement": "Quantitative capture/dark/reset feasibility",
+          "status": "open"
+        },
+        {
+          "id": "Q-FLUX-001-O3",
+          "statement": "Pass local novelty gates or establish no-go",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [],
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+    },
+    {
+      "id": "Q-MELT-001",
+      "campaign": "melting",
+      "target": "Determine microscopic identifiability and computability of equilibrium solid-liquid transition temperatures.",
+      "potential": 5,
+      "status": "parked",
+      "obligations": [
+        {
+          "id": "Q-MELT-001-O1",
+          "statement": "Qualifying continuum ordered-phase/coexistence evidence or concrete reopening leverage",
+          "status": "open"
+        },
+        {
+          "id": "Q-MELT-001-O2",
+          "statement": "Physically justified phase recognition and error bound",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [],
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+    }
+  ]
+}
