@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "campaign": "arithmetic-predictability",
+  "source_commit": "b435aa0026df54459de32e179e29586bf8785d96",
+  "claims": [
+    {
+      "id": "predictability.a47-effective-quiet-cut-regularization",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "b435aa0026df54459de32e179e29586bf8785d96",
+        "path": "experiments/06-arithmetic-physical-predictability/A47_EFFECTIVE_QUIET_CUT_REGULARIZATION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Positive port excitation loss and effective integrable tail-return kernel plus effective square-integrable initial forcing imply a uniform finite recovery horizon and computable fixed-delay unlimited capture under finite computable peak and optional integrated budget. Includes rank-one port loss with exactly lossless homogeneous half-line bulk.",
+      "scope": "Bounded J, finite port, positive block-diagonal fixed loss D_P>=gamma P, ideal memory, deterministic local excitation-preserving recovery, prefix-closed constraints; analytic cutoff arbitrary finite protocols, finite-horizon computability explicitly scalar Jacobi. Not arbitrary localized loss or the A43 hard chain.",
+      "evidence": "Quiet stopping time from forward/reverse dissipative budgets, Duhamel double integral and Young bounds, effective homogeneous semicircle kernel and Plancherel forcing tail. 940 actual finite floating-point and semicircle checks, a47_verify.js and a47_stdout.json; not independent or infinite optimization.",
+      "depends_on": [
+        "predictability.a44-loss-regularization-effective-cutoff",
+        "predictability.a40-effective-deadline-obstruction"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Conditional S3 standalone, qualitatively new effective horizon for lossless bulk; S4 combined computability/physical regularization. Priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped derivation and executed diagnostics; standard kernel methods and adjacent statement-level literature, no independent verification.",
+        "next_step": "Hostile A47, effective Hankel criterion or hard-chain regularization if tractable; otherwise consolidate central proof/priority.",
+        "blocker": "Hard-chain localized-loss computability and general effective memory criterion not shown; independent and comprehensive priority audit outstanding.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Consolidated central proof and priority assessment",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "from": "predictability.a47-effective-quiet-cut-regularization",
+      "to": "predictability.a44-loss-regularization-effective-cutoff",
+      "type": "generalizes",
+      "note": "Different sufficient effective horizon with only port loss and integrable return memory; not extension to every nonuniform profile."
+    },
+    {
+      "from": "predictability.a47-effective-quiet-cut-regularization",
+      "to": "predictability.a40-effective-deadline-obstruction",
+      "type": "depends_on",
+      "note": "Finite-horizon computability from microscopic coefficient input."
+    },
+    {
+      "from": "predictability.a47-effective-quiet-cut-regularization",
+      "to": "predictability.a46-interior-separator-damped-tail",
+      "type": "generalizes",
+      "note": "Addresses distinct unresolved fixed-delay computability in special localized-loss regime, not full A46 scope."
+    }
+  ]
+}
