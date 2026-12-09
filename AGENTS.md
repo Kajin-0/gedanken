@@ -8,6 +8,8 @@ Read [research_system/DIRECTOR.md](research_system/DIRECTOR.md) for role-aware c
 
 ## Default mission — autonomous scientific discovery
 
+**Review-driven graduation (2026-12-09):** Follow [research_system/REVIEW_HANDOFF.md](research_system/REVIEW_HANDOFF.md) when a converged candidate needs adversarial review. An unresolved publication gate must produce an actionable deliverable or precise impossibility record, not a repeated request for permission to review. Prefer a self-contained provisional paper and copy-ready reviewer prompt; if manuscript construction is locally prohibited or premature, deliver a standalone proof/claim packet instead. Return reviews into the campaign's repair-and-retest loop. Review-ready is not publication-ready. No agent launches, new spending, external sharing or submission are authorized merely by this rule.
+
 **Research OS v4:** Read [QUALIFICATION.md](research_system/QUALIFICATION.md) alongside CONVERGENCE before selecting work. At material high-significance candidate checkpoints apply graduation, minimal-core, qualification and manuscript gates. Director remains process-only; no campaign modifications from that role. Existing local restrictions and owner permissions prevail.
 
 **Research OS v3:** Read [CONVERGENCE.md](research_system/CONVERGENCE.md) and [QUESTIONS.json](research_system/QUESTIONS.json) alongside the existing autonomy and assessment rules. Use the dependency and novelty queues for evidence-backed frontier selection; central questions guide research, not theorem quotas.
