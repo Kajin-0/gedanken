@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": 7525,
+  "dualCases": 500,
+  "maxDualRatio": 0.05166896918801173,
+  "maxIdentityError": 1.4432899320127035e-15,
+  "maxRepeatRelativeError": 4.440892098500626e-16,
+  "maxKernelCrossingRatio": 1.0000000000000007,
+  "scope": "finite real summation-by-parts, repetition cost, and surrogate exponential kernel crossing diagnostics; not a proof or spectral witness simulation"
+}
