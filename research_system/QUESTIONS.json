@@ -143,7 +143,8 @@
         {
           "id": "Q-REF-001-O1",
           "statement": "Match general width upper and lower scaling or prove separation",
-          "status": "open"
+          "status": "partial",
+          "evidence": "Physical quartic lower candidate (M3): 7195c66da215861850a028b4cc9320341b4fe765:research_system/audits/REFERENCE_QUARTIC_LIFETIME_2026-12-08.md. Universal quadratic conjecture fails in stated model if derivation withstands audit; optimal upper unresolved."
         },
         {
           "id": "Q-REF-001-O2",
@@ -160,9 +161,10 @@
       "claim_ids": [
         "finite-reference.width-lifetime-upper",
         "finite-reference.narrow-span-optimal-lifetime",
-        "finite-reference.dyadic-relaxation-obstruction"
+        "finite-reference.dyadic-relaxation-obstruction",
+        "finite-reference.quartic-stationary-lifetime"
       ],
-      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail. Existing exponential upper and narrow-span optimum indexed. Exponential second-moment relaxation witness at b6dbdec88316793874d212f2cdb5c12d80e0b91c rules out this scalar relaxation alone; exact integer-ladder reduction and log(K+1) initial asymmetry budget. O1 open, no polynomial or superquadratic physical witness. Stop routine second-moment variants; seek higher-order causal constraint or uniform entropy dissipation only with concrete leverage."
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail. Existing exponential upper and narrow-span optimum indexed. Exponential second-moment relaxation witness at b6dbdec88316793874d212f2cdb5c12d80e0b91c rules out this scalar relaxation alone; exact integer-ladder reduction and log(K+1) initial asymmetry budget. O1 open, no polynomial or superquadratic physical witness. Stop routine second-moment variants; seek higher-order causal constraint or uniform entropy dissipation only with concrete leverage. New S5 potential M3/N2 physical quartic construction at 7195c66da215861850a028b4cc9320341b4fe765, fixed nondegenerate memory, no extra coherence; O1 separation candidate, upper open. Prioritize hostile reconstruction and closest optimization prior, not peripheral variants."
     },
     {
       "id": "Q-THERM-001",
