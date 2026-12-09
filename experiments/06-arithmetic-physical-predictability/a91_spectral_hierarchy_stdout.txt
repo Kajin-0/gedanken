@@ -1,0 +1,11 @@
+chern 1 -1.0 1.0
+chern 3 -9.000000000000002 9.000000000000002
+chern 5 -25.000000000000007 25.000000000000007
+dimension 4096 ground -2.4035096527511133 expected -2.403509652751103 gap 1.0041147866516946 bound 1.0041147866516846
+moments 1 removal matrix 12 max_rel_offdiag 0.0 max_rel_difference 2.8863110144847505e-16
+moments 1 addition matrix 12 max_rel_offdiag 0.0 max_rel_difference 2.981962688251922e-16
+moments 2 removal matrix 66 max_rel_offdiag 0.0 max_rel_difference 1.8606014857903536e-16
+moments 2 addition matrix 66 max_rel_offdiag 0.0 max_rel_difference 1.8380960215370295e-16
+moments 3 removal matrix 220 max_rel_offdiag 0.40333364136797967 max_rel_difference 0.5574797457376385
+moments 3 addition matrix 220 max_rel_offdiag 0.40333364136797967 max_rel_difference 0.5574797457376385
+moment_matrices 30 low_order_max_offdiag 0.0 low_order_max_diff 2.981962688251922e-16
