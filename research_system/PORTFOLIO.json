@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "e9c43292502eaa4532395c8293354399766a3534",
+      "observed_commit": "aab980dbb3eb5444c4b0bf829bba93a2e14f9312",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T10 same-agent hostile audit survives, three-sample curvature proof using relative spectral tails, explicit free-ring variance limit. Constants remain impractically conservative; priority incomplete. Next sharpen strong-coupling moments and explore quantified relaxed passivity/global stability; no manuscript.",
+      "next": "T11 signed inverse-passivity rank tradeoff; stable O(d) signed-response witness with O(d^-1) total negative weight vs Theta(d²) exact passive cost (collapsing reference band, abstract family). Next noncollapsing-band conventional t-V and physically observable robust negativity budget; priority incomplete; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
