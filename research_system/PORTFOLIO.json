@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "7d1add161c4853f7427ac4139b14345a2499252a",
+      "observed_commit": "dfb2319ffd83fce0a6ef904296bcbc9ad8aee06f",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T42 same-agent T41 audit scoped M4 proposed; M3 joint V,L fixed-eps extension via inherited uniform local Taylor rectangles and exact low-pole retention, n_x<=(Bk+6)d+1. 200 exact rational interval checks, 72 mixed Gram tests, 30 synthetic +6 actual pi cases; small L6 moment blowup preserved. Material priority correction: Ishimura-Shiba 1980 Eqs14/21 already establish leading longitudinal semicircle, not novel; uniform transfer+multichannel degree law candidate. N2 provisional, conditional S4. Park expansion pending independent/formal proof and priority closure or concrete new leverage; no manuscript.",
+      "next": "T43 M3 alternate joint resonance proof via current Ward identity, local rotating-frame averaging and LR commutators; T36/T38/T41/T42 lower no longer require T09 gap or high-order spectral-flow/moment transfer if new proof holds. Exact M2 upper retains gap/low-order moment dependencies. 648 physical Lanczos evaluations, 1072 defect graph solves; fixed-small-ring coherent vs mixed discrepancy preserved. ADHH 2017 prethermal averaging prior art; Ishimura-Shiba line shape prior art. Conditional S4, N2 provisional. Next hostile audit T43 and remaining upper dependencies, independent/formal and priority closure; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
