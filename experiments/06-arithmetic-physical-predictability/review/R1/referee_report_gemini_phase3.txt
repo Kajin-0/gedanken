@@ -1,0 +1,146 @@
+# Phase 3: Exact Trajectory Closure & Effective Approximation (Lemmas D and E)
+
+Overall assessment of Phase 3: **Both preliminary fatal flags raised in Phase 1 are overturned upon exact algebraic verification.** The load-bearing trajectory-closure mechanism in Lemma D and the outer-compactness / dovetailing computability scheme in Lemma E are **mathematically valid in their core architecture**. In particular, the Banach–Saks loss-record isometry across jumps, the exact $2\times 2$ minimum-norm skew-Hermitian generator, the exact Duhamel integration-by-parts constant $e^{MT}(1 + 2MT)\xi$, and the diagonal finite-prefix closure all check out.
+
+However, both lemmas have **substantial proof omissions and specification gaps** (major repairable defects) that must be closed before publication—most critically, a missing memory-dimension reduction lemma bridging Section 1's finite-dimensional memory to Lemma D's scalar memory, an unstated reliance on local port/memory detunings in $K(t)$, and missing quantitative grid-scaling / banded-truncation proofs in Lemma E.
+
+---
+
+## Reversal of Phase 1 Preliminary Flags
+
+1. **Phase 1 Flag on Lemma D (Overturned):** The heuristic concern that $\langle a, Z(s)\rangle$ could cancel an $O(1)$ port amplitude $\langle a, R(s)\rangle$ when $\vert{}M(s)\vert{} \ll 1$ cannot occur: the loss-record isometry gives $\vert{}\langle a, Z(s)\rangle\vert{} \le \Vert{}Z(s)\Vert{} \le \varepsilon \ll 1$ uniformly in $s$. More decisively, expressing $\Vert{}\tilde{u}\Vert{}^2$ via the port-removed norm cancels the linear $O(\varepsilon)$ error near $\Vert{}u\Vert{} = 1$, yielding the claimed controller bound (in fact with a sharper constant).
+2. **Phase 1 Flag on Lemma E (Overturned):** Individual stage-$N$ grid trajectories do not need a finite-time-to-infinity tail transfer bound. Because $T_N \to \infty$ and $L_N \to \infty$, operator-norm convergence $U_N(s) \to U(s)$ combined with weak compactness passes $\vert{}\langle g_\ell, e^{isJ}R(s)\rangle\vert{} \le \beta_\ell(s)$ to every accumulation point for **all** $s \ge 0$ and **all** $\ell \ge 0$, which automatically yields $V_T \rightharpoonup 0$ as $T \to \infty$.
+
+---
+
+## Lemma D: Exact Resource-Preserving Trajectory Closure
+
+### Verified Obligations
+
+1. **Adjoint reverse dynamics and loss-record isometry across jumps.**
+* For the forward no-jump equation $\dot{\Psi} = (-iJ - \frac{\gamma}{2}P - iK(t))\Psi$, the backward adjoint $\Phi(s) = (R(s), M(s))$ satisfies $\Phi' = (-iJ + \frac{\gamma}{2}P - iK(s))\Phi$, giving $R' = (-iJ + \frac{\gamma}{2}P)R + a\alpha$ and $(\Vert{}R\Vert{}^2 + \Vert{}M\Vert{}^2)' = \gamma\vert{}\langle a, R\rangle\vert{}^2$ with terminal condition $R(T) = 0, \Vert{}M(T)\Vert{} = 1$ and objective $\langle R(0), x\rangle$.
+* For any relaxed trajectory with $\Vert{}R(s)\Vert{}^2 + \Vert{}M(s)\Vert{}^2 \le 1$, integrating the norm identity yields $\Vert{}R(s)\Vert{}^2 + \Vert{}M(s)\Vert{}^2 + \gamma\int_s^\infty \vert{}\langle a, R(v)\rangle\vert{}^2 dv \le 1$.
+* For $Y_T(s) = D(T-s)^* R(T)\mathbf{1}_{[0,T)}(s)$ and $V_T = (Y_T(0), \sqrt{\gamma}y_T) \in \mathcal{H} \oplus L^2(0,\infty)$, the adjoint loss identity gives $\Vert{}V_T\Vert{}^2 = \Vert{}R(T)\Vert{}^2 \le 1$.
+* **Jump invariance of the averaged correction $Z(s) = \frac{1}{N}\sum_{k=1}^N Y_{T_k}(s)$:** On any interval $s \in [T_m, T_{m+1})$ (with $T_0 = 0$), only $k > m$ contribute, so $Z(v) = Z_m(v) := \frac{1}{N}\sum_{k=m+1}^N Y_{T_k}(v)$ for all $v \ge s$. Because $Z_m$ has no jumps on $[0, T_{m+1})$, the quantity $\Vert{}Z_m(v)\Vert{}^2 + \gamma\int_v^\infty \vert{}\langle a, Z_m(u)\rangle\vert{}^2 du$ has derivative zero on $[0, T_{m+1})$ and therefore equals its value at $v = 0$, namely $\left\Vert{}\frac{1}{N}\sum_{k=m+1}^N V_{T_k}\right\Vert{}^2$. Choosing $T_1 < \dots < T_N$ inductively with $\vert{}\langle V_{T_j}, V_{T_k}\rangle\vert{} \le \varepsilon^2/2$ ($j \neq k$) and $N \ge 2/\varepsilon^2$ therefore yields
+
+$$\Vert{}Z(s)\Vert{}^2 + \gamma\int_s^\infty \vert{}\langle a, Z(v)\rangle\vert{}^2 dv \le \frac{N-m}{N^2} + \frac{(N-m)(N-m-1)}{N^2}\cdot\frac{\varepsilon^2}{2} \le \varepsilon^2$$
+
+
+
+uniformly for all $s \ge 0$.
+
+
+2. **Weak convergence $V_T \rightharpoonup 0$ as $T \to \infty$.**
+* For any $\psi \in \mathcal{H}$, $\langle \psi, Y_T(0)\rangle = \langle e^{iTJ}D(T)\psi, S(T)\rangle$. Strong convergence $e^{iTJ}D(T)\psi \to W\psi \in \mathcal{H}_{\text{ac}}$, density of $\operatorname{span}\{g_\ell\}$ in $\mathcal{H}_{\text{ac}}$, and the relaxed escape bounds $\vert{}\langle g_\ell, S(T)\rangle\vert{} \le \beta_\ell(T) \to 0$ give $Y_T(0) \rightharpoonup 0$.
+* For any compactly supported $f \in L^2(0, S)$ and $T > S$, setting $\psi_f = \int_0^S f(s)D(S-s)a\,ds$ gives
+
+$$\int_0^S \overline{f(s)}\,y_T(s)\,ds = \langle e^{iSJ} e^{i(T-S)J}D(T-S)\psi_f, S(T)\rangle \to 0$$
+
+
+
+since $e^{iSJ}W\psi_f \in \mathcal{H}_{\text{ac}}$. Thus $V_T \rightharpoonup 0$ in $\mathcal{H} \oplus L^2(0,\infty)$.
+
+
+3. **Exact controller norm bound (via direct port-removed norm analysis).**
+* For a normalized vector $\hat{u} \in \mathbb{C}^2$ and $\hat{v} \in \mathbb{C}^2$ with $\operatorname{Re}\langle \hat{u}, \hat{v}\rangle = 0$, the matrix $G = \hat{v}\hat{u}^* - \hat{u}\hat{v}^* - \langle \hat{u}, \hat{v}\rangle I_2$ is skew-Hermitian, satisfies $G\hat{u} = \hat{v}$, and obeys $G^*G = \Vert{}\hat{v}\Vert{}^2 I_2$, hence $\Vert{}G\Vert{} = \Vert{}\hat{v}\Vert{}$ exactly.
+* Let $u = (r_0, M)$, $\tilde{u} = (\tilde{r}_0, r)$ (constant phase $\theta \equiv 0$, where $\tilde{r}_0 = \rho(qr_0 - z_0)$, $\vert{}z_0\vert{} \le \varepsilon$), and $\tilde{v} = (\rho q\alpha, r')$. Differentiating $r(s)^2 = 1 - \Vert{}\tilde{D}\Vert{}_s^2$ away from jumps yields $r r' = -\operatorname{Re}(\overline{\tilde{r}_0}\tilde{\alpha})$, so $\operatorname{Re}\langle \tilde{u}, \tilde{v}\rangle = 0$ holds identically.
+* Define the port-removed norm $\Vert{}F\Vert{}_{s,\perp}^2 := \Vert{}(I-P)F(s)\Vert{}^2 + \gamma\int_s^\infty \vert{}\langle a, F(v)\rangle\vert{}^2 dv$. Since $q$ is non-increasing, $\Vert{}qR\Vert{}_{s,\perp} \le q(s)\Vert{}R\Vert{}_{s,\perp} \le \sqrt{1 - \Vert{}u\Vert{}^2}$. Then
+
+$$\Vert{}\tilde{u}\Vert{}^2 = 1 - \Vert{}\tilde{D}\Vert{}_{s,\perp}^2 \ge 1 - \rho^2\bigl(\sqrt{1-\Vert{}u\Vert{}^2} + \varepsilon\bigr)^2 = \Vert{}u\Vert{}^2 + d(1-\Vert{}u\Vert{}^2) - 2\rho^2\varepsilon\sqrt{1-\Vert{}u\Vert{}^2} - \rho^2\varepsilon^2.$$
+
+
+
+Completing the square in $t = \sqrt{1-\Vert{}u\Vert{}^2}$ gives $\Vert{}\tilde{u}\Vert{}^2 \ge \Vert{}u\Vert{}^2 - \rho^2\varepsilon^2/d$ unconditionally. Meanwhile $r^2 \ge \rho^2 q^2\vert{}M\vert{}^2 + d - \rho^2(2\varepsilon + \varepsilon^2) > \rho^2 q^2\vert{}M\vert{}^2 + \frac{13}{16}d$ for $\varepsilon \le d(1-\rho)/16$.
+* From $\vert{}r'\vert{} \le \rho q\vert{}M'\vert{} + \frac{\rho\varepsilon}{r}\rho q\vert{}\alpha\vert{}$ and $r \ge \sqrt{d}/2$, we obtain $\Vert{}\tilde{v}\Vert{} \le \rho(1 + 2\rho\varepsilon/\sqrt{d})\Vert{}K\Vert{}\Vert{}u\Vert{}$. Combining with $\Vert{}\tilde{u}\Vert{}/\Vert{}u\Vert{} \ge \sqrt{1 - 2\rho^2\varepsilon^2/d^2}$ yields
+
+$$\Vert{}\tilde{K}\Vert{} = \frac{\Vert{}\tilde{v}\Vert{}}{\Vert{}\tilde{u}\Vert{}} \le \rho\left(1 + \frac{3\rho\varepsilon}{d}\right)\Vert{}K\Vert{} < \rho\left(1 + \frac{8\rho\varepsilon}{d}\right)\Vert{}K\Vert{} < \Vert{}K\Vert{}$$
+
+
+
+for $\varepsilon \le d(1-\rho)/16$. Both the peak ceiling $\kappa$ and every $L^p$ budget are preserved strictly, $\tilde{D}(T_N) = 0$, $\vert{}\tilde{M}(T_N)\vert{} = 1$, and $\Vert{}\tilde{D}(0) - R(0)\Vert{} \le 1 - \rho + \rho\varepsilon$.
+
+
+
+### Major Repairable Defects in Lemma D
+
+1. **Missing Memory-Dimension Reduction Lemma (Section 1 vs. Lemma D mismatch):**
+* Section 1 permits an arbitrary finite-dimensional receiver memory $\mathcal{H}_{\text{mem}}$ ($\dim \mathcal{H}_{\text{mem}} = d_{\text{mem}} \ge 1$), whereas Lemma D treats $M(s)$ as a complex scalar and constructs a $2\times 2$ generator $G$.
+* **Repair:** Add an explicit reduction lemma before Lemma D: given any $\mathcal{H}_{\text{mem}}$-valued trajectory $(R, M)$ driven by $K(t)$ on $\mathbb{C}a \oplus \mathcal{H}_{\text{mem}}$, set $m(s) := \Vert{}M(s)\Vert{} \in W^{1,1}_{\text{loc}}(\mathbb{R}_+)$. On $\{m > 0\}$, $\vert{}m'\vert{} = \vert{}\operatorname{Re}\langle M, M'\rangle\vert{}/m \le \Vert{}M'\Vert{}$; on $\{m = 0\}$, Stampacchia's theorem gives $m' = 0$ a.e. Thus $\vert{}\alpha\vert{}^2 + \vert{}m'\vert{}^2 \le \Vert{}K\Vert{}^2(\vert{}r_0\vert{}^2 + m^2)$ and $\operatorname{Re}(\overline{r_0}\alpha + mm') = 0$ a.e., so $(R, m)$ is realizable with a 1D memory (embedded into any $\mathcal{H}_{\text{mem}}$) with no increase in $\Vert{}K(s)\Vert{}$.
+
+
+2. **Unstated Requirement for Local Detunings in $K(t)$:**
+* The reconstructed control $\tilde{K}(s) = iG(s)$ generally has non-zero diagonal entries on both site $a$ and the memory. If "coupled only to the first physical site" were read as restricting $K(t)$ to pure off-diagonal exchange couplings, Lemma D would exit the admissible control class.
+* **Repair:** State explicitly in Section 1 that $K(t)$ ranges over all bounded measurable Hermitian operators supported on $\mathbb{C}a \oplus \mathcal{H}_{\text{mem}}$ (explicitly allowing local port and memory frequency detunings).
+
+
+3. **Under-Specified 3-Step Controller Construction:**
+* Steps 1–3 of Lemma D do not specify the base vector for $G_0$, do not justify how $\Vert{}\tilde{u}\Vert{}/\Vert{}u\Vert{}$ stays bounded away from zero when $\vert{}M(s)\vert{} \to 0$ or $\Vert{}u\Vert{} \to 1$, and do not verify that the phase ODE for $\theta(s)$ is well-posed (non-circular).
+* **Repair:** Replace Steps 1–3 with the direct constant-phase ($\theta \equiv 0$) construction above using $G = \hat{v}\hat{u}^* - \hat{u}\hat{v}^* - \langle \hat{u}, \hat{v}\rangle I_2$ and the port-removed norm identity $\Vert{}\tilde{u}\Vert{}^2 = 1 - \Vert{}\tilde{D}\Vert{}_{s,\perp}^2$.
+
+
+
+---
+
+## Lemma E: Effective Upper and Lower Computation
+
+### Verified Obligations
+
+1. **Integration-by-parts Duhamel estimate.**
+* For $U_j' = L_j U_j$, $\Vert{}L_j(t)\Vert{} \le M$ ($M = \Vert{}J\Vert{} + \frac{\gamma}{2} + \kappa$), and primitive difference $E(t) = \int_0^t (L_1 - L_2)\,ds$ with $\Vert{}E(t)\Vert{} \le \xi$ and $E(0) = 0$:
+
+$$U_1(T) - U_2(T) = E(T)U_2(T) + \int_0^T U_1(T, s)\bigl(L_1(s)E(s) - E(s)L_2(s)\bigr)U_2(s)\,ds,$$
+
+
+
+giving $\Vert{}U_1(T) - U_2(T)\Vert{} \le e^{MT}(1 + 2MT)\xi$ in **operator norm** with the exact constant claimed.
+
+
+2. **Closure of $L^p$ resource bounds for all $1 \le p < \infty$ (including $p = 1$).**
+* Because the peak ceiling $\Vert{}K_n(t)\Vert{} \le \kappa$ is always active, the primitives $A_n(t) = \int_0^t K_n(s)\,ds$ are uniformly $\kappa$-Lipschitz; every uniform limit $A$ is $\kappa$-Lipschitz (hence absolutely continuous, precluding Dirac/singular measure concentration even at $p = 1$). Passing the discrete $p$-variation bound $\sum_j \Vert{}\Delta A(t_j)\Vert{}^p / (\Delta t_j)^{p-1} \le B$ to the mesh limit via the Lebesgue differentiation theorem and dominated convergence gives $\int_0^\infty \Vert{}A'(s)\Vert{}^p\,ds \le B$.
+
+
+3. **Convergence of finite-prefix outer maxima and dovetailing termination.**
+* Because $U_N(s) \to U(s)$ in operator norm while $\Phi_N(0) \rightharpoonup \Phi(0)$ weakly, every finite-rank projection $P_{M_0} U_N(s_N)\Phi_N(0)$ converges in norm to $P_{M_0} U(s)\Phi(0)$, enforcing $\Vert{}U(s)\Phi(0)\Vert{} \le 1$ and $\vert{}\langle g_\ell, e^{isJ}R(s)\rangle\vert{} \le \beta_\ell(s)$ for all $s \ge 0$ and $\ell \ge 0$ on every accumulation point.
+* Combining $\limsup U_N \le C_{\text{rel}}(x) = C_{\text{phys}}(x)$ (via Lemma D) with computable lower bounds $L_m \uparrow C_{\text{phys}}(x)$ yields a halting approximation for $C(x)$ and an explicit sufficient horizon $T_m$.
+
+
+
+### Major Repairable Defects in Lemma E
+
+1. **Missing Banded Dyson-Tail Truncation & Norm-Test Specification:**
+* Because the unrepresented initial tail $\Phi_\perp = (I - P_{K_N})\Phi(0)$ can have $O(1)$ norm, one cannot directly evaluate $\Vert{}U_{\text{grid}}(s)\Phi(0)\Vert{}$. The manuscript asserts *"Banded Dyson-tail estimates control the effect of unrepresented initial coordinates"* without stating the truncated norm test $\Vert{}P_{M_N} U_{\text{grid}}(s)\Phi_{\text{grid}}(0)\Vert{} \le 1 + \tau_N$ or the required separation $K_N - M_N$.
+* **Repair:** Explicitly introduce two growing spatial cutoffs $M_N < K_N$ (and an intermediate cutoff $M'_N$ for $e^{-isJ}\tilde{g}_{\ell,N}$), prove $\Vert{}P_{M_N} U(s)(I - P_{K_N})\Vert{} \le \sum_{n \ge K_N - M_N} \frac{(Ms)^n}{n!}$, and choose $K_N - M_N \gg e M T_N$ so that both the truncated norm test and the AC test tails are uniformly bounded by vanishing certified tolerances $\tau_N \to 0$.
+
+
+2. **Missing Grid-Mesh Coupling for Discrete $L^p$-Variation Tolerance:**
+* If control primitives $A(t_j)$ on a time mesh of step $h_N$ are snapped to a value grid with norm error $\eta_N$, the discrete $p$-variation incurs an error $2\eta_N T_N^{1/p} / h_N$. This vanishes only if $\eta_N$ is chosen strictly finer than $h_N T_N^{-1/p}$ (while $h_N = o(\kappa^{-1} e^{-M T_N}(1 + 2MT_N)^{-1})$ for the Duhamel bound).
+* **Repair:** State the explicit parameter schedule $(T_N, M_N, K_N, h_N, \eta_N, \tau_N)$ and verify that all tolerance terms tend to zero simultaneously as $N \to \infty$.
+
+
+3. **Unproved Density of Rational Piecewise-Constant Controls with Strict Slack:**
+* The lower-bound procedure relies on strict inequality checks ($\Vert{}K_r\Vert{} < \kappa$, $\int \Vert{}K_r\Vert{}^p < B$) because $\kappa, B$ are computable reals rather than rationals.
+* **Repair:** Add a brief lemma proving that for any admissible $K$ on $[0, T]$, scaling by $1 - \lambda$, averaging on a fine dyadic partition (which preserves both peak and $L^p$ bounds by Jensen's inequality and converges uniformly in primitive), and snapping to rational Hermitian matrices approaches $C(x)$ arbitrarily closely with certified strict slack.
+
+
+
+---
+
+### Phase 3 Obligation Ledger
+
+| Lemma | Obligation | Status |
+| --- | --- | --- |
+| **D** | Reverse-adjoint ODE, norm identity, and $\Vert{}V_T\Vert{}^2 = \Vert{}R(T)\Vert{}^2 \le 1$ | **Verified** |
+| **D** | Weak convergence $V_T \rightharpoonup 0$ from $W$ and AC escape bounds | **Verified** |
+| **D** | Uniform loss-record bound $\Vert{}Z(s)\Vert{}^2 + \gamma\int_s^\infty \vert{}\langle a, Z\rangle\vert{}^2 \le \varepsilon^2$ across jumps | **Verified** |
+| **D** | Exact 2D generator $G = \hat{v}\hat{u}^* - \hat{u}\hat{v}^* - \langle \hat{u}, \hat{v}\rangle I_2$ with $\Vert{}G\Vert{} = \Vert{}\hat{v}\Vert{}$ | **Verified** |
+| **D** | Pointwise bound $\Vert{}\tilde{K}\Vert{} \le \rho[1 + 8\rho\varepsilon/d]\Vert{}K\Vert{}$ and resource preservation | **Verified** *(replace Steps 1–3 with direct $\theta \equiv 0$ proof)* |
+| **D** | Reduction from arbitrary finite-dimensional memory $\mathcal{H}_{\text{mem}}$ to 1D memory | **Major Omission (Repairable)** |
+| **D** | Admissibility of diagonal local detuning terms in $\tilde{K}(t)$ | **Specification Gap (Repairable)** |
+| **E** | Integration-by-parts Duhamel bound $\Vert{}U_1(T) - U_2(T)\Vert{} \le e^{MT}(1+2MT)\xi$ | **Verified** |
+| **E** | Compactness closure of $L^p$ resource constraints for $1 \le p < \infty$ (incl. $p=1$) | **Verified** *(explicitly invoke peak bound for $p=1$)* |
+| **E** | Finite-prefix outer convergence to $C_{\text{rel}}(x)$ & dovetailing termination | **Verified** |
+| **E** | Explicit $(M_N, K_N)$ Dyson truncation, grid-mesh coupling $\eta_N \ll h_N T_N^{-1/p}$, & strict-slack density | **Major Omissions (Repairable)** |
+
+---
+
+Ready for **Phase 4 (Lemma F: Converse Operational Reduction & Section 4: Secondary Representation Claims)** whenever you say **"proceed"** or **"start Phase 4"**.
