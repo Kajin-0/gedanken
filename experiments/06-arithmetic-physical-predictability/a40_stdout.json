@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "randomCases": 500,
+  "checks": 19692,
+  "maxCellErrorToBound": 0.1618021381805872,
+  "maxGlobalErrorToBound": 0.03733798780053457,
+  "maxNetErrorToBound": 0.5327888226638524,
+  "maxNetNormToCap": 0.9869786737818016,
+  "scope": "finite SU(2) time-averaging and traceless rational-net diagnostics in floating point; not an implemented global optimizer or simulation of the infinite noncomputable-fidelity chain"
+}
