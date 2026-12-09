@@ -97,10 +97,10 @@
       "title": "Finite quantum time-reference resources for coherent detection",
       "repository": "Kajin-0/gedanken",
       "branch": "research/finite-reference-detection",
-      "observed_commit": "5eb53b17d17a3dbb967180ecfd2038f199e5f519",
+      "observed_commit": "3915ce90c34e0139da900f0465031adca96c8639",
       "state": "experiments/08-finite-reference-detection/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Exact narrow-span (<2Delta) adaptive detection frontier and attainable lifetime recurrence, N=1/(4a²)-ln(1/(4a²))+O(1) for weak advantage; S2–S3 M3/N2, achieved unknown. General degeneracy-independent exponential width upper and quadratic sufficient construction retained; seek genuine polynomial upper or superquadratic witness, no narrow variants or manuscript.",
+      "next": "Arbitrary adaptive covariant binary instruments, fixed nondegenerate retained ladder: candidate N<=61.5(K+1)^4/a^4 with prior matching order lower for fixed a. M3/N1 conditional S4–S5; arbitrary effects and recovery outcomes covered, retained degeneracy and matching advantage dependence open. Next operator-valued potential or precise degeneracy counterexample, independent/priority audit; coordinate Q-RANK phase-resource bridge only within proved instrument model. No manuscript.",
       "entrypoint": "experiments/08-finite-reference-detection/HANDOFF.md"
     },
     {
