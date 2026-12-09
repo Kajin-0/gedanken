@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": 303104,
+  "digitCases": 8192,
+  "eventCases": 4096,
+  "minimumDigitSeparationFixedPoint": "30023997515803307/1208925819614629174706176",
+  "maxMoveToBudget": 1,
+  "scope": "exact integer base-4 digit and mock nested-event scheduling diagnostics; no physical spectral search or infinite witness simulated"
+}
