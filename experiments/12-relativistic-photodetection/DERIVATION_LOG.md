@@ -32,3 +32,7 @@ Extend RPD06 converse to finite adaptive positive-kernel Gaussian protocols via 
 
 ## 2026-12-09 — RPD-08
 Priority correction: read Fewster arXiv:2508.21426v1 full HTML sections 1–4, published pp3–4 screenshots; exact compact copy-KG-field swap known. Conditional fixed coupling in O_R preserves RPD05 hierarchy via exact probe readout identity on O_(R/16), no p-dependent interaction profile, no final detector-resource closure. Maxwell naive D² gauge obstruction at cutoff, narrow negative result. RPD08_CAUSAL_TRANSFER.md. M3/N1 scoped dependency, S1–S2 potential, achieved unknown. No numerical experiments, new spend, independent review or manuscript. Stop routine extensions pending RPD05 external review; deliver exact packet/prompt. Prior packet untouched.
+
+
+## 2026-12-09 — Independent review phase 1/2 receipt
+Owner relayed Gemini foundational report; raw preserved, partial scoped pass. BDL text reproduction corroborates pinned import; new direct PDF unavailable. SymPy exact finite-dimensional factorization verified; stronger conformal bound requires rigorous representation lift, no promotion. See RPD05_REVIEW_PHASE1_RESPONSE.md. Phase 2 pending; original packet unchanged.

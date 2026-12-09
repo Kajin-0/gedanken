@@ -8,3 +8,6 @@ RPD07 closes finite adaptive Gaussian loophole under positive Wigner kernels and
 
 
 RPD08: exact scalar transfer is prior art (Fewster 2026, arXiv:2508.21426). Fixed compact KG rotation coupling preserves conditional hierarchy under unconstrained local probe readout; naive Maxwell transplant fails gauge invariance, no general no-go. Read RPD08_CAUSAL_TRANSFER.md. Three architecture dependencies recorded; park further routine variants pending exact RPD05 review, unless decisive gauge-invariant controlled-error route. Deliver original standalone proof packet and complete prompt via human relay; no actual reviewer dispatched.
+
+
+Independent review phase 1/2 received 2026-12-09; see RPD05_REVIEW_PHASE1_RAW.md and RPD05_REVIEW_PHASE1_RESPONSE.md. Await actual phase 2 review; retain original bound pending representation-level justification of proposed stronger bound. No routine discovery extensions or qualification promotion.

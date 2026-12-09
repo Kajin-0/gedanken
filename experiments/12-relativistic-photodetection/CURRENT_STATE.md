@@ -11,3 +11,7 @@
 
 ## RPD-08 dependency / qualification stop
 2026-12-09. Fewster 2026 exact compact KG measurement schemes (arXiv:2508.21426, published pp3–4 verified) establish copy-field transfer prior art. Fixed compact scalar rotation coupling in O_R exactly transfers effects in O_(R/16) to identical probe, by finite propagation. Conditional RPD05 hierarchy preserved with no p-dependent coupling; final readout unconstrained, no work/bandwidth claim. Naive Maxwell covariant derivative swap breaks Abelian gauge redundancy where cutoff curvature nonzero; not universal no-go. See RPD08_CAUSAL_TRANSFER.md. Scoped dependency M3/N1/S1–S2 conditional, achieved unknown. RPD05 pinned review revision unchanged; independent qualification now blocking, stop routine extensions and relay exact packet/prompt.
+
+
+## Independent RPD-05 review — phase 1 of 2 received
+2026-12-09. Gemini partial foundational pass, report and adjudication in RPD05_REVIEW_PHASE1_RAW.md and RPD05_REVIEW_PHASE1_RESPONSE.md. Stronger conformal modular estimate proposed; finite matrix factorization symbolically verified, representation-level unbounded identity and sharpness unresolved. Original BDL input retained. No maturity promotion; phase 2 pending. No new science extension.
