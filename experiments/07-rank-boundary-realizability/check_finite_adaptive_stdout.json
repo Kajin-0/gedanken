@@ -1,0 +1,13 @@
+{
+  "local_rotation_cases": 480,
+  "max_inverse_error": 1.7554167342883506e-16,
+  "embedding_prefactor_checks": 480,
+  "finite_count_distribution_cases": 24,
+  "max_normalization_error": 2.220446049250313e-16,
+  "max_signed_derivative_sum_error": 1.4634373353988182e-12,
+  "max_factorial_moment_error": 8.881784197001252e-16,
+  "max_scaled_relative_second_derivative": 12,
+  "shifted_multinomial_midpoint_cases": 48,
+  "max_midpoint_log_factor": 0.1983469451542281,
+  "status": "PASS"
+}
