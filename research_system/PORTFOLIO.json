@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "8fedb5033e496d2706bf36add8770d02a828dccd",
+      "observed_commit": "9d323281c3a71f7782573f94fe76c86edc33723a",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T48 review-ready: standalone REVIEW_PACKET_R1.md with complete bounded adversarial prompt and exact coefficient certificate, pinned blob 42df8fcdaddaa5a86acc322fe97884e63a3ebc46; human relay PREPARED only, no reviewer launched. Pérez Castillo full PDF durable mirror, rendered pp2-3 inspected: two-spinon Eq7 and first-frequency sum rule do not imply joint full-spectrum second-detuning-moment control. MTNS2006 matrix comparator remains inaccessible. Conditional S4, N2 provisional; correctness/verification/originality/significance blocked. Resume on revision-specific review report or substantive new primary evidence; no manuscript/submission.",
+      "next": "T49 prior-art reduction: Ball/Ran 1987 Eqs1.1/1.1prime and Sec3 classical matrix Hankel lower. Physical relative error plus matched second moments implies full shifted detuning Hinf absolute error <=eps/a at fixed eps; Hankel singular-value count necessary, not yet log rate from this route. State-count principle known; residual physical uniform transfer and quantitative count/positive exact-moment upper. R1 immutable review-ready, no returned review. Gates blocked, conditional S4/N2 provisional. Park pending review or genuine new evidence; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
