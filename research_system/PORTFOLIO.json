@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "9d323281c3a71f7782573f94fe76c86edc33723a",
+      "observed_commit": "d534e66775688abef413376819183ab6ed59ff98",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T49 prior-art reduction: Ball/Ran 1987 Eqs1.1/1.1prime and Sec3 classical matrix Hankel lower. Physical relative error plus matched second moments implies full shifted detuning Hinf absolute error <=eps/a at fixed eps; Hankel singular-value count necessary, not yet log rate from this route. State-count principle known; residual physical uniform transfer and quantitative count/positive exact-moment upper. R1 immutable review-ready, no returned review. Gates blocked, conditional S4/N2 provisional. Park pending review or genuine new evidence; no manuscript.",
+      "next": "T50 M3 candidate scope change: paired ±V all-upper-half-plane two-sided Loewner blocks extend Omega(d log(1/eps)) physical-z lower to arbitrary rational matrix outputs, without positivity/reciprocity/moment matching; positive exact-moment upper retained. 105 high-precision Cauchy cases, 36 complex rational rank checks, 12 synthetic paired resonance cases. R1 immutable, T50 unreviewed addendum; no independent report. Conditional S4/N2 provisional; qualification blocked. Park pending revision-specific review or decisive new evidence; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
