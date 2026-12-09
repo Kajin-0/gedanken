@@ -5,3 +5,6 @@ RPD06 optional dependency: Gaussian nonadaptive readout exact global ROC and loc
 
 
 RPD07 closes finite adaptive Gaussian loophole under positive Wigner kernels and derives necessary compressed Weyl-symbol negativity depth, M3/N1. Read RPD07_WIGNER_RESOURCE.md if evaluating resource-class boundary. No physical realization or sharp negativity sufficiency; RPD05 independent review remains next gate. Stop routine extensions unless material new leverage.
+
+
+RPD08: exact scalar transfer is prior art (Fewster 2026, arXiv:2508.21426). Fixed compact KG rotation coupling preserves conditional hierarchy under unconstrained local probe readout; naive Maxwell transplant fails gauge invariance, no general no-go. Read RPD08_CAUSAL_TRANSFER.md. Three architecture dependencies recorded; park further routine variants pending exact RPD05 review, unless decisive gauge-invariant controlled-error route. Deliver original standalone proof packet and complete prompt via human relay; no actual reviewer dispatched.

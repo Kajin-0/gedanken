@@ -28,3 +28,7 @@ Qualification-side physical architecture discriminator: derive exact Gaussian gl
 
 ## 2026-12-09 — RPD-07
 Extend RPD06 converse to finite adaptive positive-kernel Gaussian protocols via occupied-mode compression and exponential vacuum radial distribution. Exact relaxation bound p[1+2log(1/p)], matching asymptotic order; derive worst binary Weyl-symbol depth/fair-coin robustness necessary bound for unrestricted hierarchy. Mari–Eisert arXiv:1208.3660v2 PDF p3 inspected, established positivity formalism. No exact relaxation attainability or resource sufficiency claimed. M3/N1 scoped S1–S2; achieved unknown; no independent reviewer, numerical tests, spending or manuscript. RPD05 review revision unchanged. Details in RPD07_WIGNER_RESOURCE.md.
+
+
+## 2026-12-09 — RPD-08
+Priority correction: read Fewster arXiv:2508.21426v1 full HTML sections 1–4, published pp3–4 screenshots; exact compact copy-KG-field swap known. Conditional fixed coupling in O_R preserves RPD05 hierarchy via exact probe readout identity on O_(R/16), no p-dependent interaction profile, no final detector-resource closure. Maxwell naive D² gauge obstruction at cutoff, narrow negative result. RPD08_CAUSAL_TRANSFER.md. M3/N1 scoped dependency, S1–S2 potential, achieved unknown. No numerical experiments, new spend, independent review or manuscript. Stop routine extensions pending RPD05 external review; deliver exact packet/prompt. Prior packet untouched.

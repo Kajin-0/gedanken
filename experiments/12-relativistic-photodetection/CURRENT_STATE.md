@@ -7,3 +7,7 @@
 
 ## RPD-07 dependency
 2026-12-09. Wigner-positive binary response converse (finite adaptive Gaussian protocols included under positive joint kernels): eta<=p[1+2 log(1/p)], matching local order p log(1/p). For compressed one-mode bounded symbol depth n=max(0,esssup(-g),esssup(g-1)), eta<=p+2(p+n)log[(1+2n)/(p+n)]. Target eta>=c L^-s requires liminf n L^s log L>=c/(2s). Fair-coin mixing robustness equivalent; no dynamic resource sufficiency. M3/N1, scoped S1–S2, joint separation conditional S4, achieved unknown. RPD05 exact review packet unchanged; independent review still pending. See RPD07_WIGNER_RESOURCE.md.
+
+
+## RPD-08 dependency / qualification stop
+2026-12-09. Fewster 2026 exact compact KG measurement schemes (arXiv:2508.21426, published pp3–4 verified) establish copy-field transfer prior art. Fixed compact scalar rotation coupling in O_R exactly transfers effects in O_(R/16) to identical probe, by finite propagation. Conditional RPD05 hierarchy preserved with no p-dependent coupling; final readout unconstrained, no work/bandwidth claim. Naive Maxwell covariant derivative swap breaks Abelian gauge redundancy where cutoff curvature nonzero; not universal no-go. See RPD08_CAUSAL_TRANSFER.md. Scoped dependency M3/N1/S1–S2 conditional, achieved unknown. RPD05 pinned review revision unchanged; independent qualification now blocking, stop routine extensions and relay exact packet/prompt.
