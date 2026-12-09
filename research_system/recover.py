@@ -4,6 +4,7 @@ import argparse
 import json
 import subprocess
 import sys
+from recovery_view import select_view
 
 def git(*args):
     return subprocess.check_output(["git", *args], text=True, stderr=subprocess.PIPE)
@@ -27,7 +28,7 @@ def read_at(sha, path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--campaign", help="Stable portfolio campaign ID")
-    parser.add_argument("--max-chars", type=int, default=12000, help="Maximum entrypoint text to print; larger files must be read explicitly")
+    parser.add_argument("--max-chars", type=int, default=12000, help="Maximum entrypoint routing view length; unrecognized or oversized sections require explicit reads")
     args = parser.parse_args()
     if args.max_chars < 1:
         parser.error("--max-chars must be positive")
@@ -35,7 +36,7 @@ def main():
     portfolio = json.loads(read_at(main_sha, "research_system/PORTFOLIO.json"))
     print("Live governance:", main_sha)
     print(read_at(main_sha, "research_system/AUTONOMY.md"))
-    print("Also read pinned AGENTS.md and research_system/README.md; campaign rules remain binding.")
+    print("Also read pinned AGENTS.md, research_system/DIRECTOR.md and research_system/README.md; assigned role and campaign rules remain binding.")
     campaigns = portfolio["campaigns"]
     if args.campaign:
         campaigns = [c for c in campaigns if c["id"] == args.campaign]
@@ -61,16 +62,22 @@ def main():
                 content = read_at(sha, path)
                 local_rules = c["state"].rsplit("/", 1)[0] + "/AGENTS.md"
                 print("Read campaign-local rules if present:", local_rules)
-                if len(content) <= args.max_chars:
-                    print(content)
+                view, first, last, disposition = select_view(c["id"], content, args.max_chars)
+                print("Entrypoint archive size:", len(content), "characters")
+                if view:
+                    print("Recovery view:", disposition, "lines", first, "through", last,
+                          "from pinned", sha + ":" + path)
+                    if disposition != "full":
+                        print("PARTIAL ROUTING VIEW ONLY. Read the full relevant proof, dependencies, local rules and earlier context before research.")
+                    print(view)
                 else:
-                    print("ENTRYPOINT NOT PRINTED:", len(content), "characters; read in full via git show", sha + ":" + path)
+                    print("ENTRYPOINT NOT PRINTED:", disposition, "; inspect pinned source via git show", sha + ":" + path)
                     failures += 1
         except (subprocess.CalledProcessError, ValueError, KeyError) as exc:
             print("RECOVERY BLOCKED:", exc, file=sys.stderr)
             failures += 1
     if not args.campaign:
-        print("\nCompare eligible live campaign entrypoints using --campaign ID; choose a bounded task under the directive. Frozen tracks are not default candidates.")
+        print("\nCompare eligible live campaign entrypoints using --campaign ID; respect the owner-assigned role. Frozen tracks are not default candidates.")
     return 1 if failures else 0
 
 if __name__ == "__main__":
