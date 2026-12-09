@@ -1,0 +1,15 @@
+{
+  "aligned_gram_cases": 700,
+  "poisson_and_finite_overlap_cases": 4200,
+  "max_aligned_squared_distance_over_schur_loss": 1.0137172877965959,
+  "max_poisson_overlap_ratio": 1,
+  "max_finite_overlap_ratio": 1.0000000000000002,
+  "likelihood_cases": 1620,
+  "max_sampled_log_curvature": 1.229353759885735,
+  "max_endpoint_ratio": 0.618888121038507,
+  "max_midpoint_ratio": 1.1658291314449405,
+  "anisotropic_midpoint_cases": 96,
+  "min_gap_over_rare_intensity": 0.042592549358010184,
+  "max_midpoint_factor": 1.000053334747045,
+  "status": "PASS"
+}
