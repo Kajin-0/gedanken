@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "e19e99d90c996444462cddf56b8500d9657a8187",
+      "observed_commit": "79936d73e5a306c4574406145fbc828b5d67707b",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T44 M3 candidate gap-free matching total observable complexity law: third-order local normal form + variational dressed defect density O(V^-8) gives second-moment convergence and low oscillator mass o(V^-2); compress all low poles together, exact M0/M1/M2 upper n_x <= (Bk+6)d. Combined T43/T41 lower now neither side requires interacting gap or spectral flow; older sharp crossover still does. 12 microscopic normal-form and 45 synthetic compression cases, 21015 samples. SW/commuting-term prethermal normal form established prior art. Conditional S4, N2 provisional. Next hostile audit T44 normal-form/variational coefficient transfer, consolidated clean proof and primary comparison; no manuscript.",
+      "next": "T45 scoped same-agent M4 proposed for T44 normal form and upper after hostile audit: explicit finite-support bounds, wrapped residual comparison, exact separate a0/a1/a2 expansions via L10/12/14 full-sector integer checks and independent-style L64 sparse Python-integer recurrence (54 Fourier coefficient equalities). E y^2=4cos^2(q)+O(V^-1) recovered without two-hop residual; no new exponent. Conditional S4, N2 provisional; priority Eq7 still incomplete. Park routine extensions pending genuinely independent/formal consolidated proof and primary novelty clearance; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
