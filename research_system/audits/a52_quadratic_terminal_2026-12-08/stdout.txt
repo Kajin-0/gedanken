@@ -1,0 +1,5 @@
+Python 3.13.5 NumPy 2.3.5
+seed 20261208 {'contraction': 1085, 'replacement': 240, 'spectator': 240, 'prefix_budget': 1085} total 2650 PASS
+max replacement ratio 0.9999956130746588
+max spectator discrepancy 7.758676801208396e-18
+max propagator spectral norm 1.0000000000000009

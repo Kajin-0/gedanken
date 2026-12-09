@@ -1,0 +1,3 @@
+continuous scalar uncertainty exact rational cases: 19200
+product spin nominal exact rational cases: 14040
+PASS

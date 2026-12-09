@@ -8,6 +8,21 @@
 **Historical research:** Consult [the dated cross-repository significance review](HISTORICAL_SIGNIFICANCE_REVIEW_2026-12-08.md) during frontier selection and synthesis; the local campaign registry does not include the whole historical portfolio. Candidate significance is conditional, not established. Preserve all source-repository freezes.
 Read [AUTONOMY.md](AUTONOMY.md) for the discovery-first decision policy and bounded autonomous loop. Run `python3 research_system/recover.py` from a local clone for live branch routing; `--campaign ID` retrieves the selected pinned entrypoint. If the script cannot recover an entrypoint, use direct branch-pinned reads. It is not a scheduler or a proof checker. Existing science and freezes are unchanged.
 
+### Bounded recovery and live registry views
+
+`recover.py --campaign ID` now prints a verbatim, line-addressed checkpoint section for five known archive layouts (arithmetic-spectra, arithmetic-predictability, rank-boundary-realizability, quantum-thermalization and tddft-memory). These are routing views, not proof summaries. Unknown layouts and oversize/missing checkpoints remain explicit blockers; do not fall back to an older checkpoint. Read the pinned full source, local rules and load-bearing dependencies before relying on a result. Keep new HANDOFF files concise; do not append full historical archives to them. No archive is deleted or rewritten by the selector.
+
+From a clone with origin configured, generate a disposable, branch-pinned registry using:
+
+```bash
+python3 research_system/live_registry.py --output-dir /tmp/gedanken-live-unique
+python3 research_system/convergence.py --graph /tmp/gedanken-live-unique/GRAPH.json --portfolio /tmp/gedanken-live-unique/PORTFOLIO.json --questions /tmp/gedanken-live-unique/QUESTIONS.json
+```
+
+The collector pins main and each indexed branch, enumerates only campaign-local claims/ JSON fragments, and reuses the strict existing compiler. It records retrieval revisions and missing coverage, and emits no compiled graph on any collection or compilation error. Branch pins are individually observed, not an atomic portfolio snapshot. An empty fragment directory is not zero scientific progress; the central index is still selective. Campaign status in the manifest is the indexed status, not a live authorization decision. Resolve live handoffs and constraints before selection. Never auto-promote M/N/S or overwrite source files. The output directory must be new.
+
+Local tests: `python3 research_system/recovery_view.py -v` and `python3 -m unittest discover -s research_system -p test_live_registry.py -v`. These exercise the recovery selection and collector control flow, not remote Git access or mathematical validity.
+
 ## Scientific assessment
 The [historical assessment inventory](HISTORICAL_ASSESSMENTS.json) retains the twelve previously reviewed research families with pinned cross-repository provenance and separate assessment axes. Use `python3 research_system/assessment.py --historical --json` for both inventories. Family and claim counts overlap; do not sum them. Resolve live source branches and respect freezes before research.
 Use [ASSESSMENT.md](ASSESSMENT.md) for all significance tiers, proof maturity, novelty evidence, tractability, leverage, falsifiability, forecast uncertainty and cost. Run `python3 research_system/assessment.py` for coverage and next-step inventory. Score meaningful lower-tier claims as well as flagship candidates, progressively as evidence is inspected. Unknown is not zero; no manufactured likelihood or proof completion percentage.
@@ -58,3 +73,7 @@ New agents should read this protocol and the active campaign's local rules. Pres
 
 ## Recovery overhead (2026-12-07 benchmark)
 Measured connector-side wall time, not agent inference or total task latency: initial B3 retrieval of 2 branch heads and 7 files took 2.181 s and returned 43,247 JS string characters (not tokens). Post-update portfolio-wide lookup of 4 unique branch heads and 6 verified entry files took 1.057 s. Active broadband HANDOFF is 3,406 characters versus historical CURRENT_STATE 65,627 characters before the new pointer (94.8% reduction in entry-text size); proofs remain intact and are loaded as needed. Melting already has a 3,723-character HANDOFF. Other campaigns retain existing entrypoints rather than manufacture new summaries. These are single-batch measurements, not general latency claims. Refresh observations after meaningful work; do not run administrative benchmarks as a substitute for science.
+
+### Reusable verification certificates
+
+`verification.py` validates a revision-bound audit manifest and SHA-256 hashes of the exact pinned proof, audit and dependency sources; it can recursively check supplied dependency certificates. Run `python research_system/verification.py research_system/audits/a2_2026-12-08/certificate.json` from a clone with the pinned objects available, adding `--dependency PATH` for each required dependency certificate. Missing objects or changed bytes fail closed. The first scoped certificate, for `predictability.a2-calibration-exponents`, is under `research_system/audits/a2_2026-12-08/`; consult its AUDIT.md for proof reconstruction, test receipts and limitations. An integrity pass establishes manifest/source consistency only, not mathematical truth, independence, novelty, or authorization to promote a registry score. Before reuse compare the current claim, assumptions, obligations and dependencies; reopen only on a material change or concrete objection. Tests: `python -m unittest discover -s research_system -p test_verification.py -v`.
