@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "affe017108327993c0d2249a3f047d9e5df86ae1",
+      "observed_commit": "b498b0c85ad054d50b5b189c38b5ed9d6a1f9e09",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A44 recovery-only uniform loss erases AC; effective cutoff and no computable vanishing-loss schedule reaches degree0'' ideal limit. A43 scoped M4; A44 M3/N2 conditional S4. Next hostile A44 and consolidated physical limitation, independent/priority review.",
+      "next": "A45 rank-one port loss alone erases AC late recovery via outgoing scattering and L2 tails; general positive trace-class D>=gamma P. No localized-loss effective cutoff. A44 scoped M4; A45 M3/N2 conditional S4. Next hostile A45 and loss outside port/finite-time robust witness, consolidate.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {

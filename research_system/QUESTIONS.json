@@ -65,9 +65,10 @@
         "predictability.a41-direct-continuous-proof-prediction-complexity",
         "predictability.a42-integrated-resource-dual-classification",
         "predictability.a43-joint-critical-resource-noncomputable-fidelity",
-        "predictability.a44-loss-regularization-effective-cutoff"
+        "predictability.a44-loss-regularization-effective-cutoff",
+        "predictability.a45-boundary-loss-scattering-obstruction"
       ],
-      "scope_note": "A43 scoped M4; A44 candidate uniform recovery loss obstruction and effective cutoff. Independent proof, priority and general noise robustness open."
+      "scope_note": "A44 scoped M4 uniform loss; A45 candidate rank-one boundary-loss obstruction, physical limitation strengthened. Independent proof, priority and port-lossless robustness remain open."
     },
     {
       "id": "Q-OPT-001",

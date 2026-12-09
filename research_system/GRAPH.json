@@ -10506,7 +10506,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Uniform positive Markovian chain excitation loss during recovery alone forces AC late Bell fidelity 1/4 even with unrestricted finite integrable local control strengths and durations. Forward stopping gives C_infty²-C_T²<=(1-C_T²)/(1+gamma T), making fixed-delay unlimited lossy optimum computable for finite computable peak and optional integrated budget. On A43 hard H no computable positive-loss schedule at diverging delays converges to F*, even with unlimited duration.",
       "scope": "Uniform amplitude damping to vacuum, lossless storage and memory, unobserved loss, deterministic excitation-preserving control, single encoded excitation. Not arbitrary dephasing, localized loss or active correction.",
-      "evidence": "Damped reverse-source integration by parts, forward energy balance and stopping, compressed control net, degree 0'' contradiction; 600 finite RK4/Simpson diagnostic assertions in a44_verify.js and a44_stdout.json at pinned source commit. Not certified numerics or infinite simulation. Adjacent prior screened; independent and comprehensive novelty audit pending.",
+      "evidence": "Damped reverse-source integration by parts, forward energy balance and stopping, compressed control net, degree 0'' contradiction; 600 finite RK4/Simpson diagnostic assertions in a44_verify.js and a44_stdout.json at pinned source commit. Not certified numerics or infinite simulation. Adjacent prior screened; independent and comprehensive novelty audit pending. A45 scoped audit at b498b0c85ad054d50b5b189c38b5ed9d6a1f9e09.",
       "depends_on": [
         "predictability.a41-direct-continuous-proof-prediction-complexity",
         "predictability.a43-joint-critical-resource-noncomputable-fidelity",
@@ -10520,14 +10520,14 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 4,
         "leverage": 4,
         "falsifiability": 4,
         "confidence": "medium",
-        "basis": "Scoped analytic derivation and executed finite diagnostics; not independent.",
-        "next_step": "Hostile A44 and integrate loss caveat into consolidated theorem; independent and priority review.",
+        "basis": "Scoped analytic derivation and executed finite diagnostics; not independent. A45 scoped same-model reconstruction passed: damped source, integration by parts, cutoff, compression and computability. No independent audit.",
+        "next_step": "Keep uniform-loss cutoff distinct from A45 boundary-loss obstruction; consolidate physical scope.",
         "blocker": "Independent verification, comprehensive priority, practical witness and general noise classification outstanding.",
         "likelihood": {
           "band": "unknown",
@@ -10582,6 +10582,55 @@
           "milestone": "Scoped hostile audit and priority",
           "horizon": "next bounded research cycle",
           "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a45-boundary-loss-scattering-obstruction",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "b498b0c85ad054d50b5b189c38b5ed9d6a1f9e09",
+        "path": "experiments/06-arithmetic-physical-predictability/A45_BOUNDARY_LOSS_SCATTERING_OBSTRUCTION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For bounded H and finite accessible port P, positive trace-class recovery-only loss D>=gamma P forces complete late AC erasure even with arbitrary finite integrable local controls, durations and memory. Includes rank-one loss on sole boundary site with perfectly lossless bulk. Outgoing scattering to decoupled tail plus reverse probability budget and square-integrable spectral correlations give explicit uniform capture bound.",
+      "scope": "Lossless storage, ideal memory, unobserved amplitude damping, deterministic excitation-preserving controls, one logical excitation. No claim for zero port loss, general nonsummable loss, dephasing, singular spectra, or effective unlimited-horizon cutoff for localized loss.",
+      "evidence": "Finite-rank Kato wave completeness, reverse adjoint overlap identity and Plancherel HS estimate on dense AC vectors. Actual 480 finite RK4/Simpson checks in a45_verify.js and a45_stdout.json at pinned commit. Not validated integration or infinite scattering simulation. Adjacent prior screened; independent and comprehensive novelty review pending.",
+      "depends_on": [
+        "predictability.a44-loss-regularization-effective-cutoff",
+        "predictability.a41-direct-continuous-proof-prediction-complexity"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S4: removes uniform bulk-loss assumption, establishes rank-one boundary physical vulnerability and explicit tail bound. Standard scattering theory excluded from originality.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 4,
+        "leverage": 4,
+        "falsifiability": 4,
+        "confidence": "medium",
+        "basis": "Scoped analytical proof and actual finite diagnostic receipt; not independent.",
+        "next_step": "Hostile A45; test loss outside port or robust finite-time witness, consolidate if no material positive route.",
+        "blocker": "Independent verification, comprehensive priority, port-lossless classification and practical witness outstanding.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A45 and physical scope",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
         },
         "cost": {
           "inference_minutes": null,
@@ -12456,6 +12505,18 @@
       "to": "tddft.fsum-homogeneous-passive-memory",
       "type": "generalizes",
       "note": "Removes parity and contiguous Fermi-sea restrictions in the homogeneous class."
+    },
+    {
+      "from": "predictability.a45-boundary-loss-scattering-obstruction",
+      "to": "predictability.a44-loss-regularization-effective-cutoff",
+      "type": "generalizes",
+      "note": "Separate trace-class port-loss obstruction removes need for bulk loss; does not extend uniform-loss effective cutoff."
+    },
+    {
+      "from": "predictability.a45-boundary-loss-scattering-obstruction",
+      "to": "predictability.a41-direct-continuous-proof-prediction-complexity",
+      "type": "depends_on",
+      "note": "Amplitude-loss decoder and reverse control model."
     }
   ]
 }
