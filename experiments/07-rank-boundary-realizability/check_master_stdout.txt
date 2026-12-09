@@ -1,0 +1,4 @@
+source cutoff Chernoff cases 40 max log slack against -16 ell -13.361419555836498
+independent radial recurrence cases 80 max scaled cross bias 0.013356851747130643 max scaled transverse bias 0.29789237731387824
+complex chart cases {'empty': 120, 'full': 127, 'mixed': 113} max relative decomposition error 4.760548905875692e-15 min residual eigenvalue -7.5959790529177965e-19
+UTC 2026-12-09T01:31:40.643239+00:00 NumPy 2.3.5 SciPy 1.17.0
