@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "campaign": "arithmetic-predictability",
+  "source_commit": "9e3d5f76998787056875d0f27ab13e0317dd6629",
+  "claims": [
+    {
+      "id": "predictability.a50-inverse-scattering-calibration-obstruction",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "9e3d5f76998787056875d0f27ab13e0317dd6629",
+        "path": "experiments/06-arithmetic-physical-predictability/A50_INVERSE_SCATTERING_AND_CALIBRATION_OBSTRUCTION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For the original pure AC A43 Jacobi chain with supplied capped L1-computable spectral density, inverse outgoing wave is computable and gives effective late erasure under positive first-site loss. Coefficient-only uniform effective erasure modulus is impossible even on uniformly positive bounded analytic band densities, via exact moment-matched arbitrarily delayed revival. Known BV bound and cap restore density-based modulus.",
+      "scope": "Bounded scalar half-line irreducible Jacobi, deterministic number-preserving boundary recovery, ideal memory, rank-one loss during recovery only. Original A43 site encoding for effective erasure. Type-2 coefficient-name obstruction over class, not uncomputability of each individual modulus or of fixed-delay unlimited optimum.",
+      "evidence": "Inverse Abel scattering and Schur complement, effective bounded cross density, norm certificate and L2 tail estimate. Exact moment projection construction and finite pulse lower bound, finite-query contradiction. 131226 actual finite diagnostic assertions; no certified quadrature or independent proof.",
+      "depends_on": [
+        "predictability.a49-autonomous-effective-scattering-encoding",
+        "predictability.a43-joint-critical-resource-noncomputable-fidelity"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S3 standalone results, S4 combined operational predictability/regularization. Resolves original-chain effective late erasure and establishes exact information-input boundary; comprehensive novelty pending.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped same-agent derivation, actual finite diagnostics, primary Olevskii, Colbrook and quantum control comparison; no independent verification.",
+        "next_step": "Hostile A50 and consolidate core proof/priority; finite calibrated revival discriminator or independent review.",
+        "blocker": "Original unmodified A43 fixed-delay unlimited optimum remains unresolved; independent proof and comprehensive originality review, hard spectral construction not executed.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Central proof and priority consolidation",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "from": "predictability.a50-inverse-scattering-calibration-obstruction",
+      "to": "predictability.a49-autonomous-effective-scattering-encoding",
+      "type": "generalizes",
+      "note": "Inverse effective scattering applied to original chain, removes added-site/distributed-encoding requirements for effective late erasure only."
+    },
+    {
+      "from": "predictability.a50-inverse-scattering-calibration-obstruction",
+      "to": "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+      "type": "depends_on",
+      "note": "Original computable hard density, exact degree-0'' asymptotic recovery."
+    }
+  ]
+}
