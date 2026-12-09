@@ -1,0 +1,49 @@
+{
+  "manifest": {
+    "schema_version": 1,
+    "claim_id": "predictability.a2-calibration-exponents",
+    "proof": {
+      "commit": "6c0f93d0d7271e0fd3f24bd43a66ed960086a5db",
+      "path": "experiments/06-arithmetic-physical-predictability/A2_ROBUST_CHANNEL_ARITHMETIC.md",
+      "sha256": "a36ec076fd312f77f7e8081bd1875845abf3c5396521b7eb38be685bc5663a77"
+    },
+    "assumptions": "Fixed finite dimension and affine relative eigenphases; static uncertainty in a finite-dimensional norm ball, predetermined integer time, 0<eta<1, fixed nonzero relative sensitivity L; exponent result for non-torsion alpha. No adaptive control, time-dependent errors, dissipation, or uniform-in-size constants.",
+    "dependencies": [],
+    "audit": {
+      "commit": "40dc51be893ad51ed55ec0e260f6470baabf6fff",
+      "path": "research_system/audits/a2_2026-12-08/AUDIT.md",
+      "sha256": "1aa54d7c108b614afe36d7e8962331faa160016c1823bf50b49e4a0e09f114f0"
+    },
+    "method": "Same-model fresh-context mathematical reconstruction; exact rational finite diagnostics in audit section 5.",
+    "independence": "same_model_fresh_context",
+    "obligations": [
+      {
+        "id": "A2.1",
+        "statement": "Half-diamond short-arc equivalence and connected lifts",
+        "status": "checked",
+        "evidence": "Audit sections 1-2"
+      },
+      {
+        "id": "A2.2a",
+        "statement": "Exact static-error support-function criterion, attainment and hitting-time envelope",
+        "status": "checked",
+        "evidence": "Audit section 2"
+      },
+      {
+        "id": "A2.2b",
+        "statement": "Ordinary and uniform exponent inversion including infinite exponent and torsion boundaries",
+        "status": "checked",
+        "evidence": "Audit sections 2-3"
+      },
+      {
+        "id": "A2.3",
+        "statement": "Product-register check supporting scope and dimensional interpretation",
+        "status": "checked",
+        "evidence": "Audit section 4"
+      }
+    ],
+    "verdict": "pass_scoped",
+    "limitations": "Mathematical scope only; not independent review, formal proof, priority clearance, or downstream verification. No automatic registry promotion. Recommend M4, retain N2 and achieved unknown."
+  },
+  "certificate_id": "d3f8285dd4cfb11a63f4ffbc85d9525bfecbfd3c5110b0af20a5cf734e0abd8e"
+}
