@@ -12,7 +12,7 @@
         {
           "id": "Q-RANK-001-O1",
           "statement": "Audit universal non-SOS sharp rate and assumptions",
-          "status": "open"
+          "status": "checked", "evidence": "Scoped same-model M4 reconstruction of universal fixed-real-coherent sharp rate and exact SOS sufficiency, with pinned prior M4 lower; c59720df118f8e9bbe90aeb18d9854d51c82afa6:research_system/audits/UNIVERSAL_COHERENT_AND_PREDICTION_PRIORITY_2026-12-08.md, sections 2–8. No independent/formal proof or priority clearance."
         },
         {
           "id": "Q-RANK-001-O2",
