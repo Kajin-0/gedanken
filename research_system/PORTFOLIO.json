@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "454911d4fe72ebe09d02d387e20ebc64177ba690",
+      "observed_commit": "bbd2933e7ac34736bd2f1badd0f14574c9250869",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T34 adds matching full-channel r>=d two-frequency rank lower at epsilon=kappa V^-6; now Theta(d²) vs Theta(d) on strict sides, same sharp M0/M1/M2 constants. Actual 216 microscopic resolvent solves; channelwise diagnostics only, L6 noncertification. Selected primary equation comparisons no direct collision; N2 provisional, full originality incomplete. Conditional S4, linear lower M3 pending hostile audit. Next consolidated proof reconstruction and targeted unresolved structured approximation/XXZ priority, otherwise park. No manuscript.",
+      "next": "T35 consolidated same-agent audit, new M3 rank-density lower at epsilon=eta V^-2: liminf r/d >= (2/pi) arccos sqrt(eta/[16(3-2sqrt2)]), eta in (0,2.745166); requires moments only through m4 and leading two-hop coefficient, no approximant passivity. Original strict-side Theta(d²)/Theta(d) retained; T34 linear lower scoped M4. 216 actual resolvent solves with corrected global norm; 5/12 full-rank positive numerical margins. XXZ and structured-feedback primary equation comparisons no direct collision; N2 provisional. Conditional S4 overall. Next only concrete resonance-scale fixed-relative-error breakthrough or park for independent/priority audit; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
