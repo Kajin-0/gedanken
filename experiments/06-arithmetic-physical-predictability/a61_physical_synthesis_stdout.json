@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": 16361,
+  "sourceSynthesisCases": 20,
+  "atomicSmoothingCases": 300,
+  "maxEndpointError": 1.8151450015310044e-12,
+  "maxReverseError": 2.74904506672481e-12,
+  "maxLossPairError": 3.608224830031759e-16,
+  "maxForwardNormResidual": 4.440892098500626e-14,
+  "maxMemoryPhase": 0.016456731225542583,
+  "maxRealMemoryDerivativeMismatch": 0.01607990940365088,
+  "maxExchangeNormIdentityResidual": 6.661338147750939e-16,
+  "maxSmoothingResidual": 3.380801702441979e-8,
+  "scope": "Finite spectral-mode RK4 forward/reverse exchange tests with exact source integrals and numerical phase quadrature; lossy pairing for same prescribed controls, not lossless source realization under loss. Rectangular smoothing finite midpoint checks, not certified infinite-chain or independent proof."
+}
