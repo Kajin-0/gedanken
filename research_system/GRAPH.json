@@ -10301,6 +10301,195 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "tddft.conventional-passive-memory",
+      "campaign": "tddft-memory",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "3ce4350130d4977f84af5ec4b8b0a1dfa86b663f",
+        "path": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "At sufficiently strong fixed V and sufficiently small fixed normalized response error, ordinary periodic odd-half-filled t-V chain has Theta(d²) auxiliary memory with exact standard metallic reference and globally equilibrium-passive rational output, versus O(d) positive target response compression and O(d) broadened exact-reference approximation without global passivity guarantee.",
+      "scope": "T04/T05 locality-controlled compression, T08/T09/T10 gap/filter proof; finite-linewidth fixed tolerance, gauge removed; imported symmetric periodic stability theorem. No practical thresholds or arbitrary reference theorem.",
+      "evidence": "Pinned T08–T10 and T04/T05 derivations and executed receipts; T10 same-agent reconstruction. Conservative initial indexing M3 pending dedicated audit of exact scopes.",
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional conventional-lattice resource separation; known gap and realization machinery, priority incomplete.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Pinned T08–T10 and T04/T05 derivations and executed receipts; T10 same-agent reconstruction. Conservative initial indexing M3 pending dedicated audit of exact scopes.",
+        "next_step": "Audit periodic gap application and physical accuracy normalization.",
+        "blocker": "Imported gap and locality assumptions; independent/formal review and practical tolerances unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Audit periodic gap application and physical accuracy normalization.",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "tddft.fsum-same-sublattice-rigidity",
+      "campaign": "tddft-memory",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "667f858b9db89e8a5556326c5721f27f2d1a3924",
+        "path": "research_system/audits/TDDFT_FSUM_SAME_SUBLATTICE_RIGIDITY_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Exact half-filled density and full ring f-sum matching force the uniform metallic Fermi projector for a unique ground state of any real unfrustrated nearest-neighbor reference with arbitrary same-sublattice additions. Fixed hopping range R0 then requires K distinct one-particle energies >=1+ceil(L/(2R0)).",
+      "scope": "One spinless orbital per site, L=4j+2, positive nearest hops in gauge, no longer opposite-sublattice hops; same-parity terms may be inhomogeneous. Not general orbital or flux no-go.",
+      "evidence": "Chiral variational trace equality, strict log-hopping convexity, polynomial-projector locality; 6072 finite projector checks in shared diagnostic receipt.",
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Extends nearest-only rigidity to arbitrary same-sublattice terms, excludes all fixed finite-energy constructions in class.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Chiral variational trace equality, strict log-hopping convexity, polynomial-projector locality; 6072 finite projector checks in shared diagnostic receipt.",
+        "next_step": "Hostile reconstruction and general keDFT priority comparison.",
+        "blocker": "No independent proof or comprehensive priority; long odd hoppings unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile reconstruction and general keDFT priority comparison.",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "tddft.fsum-homogeneous-passive-memory",
+      "campaign": "tddft-memory",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "667f858b9db89e8a5556326c5721f27f2d1a3924",
+        "path": "research_system/audits/TDDFT_FSUM_SAME_SUBLATTICE_RIGIDITY_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For translation-invariant fixed-range same-sublattice extensions with centered one-particle norm bounded by B and target gap Delta>2B, exact f-sum-matched globally passive bounded-high-frequency correction has Theta(d²) degree at sufficiently small fixed response error.",
+      "scope": "Additional homogeneous subclass of rigidity result; fixed strong V, gap/conditioning and locality from T08–T10; arbitrary matrix rational correction, not nonrational or general inhomogeneous extensions.",
+      "evidence": "Uniform positive weighted variance by compactness; O(1/L) inverse residue bound even without individual transition-gap lower bound; positive-filter pole rank lower and exact cancellation upper. 528 channel and 22995 adjacent-pole majorant checks.",
+      "depends_on": [
+        "tddft.conventional-passive-memory",
+        "tddft.fsum-same-sublattice-rigidity"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Extends exact-passive quadratic obstruction to bounded even-hop dispersion changes at matched f-sum.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Uniform positive weighted variance by compactness; O(1/L) inverse residue bound even without individual transition-gap lower bound; positive-filter pole rank lower and exact cancellation upper. 528 channel and 22995 adjacent-pole majorant checks.",
+        "next_step": "Hostile audit and practical error/architecture comparison.",
+        "blocker": "No independent verification, general one-orbital long odd hops or priority clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile audit and practical error/architecture comparison.",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "tddft.enlarged-orbital-matched-fsum",
+      "campaign": "tddft-memory",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "ad2f2ecb0a1709dfcaaa70518be4caf599d34c3d",
+        "path": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "T18 enlarged 3L/2-orbital local overlapping-site trimer reference realizes exact physical site density and f-sum c_L G, zero proper inverse memory, and O(d) globally passive bounded-high-frequency correction via positive target compression.",
+      "scope": "Three-energy local trimers, retained physical site channels sum orbital occupations; 50% extra orbitals, changed density operator spectrum, same conventional target. Not standard one-orbital KS or nonlinear functional.",
+      "evidence": "Concurrent T18 proof and archived numerical receipts, direct rank/weight algebra corroborated in companion audit. No new independent promotion.",
+      "depends_on": [
+        "tddft.conventional-passive-memory"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Constructive architecture-dependent separation with matched f-sum and no acceleration or damping.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Concurrent T18 proof and archived numerical receipts, direct rank/weight algebra corroborated in companion audit. No new independent promotion.",
+        "next_step": "Consolidate and hostile audit trimer construction, state accounting and keKS priority.",
+        "blocker": "Changed Hilbert space, practical construction of target moments, independent review and priority incomplete.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Consolidate and hostile audit trimer construction, state accounting and keKS priority.",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -12115,6 +12304,30 @@
       "to": "predictability.a30-sharp-lp-control-resource-threshold",
       "type": "generalizes",
       "note": "One computable calibrated chain jointly realizes resource threshold and degree 0''."
+    },
+    {
+      "from": "tddft.fsum-homogeneous-passive-memory",
+      "to": "tddft.conventional-passive-memory",
+      "type": "depends_on",
+      "note": "Pinned conventional gap, conditioning, pole-rank filter and compression infrastructure."
+    },
+    {
+      "from": "tddft.fsum-homogeneous-passive-memory",
+      "to": "tddft.fsum-same-sublattice-rigidity",
+      "type": "depends_on",
+      "note": "Exact matching fixes the filled metallic projector and nearest hopping scale."
+    },
+    {
+      "from": "tddft.enlarged-orbital-matched-fsum",
+      "to": "tddft.conventional-passive-memory",
+      "type": "depends_on",
+      "note": "Positive target compression and comparison to ordinary target."
+    },
+    {
+      "from": "tddft.enlarged-orbital-matched-fsum",
+      "to": "tddft.fsum-homogeneous-passive-memory",
+      "type": "restricts",
+      "note": "Enlarged orbital architecture escapes the one-orbital reference obstruction; not a contradiction."
     }
   ]
 }
