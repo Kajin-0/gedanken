@@ -1,0 +1,14 @@
+{
+  "single_step_cases": 2250,
+  "adaptive_paths": 144,
+  "adaptive_steps": 43200,
+  "stationary_steps": 7000,
+  "total_entropy_checks": 52450,
+  "profiles_with_exact_interior_zero_or_one": 709,
+  "max_positive_common_inequality_violation": 0,
+  "min_smoothing_over_mass_gap": 2.7725887222397807,
+  "max_reset_loss_over_bound": 0.6194617712706396,
+  "max_sampled_cumulative_budget_fraction": 0.01331428023138238,
+  "max_mass_balance_residual": 4.365648467730132e-15,
+  "status": "PASS"
+}
