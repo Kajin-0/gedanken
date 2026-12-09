@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "fb4d7bdc4c2d59c852210a983fc380fbb718750d",
+      "observed_commit": "1ec2a212eb13d2d8d82be571d6b79db60e42f1df",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A46: any nonzero summable diagonal loss at any fixed site in first-site-controlled Jacobi chain erases late AC recovery; eventually uniformly lossy tail also sufficient with lossless head. A45 scoped M4 proposed; A46 conditional S3 standalone/S4 synthesis M3/N2. Nonsummable vanishing loss and localized effective cutoff open. Audit A46 then consolidate central proof/priority or finite-time witness. New immutable campaign claim fragment claims/a46.json.",
+      "next": "A47 effective quiet-cut horizon for localized positive port loss + integrable return kernel and effective L2 forcing tail; rank-one port loss with homogeneous lossless bulk gives computable fixed-delay unlimited optimum at finite computable cap. A46 scoped M4 proposed; A47 M3/N2 conditional S3 standalone/S4 combined, achieved unknown. Hard-chain localized-loss computability not proved. Audit A47; consider effective compact Hankel criterion/hard chain only with material leverage; otherwise consolidate A39–A47 priority and finite-time discriminator. Local claims/a47.json.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
