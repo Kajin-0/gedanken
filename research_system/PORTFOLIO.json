@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "1e5649c3a2d11c0748219fec7c5c945d00f5e741",
+      "observed_commit": "8f7c0d906bed0fcc72be2a9713c256877d79c883",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A70 CONVERGE/QUALIFY: alternative A68 direct damped-transfer regularization with explicit L2 error bounds (no full Weyl inversion), A52 finite-grid upper algorithm with primitive IBP stability and sequential compactness convergence. Primary Collins Thm4.8/Yamamoto-James eq16–22 screenshots checked, generic machinery prior; priority incomplete. 27 quadrature +24 propagation diagnostics pass assertions but quadrature warning, no full solver. Combined verification/originality/significance blocked; next fresh/distinct review of load-bearing A64/A65 no-gap or closest primary comparator. Conditional S4–S5/N2, publication NO-GO. Proof 49f227b2397e9909df40bc73563833216ec6714d.",
+      "next": "A71 distinct same-context physical no-gap reconstruction via trace-free tangent and phase-gauged corrective exchange, exact pointwise budget bound. 6 actual finite forward tests/306 local evaluations, not infinite weak selection. Two primary stabilization comparisons checked, priority incomplete. A70/A71 scoped planned audits completed, combined correctness provisional; verification/originality/achieved significance blocked. Fresh-context problem-only challenge prepared at FRESH_CONTEXT_QUALIFICATION_CHALLENGE.md; suspend duplicate work pending genuinely fresh authorized/formal review or closest-priority evidence. Conditional S4–S5/N2, publication NO-GO. Proof c2779e7e7619db9fa471dfcd2c538764f5cb1c9e.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
