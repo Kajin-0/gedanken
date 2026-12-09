@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "aab980dbb3eb5444c4b0bf829bba93a2e14f9312",
+      "observed_commit": "5e325ad7e9b4418584841eb339adca625cb9d1fc",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T11 signed inverse-passivity rank tradeoff; stable O(d) signed-response witness with O(d^-1) total negative weight vs Theta(d²) exact passive cost (collapsing reference band, abstract family). Next noncollapsing-band conventional t-V and physically observable robust negativity budget; priority incomplete; no manuscript.",
+      "next": "T12 conventional t-V noncollapsing-band observable negativity no-go: vanishing mean negative mass forces omega(d) memory for reciprocal translation-invariant rational-x kernels, bounded signed f-sum; no rate or arbitrary mixing. Next matrix generalization/quantitative negativity bounds and stable constructive upper rate; priority incomplete, no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
