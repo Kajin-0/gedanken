@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "cbb3c2c8e66a0595ba8b36f8d1079d2cc359f6d2",
+      "observed_commit": "c7ff97b38ab7d9f0b5465f9176db1fa7ac7f04b0",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T15 improves relaxed-passivity lower law to Omega(d min{d,log(1/beta)}); matching Theta(d²) for exponentially small budgets, moderate-budget upper open. Primary 2023 prior-art reduction recorded; exact-reference global passivity scope distinct. v3 reassessment: prioritize 2019 damped oscillator and closest passivity-reduction proof audit, stable upper or decisive scope counterexample, else synthesize/park. No manuscript.",
+      "next": "T16 exact undamped reference requires Omega(d²) real-axis cancellation states even with arbitrary damped poles; modified exponentially damped reference admits globally passive O(d) correction at fixed error/linewidth/damping, uniform Herglotz margin and exact oscillator mass. Not exact-KS upper or moderate-negativity closure. 2019 oscillator and Sorensen prior-art reduction recorded. Next master theorem synthesis and physical admissibility/conserving reference or Hermitian gap alignment; park if no material leverage. No manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
