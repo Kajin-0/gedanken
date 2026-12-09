@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "a791ddb52a4b09998167604c5de2f2591e464d80",
+      "observed_commit": "29856535f2734c3aa6dbfa1281294ee02e160cd6",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T07 matrix residue-rank budget and Theta(d²) global equilibrium-passive memory in engineered canonical density-matched fermions with correlated hopping. Not ordinary Hubbard/density-density or T05 grand canonical class; conservative fixed tolerance. Hostile proof/priority audit and conventional density-density witness; no manuscript.",
+      "next": "T08 positive rational spectral-filter rank bound and conditional Theta(d²) passive memory for conventional zero-T t-V ring. Load-bearing periodic uniform gap above O(1) low states (>4t) unverified; numerical probes finite-size, last L14 run timed out. Next primary gap theorem audit or proof; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
