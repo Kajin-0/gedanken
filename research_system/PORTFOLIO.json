@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "3eba66a1ee37a6e51a639575370d26e8f09f5b3a",
+      "observed_commit": "1e5649c3a2d11c0748219fec7c5c945d00f5e741",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A69 exact operational converse to A68: fixed gamma/peak, peak-only or fixed p>=2 budget; passive matched pulse bounds remaining absorption by residual recovery C(D(n)a), so this countable value family and single absorption scalar are computationally equivalent. One positive loss scalar computes all positive loss rates. 27 actual finite matched-pulse tests, not full solver. v4 disposition CONVERGE/QUALIFY: minimal core A69/A68+A64/A65/A66+A52/A53, proof/verification/originality and achieved significance gates blocked; next distinct upper algorithm/scalar reconstruction and closest-primary-theorem comparison, no routine extensions. Conditional S4–S5/N2, publication NO-GO. Proof 9ccbe2de8d2ff6edb3f9507e427dfe1716882649.",
+      "next": "A70 CONVERGE/QUALIFY: alternative A68 direct damped-transfer regularization with explicit L2 error bounds (no full Weyl inversion), A52 finite-grid upper algorithm with primitive IBP stability and sequential compactness convergence. Primary Collins Thm4.8/Yamamoto-James eq16–22 screenshots checked, generic machinery prior; priority incomplete. 27 quadrature +24 propagation diagnostics pass assertions but quadrature warning, no full solver. Combined verification/originality/significance blocked; next fresh/distinct review of load-bearing A64/A65 no-gap or closest primary comparator. Conditional S4–S5/N2, publication NO-GO. Proof 49f227b2397e9909df40bc73563833216ec6714d.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
