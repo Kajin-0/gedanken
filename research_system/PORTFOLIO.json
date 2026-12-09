@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "6a8f77b42205f370363f37baa0e7cf482bb8a5f4",
+      "observed_commit": "7d1add161c4853f7427ac4139b14345a2499252a",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T41 M3 architecture-fair total observable degree law: ordered V,L then eps->0, Theta_gamma(d log(1/eps)), exact M0/M1/M2 positive upper, arbitrary mixing lower. At gamma1 5% n_x/d>=5/3 (200 interval checks) and <=506 sufficient; 147 Gram tests, 27 synthetic quadratures, 9072 samples. T40 scoped M4 proposed. Prior Loewner/Gauss/Markov approximation explicit; N2 provisional, conditional S4. Next independent/formal and primary priority closure; no coefficient churn, no manuscript.",
+      "next": "T42 same-agent T41 audit scoped M4 proposed; M3 joint V,L fixed-eps extension via inherited uniform local Taylor rectangles and exact low-pole retention, n_x<=(Bk+6)d+1. 200 exact rational interval checks, 72 mixed Gram tests, 30 synthetic +6 actual pi cases; small L6 moment blowup preserved. Material priority correction: Ishimura-Shiba 1980 Eqs14/21 already establish leading longitudinal semicircle, not novel; uniform transfer+multichannel degree law candidate. N2 provisional, conditional S4. Park expansion pending independent/formal proof and priority closure or concrete new leverage; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
