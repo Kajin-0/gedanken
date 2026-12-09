@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "cases": 100,
+  "checks": 600,
+  "maxReverseNormBalanceResidual": 1.8402385735041826e-10,
+  "maxDampedSourceResidual": 2.7255510724809992e-12,
+  "maxIntegrationByPartsResidual": 2.2080323250576106e-12,
+  "maxCutoffGapToBound": 0.002009483693653118,
+  "maxHolderAmplitudeToBound": 0.1669016449308685,
+  "scope": "finite three-mode plus ideal memory numerical RK4/Simpson diagnostics, not certified integration or infinite AC simulation"
+}
