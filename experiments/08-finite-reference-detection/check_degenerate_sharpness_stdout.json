@@ -1,0 +1,77 @@
+{
+  "exact_rational_rotation_cases": 30,
+  "rotation_asymptotic_cases": 9,
+  "rotation_rows": [
+    {
+      "theta": 0.19933730498232408,
+      "loss": 0.0012407024475027163,
+      "potential_drop": 0.006894919053275217,
+      "drop_over_loss": 5.557270453647688,
+      "drop_over_sqrt_loss": 0.1957471070924392
+    },
+    {
+      "theta": 0.0599820097137558,
+      "loss": 0.00011242411940831073,
+      "potential_drop": 0.0019343148105830377,
+      "drop_over_loss": 17.20551444621809,
+      "drop_over_sqrt_loss": 0.1824304837931974
+    },
+    {
+      "theta": 0.019999333373330475,
+      "loss": 0.000012499062578118167,
+      "potential_drop": 0.0006316246416014359,
+      "drop_over_loss": 50.533761044384825,
+      "drop_over_sqrt_loss": 0.17865712610593557
+    },
+    {
+      "theta": 0.005999982000097199,
+      "loss": 0.0000011249924063069529,
+      "potential_drop": 0.00018809723146917534,
+      "drop_over_loss": 167.19866766625375,
+      "drop_over_sqrt_loss": 0.17734036904595935
+    },
+    {
+      "theta": 0.0019999993333337336,
+      "loss": 1.2499990625007808e-7,
+      "potential_drop": 0.00006256639058910274,
+      "drop_over_loss": 500.53150011113433,
+      "drop_over_sqrt_loss": 0.1769645426013436
+    },
+    {
+      "theta": 0.00019999999933333334,
+      "loss": 1.249999990625e-9,
+      "potential_drop": 0.0000062506640468584784,
+      "drop_over_loss": 5000.531274990767,
+      "drop_over_sqrt_loss": 0.17679547804108617
+    },
+    {
+      "theta": 0.000019999999999333336,
+      "loss": 1.2499999999062503e-11,
+      "potential_drop": 6.250066406643384e-7,
+      "drop_over_loss": 50000.531256897106,
+      "drop_over_sqrt_loss": 0.17677857356678017
+    },
+    {
+      "theta": 0.0000019999999999993333,
+      "loss": 1.2499999999990624e-13,
+      "potential_drop": 6.2500066400073e-8,
+      "drop_over_loss": 500000.531200959,
+      "drop_over_sqrt_loss": 0.17677688310447073
+    },
+    {
+      "theta": 1.9999999999999933e-7,
+      "loss": 1.2499999999999907e-15,
+      "potential_drop": 6.250000628149621e-9,
+      "drop_over_loss": 5000000.502519734,
+      "drop_over_sqrt_loss": 0.1767767130633918
+    }
+  ],
+  "max_nuclear_norm_error": 4.440892098500626e-16,
+  "exact_qfi_identity_cases": 13,
+  "physical_detector_configurations": 13,
+  "conditional_outcomes_checked": 52,
+  "max_relative_qfi_error": 3.3339248598714373e-16,
+  "max_null_probability_error": 1.1102230246251565e-16,
+  "max_advantage_error": 2.498001805406602e-16,
+  "status": "PASS"
+}
