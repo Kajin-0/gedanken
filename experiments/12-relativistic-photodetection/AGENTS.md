@@ -1,0 +1,2 @@
+# Local research instructions
+2026-12-09. Follow live main governance, especially FOUNDATIONAL_DISCOVERY, ASSESSMENT, CONVERGENCE and QUALIFICATION. Read HANDOFF.md, CURRENT_STATE.md and DERIVATION_LOG.md. Parent S6 is aspirational. No new expenditure, external submission or manuscript until substantive originality and qualification. Do not treat a regulated oscillator pair as a finite spacetime detector, nor a boost-frequency eigenmode as a finite-energy Minkowski wavepacket. Preserve other campaigns.

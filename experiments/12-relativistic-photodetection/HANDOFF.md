@@ -1,0 +1,2 @@
+# RPD handoff
+2026-12-09. Read live main governance, CURRENT_STATE and DERIVATION_LOG. RPD-01 exact single-mode ROC and nonuniform q->0 are baseline only. Next specify bounded spacetime algebra and finite inertial-energy wavepackets, derive uniform operational converse or counterexample and compare to achievable local probes. Inspect Falcone–Conti arXiv:2509.11599 and 2601.10354 and AQFT testing/modular literature. No new spending, other campaign edits or manuscript.
