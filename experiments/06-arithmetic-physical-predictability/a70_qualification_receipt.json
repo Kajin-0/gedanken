@@ -1,0 +1,11 @@
+{
+  "status": "PASS with quadrature warning",
+  "regularization_cases": 27,
+  "max_f_error_to_bound": 0.20068721422694605,
+  "max_j_error_to_bound": 0.025951887026771408,
+  "primitive_cases": 24,
+  "max_primitive_error_to_bound": 0.21689296868240626,
+  "actual_run": "Local container Python/scipy OPENBLAS_NUM_THREADS=1, 2026-12-09 EST. Transcribed actual stdout summary. Full rows reproducible from source.",
+  "warning": "SciPy IntegrationWarning: integral probably divergent or slowly convergent; occurred before and after subdivision of quadrature intervals. No failed numerical assertions; quadrature data are noncertified diagnostic only. Analytic estimates do not depend on these values.",
+  "scope": "No full finite-grid search, formal proof or independent review."
+}
