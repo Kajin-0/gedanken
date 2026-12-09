@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "8619c9ed2be8606a8d93cda701bed7581b45d517",
+      "observed_commit": "9b6ce11bf68ff3f7b9dda2e23f9b517870d2cac0",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A37 square-summable spatial variation protects AC sector (all strides necessary divergent for nonzero recovery); explicit pure AC all-S_p p>2 non-HS monotone chain still erases. Finite-head port enlargement invariance and AC recoverable sector scattering covariance under finite-head modifications. Conditional S4 M3/N2; A36 scoped M4. Next hostile audit and actual constructive sharpness/stronger global criterion, priority; no manuscript.",
+      "next": "A38 computable full-recovery spectral density via effective nested balls; computable Jacobi coefficients, optional exact finite calibration, uniform undecidability of F_infty in {1/4,1}. Conditional S4–S5 M3/N2. Four synthetic certificate stages only, exact-rational checks pass; full search not executed. A37 partial review, retain M3. Next hostile A38 and priority, practical witness or sharp Schatten threshold; no manuscript.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {

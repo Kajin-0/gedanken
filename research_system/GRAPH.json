@@ -9967,12 +9967,64 @@
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped analytical derivations, primary spectral proof screenshots and actual finite diagnostics; independent proof and full prior comparison pending.",
-        "next_step": "Hostile A37 reconstruction; constructive pure AC recovery in all S_p p>2 or stronger structural obstruction, priority review.",
+        "basis": "Scoped analytical derivations, primary spectral proof screenshots and actual finite diagnostics; independent proof and full prior comparison pending. A38 scoped algebraic reconstruction of multiport reduction, compensation/scattering and monotone example passed; primary local entropy proof not reinspected in this cycle, full M4 not assigned.",
+        "next_step": "Recheck primary Kaluzhny–Shamis local entropy proof and exceptional-set argument before M4; sharp Schatten existence remains open.",
         "blocker": "No positive critical Schatten recovery construction, explicit full-recovery weight, independent verification or comprehensive novelty clearance.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile A37 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a38-computable-recovery-undecidability",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "9b6ce11bf68ff3f7b9dda2e23f9b517870d2cac0",
+        "path": "experiments/06-arithmetic-physical-predictability/A38_COMPUTABLE_RECOVERY_AND_UNDECIDABILITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Effective dense-open finite suffix and positivity certificates define an L1-computable full-recovery positive bounded density on fixed pure AC band and uniformly computable Jacobi coefficients. Optional exact finite moment calibration by rational piecewise-polynomial centers. A uniformly computable family encodes halting into F_infty in {1/4,1}; no total uniform decision or approximation within error <3/8 on this promised input representation.",
+      "scope": "Bounded cyclic scalar H, vacuum-preserving single-excitation coherent recovery, arbitrary finite duration and memory, positive peak cap. Computable density representation, not finite physical measurements or complexity bound. No assertion of computable operator-norm approximation, explicit efficient witness, or sharp Schatten existence.",
+      "evidence": "Effective nested-ball proof, rational Fourier and Lipschitz strict certificates, computable moments and halting mixture reduction. 22 exact-rational checks rerun successfully, source a39642a5e771eda14e7849e4c47ec6ad7f7d6b0a, corrected output 5b0dca1fd79aee9b7a692f5c052f72a44e2de24a. Original decimal-display overflow receipt preserved; acceptance unaffected. Four synthetic nested stages, not full search. Standard computable analysis prior screened; independent proof and full priority pending.",
+      "depends_on": [
+        "predictability.a26-bv-coherent-grid-classification",
+        "predictability.a27-generic-recovery-dense-erasure",
+        "predictability.a28-arbitrary-timing-bv-classification",
+        "predictability.a30-sharp-lp-control-resource-threshold",
+        "predictability.a35-measurable-nonlocality-topology-reversal"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: effective witness and uniform asymptotic operational undecidability in fixed pure AC class; effective Baire and halting reduction are established mathematics, novelty of operational consequence not cleared.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped algorithmic existence and reduction, exact rational finite arithmetic diagnostics; no complete search execution, independent verification or closest-priority clearance.",
+        "next_step": "Hostile A38 reconstruction, closest-priority review of operational undecidability and computable weighted prediction; practical synthesis or sharp microscopic threshold.",
+        "blocker": "Full search not implemented/executed, no practical complexity bound, explicit coefficients, independent proof or comprehensive novelty clearance. A37 full audit remains incomplete.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A38 reconstruction",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11687,6 +11739,24 @@
       "to": "predictability.a28-arbitrary-timing-bv-classification",
       "type": "generalizes",
       "note": "AC recoverable projection covariance under locally compensable finite-head perturbation and outgoing scattering map."
+    },
+    {
+      "from": "predictability.a38-computable-recovery-undecidability",
+      "to": "predictability.a27-generic-recovery-dense-erasure",
+      "type": "generalizes",
+      "note": "Effective dense-open construction and computable family."
+    },
+    {
+      "from": "predictability.a38-computable-recovery-undecidability",
+      "to": "predictability.a35-measurable-nonlocality-topology-reversal",
+      "type": "generalizes",
+      "note": "Uniform undecidability on optional exact finite moment fiber."
+    },
+    {
+      "from": "predictability.a38-computable-recovery-undecidability",
+      "to": "predictability.a26-bv-coherent-grid-classification",
+      "type": "depends_on",
+      "note": "Recoverable subspace and bounded finite suffix witness equivalence."
     }
   ]
 }
