@@ -1,0 +1,12 @@
+Gaussian damping comparisons 3938 max ratio 1.0 min small-t slack 0.0
+exact sector decoding cases 210 max relative amplitude error 3.782336288568569e-15 max probability error 2.220446049250313e-16
+log s 4 W 400 log Chernoff tail bound -152.660499 log success/target proxy -14.477032 log rare exponential moment -1.573342
+log s 8 W 800 log Chernoff tail bound -305.320998 log success/target proxy -13.822358 log rare exponential moment -3.095265
+log s 16 W 1600 log Chernoff tail bound -610.641996 log success/target proxy -12.168307 log rare exponential moment -6.004307
+log s 32 W 3200 log Chernoff tail bound -1221.283992 log success/target proxy -8.514569 log rare exponential moment -11.45727
+log s 64 W 6400 log Chernoff tail bound -2442.567984 log success/target proxy -0.860986 log rare exponential moment -21.748604
+log s 128 W 12800 log Chernoff tail bound -4885.135968 log success/target proxy 14.792519 log rare exponential moment -41.641671
+log s 256 W 25600 log Chernoff tail bound -9770.271937 log success/target proxy 46.445984 log rare exponential moment -80.734779
+log s 512 W 51200 log Chernoff tail bound -19540.543874 log success/target proxy 110.09943 log rare exponential moment -158.227906
+complex block-band Cholesky cases 150 max forbidden fill 0.0 max reconstruction error 7.771568951484235e-17
+completed UTC 2026-12-09T01:13:42.121802+00:00 Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
