@@ -10637,6 +10637,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "tddft.static-window-relative-escape",
+      "campaign": "tddft-memory",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "0cd9a83c5c6f1ed2e5f969a48352f37be4cf912d",
+        "path": "research_system/audits/TDDFT_STATIC_WINDOW_LIMIT_AND_LOSS_CERTIFICATE_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For each fixed ordinary relative complex response tolerance on the T20 low reference-band window, sufficiently strong fixed V permits globally passive exact-f-sum O(d) additional correction memory using a static shift in all but finitely many momentum channels. Independent integrated weighted absorption and ordinary relative response criteria restore Theta(d²) correction lower at a narrower fixed linewidth.",
+      "scope": "Matched nearest-neighbor metallic reference, ordinary t-V target, T09 strong-coupling gap outside finite momentum sectors, h0 inverse O(log² V), T20 window. Additional correction degree only; exact retained-reference realization still quadratic. No moderate V, broadband ordinary-relative, or unweighted loss claim.",
+      "evidence": "Static Herglotz shift preserves positive spectrum and mass; uniform inverse error bound, exceptional scalar positive compression; two-metric Frobenius trace bound plus T20 rank budget. 6015 synthetic scalar diagnostic cases passed, not interacting-chain simulation or numerical certificate of small error.",
+      "depends_on": [
+        "tddft.conventional-passive-memory"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Negative result closes overly broad ordinary-relative narrow-window lower conjecture, isolates absorption as load-bearing observable.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped analytical derivation with finite synthetic checks; no fresh independent hostile audit or priority clearance.",
+        "next_step": "Consolidate and audit architecture master theorem; park low-window variants unless practical linewidth or observable leverage.",
+        "blocker": "No realistic interaction threshold or ordinary-relative broadband proof, loss-sensitive theorem requires narrow window, priority and independent review open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile audit and priority",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -12517,6 +12565,18 @@
       "to": "predictability.a41-direct-continuous-proof-prediction-complexity",
       "type": "depends_on",
       "note": "Amplitude-loss decoder and reverse control model."
+    },
+    {
+      "from": "tddft.static-window-relative-escape",
+      "to": "tddft.conventional-passive-memory",
+      "type": "restricts",
+      "note": "Ordinary relative accuracy only on low window does not imply quadratic extra correction; broadband and absorption-sensitive lower intact."
+    },
+    {
+      "from": "tddft.static-window-relative-escape",
+      "to": "tddft.conventional-passive-memory",
+      "type": "depends_on",
+      "note": "Uses target gap, spectral moments, and positive-filter rank-budget infrastructure."
     }
   ]
 }
