@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "cases": 120,
+  "portOnlyCases": 60,
+  "checks": 480,
+  "maxOverlapIdentityResidual": 1.975566932266304e-11,
+  "maxNormBalanceResidual": 1.0297246735846421e-10,
+  "maxOverlapToBound": 0.15813541629288197,
+  "maxPortLossProbability": 0.028844033019392496,
+  "scope": "finite three-site plus one-memory reverse propagation, RK4/Simpson floating point; not validated numerics, AC scattering, or infinite witness simulation"
+}
