@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "scope": "Summary transcribed from actual local container Python output 2026-12-09 EST; full stdout reproducible via source. 3 mixtures, 12 projected Abel quadratures, 24 projection identity checks, 6 exact rational Cantor geometry cases. Floating point except rational beta, projection integral and cover formulas; not an independent proof or complete solver.",
+  "mixtures": [
+    {
+      "atom": "1/10",
+      "beta_squared": "3/10",
+      "stripped_ac_mass": 1.0000000000000326,
+      "outgoing_ac_norm_squared": 0.8999999999999999,
+      "projected_abel_errors": [
+        0.5763738510940362,
+        0.2569306049612634,
+        0.1138101626616685,
+        0.03790178697668365
+      ],
+      "full_abel_norm_squared": [
+        0.8286204457754477,
+        0.8205941214521192,
+        0.902503116968252,
+        0.9092313851261068
+      ],
+      "projection_error_squared": [
+        0.48,
+        0.3657142857142857,
+        0.26958453311394487,
+        0.19487488472064596,
+        0.13937198070185763,
+        0.099121061717625,
+        0.0702932173975156,
+        0.04977738996952291
+      ]
+    },
+    {
+      "atom": "1/2",
+      "beta_squared": "1/6",
+      "stripped_ac_mass": 1.0000000000000493,
+      "outgoing_ac_norm_squared": 0.5,
+      "projected_abel_errors": [
+        0.5174909262305611,
+        0.25186039630638984,
+        0.08880802622408862,
+        0.028293208475868643
+      ],
+      "full_abel_norm_squared": [
+        0.9019298232802985,
+        0.7703483072194827,
+        0.7521128541799016,
+        0.7501691320020902
+      ],
+      "projection_error_squared": [
+        0.26666666666666666,
+        0.20317460317460317,
+        0.14976918506330272,
+        0.1082638248448033,
+        0.0774288781676987,
+        0.05506725650979167,
+        0.039051787443064215,
+        0.02765410553862384
+      ]
+    },
+    {
+      "atom": "9/10",
+      "beta_squared": "1/30",
+      "stripped_ac_mass": 1.0000000000000504,
+      "outgoing_ac_norm_squared": 0.10000000000000002,
+      "projected_abel_errors": [
+        0.27002449684316465,
+        0.11930515977542511,
+        0.0394951998810816,
+        0.01254899527972319
+      ],
+      "full_abel_norm_squared": [
+        0.978985154543525,
+        0.9228761801910347,
+        0.9113802749935638,
+        0.9101379812216749
+      ],
+      "projection_error_squared": [
+        0.05333333333333334,
+        0.040634920634920635,
+        0.029953837012660543,
+        0.02165276496896066,
+        0.015485775633539738,
+        0.011013451301958334,
+        0.007810357488612843,
+        0.005530821107724768
+      ]
+    }
+  ],
+  "eta": [
+    1,
+    0.1,
+    0.01,
+    0.001
+  ],
+  "projection_degrees": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "max_projection_identity_residual": 3.3306690738754696e-16,
+  "max_stripped_ac_mass_residual": 5.04e-14,
+  "cantor_cover_bounds": [
+    {
+      "depth": 4,
+      "cylinders": 16,
+      "outer_length": 0.5925925925925926,
+      "separation": 0.0030864197530864196
+    },
+    {
+      "depth": 8,
+      "cylinders": 256,
+      "outer_length": 0.11705532693187014,
+      "separation": 0.000038103947568968146
+    },
+    {
+      "depth": 12,
+      "cylinders": 4096,
+      "outer_length": 0.023122039887776818,
+      "separation": 4.704191057897302e-7
+    },
+    {
+      "depth": 16,
+      "cylinders": 65536,
+      "outer_length": 0.004567316521042334,
+      "separation": 5.807643281354693e-9
+    },
+    {
+      "depth": 20,
+      "cylinders": 1048576,
+      "outer_length": 0.0009021859794651524,
+      "separation": 7.169929976981103e-11
+    },
+    {
+      "depth": 24,
+      "cylinders": 16777216,
+      "outer_length": 0.00017820957619064741,
+      "separation": 8.851765403680374e-13
+    }
+  ]
+}
