@@ -1,0 +1,14 @@
+{
+  "angle_cases": 3600,
+  "max_min_cost": 0.25,
+  "max_tight_frame_error": 4.440892098500626e-16,
+  "selection_cases": 4000,
+  "max_negative_residual_over_squared_errors": 2.537688493616307,
+  "max_squared_residual_error_over_bound": 0.849816085888458,
+  "subtractive_midpoint_cases": 28,
+  "min_normalized_midpoint_gap": 0.0006036968077956217,
+  "bright_relative_repair_cases": 366,
+  "max_sampled_relative_repair": 0.0350997300005,
+  "below_threshold_negative_repair_cases": 4,
+  "status": "PASS"
+}
