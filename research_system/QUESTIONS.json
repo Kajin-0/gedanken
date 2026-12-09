@@ -148,7 +148,8 @@
         {
           "id": "Q-REF-001-O2",
           "statement": "Account for degeneracies, consumption, adaptive protocol and retained modes",
-          "status": "open"
+          "status": "partial",
+          "evidence": "Exact integer ladder reduction retaining arbitrary degeneracy and adaptive performance; higher-order cut-mode vanishing: b6dbdec88316793874d212f2cdb5c12d80e0b91c:research_system/audits/REFERENCE_WIDTH_DYADIC_RELAXATION_OBSTRUCTION_2026-12-08.md sections 3–4. No universal lifetime bound."
         },
         {
           "id": "Q-REF-001-O3",
@@ -156,8 +157,12 @@
           "status": "open"
         }
       ],
-      "claim_ids": [],
-      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+      "claim_ids": [
+        "finite-reference.width-lifetime-upper",
+        "finite-reference.narrow-span-optimal-lifetime",
+        "finite-reference.dyadic-relaxation-obstruction"
+      ],
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail. Existing exponential upper and narrow-span optimum indexed. Exponential second-moment relaxation witness at b6dbdec88316793874d212f2cdb5c12d80e0b91c rules out this scalar relaxation alone; exact integer-ladder reduction and log(K+1) initial asymmetry budget. O1 open, no polynomial or superquadratic physical witness. Stop routine second-moment variants; seek higher-order causal constraint or uniform entropy dissipation only with concrete leverage."
     },
     {
       "id": "Q-THERM-001",
