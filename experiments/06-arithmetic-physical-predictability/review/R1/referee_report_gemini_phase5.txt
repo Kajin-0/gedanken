@@ -1,0 +1,100 @@
+# Phase 5: Consolidated Referee Report (Items 1–7)
+
+---
+
+## 1. Verdict
+
+**MAJOR REVISION.**
+
+After full line-by-line verification across Phases 2–4, the core mathematical architecture—effective $L^2$ scattering regularizations bypassing $P_{\text{ac}}$ (Lemmas A–C), Banach–Saks resource-preserving trajectory closure (Lemma D), outer weak-compactness dovetailing (Lemma E), operational converse for $p \ge 2$ (Lemma F), and strict separation from the $L^1$ AC density (Section 4)—is **sound**. Both preliminary fatal flags from Phase 1 (norm blow-up in Lemma D and tail-transfer gap in Lemma E) were overturned upon exact analysis in Phase 3.
+
+However, the manuscript cannot be accepted in its current form because of one concrete analytical error (the Fourier conjugation mismatch in Lemma C) and multiple load-bearing omissions and specification gaps across Lemmas B–F and Section 4.
+
+---
+
+## 2. Fatal Defects
+
+* **No fatal defects to the principal theorem** were found once Section 1's control class is clarified to permit local port/memory detunings on $\mathbb{C}a \oplus \mathcal{H}_{\text{mem}}$ and the Fourier convention in Lemma C is corrected.
+* **Conditional Fatal Defect (if left uncorrected):**
+1. **Lemma C Fourier-conjugation error:** Claiming the two outgoing correlations are Fourier transforms of $E^\ell f$ and $\overline{E^\ell j}$ evaluates the wrong time tail under any uniform Fourier convention. On the free half-line Jacobi chain ($\alpha_n = 0, \beta_n = 1$) at $h = 0$, the stripped-chain correlation $\phi_2(u)$ satisfies $\vert{}\phi_2(+1)\vert{} \approx 0.907$ versus $\vert{}\phi_2(-1)\vert{} \approx 0.202$; conjugating only $E^\ell j$ swaps positive- and negative-time tails and invalidates the late-time bound.
+2. **Exchange-only / traceless control restriction:** If Section 1's phrase *"coupled only to the first physical site"* is interpreted as excluding diagonal local detunings on $\mathbb{C}a$ and $\mathcal{H}_{\text{mem}}$ (or requiring $\operatorname{tr} K(t) = 0$), Lemma D fails as stated: forcing the memory phase $\theta'(s)$ to enforce $\langle \tilde{u}, \tilde{v}\rangle = 0$ incurs an $O(1/\sqrt{d})$ controller norm blow-up when $\vert{}M(s)\vert{} \ll 1$ and $\vert{}\langle a, R(s)\rangle\vert{} \approx 1$.
+
+
+
+---
+
+## 3. Major Repairable Defects
+
+| Location | Defect / Omission | Required Repair |
+| --- | --- | --- |
+| **Section 1 & Lemma D** | **Missing memory-dimension reduction:** Section 1 permits arbitrary finite-dimensional $\mathcal{H}_{\text{mem}}$, while Lemma D treats $M(s)$ as a scalar. | Insert a reduction lemma setting $m(s) = \Vert{}M(s)\Vert{} \in W^{1,1}_{\text{loc}}$ and applying Stampacchia's theorem on $\{m = 0\}$ to show $\vert{}\alpha\vert{}^2 + \vert{}m'\vert{}^2 \le \Vert{}K\Vert{}^2(\vert{}r_0\vert{}^2 + m^2)$ and $\operatorname{Re}(\overline{r_0}\alpha + mm') = 0$ a.e. |
+| **Section 1 & Lemma D** | **Unstated admissibility of local detunings & under-specified 3-step controller:** Steps 1–3 leave $G_0$ and the phase ODE unverified. | Explicitly allow all bounded measurable Hermitian operators on $\mathbb{C}a \oplus \mathcal{H}_{\text{mem}}$. Replace Steps 1–3 with the constant-phase ($\theta \equiv 0$) generator $G = \hat{v}\hat{u}^* - \hat{u}\hat{v}^* - \langle \hat{u}, \hat{v}\rangle I_2$ and the port-removed norm identity $\Vert{}\tilde{u}\Vert{}^2 = 1 - \Vert{}\tilde{D}\Vert{}_{s,\perp}^2$. |
+| **Lemma B** | **Missing Nemytskii continuity & spectral-support cutoff:** Rational maps of $n$ need explicit $L^2$-continuity, and $E^\ell f_\delta$ is unbounded in $L^2(\mathbb{R})$ without a cutoff. | Clamp approximants to $\{\vert{}z\vert{} \le 1/h\}$ (using $\vert{}n\vert{} \le 1/h$ a.e.) to obtain explicit Lipschitz moduli, and multiply $f_\delta, j_\delta$ by $\mathbf{1}_{[-M, M]}(E)$ using $\Vert{}J\Vert{} \le M$. |
+| **Lemma C** | **Fourier conjugation mismatch & vague existence sketch:** $\overline{E^\ell j}$ has the wrong sign/conjugation; "compact finite-time outgoing differences" is imprecise. | Fix unnormalized $\phi_1(u) = \int e^{-iuE}E^\ell f\,dE$ and $\phi_2(u) = \int e^{-iuE}E^\ell j\,dE$ (no conjugation). Prove strong convergence of $e^{itJ}D(t)a$ directly via weak convergence to $c\mathbf{1}_{\text{ac}}$ plus the norm identity $\int k\,dE = 1 - A_\gamma$. |
+| **Lemma E** | **Missing Dyson-tail spatial cutoffs, grid-mesh coupling, & strict-slack density:** Truncated norm tests, discrete $L^p$-variation snapping error, and rational lower-bound density are unproved. | Specify dual spatial cutoffs $M_N < K_N$ with $K_N - M_N \gg eMT_N$, enforce value-grid coupling $\eta_N \ll h_N T_N^{-1/p}$ alongside $h_N \ll \kappa^{-1}e^{-MT_N}(1+2MT_N)^{-1}$, explicitly invoke $\Vert{}K\Vert{} \le \kappa$ for $p=1$ compactness, and prove density of strict-slack rational piecewise-constant controls via $(1-\lambda)$-scaling and dyadic averaging. |
+| **Lemma F** | **Infinite-interval passivity slip & unproved $C(D(n)a) \to 0$:** Passivity is written on $L^2(0,\infty)$ instead of $L^2(0,T)$; late erasure is asserted without proof. | State the passivity bound on $[0, T]$, fix $K(t) = ib\vert{}a\rangle\langle m_0\vert{} - i\overline{b}\vert{}m_0\rangle\langle a\vert{}$, and add the 6-line time-shift proof applying Lemma C to $\tilde{R}(v) = R(v - T)$ to prove $C(e^{-iTJ}Wa) \to 0$. |
+| **Section 4** | **Missing $\varepsilon \le 1/2$ & symmetry bounds; faulty halting-step schedule; uniform vs. single-instance ambiguity; missing weak-$L^1$ bound.** | Restrict to centered boxcars with $0 < \varepsilon \le 1/2$; run the halting machine for $n + k$ steps (not $k$) to maintain fast-Cauchy consistency across $n$; state explicitly that the single-atom family proves *uniform* non-computability (or use a countable atom family for a single computable non-computable instance); cite Kolmogorov/Loomis weak-$L^1$ or replace Weyl inversion in measure with direct monotone convergence of $w_\delta = k/\max(\vert{}c\vert{}^2, \delta^2)\mathbf{1}_{[-M, M]}$. |
+
+---
+
+## 4. Proof Assessment (Lemmas A–F, Section 4, and Verification Ledger)
+
+### Individual Assessments
+
+* **Lemma A (Sound, minor convention fix):** Exact and clean. Rank-one resolvent perturbation, $\vert{}n\vert{} \le 1/h$, $\vert{}c\vert{} \le 1$, $L^2(\mathbb{R}_+)$ computability of $p$ from $A_\gamma$, and the boundary identity $k = w\vert{}c\vert{}^2$ hold under arbitrary singular spectra once the inner-product linearity and sign of $m(z) = \langle a, (J - z)^{-1}a\rangle$ are fixed.
+* **Lemma B (Sound core, two computability omissions):** Both explicit error bounds $\Vert{}f - f_\delta\Vert{}_2^2 \le \delta/(\pi h)$ and $\Vert{}j - j_\delta\Vert{}_2^2 \le \delta/\pi$ are exact. Needs explicit Lipschitz clamping and $[-M, M]$ truncation to make $E^\ell f, E^\ell j$ uniformly $L^2$-computable.
+* **Lemma C (Sound core, one concrete sign defect):** The wave-operator rate $\Vert{}e^{itJ}D(t)a - Wa\Vert{}^2 \le 2\sqrt{\gamma}\Vert{}p\Vert{}_{L^2(t,\infty)}$ and the decoupled-chain bound $\vert{}\langle g_\ell, S(s)\rangle\vert{} \le \sqrt{2\beta L_f(s)L_j(s)} + \beta L_j(s)/\sqrt{\gamma}$ hold with exact constants, once the spurious conjugation on $E^\ell j$ is removed and the $e^{-iuE}$ normalization is fixed.
+* **Lemma D (Sound core, load-bearing step verified via cleaner construction):** The jump-canceling Banach–Saks construction $\tilde{D} = \rho(qR - Z)$, uniform loss-record bound $\Vert{}Z\Vert{}_s^2 \le \varepsilon^2$, weak convergence $V_T \rightharpoonup 0$, and exact $2\times 2$ generator norm $\Vert{}G\Vert{} = \Vert{}\hat{v}\Vert{}$ all check out, yielding $\Vert{}\tilde{K}\Vert{} \le \rho(1 + 3\rho\varepsilon/d)\Vert{}K\Vert{} < \rho(1 + 8\rho\varepsilon/d)\Vert{}K\Vert{}$ under the constant-phase ($\theta \equiv 0$) proof. Requires adding the memory-dimension reduction and explicit local-detuning admissibility.
+* **Lemma E (Sound core, substantial discretization details omitted):** The Duhamel integration-by-parts constant $e^{MT}(1 + 2MT)\xi$, $L^p$ closure for all $1 \le p < \infty$ (via the $\kappa$-Lipschitz primitive bound), and finite-prefix upper convergence to $C_{\text{rel}}(x)$ are valid. Requires an explicit schedule for $(T_N, M_N, K_N, h_N, \eta_N, \tau_N)$ and a density lemma for strict-slack rational controls.
+* **Lemma F (Sound, minor proof omissions):** The passivity bound, linear lower bound $C(x) \ge \varepsilon L_\gamma(x)/(2\gamma)$, $p \ge 2$ budget admissibility (which is structurally sharp; $1 \le p < 2$ fails for delocalized packets), and stopping inequality are exact. Needs the finite-$[0, T]$ passivity statement and the explicit time-shift proof of $C(D(n)a) \to 0$.
+* **Section 4 (Sound, technical cleanups required):** The stability estimate $[\frac{1}{2\pi h} + 4h\lambda]\sqrt{\varepsilon}$ is exact for centered boxcars with $0 < \varepsilon \le 1/2$, and $L^1$ reconstruction from $(A_\gamma, \mu_{\text{ac}}(\mathbb{R}))$ holds (most cleanly via $w_\delta$).
+
+### Explicit Ledger of Verified vs. Unverified Obligations
+
+* **Verified directly:** All explicit constants in Lemmas A–F and Section 4; $L^2(\mathbb{R}_+)$ computability of $p, n$; $L^2$ error rates for $f_\delta, j_\delta$; existence, AC range, and quantitative rate of $W$; decoupled-chain comparison inequality (after fixing the Fourier convention); jump invariance of the Banach–Saks correction $Z(s)$; weak convergence $V_T \rightharpoonup 0$; exact $2\times 2$ minimum-norm skew-Hermitian generator and $\Vert{}\tilde{K}\Vert{} \le \rho(1 + 3\rho\varepsilon/d)\Vert{}K\Vert{}$ via constant-phase closure; exact Duhamel integration-by-parts bound; $L^p$ compactness closure ($1 \le p < \infty$); passivity bound, $p \ge 2$ feasibility, and $C(D(n)a) \to 0$; atom-vs.-boxcar stability bound ($0 < \varepsilon \le 1/2$); and $L^1$ reconstruction from $(A_\gamma, \mu_{\text{ac}}(\mathbb{R}))$.
+* **Unable to verify from the provided manuscript (must be supplied or replaced by authors):**
+1. Whether the manuscript's abbreviated **3-step phase-adjusted controller** in Lemma D avoids $O(1/\sqrt{d})$ norm blow-up (we verified an alternative constant-phase $\theta \equiv 0$ proof instead).
+2. Whether the manuscript's **unwritten Dyson-tail and rational-grid schedule** in Lemma E maintains vanishing error across all coupled tolerances ($M_N, K_N, h_N, \eta_N, \tau_N$) simultaneously.
+3. Whether the manuscript's **single-atom delayed-halting construction** in Section 4 was intended to prove single-instance non-computability (which it does **not**) or uniform non-computability (which it does, after fixing the $n+k$ step schedule).
+
+
+
+---
+
+## 5. Originality
+
+* **Closest known results:**
+1. **Dissipative contraction-semigroup scattering** (Davies 1978/1980; Martin 1975) and **rank-one Jacobi perturbation theory** (Simon; Gesztesy–Simon; Jakšić–Last): establish wave-operator existence/AC range and spectral-type instability, but do not address constrained active optimal control, endpoint closure, or computability.
+2. **Coherent quantum memory / pulse shaping** (Gorshkov–André–Lukin–Sørensen 2007; Nurdin–James; Gough–James): characterizes optimal wavepacket capture in waveguides with purely AC (typically flat/Markovian) spectra, without arbitrary mixed singular spectra, joint $L^\infty / L^p$ control constraints, or computability equivalences.
+3. **Effective viability and robust reachability** (Collins 2005/2011) and **computability of spectral measures / SCI hierarchy** (Pour-El & Richards; Brattka–Weihrauch; Colbrook–Hansen–et al.): Collins's framework operates on finite-dimensional/compact systems under robust interior conditions rather than infinite-dimensional mixed-spectrum quantum chains with non-compact AC escape tails, while spectral-computability theory establishes that AC densities are generically non-computable from microscopic matrix elements.
+
+
+* **Subsumption assessment:** **Not subsumed.** The two genuinely novel contributions—(i) exact resource-preserving weak-to-norm endpoint closure across an arbitrary mixed spectrum (Lemma D), and (ii) the computational equivalence between the single passive scalar $A_\gamma$ and the constrained active recovery functional $C(x)$ despite $A_\gamma$ being strictly weaker than the $L^1$ AC density—represent an original synthesis that does not follow from any combination of the prior results listed in Section 5.
+
+---
+
+## 6. Significance
+
+**Rating: 7.5 / 10** *(conditional on full completion of the repairs in Section 3).*
+
+* **Justification for strength:** Establishing that a single passive decay observable ($A_\gamma$) captures the *exact* non-computable information needed to solve an infinite-horizon, resource-constrained active quantum control problem—even across arbitrary singular-continuous and pure-point spectra, and strictly below the information threshold needed to compute the AC spectral density—is a sharp, non-obvious conceptual result in mathematical physics and computable analysis. Moreover, the analytical toolkit (effective $L^2$ scattering regularizations without computing $P_{\text{ac}}$, decoupled-chain AC weak-escape bounds, and exact Banach–Saks trajectory closure preserving all $L^p$ and $L^\infty$ budgets) is technically deep and reusable for other boundary-controlled 1D open quantum systems.
+* **Justification for tempering:** The result is strictly single-excitation, bounded, scalar half-line Jacobi (rank-one port coupling, no feedback, measurement, or thermal noise), relies on non-quantitative Type-2 dovetailing (no complexity bounds), and requires the full infinite sequence $(C(D(n)a))_{n\ge 0}$ with $p \ge 2$ for the converse. Extending the rank-one resolvent/Schur-complement engine to higher-rank ports or interacting many-body chains remains open.
+
+---
+
+## 7. Publication Recommendation
+
+### Smallest Coherent Publishable Theorem
+
+Publish the full **Forward + Converse + Separation Theorem** as a self-contained paper in a strong mathematical physics or control/computability journal (e.g., *Communications in Mathematical Physics*, *Annales Henri Poincaré*, *SIAM J. Control Optim.*, or *J. Math. Phys.*), formulated precisely as follows:
+
+1. **Forward Computability & Effective Horizon:** Given a computable bounded irreducible half-line Jacobi operator $J$ (with known norm bound $M$), computable $\gamma, \kappa > 0$ (and optional $L^p$ budget $B > 0$, $1 \le p < \infty$), full bounded measurable Hermitian controls $K(t)$ on $\mathbb{C}a \oplus \mathcal{H}_{\text{mem}}$, and a computable name for $A_\gamma$, the infinite-horizon optimal recovery amplitude $C(x)$ is uniformly computable for every norm-computable $\Vert{}x\Vert{} \le 1$, together with an effectively sufficient finite recovery horizon $T(\varepsilon)$.
+2. **Converse Reduction (Peak-Only or $p \ge 2$):** Under peak-only control or an integrated $L^p$ budget with $p \ge 2$, uniform access to $(C(D(n)a))_{n \ge 0}$ suffices to compute $A_\gamma$.
+3. **Representation Separation:** Uniformly, $(J, M, \gamma, A_\gamma)$ is strictly weaker than an $L^1$ name for the AC spectral density $w$, whereas $(J, M, \gamma, A_\gamma, \mu_{\text{ac}}(\mathbb{R}))$ uniformly computes $w$ in $L^1$.
+
+### Claims to Remove or Narrow
+
+* **Narrow Section 1's control class:** Explicitly specify that $K(t)$ ranges over all bounded measurable Hermitian operators on $\mathbb{C}a \oplus \mathcal{H}_{\text{mem}}$ (including local port and memory detunings); drop any phrasing that could be read as restricting $K(t)$ to pure off-diagonal exchange couplings.
+* **Narrow the equivalence headline:** State clearly in the abstract/introduction that the two-way computational equivalence is proved for peak-only and $p \ge 2$ integrated budgets, explicitly listing $1 \le p < 2$ as an open converse problem.
+* **Narrow Section 4's non-computability statement** to *uniform* non-computability (or upgrade the counterexample to a countable atom family if a single-instance non-computable $w$ is desired).
+* **Remove** the abbreviated 3-step phase-adjusted controller sketch in Lemma D (replace with the constant-phase construction + memory-dimension reduction) and the imprecise "compact finite-time outgoing differences" sketch in Lemma C (replace with the direct norm-limit proof).
