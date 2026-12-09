@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "75909502f573198e8acce6fa950f77f6fb016d28",
+      "observed_commit": "2ce4377341b068df4347d7145cf3c671d575e14b",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T26 uniform Vc→2, scaled spectral moments concentrate at lambda/V²=1, free variance exact; factor-two asymptotic crossover bracket Lambda/(2 gamma²) vs Lambda/gamma² for epsilon V^6, Lambda=1024 pi^4/45, strict margins V then L. 18 physical configurations/162 momentum moments/964 free checks. Nonexplicit gap threshold, no finite-V practical guarantee or exact optimum; M3, originality unknown. Next optimal passive analytic correction/minimax or independent audit/priority; park if no concrete leverage. No manuscript.",
+      "next": "T27 closes T26 factor-two asymptotic bracket: kappa*=128 sqrt(3) pi^4/(15 gamma²), strict lower Theta(d²) vs upper O(d) for epsilon=kappa V^-6, fixed V then L. Complex positive filter and positive high-band semicircle taper preserve exact passivity/mass. 20,001 circle/3612 filter/216 frequency tests, 9 positive synthetic cases. Endpoint, finite V, independent reconstruction and originality unresolved. M3; prioritize T26–T27 hostile audit/priority, no more incremental refinements; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
