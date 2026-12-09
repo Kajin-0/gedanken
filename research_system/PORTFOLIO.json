@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "300370a5e47565f55d0dd3a173876834dc4de09a",
+      "observed_commit": "a94634d55862a06f27e1fe0e536d32ed2e8ec3ad",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T04 microscopic locality yields uniform-in-volume O(d log^2(1/eps)) positive response states at fixed physical linewidth, including thermal equilibrium; exact KS kernel closure requires conditioning. Pursue particle-conservation relative moments and graph/f-sum metric; no manuscript.",
+      "next": "T05 conservation-relative spectral tails and size-uniform exact-reference kernel memory O(d log²(1/eps)) for grand canonical finite-T spinless lattice with uniformly nonzero hopping edges, at Im z>=gamma; no global stability yet. Proof and executed verification archived. Next hostile stability audit/priority; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
