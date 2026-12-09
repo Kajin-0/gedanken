@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "4ae351d13acbd3af71840915220709819abe5e34",
+      "observed_commit": "926a059d2ef52f0b99a662b41d93dce79531ecdc",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T13 removes approximate-kernel translation symmetry via localized block Loewner rank and negative-mass truncation; r/d>=c0*k-C_k*beta for every fixed k, conventional t-V at stronger fixed coupling. No uniform signed f-sum bound needed. Explicit but enormous coefficients; finite-size onset nonexplicit. Next hostile audit, sharpen localization/negativity scaling, investigate stable signed upper and damped rational-z; no manuscript.",
+      "next": "T14 explicit Omega(d min{d^(1/3), log(1/beta)}) observable-negativity memory lower law, arbitrary mixing, stronger fixed coupling and tolerance, real rational x; finite-size cutoff from direct Gram estimate; constants impractical. Stable signed upper attempt unclosed. Next sharpen finite-size estimate and seek stable constructive upper or prioritize audit; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
