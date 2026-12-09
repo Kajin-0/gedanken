@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "campaign": "arithmetic-predictability",
+  "source_commit": "2ac440fe23eab86889ebd26306a0e1230b50a6ca",
+  "claims": [
+    {
+      "id": "predictability.a51-fixed-delay-coefficient-halting-obstruction",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "2ac440fe23eab86889ebd26306a0e1230b50a6ca",
+        "path": "experiments/06-arithmetic-physical-predictability/A51_FIXED_DELAY_COEFFICIENT_HALTING_OBSTRUCTION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "At fixed positive boundary loss, fixed finite peak and fixed delay, the uniform unlimited-duration fidelity problem on valid computable Jacobi coefficient programs is exactly 0'-hard and 0'-computable even on uniformly positive bounded analytic band densities. With supplied effective L1 density and known positive floor, original-chain unlimited optimum is uniformly computable.",
+      "scope": "Bounded scalar half-line Jacobi, localized first-site encoding, loss during recovery including uncontrolled idle, deterministic excitation-preserving local control and ideal memory. Uniform program-index/Type-2 coefficient obstruction, not individual noncomputability of constructed F_e; A43 supplied-density no-floor case open.",
+      "evidence": "Full-chain Plancherel observation, causal Gram accretivity and idle-loss norm bound; A50 exact moment-matched delayed revival and fixed swap; explicit gap207/4096 and finite-stage halting reduction; stripped positive-floor Poisson bound plus A48 cutoff. 8311 actual finite diagnostics; no certified or independent proof.",
+      "depends_on": [
+        "predictability.a50-inverse-scattering-calibration-obstruction",
+        "predictability.a48-separated-windows-hard-bulk-regularization"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S3–S4 standalone, S4 combined: exact fixed-delay positive-loss information-input boundary, strongest coefficient-only lower bound in campaign. Prior art unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped same-agent derivation, actual finite diagnostics, primary Kato/Colbrook and adjacent control comparison; no independent verification.",
+        "next_step": "Hostile A51 and central proof/priority synthesis; A43 no-floor only with new method.",
+        "blocker": "Independent review, full priority, original fixed hard density no-floor unlimited optimum not resolved, finite physical implementation not performed.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Central proof and priority consolidation",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "from": "predictability.a51-fixed-delay-coefficient-halting-obstruction",
+      "to": "predictability.a50-inverse-scattering-calibration-obstruction",
+      "type": "generalizes",
+      "note": "Strengthens coefficient-only storage deadline obstruction to fixed-delay unlimited optimum and exact ordinary-halting hardness."
+    },
+    {
+      "from": "predictability.a51-fixed-delay-coefficient-halting-obstruction",
+      "to": "predictability.a48-separated-windows-hard-bulk-regularization",
+      "type": "depends_on",
+      "note": "Positive density floor and effective L1 full density imply bounded computable stripped density, so existing separated-window cutoff applies."
+    }
+  ]
+}
