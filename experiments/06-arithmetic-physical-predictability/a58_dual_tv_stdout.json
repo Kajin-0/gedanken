@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "checks": 5112,
+  "scope": "exact rational certificates for a finite trigonometric dual test, full Fourier tail bound, all-support coefficient-count and total-variation lower bounds; no feasible third event or global optimizer",
+  "dual": {
+    "frequencies": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "coefficients": [
+      "-744/1000",
+      "1256/1000",
+      "-570/1000",
+      "1190/1000",
+      "29/1000",
+      "1/1000",
+      "17/1000"
+    ],
+    "meanLower": 0.999862172732285,
+    "normSquaredUpper": 1.309439308789694,
+    "supBound": 1.4,
+    "certifiedGridMaxSquared": 1.882731110331729,
+    "fourierQPowerSumUpper": 0.055243694220278,
+    "fourierQNormUpper": 0.146,
+    "derivativeBound": 34,
+    "robustGapLower": 0.28
+  },
+  "neighborhood": {
+    "rawL1Radius": "9/1000000",
+    "minimumNonzeroCoefficients": "171467765",
+    "variationOfDifferenceMustExceed": 38,
+    "dyadicSplitFrequency": "33362176",
+    "fourierQPowerSumUpperIfTV38": 0.018376537316476,
+    "requiredPowerSumLower": 0.018520259177452137
+  },
+  "arithmetic": "Machin pi enclosure, integer polynomial sup checks with rational derivative bound, integer root upper enclosures, exact final comparisons"
+}
