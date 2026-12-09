@@ -1,4 +1,10 @@
 # Latest qualification checkpoint
+## 2026-12-09 EST — JWR-1 review phase 3 of 6 received
+[User-relayed report](JWR1_REVIEW_PHASE03_USER_RELAY.md); [adjudication and queued proof repairs](JWR1_REVIEW_PHASE03_ADJUDICATION.md). Scope Sections 3.1–3.7 constructive lemmas. Reported PASS with D07–D09 (0 fatal, 0 material, 3 minor/editorial); cumulative 0/0/9. Accepted: D07 separate physical/scaled center, rho<=1/4 with chart containment and correct far-good ratio N^-11/32; D08 real vs rotated amplitude, p0 negative sign, sqrt(2) complexification norm; D09 Borel spectral projection and basis, radial/transverse telescoping under ideal independent noise. No principal theorem change or score promotion. All repairs queued; exact JWR-1 artifacts unchanged. Next Phase 4 joint upper bound and uniformity, including all-outcome caps and arbitrarily slow ell. Reviewer identity/model/exposure unknown, no independence claim. M4 scoped/N2, potential S4–S5, achieved unknown, publication NO-GO. Parent 641970857b7594ecc25e54a68ecf64b58c7cfcba, main d62efb386bbf45a5a341aba0325bf5d2f8cd26b1. $0/VPS0.
+
+---
+
+# Latest qualification checkpoint
 ## 2026-12-09 EST — JWR-1 review phase 2 of 6 received
 [User-relayed report](JWR1_REVIEW_PHASE02_USER_RELAY.md); [adjudication and queued proof repairs](JWR1_REVIEW_PHASE02_ADJUDICATION.md). Scope Section 2: CP Gram gap, dominant-sector converse, width/Bures converse. Reviewer verdict PASS subject to D04–D06 (0 fatal, 0 material, 3 minor/editorial); cumulative 0/0/6. Accepted: D04 define B0² Lambda multiplier, fixed ellipse tail factors 2; D05 fix degree CAP D=4W+3 and zeta<=1; D06 scalar-dual Chebyshev extrapolation including W=0 non-strict bound and analytic derivative equality. Lower-bound quantifiers W,p/crossover survive; upper slow-ell uniformity still Phase 4. No theorem change or score promotion. JWR-1 original artifacts held fixed. Next Phase 3 constructive lemmas. Reviewer model/exposure unknown, no independent verification claim. M4 scoped/N2, conditional S4–S5, achieved unknown, publication NO-GO. Parent f3e841f5edf7e7ddb62c11916873c89fa40e9025, main d62efb386bbf45a5a341aba0325bf5d2f8cd26b1. $0/VPS0.
 
