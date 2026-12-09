@@ -1,0 +1,5 @@
+static D 0.0 Chern -1.0000000000000002 compressed Chern -1.0 sample min abs eig 0.41195612104797397 max Schur residual 4.626555823054633e-14 min G singular 0.05557551803705581
+static D -0.7 Chern -1.0 compressed Chern -1.0 sample min abs eig 0.9771197834431438 max Schur residual 1.6036956722249151e-15 min G singular 0.27833015558109064
+static D 0.8 Chern -1.0 compressed Chern -1.0000000000000002 sample min abs eig 0.23203430927604768 max Schur residual 1.3395699107008181e-15 min G singular 0.32792113912431864
+dispersive D Chern [np.float64(-1.0), np.float64(1.0)] sample min abs eig 0.9614835192865496 max scalar resolvent difference 2.2247786310271853e-16
+random block cases 100 max residual 2.1565935211713257e-12 max bound ratio 0.1820876675440849
