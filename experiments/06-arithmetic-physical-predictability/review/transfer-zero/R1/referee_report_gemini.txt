@@ -1,0 +1,121 @@
+## 1. Overall Verdict
+
+**PASS** *(minor editorial and bibliographic revisions only; no fatal or material mathematical defects).*
+
+Independent reconstruction of every derivation in revision R1 verifies both **Theorem 1** (ideal three-regime fluence classification) and **Theorem 2** (joint two-parameter port vs. uniform-bulk parasitic damping laws), together with both explicit network realizations and all reported numerical diagnostics. Every sign, norm convention, nonnormal eigenarm bound, quantifier ordering, and asymptotic limit checks out without error. In particular, both converses genuinely hold over **all** admissible time-dependent local Hermitian controls, arbitrary finite ideal memories, and arbitrary finite durations, while the constructive upper bounds strictly respect peak ceilings, fluence budgets, complete passive drain, and the distinction between a zero infimum and finite-duration non-attainment.
+
+---
+
+## 2. Objections (Fatal, Material, and Editorial)
+
+### Fatal Objections
+
+None.
+
+### Material Objections
+
+None.
+
+### Editorial and Precision Clarifications
+
+* **Model (memory dimension and initial state quantifier):** Clarify explicitly that $D_{\min}(B; e)$ optimizes over all finite receiver dimensions $d_{\text{mem}} \ge 1$ and normalized pure initial memory states (or fix any $d_{\text{mem}} \ge 2$), since the converses hold for every $d_{\text{mem}} \ge 1$ while the rotating-exchange achievability constructions require two memory modes ($c, r$).
+* **Section 3 (typo and symbol reuse):**
+* In paragraph 3 (finite common zero), `d_i` in `(lambda1-lambda0)(1-k² d_i)` is a typo for `d_1`.
+* In paragraph 4 (transparent real loss zero), `q` is reused from paragraph 3 (where `q >= 2`); explicitly define `q = k_j >= 1` for the transparent zero's multiplicity (noting `q = 1` in the two-mode example).
+* State explicitly why exact zero loss is unattainable at finite duration $T$: by Paley–Wiener, $C\hat{X}_i(\omega) = i l_i(\omega)\hat{u}_i(\omega) \equiv 0$ with entire $\hat{u}_i$ and non-identically-zero $l_i$ forces $u_i \equiv 0$, hence $E_i = 0 < s_e$.
+
+
+* **Sections 3 and 5.4 (reference frequency for dimensionless scaling):** Fix a unit reference frequency $\omega_{\text{ref}} = 1$ once in the preamble so that $k = \omega^{-m_\infty}$, $k = \delta^q$, and $\delta = \max(c_0/\sqrt{B}, \eta^{1/(2q)})$ are manifestly dimensionally consistent with $\omega, \delta, k, B, \eta \sim [\text{T}^{-1}]$.
+* **Section 5.3 (upper-half-plane complex zeros of $l_i$):** Note in one clause that $\eta_0 > 0$ is chosen small enough to avoid any complex zeros of $l_0, l_1$ in the open upper half-plane, making the uniform lower bound on $\Vert{}l_i(\omega + i\eta/2)\Vert{}$ over the compact remainder completely transparent.
+* **Section 5.4 (phrasing of $\delta_{\text{opt}}$):** Replace *"For actual finite-$B$ optimum detuning"* with *"For the unconstrained-fluence ($B \ge B_*$) optimum detuning of the leading bulk pulse expression,"* since for $B < B_*$ the fluence constraint binds and forces $\delta \approx c_0/\sqrt{B} > \delta_{\text{opt}}$.
+* **Section 7 (bibliographic coverage):** Add explicit comparisons to the Hamiltonian-not-in-Lindblad/Kraus-span (HNLS/HNKS) literature, linear quantum system transfer-zero theory, and photonic higher-order scattering-zero sensing (detailed in Section 5 below).
+
+---
+
+## 3. Verified and Unverified Proof Obligations
+
+### Verified Proof Obligations
+
+| Location | Obligation | Independent Verification Result |
+| --- | --- | --- |
+| **Model & Sec. 2** | No-jump norm identity $D_i = 1 - \Vert{}M_i(T)\Vert{}^2 = \int_0^\infty \Vert{}C X_i\Vert{}^2\,dt$; overlap ODE $S'(t) = -i\Delta \overline{a_0} a_1$; exact memory root fidelity $F_{\text{root}} = \vert{}\langle M_0, M_1\rangle\vert{} + \sqrt{D_0 D_1} \ge \vert{}S(\infty)\vert{}$; Fuchs–van de Graaf sensing-exposure floor $\max_i E_i \ge s_e = (1 - 2\sqrt{e(1-e)})/\vert{}\Delta\vert{} > 0$ | **Verified.** Exact for arbitrary local $K(t)$, finite memory, and finite $T$. |
+| **Sec. 1** | Stability $\iff$ no real eigenvalues of $A_i$; rank-one identities $r_1 = r_0/(1 - \Delta r_0)$, $l_1 = l_0/(1 - \Delta r_0)$, $r_1 - r_0 = \Delta r_1 r_0$ with $1 - \Delta r_0 \neq 0$ on $\mathbb{R}$; optical theorem $R - R^* = -i R^* C^* C R$ and $-2\operatorname{Im} r = \Vert{}l\Vert{}^2$; at $l(\omega_0) = 0$, $R a = R^* a$, $r \in \mathbb{R}$, $r'(\omega_0) = -\Vert{}R a\Vert{}^2 < 0$ (simple sensing zero, common slope $s$, common leading vector $v_j$ when $r = 0$); finiteness and common $(m_\infty, v_\infty)$ | **Verified.** All signs and algebraic multiplicities exact. |
+| **Sec. 2** | Forced equation $X_i' = -i A_i X_i + a u_i$, $\Vert{}u_i\Vert{}_2^2 \le B$, exact Fourier $\hat{a}_i = i r_i \hat{u}_i$, $C\hat{X}_i = i l_i \hat{u}_i$; global bound $\vert{}r_i\vert{}^2 \le L \Vert{}l_i\Vert{}^{2/(m^*+1)}$; Hölder converse $d \ge (s_e/L)^{m^*+1} B^{-m^*}$ (and $d \ge s_e/L$ for $m^* = 0$) | **Verified.** Covers every admissible controller (including memory-only and port-detuning blocks). Note that for $m^* = 0$, feasibility can genuinely fail ($D_{\min} = +\infty$) when $\vert{}\Delta\vert{} < \gamma(1 - 2\sqrt{e(1-e)})$, validating the paper's caution. |
+| **Sec. 3** | Rotating-frame map $U(t) = e^{i\omega t \vert{}c\rangle\langle c\vert{}}$, rotating Hamiltonian $\begin{pmatrix}\omega & k a^* \\ k a & A_i\end{pmatrix}$, lab norm $\Vert{}K(t)\Vert{}_{op} = k$, $B_{\text{used}} = k^2 T$; contraction disk & algebraic simplicity of $\lambda_i$ (even if $A_i$ has Jordan blocks); exact nonnormal identity $\operatorname{Im}\lambda_i = -\Vert{}k l_i(\lambda_i)\Vert{}^2/(2\Vert{}v_i\Vert{}^2)$; exact divided-difference split $(\lambda_1 - \lambda_0)(1 - k^2 d_1) = k^2 \Delta r_1(\lambda_0) r_0(\lambda_0)$ | **Verified.** Every sign and factor of $2$ exact. |
+| **Sec. 3** | Dissipative-contraction error bound $\Vert{}\Delta M(T)\Vert{}^2 + \int_0^\infty \Vert{}C\Delta X\Vert{}^2 = \Vert{}\Delta y(0)\Vert{}^2 = \frac{k^2}{2}\Vert{}R_i(\lambda_i)a\Vert{}^2$ (independent of $T$); exact eigenarm emitted squared norm $(\Vert{}v_i\Vert{}^2 - e^{2\operatorname{Im}\lambda_i T})/2$; $L^2$ triangle inequality $\vert{}\sqrt{D^{\text{true}}} - \sqrt{D^{\text{cmp}}}\vert{} \le O(k\Vert{}R_i a\Vert{}) = o(\sqrt{D_{\text{pred}}})$ for $m_\infty > 0$ and $q \ge 2$; peak cap $\kappa$ fit and Helstrom error $\to (1 - \sin(\phi/2))/2 < e$ | **Verified.** Completely eliminates secular long-time perturbation error. |
+| **Sec. 3** | Transparent real zero ($r_i(\omega_0) \neq 0$, order $q \ge 1$): $l_i(\lambda_i) = O(k^{2q})$, $\operatorname{Im}(\lambda_i) T = O(k^{4q})$, $D_i^{\text{true}} = O(k^2) \to 0$, $D_{\min}(B; e) = 0$ for all $B > \phi_e / \vert{}\Delta r_1(\omega_0) r_0(\omega_0)\vert{}$ (infimum never attained at finite $T$) | **Verified.** |
+| **Sec. 5** | Port converse via $\vert{}1 + i\frac{\eta}{2} r_i(\omega)\vert{} \ge 1$, preserving $L$ identically, and $D_i \ge \eta E_i$; bulk converse via $z = \omega + i\frac{\eta}{2}$, local optimization $x^{2k_j - 2} + \eta x^{-2} \gtrsim \eta^{(k_j - 1)/k_j} \ge \eta^{(q-1)/q}$ (including $k_j = 1$ zeros), $m_\infty = 0$ large-$\vert{}\omega\vert{}$ bound, and uniform Hölder bound $L'$ | **Verified.** Uniform over all $0 \le \eta \le \eta_0$, all $B > 0$, and all controllers. |
+| **Sec. 5.4** | Joint achievability on $\{B \ge B_0, 0 \le \eta \le \eta_0\}$: port invariance $r_i^\eta(\omega_0) = 0, (r_i^\eta)'(\omega_0) = s$ with $\delta = c_0/\sqrt{B}$; bulk choice $\delta = \max(c_0/\sqrt{B}, \eta^{1/(2q)})$ giving $\eta/\delta^{2q} \le 1$, $\Vert{}R_i(z_i)a\Vert{}^2 \to \vert{}s\vert{}$, uniform $B_{\text{used}} \le B$, $P_e < e$, and exact monotonicity limit $\log D_\infty / \log \eta \to 1$ or $(q-1)/q$ | **Verified.** Quantifiers and joint limits hold uniformly across the entire $(B, \eta)$ rectangle, including fixed $\eta \in (0, \eta_0]$ as $B \to \infty$. |
+| **Secs. 4 & 6** | Two-mode transparent realization ($r_0(1) = 1/2, r_1(1) = 1$, $B \to 2\pi$, perturbative $k = 1/128$ checks: $B = 2\pi(1 + \frac{7}{2}k^2) \approx 6.2845275$, $D \approx 2k^2 \approx 1.2207\times 10^{-4}$, $P_e \approx \frac{1}{4}k^2 \approx 1.5259\times 10^{-5}$) and four-mode $q = 3$ realization ($s = -5/8, v = -3/16, m_\infty = 0$, no other real zeros, stability of $H_0, H_1$, pulse limit $\frac{4608}{15625}\pi^3 = 9.14412306834$, $\delta = 1/128$ consistency, and bulk asymptotic optimal floor $1.8199\,\eta^{2/3}$ matching $\eta = 10^{-6}, 10^{-9}, 10^{-12}$ within $O(\eta^{1/6})$) | **Verified independently by hand.** Every analytical constant and numerical figure is consistent. |
+
+### Unverified Obligations and Source-Access Disclosure
+
+* **65-digit diagnostic sweep (Section 6):** The 33-point joint-loss numerical sweep (0.504% / 89.6% deviations) was not independently re-executed in software; as Section 6 correctly notes, the proofs do not rely on it.
+* **Literature-access limitations:** Web search provided full HTML/PDF excerpts of Hasenöhrl & Wolf (arXiv:2010.00623v1), Wildfeuer (*Mathematics* 14, 4181, 2026), McCord–Dogra–Paraoanu (*Phys. Rev. Research* 5, 033012, 2023), Meyer et al. (*Phys. Rev. A* 104, 043103, 2021), Wan & Lasenby (*Phys. Rev. Research* 4, 033092, 2022), Zhou & Jiang (*PRX Quantum* 2, 010343, 2021), and Zhang et al. (arXiv:2410.00014), plus abstracts of Massar–Mitchison–Pironio (quant-ph/0102116), Wildfeuer (*Phys. Rev. A* 114, 052437, Nov 2026), and Feng et al. (*Opt. Express* 32, 2024 / *Opt. Lett.* 51, 2026). **Uninspected full texts:** Wildfeuer *PRA* 114, 052437 (2026), Dogra–McCord–Paraoanu *Nat. Commun.* 13 (2022), and the body of Massar–Mitchison–Pironio (2001) could not be read in full, so priority against *PRA* 114, 052437 remains partially unverified beyond its abstract.
+
+---
+
+## 4. Required Mathematical Repairs or Counterexamples
+
+No mathematical repairs or counterexamples are required for correctness of Theorems 1 and 2. Only the six minor editorial and bibliographic clarifications in Section 2 should be incorporated when converting this proof packet into a submission manuscript.
+
+---
+
+## 5. Originality Assessment
+
+**Originality verdict: PASS (genuinely original, unsubsumed contribution).**
+
+### Comparison Against Closest Primary Literature and Attempted Reductions
+
+* **Interaction-free channel discrimination and minimal absorption — Hasenöhrl & Wolf (*Ann. Henri Poincaré* 23, 2022, Theorems 2.2, 2.5, 2.9, 5.9) and Massar, Mitchison, & Pironio (quant-ph/0102116):**
+* *Competes on:* Exact subspace classification of interaction-free discrimination and $O(1/N)$ query-count trade-offs for memoryless quantum channels via quantum supermaps.
+* *Attempted reduction fails:* Mapping R1's continuous-time open material to $N$ memoryless channel calls breaks down because (i) internal material coherence is retained across control actions, (ii) control is restricted to a local port with continuous-time fluence $\int \Vert{}K\Vert{}^2 dt \le B$ rather than arbitrary ancilla-assisted channel combs, and (iii) discrete $O(1/N)$ bounds do not yield the transfer-zero exponent hierarchy $B^{-m^*}$, the finite-fluence zero infimum at transparent zeros, or the fractional bulk floor $\eta^{(q-1)/q}$.
+
+
+* **Loss-limited and counterfactual multi-pass sensing — Wildfeuer (*Mathematics* 14, 4181, Nov 2026) and Wildfeuer (*Phys. Rev. A* 114, 052437, Nov 2026):**
+* *Competes on:* Minimally invasive sensing normalized per absorbed photon, optimal pass counts, and detuning rules balancing sample absorption against optical loss.
+* *Attempted reduction fails:* *Mathematics* 14, 4181 restricts to fixed uniform independent per-pass survival models rather than arbitrary time-dependent local Hermitian control of a coherently coupled multi-mode network; it produces neither arbitrary-controller converses nor transfer-zero multiplicity exponents. *(Full text of PRA 114, 052437 remains uninspected; its abstract indicates an estimation-theoretic analysis of counterfactual/IFM sensing rather than fluence-constrained transfer-zero classification.)*
+
+
+* **Coherent interaction-free pulse detection — McCord, Dogra, & Paraoanu (*Phys. Rev. Research* 5, 033012, 2023; *Nat. Commun.* 13, 2022):**
+* *Competes on:* Coherent Ramsey-sequence interrogation on a superconducting qutrit avoiding occupation of an absorbing state $\vert{}2\rangle$, with robustness analysis under relaxation and detuning.
+* *Attempted reduction fails:* Analyzes a specific discrete Ramsey-pulse protocol on a three-level transmon rather than proving a universal converse over all continuous-time local controllers or classifying general multi-mode transfer zeros.
+
+
+* **EIT atomic sensing — Meyer et al. (*Phys. Rev. A* 104, 043103, 2021):**
+* *Competes on:* Coherent dark-state absorption suppression in ladder-EIT electric-field sensing and absorption-induced sensitivity limits relative to the SQL.
+* *Attempted reduction fails:* Addresses steady-state spectroscopic field estimation under fixed optical depth and Rabi-ratio optimization, not binary hypothesis discrimination with arbitrary finite memory and quadratic control fluence.
+
+
+* **Adaptive Markovian metrology (HNLS/HNKS) — Zhou & Jiang (*PRX Quantum* 2, 010343, 2021) and Wan & Lasenby (*Phys. Rev. Research* 4, 033092, 2022):**
+* *Competes on:* General adaptive/controlled bounds under Markovian Lindblad loss via the "Hamiltonian-not-in-Lindblad-span" (HNLS) criterion.
+* *Attempted reduction fails decisively:* HNLS assumes arbitrary fast control over the *entire* system (including internal material modes). Under R1's local port-only control, HNLS fails to classify the loss regime: for example, the 2-mode system $H_0 = \begin{pmatrix}0 & 1 \\ 1 & 0\end{pmatrix}$, $a = (1, 0)^T$, $C = (1, 1)$, $\Delta = 1$ satisfies $a a^* \notin \operatorname{span}_{\text{H}}\{I, C^* C\}$ (so HNLS holds), yet $l_{\text{bare}}(\omega) = (\omega - 1)^{-1}$ has no real zeros and $C a = 1 \neq 0$, yielding $m^* = 0$ and an insurmountable $B$-independent positive loss floor under Theorem 1.
+
+
+* **Linear quantum transfer-zero theory and higher-order photonic scattering zeros — Zhang et al. (arXiv:2410.00014) and Feng et al. (*Opt. Express* 32, 2024; *Opt. Lett.* 51, 2026):**
+* *Competes on:* Transmission/invariant zeros in linear quantum input–output networks and higher-order coalescing scattering zeros (SZ3) for enhanced frequency-shift sensing.
+* *Attempted reduction fails:* These analyze steady-state transmission/loop sensitivity or frequency-shift SNR rather than time-dependent bilinear Hamiltonian control on an auxiliary quantum memory under a quadratic fluence budget, Helstrom error, and complete passive drain.
+
+
+
+### Established Machinery vs. Original Contribution
+
+* **Established machinery:** Rank-one resolvent identities, real-axis optical theorem, Fuchs–van de Graaf overlap bounds, Plancherel + Hölder inequalities, rotating-frame dressing, and coherent dark-state transparency.
+* **Original contribution:** (1) The exact, complete three-regime operational classification of fluence-constrained irreversible loss by real vector loss zeros and $m_\infty$ across all local Hermitian controls and finite ideal memories (Theorem 1), and (2) the sharp, uniform two-parameter separation between port parasitic damping $\Theta(B^{-(q-1)} + \eta)$ and uniform bulk parasitic damping $\Theta(B^{-(q-1)} + \eta^{(q-1)/q})$ (Theorem 2).
+
+---
+
+## 6. Strict Scientific Significance Rating
+
+**7.0 / 10.**
+
+* **Strengths:** Theorem 1 gives a remarkably crisp, exhaustive operational classification with matching converses and achievability across every regime, and Theorem 2 uncovers a genuinely non-obvious physical distinction—namely, that higher-order transfer zeros ($q \ge 2$) protect against fluence cost identically ($B^{-(q-1)}$) while responding fundamentally differently to *where* weak parasitic damping enters ($O(\eta)$ at the sensing port vs. $\Theta(\eta^{(q-1)/q})$ uniformly in the bulk). The proof technique—particularly the exact divided-difference split and the time-independent dissipative-contraction error bound on nonnormal eigenarms—is unusually clean and self-contained.
+* **Limitations capping the score:** The physical scope is restricted to finite-dimensional, linear, single-excitation passive networks with rank-one sensing contrast $\Delta a a^*$, an ideal noiseless memory, an ideal phase reference, and unbounded protocol durations ($T \sim B^{q+1}$ for $q \ge 2$). Moreover, realistic material engineering of exact $q \ge 2$ correlated-loss zeros without zero-splitting disorder or memory decoherence remains open.
+
+---
+
+## 7. Publication Recommendation
+
+**Accept for publication** (upon expanding the proof packet into a polished manuscript incorporating the editorial clarifications in Section 2, checking the full text of Wildfeuer *PRA* 114, 052437 once accessible, and adding the HNLS/transfer-zero/scattering-zero bibliographic comparisons in Section 5).
+
+The scoped result is mathematically complete, genuinely original, and well matched to a strong venue in quantum information theory or mathematical physics—such as *PRX Quantum*, *Quantum*, *Annales Henri Poincaré*, or *Physical Review A* (with *Communications in Mathematical Physics* viable if paired with clean exposition of the linear-network physical context).
