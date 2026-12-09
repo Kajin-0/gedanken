@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "c4645e0a3b0654df2c4e18ac6cc7f7b7f5e42c2a",
+      "observed_commit": "2e075ac697824b0a205b1540978139e6a50d49ab",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A73 referee feedback integrated: two attached reports byte-exact preserved, asserted D port-cancellation counterexample violates augmented correction bound, E finite-stage infinity objection resolved by limit satisfying all tests. R2 standalone provisional manuscript (6050 words, exact blob 0e81f2b07851ab2d96e6e7bfceac795811aba740) with direct Herglotz sum-rule W, full escape/memory/closure/finite-grid/converse/representation proofs, targeted reviewer prompt. Review-ready; owner-mediated R2 report pending, no independent/formal verification or score promotion; conditional S4–S5/N2, publication NO-GO. No routine discovery or repeated self-audit. Proof/response commit c4645e0a3b0654df2c4e18ac6cc7f7b7f5e42c2a.",
+      "next": "Original Gemini review continues in phases; R2 has NOT been reviewed or dispatched. Phase 2 preserved byte-exact and adjudicated; A–C core/constants supported, explicit Lipschitz moduli logged, R2 already fixes Fourier signs and compact spectral support. Phase 3 D/E pending. Consolidate remaining original-review objections before issuing next revision. No score promotion, publication NO-GO. 2e075ac697824b0a205b1540978139e6a50d49ab",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
