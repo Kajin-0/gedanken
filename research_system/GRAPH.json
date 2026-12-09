@@ -9997,7 +9997,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Effective dense-open finite suffix and positivity certificates define an L1-computable full-recovery positive bounded density on fixed pure AC band and uniformly computable Jacobi coefficients. Optional exact finite moment calibration by rational piecewise-polynomial centers. A uniformly computable family encodes halting into F_infty in {1/4,1}; no total uniform decision or approximation within error <3/8 on this promised input representation.",
       "scope": "Bounded cyclic scalar H, vacuum-preserving single-excitation coherent recovery, arbitrary finite duration and memory, positive peak cap. Computable density representation, not finite physical measurements or complexity bound. No assertion of computable operator-norm approximation, explicit efficient witness, or sharp Schatten existence.",
-      "evidence": "Effective nested-ball proof, rational Fourier and Lipschitz strict certificates, computable moments and halting mixture reduction. 22 exact-rational checks rerun successfully, source a39642a5e771eda14e7849e4c47ec6ad7f7d6b0a, corrected output 5b0dca1fd79aee9b7a692f5c052f72a44e2de24a. Original decimal-display overflow receipt preserved; acceptance unaffected. Four synthetic nested stages, not full search. Standard computable analysis prior screened; independent proof and full priority pending.",
+      "evidence": "Effective nested-ball proof, rational Fourier and Lipschitz strict certificates, computable moments and halting mixture reduction. 22 exact-rational checks rerun successfully, source a39642a5e771eda14e7849e4c47ec6ad7f7d6b0a, corrected output 5b0dca1fd79aee9b7a692f5c052f72a44e2de24a. Original decimal-display overflow receipt preserved; acceptance unaffected. Four synthetic nested stages, not full search. Standard computable analysis prior screened; independent proof and full priority pending. A39 sec1 records scoped hostile proof reconstruction at 37aaeb734a45358bdd083a49e7219efb67d1a09c.",
       "depends_on": [
         "predictability.a26-bv-coherent-grid-classification",
         "predictability.a27-generic-recovery-dense-erasure",
@@ -10013,18 +10013,70 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete scoped algorithmic existence and reduction, exact rational finite arithmetic diagnostics; no complete search execution, independent verification or closest-priority clearance.",
-        "next_step": "Hostile A38 reconstruction, closest-priority review of operational undecidability and computable weighted prediction; practical synthesis or sharp microscopic threshold.",
+        "basis": "Complete scoped algorithmic existence and reduction, exact rational finite arithmetic diagnostics; no complete search execution, independent verification or closest-priority clearance. A39 scoped same-model hostile reconstruction passed: effective open witnesses, nested-ball construction, exact calibrated fiber, computable coefficient arithmetic and halting reduction. No full search execution or independent verification.",
+        "next_step": "Retain effective construction; use A39 sharp hierarchy and conduct full priority audit.",
         "blocker": "Full search not implemented/executed, no practical complexity bound, explicit coefficients, independent proof or comprehensive novelty clearance. A37 full audit remains incomplete.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile A38 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a39-exact-recovery-computability-hierarchy",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "37aaeb734a45358bdd083a49e7219efb67d1a09c",
+        "path": "experiments/06-arithmetic-physical-predictability/A39_EXACT_COMPUTABILITY_HIERARCHY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "On valid L1-computable bounded positive full-band density names, full recovery is Pi2-complete even binary promise, binary erasure Sigma2-complete, unrestricted erasure Pi3-complete and positive recoverable mass Sigma3-complete. Sharp rational mass threshold classes and uniform 0-double-jump computability upper. A single computable pure AC Jacobi H has limiting Bell fidelity of exact Turing degree 0-double-jump via base-4 spectral mass encoding of INF. All reductions can preserve exact finite moments.",
+      "scope": "Promised valid computable L1 names; no complexity claim for deciding validity. Bounded cyclic scalar H, boundary qubit, excitation-preserving vacuum-fixing deterministic controls, arbitrary timing and fixed positive peak, unlimited finite duration/memory. No hypercomputation, finite-dimensional undecidability, runtime bound or practical witness.",
+      "evidence": "Finite strict rational witness quantifiers, event-triggered nested-ball switch, affine open-interval gluing with exact local moments, base-4 separated digits. Actual 303104 exact integer checks, source 4e08fa122f66478684fc68bf2fd3a40410610bf5, output f1465bcf3fd0cdcffc04df77421a5a415c5d78fd. Mock event scheduling and digit decoding only. Primary 2020 digitized-control undecidability article HTML examined, not full priority clearance; independent proof pending.",
+      "depends_on": [
+        "predictability.a38-computable-recovery-undecidability",
+        "predictability.a34-spectral-locality-calibrated-fidelity",
+        "predictability.a35-measurable-nonlocality-topology-reversal",
+        "predictability.a26-bv-coherent-grid-classification",
+        "predictability.a30-sharp-lp-control-resource-threshold"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: exact hierarchy and single fixed computable pure AC nearest-neighbor chain with maximally noncomputable asymptotic recovery; known recursion-theoretic mechanisms and prior quantum-control undecidability must be distinguished, full priority not cleared.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 4,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped analytic proof with actual finite diagnostic receipt and closest adjacent primary control article reviewed. No independent verification or complete priority audit.",
+        "next_step": "Hostile A39 reconstruction; closest-priority comparison of physical computability hierarchies and unified scientific synthesis; evaluate paper-worthiness.",
+        "blocker": "No explicit practical spectral witness or full search execution; independent proof, novelty clearance and full microscopic sharpness pending.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A39 reconstruction and priority review",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11757,6 +11809,24 @@
       "to": "predictability.a26-bv-coherent-grid-classification",
       "type": "depends_on",
       "note": "Recoverable subspace and bounded finite suffix witness equivalence."
+    },
+    {
+      "from": "predictability.a39-exact-recovery-computability-hierarchy",
+      "to": "predictability.a38-computable-recovery-undecidability",
+      "type": "generalizes",
+      "note": "Sharp Pi2/Pi3 hierarchy and individual noncomputable fidelity instead of only uniform undecidability."
+    },
+    {
+      "from": "predictability.a39-exact-recovery-computability-hierarchy",
+      "to": "predictability.a34-spectral-locality-calibrated-fidelity",
+      "type": "depends_on",
+      "note": "Open interval locality enables countable independently classified spectral sectors with exact moments."
+    },
+    {
+      "from": "predictability.a39-exact-recovery-computability-hierarchy",
+      "to": "predictability.a35-measurable-nonlocality-topology-reversal",
+      "type": "depends_on",
+      "note": "Exact moment-fiber density and avoidance of false measurable locality."
     }
   ]
 }
