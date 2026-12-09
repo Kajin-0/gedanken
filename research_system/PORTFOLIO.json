@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "0a25fc796c6e427e291e6a1bca19c53ee480fd8c",
+      "observed_commit": "454911d4fe72ebe09d02d387e20ebc64177ba690",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T33 same-agent hostile locality audit and graded microscopic certificate: 8 bands, moment114, auxiliary ring256, 257 samples; sharp M1/M2 coefficient Lambda/gamma² matches upper; M0-only 3sqrt3 Lambda/(8gamma²). 143536 actual classical hops, 16518 exact synthetic coefficient comparisons and 402 final zero checks. Scoped M4 proposed, conditional S4, no independent verification or novelty closure, finite-V onset unknown. Stop further moment variants; next closest-primary proof-level priority assessment and independent/formal audit; no manuscript.",
+      "next": "T34 adds matching full-channel r>=d two-frequency rank lower at epsilon=kappa V^-6; now Theta(d²) vs Theta(d) on strict sides, same sharp M0/M1/M2 constants. Actual 216 microscopic resolvent solves; channelwise diagnostics only, L6 noncertification. Selected primary equation comparisons no direct collision; N2 provisional, full originality incomplete. Conditional S4, linear lower M3 pending hostile audit. Next consolidated proof reconstruction and targeted unresolved structured approximation/XXZ priority, otherwise park. No manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
