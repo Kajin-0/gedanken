@@ -1,0 +1,8 @@
+{
+  "graph_cases": 48,
+  "exact_exterior_matrix_entries": 8660,
+  "exact_zero_one_minors": 288,
+  "exact_reverse_gram_entries": 1064,
+  "min_example_success_probability": 0.000003811240465896366,
+  "status": "PASS"
+}
