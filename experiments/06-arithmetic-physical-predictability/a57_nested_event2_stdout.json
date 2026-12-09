@@ -42,23 +42,25 @@
     "center": "w0=1/2",
     "centerMovement": 0,
     "parentRadius": "1/100000",
-    "radius": "1/1000000",
+    "radius": "9/1000000",
     "ell3CubedExact": "121287339526107/125000000000000",
     "ell3Norm": 0.9899999034822393,
-    "endpointSquaredUpper": null,
-    "ballEndpointSquaredUpper": null,
-    "maxSuffixSquaredUpper": 0.6064010638983467,
-    "ballSuffixSquaredUpper": 0.6065401613908283,
-    "ballP2Upper": 0.16667066666666666
+    "endpointSquaredUpper": 0.245571461614866,
+    "ballEndpointSquaredUpper": 0.247676608527201,
+    "maxSuffixSquaredUpper": 0.606401063898346,
+    "ballSuffixSquaredUpper": 0.607652941330681,
+    "ballP2Upper": 0.166702666666666
   },
   "lateConstantObstruction": {
     "dual": "1+exp(4pi i x)/5",
-    "dualQPowerSumUpper": 0.2844069148642258,
+    "dualQPowerSumUpper": 0.284406914864225,
     "dualQNormUpper": 0.433,
     "referenceErrorLower": 0.55,
     "robustGapLower": 0.0569,
     "minimumNonzeroCoefficients": "2775",
-    "parentRawL1Radius": "1/100000"
+    "parentRawL1Radius": "1/100000",
+    "secondBallMinimumNonzeroCoefficients": "3807",
+    "secondBallRawL1Radius": "9/1000000"
   },
   "scope": "exact rational interval checks for second distinct fixed-budget requirement at onset2 and dual obstruction for constant target onset>=2 throughout first-event parent ball; not full schedule or optimum"
 }
