@@ -1,0 +1,12 @@
+{
+  "exact_gram_entries": 81,
+  "integer_quadratic_checks": 500,
+  "max_integer_error": 0,
+  "target_functional": -2.25,
+  "operator_norm_sum": 21,
+  "score_upper": -0.99,
+  "lipschitz_bound": 6384.63,
+  "certified_r_times_error": 0.00015505988600748985,
+  "rounded_down": 0.00014285714285714287,
+  "status": "PASS"
+}
