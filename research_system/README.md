@@ -77,3 +77,9 @@ Measured connector-side wall time, not agent inference or total task latency: in
 ### Reusable verification certificates
 
 For a revision-bound audit manifest, use `python3 research_system/verification.py PATH_TO_CERTIFICATE --dependency PATH_TO_DEPENDENCY` from a clone with the pinned objects available. Repeat --dependency as needed. The integrity check binds proof/audit/dependency bytes and manifest scope, not mathematical truth or reviewer independence. Reopen only on a material scope change or concrete objection; do not auto-promote registry ratings. Tests: `python3 -m unittest discover -s research_system -p test_verification.py -v`. Previously recorded scientific certificates remain on their original evidence branch and are not adopted by this tooling integration.
+
+### Director routing and integration verification
+
+The [dated portfolio checkpoint](DIRECTOR_CHECKPOINT_2026-12-08.md) contains advisory cross-campaign opportunities and concrete closure gates. Read it for director/synthesis selection, not as a second science registry or authorization to duplicate an active investigation. Check live handoffs before using it.
+
+Run `python3 -m unittest discover -s research_system -p test_governance_integration.py -v` for the local Git end-to-end fixture. It uses the actual recovery, registry collector, compiler, validator, convergence and certificate modules; it checks a branch-only fragment, conflict rejection, unchanged refs/working tree, exclusive output and pinned bytes. Integration receipt (2026-12-08): 14 recovery tests, 6 collector tests, 10 certificate tests and 3 local Git integration tests passed on local copies with Git blob hashes matched against the reviewed remote files. GitHub transport was not exercised by the fixture; the connector was used to verify repository persistence separately. These tests do not establish scientific validity or exhaustive indexing.
