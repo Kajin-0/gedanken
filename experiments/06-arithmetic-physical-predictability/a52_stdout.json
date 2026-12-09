@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "checks": 161705,
+  "randomTangentCases": 6000,
+  "reverseTrajectoryCases": 100,
+  "orthogonalSnapshotCases": 3,
+  "maxScaledRatio": 0.8421479314989492,
+  "maxPerturbationRatio": 0.0018363508724074551,
+  "maxNormBudgetViolation": 2.220446049250313e-16,
+  "maxTruncationCapRatio": 0.5749811085616404,
+  "maxTruncationCostRatio": 0.4447045775090243,
+  "maxEndpointError": 0.01005590433721821,
+  "maxTangentResidual": 0.000010084899836726446,
+  "maxTailAverageRatio": 0.9778313973509717,
+  "scope": "finite floating-point local tangent algebra, finite spectral-grid reverse ODE and convex truncation with small terminal snapshots, finite quadrature of orthogonal Fourier observation averages; not an infinite weak compactness computation, certified quadrature, hard-density search, or independent proof"
+}
