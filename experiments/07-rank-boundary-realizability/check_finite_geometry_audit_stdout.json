@@ -1,0 +1,9 @@
+{
+  "binomial_tail_cases": 96,
+  "min_log_tail_slack": 80.75009113978994,
+  "finite_damping_cases": 3888,
+  "max_damping_ratio": 1,
+  "min_local_damping_slack": 0,
+  "exact_rational_factory_cases": 6630,
+  "status": "PASS"
+}
