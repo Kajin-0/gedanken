@@ -1,0 +1,5 @@
+Fourier Laurent identities 30 PASS
+normalized radial identity PASS
+Amin 11/36 Dmin 38/507 Dmax 67/117 positive bound 217895/33930468
+allowed angular weight cases 10920 PASS
+magnetic short-time coefficient PASS
