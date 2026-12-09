@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "f98512619a2ab21990b25d9ec79cd9a567e9103d",
+      "observed_commit": "4f15be664977e5dff6859169524aafe9074fcdfc",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T23 constructs globally passive O(d) additional bounded kernel on exact mass-matched reference with prescribed ordinary relative error over entire Im z>=gamma at sufficiently strong V; no gap needed, c<=24/V, positive augmented Schur proof. Ref state count still quadratic; fixed absolute/loss-sensitive lower retained. 3286 checks. Metric-dependent scope-changing counterexample; synthesize with master theorem, proof-level priority or park; no manuscript.",
+      "next": "T24 matches V^-6 strong-coupling crossover exponent in SAME ordinary broadband relative metric: Theta(d²) below C_-V^-6 vs O(d) sufficient above C_+V^-6, fixed V then L, gap-based improved upper retains hidden poles without static shift outside O(1) exceptional channels. Constants differ ~3e27 at gamma=1; no practical phase boundary. 2310 checks +45 positivity cases. Stop incremental variants absent concrete physical leverage; synthesize/independent audit/priority or park; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
