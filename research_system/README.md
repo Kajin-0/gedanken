@@ -1,7 +1,9 @@
-# Gedanken research operating system — v3
+# Gedanken research operating system — v4
 2026-12-07. Default: one agent, zero additional spend, Git + Markdown + JSON. No daemon, paid API, orchestration service or mandatory second model. Existing scientific files and publication freezes are preserved. The initial index is intentionally small; expand only as research requires.
 
 ## Autonomous entrypoint
+
+[QUALIFICATION.md](QUALIFICATION.md) defines candidate graduation, minimal scientific core, noncompensatory qualification, source-access evidence, manuscript-only review and descriptive director metrics. Use [QUALIFICATION_TEMPLATE.md](QUALIFICATION_TEMPLATE.md) only when a flagship candidate graduates. This is a non-linear scientific lifecycle, not an extra registry or publication quota.
 
 [CONVERGENCE.md](CONVERGENCE.md) adds question-centered research, anti-circularity, scientific compression and adversarial novelty reduction. [QUESTIONS.json](QUESTIONS.json) is the initial prospective question map. Run `python3 research_system/convergence.py` for dependency-aware proof and novelty queues and explicit missing-index coverage. `compile_graph.py` combines explicit pinned local fragments per [CLAIM_FRAGMENT.md](CLAIM_FRAGMENT.md), without replacing the existing authoritative snapshot.
 

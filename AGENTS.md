@@ -6,6 +6,8 @@ Read [research_system/DIRECTOR.md](research_system/DIRECTOR.md) for role-aware c
 
 ## Default mission — autonomous scientific discovery
 
+**Research OS v4:** Read [QUALIFICATION.md](research_system/QUALIFICATION.md) alongside CONVERGENCE before selecting work. At material high-significance candidate checkpoints apply graduation, minimal-core, qualification and manuscript gates. Director remains process-only; no campaign modifications from that role. Existing local restrictions and owner permissions prevail.
+
 **Research OS v3:** Read [CONVERGENCE.md](research_system/CONVERGENCE.md) and [QUESTIONS.json](research_system/QUESTIONS.json) alongside the existing autonomy and assessment rules. Use the dependency and novelty queues for evidence-backed frontier selection; central questions guide research, not theorem quotas.
 
 **Historical research:** Consult [the dated cross-repository significance review](research_system/HISTORICAL_SIGNIFICANCE_REVIEW_2026-12-08.md) during frontier selection and synthesis; the local campaign registry does not include the whole historical portfolio. Candidate significance is conditional, not established. Preserve all source-repository freezes.

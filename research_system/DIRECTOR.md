@@ -1,6 +1,8 @@
 # Role-aware research coordination
 2026-12-08. Additive to AGENTS, AUTONOMY, CONVERGENCE, ASSESSMENT and all scientific freezes. The owner selects scope; no new permissions, spending, worker launches, schedules or publication authorization. Works with one agent switching roles sequentially or multiple owner-authorized agents. No requirement to create additional agents or services.
 
+Director scope clarified 2026-12-09: evaluate overall research effectiveness and process; do not take over individual campaign verification, originality investigations or scientific derivations. Inspect existing evidence only to assess the workflow, and recommend non-overlapping campaign tasks without assigning another agent. Governance-only changes require owner authorization. Apply [QUALIFICATION.md](QUALIFICATION.md) director diagnostics; no campaign file edits or score promotions.
+
 ## 1. Retain the assigned role
 - **Campaign:** pursue substantive science within the selected scope, record results and handoffs. This remains the default for a fresh authorized discovery session with no narrower task.
 - **Verification:** reconstruct or falsify a specified proof obligation, at pinned source and assumptions. Do not treat a narrow audit as license to extend the campaign.

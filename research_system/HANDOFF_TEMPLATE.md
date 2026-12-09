@@ -3,6 +3,7 @@ Updated: YYYY-MM-DD HH:MM TZ (actual timestamp; do not invent)
 Campaign ID / repository / branch:
 Observed HEAD (at start) / latest verified remote commit (if known):
 Task ID / role / status (open, blocked, complete, parked):
+Flagship lifecycle/disposition if material (see QUALIFICATION.md; packet pointer, next decisive gate, rationale; omit for ordinary work):
 Question and significance (potential S0–S6; achieved S0–S6 or unknown; rationale):
 Assessment delta if material (M/N/T/L/F, confidence, proof obligations, next milestone and bounded forecast or unknown; see ASSESSMENT.md):
 Exact scope, assumptions and definitions:

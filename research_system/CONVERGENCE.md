@@ -1,6 +1,8 @@
 # Research OS v3 — convergence and breakthrough closure
 Effective 2026-12-08. Additive to AUTONOMY.md, ASSESSMENT.md and campaign constraints. No scientific claim, freeze, budget or frontier-inference rule is changed.
 
+See [QUALIFICATION.md](QUALIFICATION.md) for binding v4 graduation and qualification decisions at material flagship checkpoints. Reuse the existing obligations and audit evidence; no new scoring or fixed allocation.
+
 ## Select by question, not by theorem count
 QUESTIONS.json is a small prospective map of central scientific targets, not an exhaustive historical index. Read the live branch handoff and exact proof before using a listed claim. The target is not a claim of achievement. A research cycle may pursue an unlisted question or serendipitous result; add a question only when durable scientific value warrants it. Do not require administrative updates for routine calculations.
 
