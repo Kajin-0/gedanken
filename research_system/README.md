@@ -3,6 +3,8 @@
 
 ## Autonomous entrypoint
 
+**S5–S6 first (2026-12-09 owner directive):** [FOUNDATIONAL_DISCOVERY.md](FOUNDATIONAL_DISCOVERY.md) sets portfolio-wide research selection toward discipline-transforming and foundational discoveries, with concrete discovery operators, bounded tests, scope escalation, strong priority over easy standalone extensions and honest significance calibration. It supplements the existing lifecycle and does not change scientific freezes, authorization, scoring or publication gates. No new master prompt or additional worker required.
+
 [START_HERE.md](START_HERE.md) is the compact startup contract and progressive read order. All full applicable rules remain binding. Default recover.py emits this contract rather than the full AUTONOMY text; use --full-governance for the previous output. Read applicable full sources before acting. No proof or policy is deleted.
 
 For compact advisory qualification routing, run `python3 research_system/convergence.py --limit 5`. The mature-candidate review list retains M4/N3 and M5/N4 candidates, including explicitly unknown gates, without claiming manuscript readiness. For a disposable live registry, use `python3 research_system/convergence.py --live-dir /tmp/gedanken-live-unique --json` after collection. Save this JSON as a baseline outside the source registry; compare a later view using `--baseline PATH`. These are recorded snapshot differences, not new discoveries or proof closure. The optional manifest identifies supplied pins, not cryptographic linkage or complete coverage. Test the qualification helper with `python3 -m unittest discover -s research_system -p test_qualification_view.py -v`.

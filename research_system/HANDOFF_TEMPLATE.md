@@ -5,6 +5,7 @@ Observed HEAD (at start) / latest verified remote commit (if known):
 Task ID / role / status (open, blocked, complete, parked):
 Flagship lifecycle/disposition if material (see QUALIFICATION.md; packet pointer, next decisive gate, rationale; omit for ordinary work):
 Question and significance (potential S0–S6; achieved S0–S6 or unknown; rationale):
+If material to foundational selection (FOUNDATIONAL_DISCOVERY.md): separate parent S5/S6 target and actual scoped claim; concrete leverage, discriminating probe, consequence beyond current scope, or reason a lower-tier task dominates. Reuse existing lines below; no extra packet for routine work.
 Assessment delta if material (M/N/T/L/F, confidence, proof obligations, next milestone and bounded forecast or unknown; see ASSESSMENT.md):
 Exact scope, assumptions and definitions:
 Last established result (claim IDs + source references; distinguish reported from checked):
