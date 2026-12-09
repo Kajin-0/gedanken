@@ -10709,6 +10709,114 @@
         "commit": "e8de778fa88c13bdfcbf83b00e4b6e81fa85c278",
         "path": "research_system/audits/TDDFT_MASTER_DEPENDENCY_AUDIT_2026-12-08.md"
       }
+    },
+    {
+      "id": "rank-boundary.universal-finite-iid-sharp-rate",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "67ab867ceff59a1b930dddc09b54124d693687e5",
+        "path": "experiments/07-rank-boundary-realizability/UNIVERSAL_FINITE_IID_CONVERSION_2026-12-08.md"
+      },
+      "audit_source": {
+        "commit": "2d144fec1ef42367c38e4524c383684e62477831",
+        "path": "research_system/audits/FINITE_IID_AND_GEOMETRIC_EB_AUDIT_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For every fixed PSD Hermitian quadratic mark intensity F on a fixed real ball, normalized pure N-iid to M-iid vacuum-mark conversion has universal CPTP upper O(1/(r log r)), r=N/M; matching lower for non-SOS F, uniformly M>=M0 including fixed M and all angular rank changes.",
+      "scope": "Known-phase real normalized pure iid, x=u/sqrt M, fixed d,m,R; arbitrary parameter-independent CPTP. No finite exact SOS, mixed or nonlinear model or reference-restricted conclusion.",
+      "evidence": "Direct finite product analytic converse; bounded first derivative spectral chart, covariance correction, uniform marked coin factory, local rotation/occupation error suppression and exact per-site fair selector. Pinned same-model M4 audit.",
+      "depends_on": [
+        "rank-boundary.sharp-log-coherent-eb-conversion",
+        "rank-boundary.universal-coherent-sharp-rate",
+        "rank-boundary.finite-moving-support-eb-separation"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Sharp operational finite-resource classification; conditional significance pending closest-priority and independent review.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Fresh-session same-model scoped hostile reconstruction; pinned audit and 2952 shared finite integer diagnostics. No independent or formal verification.",
+        "next_step": "Closest proof-level quantum statistical comparison and EB benchmark priority audit; no routine variants.",
+        "blocker": "Comprehensive priority, independent verification, explicit practical onset and full channel realization unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Priority and independent verification",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "rank-boundary.geometric-eb-rate-classification",
+      "campaign": "rank-boundary-realizability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "67ab867ceff59a1b930dddc09b54124d693687e5",
+        "path": "experiments/07-rank-boundary-realizability/GEOMETRIC_EB_CLASSIFICATION_2026-12-08.md"
+      },
+      "audit_source": {
+        "commit": "2d144fec1ef42367c38e4524c383684e62477831",
+        "path": "research_system/audits/FINITE_IID_AND_GEOMETRIC_EB_AUDIT_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For non-SOS F, EB deficiency is Theta(1/(r log r)) iff Q_c DF(c)[h] P_c=0 for all real c,h, otherwise Theta(1/r), for both coherent and finite normalized pure iid models. Universal CPTP rate remains Theta(1/(r log r)).",
+      "scope": "Fixed real ball, known phase, finite mark/control dimensions, M>=M0 in finite model; SOS K-holds upper only, no constrained reference or full complex displacement claim.",
+      "evidence": "Two-point common-submeasure EB lower, semialgebraic rank-locus chart, fixed-support bias and positivity repair, rare residual and exact mixing. Pinned same-model M4 audit.",
+      "depends_on": [
+        "rank-boundary.universal-finite-iid-sharp-rate",
+        "rank-boundary.universal-coherent-sharp-rate",
+        "rank-boundary.isolated-rank-drop-eb-obstruction"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Sharp operational finite-resource classification; conditional significance pending closest-priority and independent review.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Fresh-session same-model scoped hostile reconstruction; pinned audit and 2952 shared finite integer diagnostics. No independent or formal verification.",
+        "next_step": "Closest proof-level quantum statistical comparison and EB benchmark priority audit; no routine variants.",
+        "blocker": "Comprehensive priority, independent verification, explicit practical onset and full channel realization unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Priority and independent verification",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -12601,6 +12709,54 @@
       "to": "tddft.conventional-passive-memory",
       "type": "depends_on",
       "note": "Uses target gap, spectral moments, and positive-filter rank-budget infrastructure."
+    },
+    {
+      "from": "rank-boundary.universal-finite-iid-sharp-rate",
+      "to": "rank-boundary.sharp-log-coherent-eb-conversion",
+      "type": "depends_on",
+      "note": "Scoped proof dependency reconstructed or reused in pinned audit."
+    },
+    {
+      "from": "rank-boundary.universal-finite-iid-sharp-rate",
+      "to": "rank-boundary.universal-coherent-sharp-rate",
+      "type": "depends_on",
+      "note": "Scoped proof dependency reconstructed or reused in pinned audit."
+    },
+    {
+      "from": "rank-boundary.universal-finite-iid-sharp-rate",
+      "to": "rank-boundary.finite-moving-support-eb-separation",
+      "type": "depends_on",
+      "note": "Scoped proof dependency reconstructed or reused in pinned audit."
+    },
+    {
+      "from": "rank-boundary.geometric-eb-rate-classification",
+      "to": "rank-boundary.universal-finite-iid-sharp-rate",
+      "type": "depends_on",
+      "note": "Scoped proof dependency reconstructed or reused in pinned audit."
+    },
+    {
+      "from": "rank-boundary.geometric-eb-rate-classification",
+      "to": "rank-boundary.universal-coherent-sharp-rate",
+      "type": "depends_on",
+      "note": "Scoped proof dependency reconstructed or reused in pinned audit."
+    },
+    {
+      "from": "rank-boundary.geometric-eb-rate-classification",
+      "to": "rank-boundary.isolated-rank-drop-eb-obstruction",
+      "type": "depends_on",
+      "note": "Scoped proof dependency reconstructed or reused in pinned audit."
+    },
+    {
+      "from": "rank-boundary.universal-finite-iid-sharp-rate",
+      "to": "rank-boundary.finite-iid-sharp-log-conversion",
+      "type": "generalizes",
+      "note": "Removes fixed-support angular positivity restriction."
+    },
+    {
+      "from": "rank-boundary.geometric-eb-rate-classification",
+      "to": "rank-boundary.finite-moving-support-eb-separation",
+      "type": "generalizes",
+      "note": "Classifies both rate regimes by pointwise kernel cross derivative."
     }
   ]
 }
