@@ -1,0 +1,13 @@
+{
+  "resolvent_configurations": 360,
+  "crossing_identity_checks": 720,
+  "local_recurrence_checks": 720,
+  "finite_zeno_orbits": 24,
+  "max_crossing_squared_norm_error": 7.105427357601002e-15,
+  "max_positive_projection_violation": 0,
+  "max_positive_recurrence_violation": 0,
+  "max_positive_zeno_violation": 0,
+  "min_zeno_endpoint_norm": 0.8729479421247083,
+  "min_sampled_residual_over_certified_floor": 688.2045671112539,
+  "status": "PASS"
+}
