@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checks": 8311,
+  "idleAndPulseCases": 18,
+  "transcriptCoverageCases": 8128,
+  "parameters": {
+    "gamma": 0.015625,
+    "kappa": 32,
+    "referenceDelay": 131072,
+    "referenceCaptureUpper": 0.02600333691207961,
+    "revivalCaptureLower": 0.12939561910566139,
+    "referenceFidelityUpper": 0.265869140625,
+    "revivalFidelityLower": 0.31640625,
+    "gap": 0.050537109375
+  },
+  "maxLossBalance": 3.1097792397172946e-8,
+  "maxAccretivityResidual": 8.109769568528328e-8,
+  "maxNormRatio": 0.9869624904920886,
+  "maxIdleBoundRatio": 0.10445734810376606,
+  "maxDampedPortRatio": 0.16372106493429447,
+  "maxDuhamelResidual": 6.438433177669688e-7,
+  "minRevivalAfterLoss": 0.2464711863892648,
+  "minCapture": 0.24544419691183356,
+  "maxPulseBoundViolation": 0,
+  "scope": "finite spectral-grid RK4/trapezoid diagnostics at moderate storage and idle times, analytical constants and finite index coverage; not a simulation at reference delay 131072, not certified quadrature, not a halting computation or infinite optimum"
+}
