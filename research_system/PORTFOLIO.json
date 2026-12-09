@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "974f26ec7e5e83d7ba213d57484c42126ce4faff",
+      "observed_commit": "15360f56936ebfae8c510c161d24dd01eb6f917f",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A55 consolidated minimal flagship proof: direct continuous block saturation removes A42 discrete dual/interpolation dependencies. Actual exact U1+ P1 generic first-stage relative ball witness for M=1, eight rational coefficients and 18/18 exact certificate checks; not event-switch stage or full hard density. Combined conditional S4–S5 N2 unchanged, A52 scoped M4 proposed. Next independent/formal audit or concrete stronger nested witness; no routine variants. Proof 24d64f1dc22206e399e90db6be0f4096431cf0ed.",
+      "next": "A56 Jensen/Parseval cardinality obstruction to original geometric witness schedule (stage2>=638349, stage3>=5.7e14); equivalent fixed-error/fixed-budget dense-target requirements preserve exact arithmetic switch; actual revised first-event certificate at reference with zero movement, radius1e-5, 12 coefficients, 50 exact checks. Original nearby-weight search through512 failed, not universal infeasibility. No second event or full hard construction. Combined S4–S5 conditional N2 unchanged; next independent/formal review or bounded later revised witness. Proof 7de7903a2382b015aaef01283bf19689fd666121.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
