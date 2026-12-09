@@ -4604,7 +4604,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Averaged boundary spectral concentration C_M(eps)<=K[eps^alpha+exp(-kappa(M-1))] uniformly in the bounded nonstationary independent binary bath family. Half-line concentration <=K eps^alpha. Proof via paired SL2 transfer growth and orthogonal-polynomial spectral weight.",
       "scope": "A5–A7 positive fixed-strength Jacobi chain, p_i in[p0,1-p0] fixed p0>0; a,h,J compact positive boxes. Constants existential, not numerically certified. Does not establish absolute continuity or pointwise Fourier decay.",
-      "evidence": "Archived A8 analytical proof, imported GK theorem assumptions checked, and 1961 executed finite diagnostics; no numeric uniform constants or independent verification.",
+      "evidence": "Archived A8 analytical proof, imported GK theorem assumptions checked, and 1961 executed finite diagnostics; no numeric uniform constants or independent verification.; scoped hostile reconstruction and 2367 executed rational diagnostics across audit family.",
       "depends_on": [],
       "significance": {
         "potential": 3,
@@ -4614,15 +4614,15 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof, primary GK theorem pages checked, finite regression; closest priority audit incomplete.",
-        "next_step": "Audit closest boundary-measure results; consider a finite-block certified growth bound or operational side-information theorem.",
-        "blocker": "No extracted numerical constants or independent verification.",
+        "basis": "Same-agent proof, primary GK theorem pages checked, finite regression; closest priority audit incomplete.; 2026-12-08 fresh-session same-model hostile reconstruction PASS. Rechecked primary GK theorem statements and uniform fixed-vector estimates; reconstructed paired-transfer nondegeneracy, orthogonal polynomial concentration and time-window bound. 2367 finite exact-rational checks across audit family; no independent verification.",
+        "next_step": "Reuse scoped pinned M4 audit; revisit only on specific defect or materially changed assumptions; consider central-question synthesis and priority review.",
+        "blocker": "Existential constants; independent verification and closest-priority review remain open.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Audit closest boundary-measure results; consider a finite-block certified growth bound or operational side-information theorem.",
@@ -4633,6 +4633,10 @@
           "inference_minutes": null,
           "cpu_minutes": null
         }
+      },
+      "audit_source": {
+        "commit": "c2a8f10c2967606f3681c1e7b51ae1d7cf4ee741",
+        "path": "research_system/audits/A19_A8_FOUNDATIONAL_2026-12-08.md"
       }
     },
     {
@@ -7049,7 +7053,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For cyclic unitary U and boundary vector e, K_r=(I-(1-r)|e><e|)U and infinite coherent partial-swap capture map B_r have strong limit B_r*B_r -> P_s as r->1, where P_s is singular spectral projection. Proof via weak convergence of Clark densities minus L1-convergent ac remainder and approximate Laurent-polynomial intertwining. N->infty precedes r->1.",
       "scope": "General cyclic unitary, mathematical infinite sequence limit; physically finite local partial swaps approximate for fixed state, no norm convergence, uniform rates or finite-N weak limit. Weak monitoring generating function established prior.",
-      "evidence": "A19 analytic derivation, 2360 executed exact-rational/finite diagnostics, verified matching source blobs; primary March2026 weak-monitoring generating-function prior directly compared at equation level. No independent reconstruction.",
+      "evidence": "A19 analytic derivation, 2360 executed exact-rational/finite diagnostics, verified matching source blobs; primary March2026 weak-monitoring generating-function prior directly compared at equation level. No independent reconstruction.; scoped hostile reconstruction and 2367 executed rational diagnostics across audit family.",
       "depends_on": [],
       "significance": {
         "potential": 3,
@@ -7059,15 +7063,15 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof, finite/rational diagnostics, directly overlapping weak-monitoring formula identified, general Clark model compared at abstract level; full priority audit open.",
-        "next_step": "Audit general Clark model and weak-monitoring literature for projection-limit overlap.",
-        "blocker": "No full priority audit, independent verification or convergence rate.",
+        "basis": "Same-agent proof, finite/rational diagnostics, directly overlapping weak-monitoring formula identified, general Clark model compared at abstract level; full priority audit open.; 2026-12-08 fresh-session same-model hostile reconstruction PASS. Reconstructed Clark-density subtraction, approximate Laurent intertwining, strong convergence and ordered limits. 2367 finite exact-rational checks across audit family; no independent verification.",
+        "next_step": "Reuse scoped pinned M4 audit; revisit only on specific defect or materially changed assumptions; consider central-question synthesis and priority review.",
+        "blocker": "No uniform convergence rate, independent verification or full Clark/weak-monitoring priority audit.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Audit general Clark model and weak-monitoring literature for projection-limit overlap.",
@@ -7078,6 +7082,10 @@
           "inference_minutes": null,
           "cpu_minutes": null
         }
+      },
+      "audit_source": {
+        "commit": "c2a8f10c2967606f3681c1e7b51ae1d7cf4ee741",
+        "path": "research_system/audits/A19_A8_FOUNDATIONAL_2026-12-08.md"
       }
     },
     {
@@ -7095,7 +7103,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For known bounded half-line Jacobi H and finite one-excitation code V plus vacuum, Q=V*P_s(H)V. Matrix loss channel L_Q with transmitted amplitude sqrt(Q) is approachable at any fixed t using finite coherent weak swaps and local memory. Under dense L1-boundary-amplitude ac-tail condition of A15, every sufficiently late arbitrary local recovery is uniformly close to a CPTP postprocessing of L_Q. Exact asymptotic optimal Bell fidelity=(1+Tr sqrt Q)^2/(d+1)^2, including mixed sc/ac. Explicit uniform-band plus Cantor-measure Jacobi example satisfies hypothesis.",
       "scope": "Known fixed H, positive bonds, vacuum+finite orthogonal one-excitation code, no pre-storage control, fixed head with local ancillas and free quadratic tail. L1-density only for upper; no unknown mixed ensemble, multi-excitation code, dynamic bath, uniform sc time cap or capacity claim.",
-      "evidence": "A19 analytic derivation, 2360 executed exact-rational/finite diagnostics, verified matching source blobs; primary March2026 weak-monitoring generating-function prior directly compared at equation level. No independent reconstruction.",
+      "evidence": "A19 analytic derivation, 2360 executed exact-rational/finite diagnostics, verified matching source blobs; primary March2026 weak-monitoring generating-function prior directly compared at equation level. No independent reconstruction.; scoped hostile reconstruction and 2367 executed rational diagnostics across audit family.",
       "depends_on": [
         "predictability.a19-weak-capture-singular-projection",
         "predictability.a15-spectral-weight-recovery-law"
@@ -7108,15 +7116,15 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Same-agent proof, finite/rational diagnostics, directly overlapping weak-monitoring formula identified, general Clark model compared at abstract level; full priority audit open.",
-        "next_step": "Remove ac-tail integrability density hypothesis or produce counterexample; audit strongest prior.",
-        "blocker": "Tail hypothesis, known H, single-excitation code and independent correctness/priority audit remain open.",
+        "basis": "Same-agent proof, finite/rational diagnostics, directly overlapping weak-monitoring formula identified, general Clark model compared at abstract level; full priority audit open.; 2026-12-08 fresh-session same-model hostile reconstruction PASS. Reconstructed matrix-loss approachability, conditional uniform outgoing-tail converse, and general finite-code Bell optimum; reused scoped A15/A14 M4 audits. 2367 finite exact-rational checks across audit family; no independent verification.",
+        "next_step": "Reuse scoped pinned M4 audit; revisit only on specific defect or materially changed assumptions; consider central-question synthesis and priority review.",
+        "blocker": "Dispersive-tail density condition and known H remain essential; independent verification and full priority audit open.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Remove ac-tail integrability density hypothesis or produce counterexample; audit strongest prior.",
@@ -7127,6 +7135,10 @@
           "inference_minutes": null,
           "cpu_minutes": null
         }
+      },
+      "audit_source": {
+        "commit": "c2a8f10c2967606f3681c1e7b51ae1d7cf4ee741",
+        "path": "research_system/audits/A19_A8_FOUNDATIONAL_2026-12-08.md"
       }
     },
     {
