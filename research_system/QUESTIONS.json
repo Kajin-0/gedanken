@@ -109,7 +109,7 @@
         {
           "id": "Q-TDDFT-001-O2",
           "statement": "Matching constructive upper and lower bounds under stated passivity/stability",
-          "status": "open"
+          "status": "partial"
         },
         {
           "id": "Q-TDDFT-001-O3",
@@ -117,8 +117,13 @@
           "status": "open"
         }
       ],
-      "claim_ids": [],
-      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+      "claim_ids": [
+        "tddft.conventional-passive-memory",
+        "tddft.fsum-same-sublattice-rigidity",
+        "tddft.fsum-homogeneous-passive-memory",
+        "tddft.enlarged-orbital-matched-fsum"
+      ],
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail. T18 enlarged trimer exact f-sum O(d), and same-sublattice rigidity/homogeneous Theta(d²) companion at 667f858b9db89e8a5556326c5721f27f2d1a3924; M3 initial indexing, independent/priority and long odd hopping open."
     },
     {
       "id": "Q-REF-001",
