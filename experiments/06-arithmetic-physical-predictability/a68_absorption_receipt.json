@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "gamma": 1,
+  "atom_mass": 0.5,
+  "reference_survival": 0.1757204745415649,
+  "reference_absorption": 0.8242795254584351,
+  "peak_cases": [
+    {
+      "eps": 0.25,
+      "survival": 0.2139691957625474,
+      "absorption": 0.7860308042374526,
+      "abs_difference": 0.038248721220982496,
+      "analytic_bound": 0.6591549430918954
+    },
+    {
+      "eps": 0.0625,
+      "survival": 0.18100860709322392,
+      "absorption": 0.818991392906776,
+      "abs_difference": 0.005288132551659025,
+      "analytic_bound": 0.3295774715459477
+    },
+    {
+      "eps": 0.015625,
+      "survival": 0.17614800514089424,
+      "absorption": 0.8238519948591058,
+      "abs_difference": 0.00042753059932934545,
+      "analytic_bound": 0.16478873577297384
+    },
+    {
+      "eps": 0.00390625,
+      "survival": 0.1757491225574292,
+      "absorption": 0.8242508774425708,
+      "abs_difference": 0.0000286480158643021,
+      "analytic_bound": 0.08239436788648692
+    },
+    {
+      "eps": 0.0009765625,
+      "survival": 0.17572229716611934,
+      "absorption": 0.8242777028338807,
+      "abs_difference": 0.000001822624554448371,
+      "analytic_bound": 0.04119718394324346
+    },
+    {
+      "eps": 0.000244140625,
+      "survival": 0.17572058897071638,
+      "absorption": 0.8242794110292836,
+      "abs_difference": 1.1442915148762722e-7,
+      "analytic_bound": 0.02059859197162173
+    },
+    {
+      "eps": 0.0000152587890625,
+      "survival": 0.1757204749891771,
+      "absorption": 0.8242795250108229,
+      "abs_difference": 4.476121973073788e-10,
+      "analytic_bound": 0.005149647992905433
+    },
+    {
+      "eps": 9.5367431640625e-7,
+      "survival": 0.1757204745435744,
+      "absorption": 0.8242795254564256,
+      "abs_difference": 2.0095036745715333e-12,
+      "analytic_bound": 0.0012874119982263582
+    }
+  ],
+  "scalar_cases": 10000,
+  "transfer_identity_error": 3.5135752366389115e-16,
+  "weighted_density_identity_error": 3.2807957739411364e-16,
+  "finite_loss_balance_residual": 6.644329531013682e-11,
+  "finite_resolvent_error": 2.482534153247273e-16,
+  "scope": "Floating-point continuum quadrature for explicit atom/peak family, scalar transfer identity checks, and one finite spectral grid loss balance; not certified integration, independent proof, or full solver."
+}
