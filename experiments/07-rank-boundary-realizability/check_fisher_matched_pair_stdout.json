@@ -1,0 +1,13 @@
+{
+  "matrix_cases": 1200,
+  "zero_endpoint_cases": 127,
+  "exact_rational_identity_cases": 1001,
+  "local_angle_cases": 7,
+  "max_sld_qfi_difference": 1.0658141036401503e-14,
+  "max_spectral_trace_determinant_difference": 1.7763568394002505e-15,
+  "max_root_fidelity_gap_residual": 1.1879247450085825e-15,
+  "max_gap_over_angle_fourth": 0.03703703292065031,
+  "analytic_small_angle_limit": 0.037037037037037035,
+  "regularized_choi_witness": -1.4625,
+  "status": "PASS"
+}
