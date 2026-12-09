@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "actual_run": "Local container Python/scipy, OPENBLAS_NUM_THREADS=1, 2026-12-09 EST; summary transcribed from actual stdout, full rows reproducible from source.",
+  "finite_forward_cases": 6,
+  "local_checks": 306,
+  "maximum_forward_capture_error": 6.454075299677207e-12,
+  "maximum_local_tangent_error": 5.00445998962116e-17,
+  "maximum_radial_error": 3.469446951953614e-18,
+  "maximum_norm_identity_error": 6.975018294227693e-18,
+  "maximum_control_ratio": 0.7028718106664656,
+  "maximum_phase": 0.00009769823512450922,
+  "scope": "Six finite reverse paths, three cuts near terminal with small snapshots (NOT infinite weak-null selection), explicit phase-gauged control and forward propagation; noncertified floating-point ODE diagnostics, not independent proof or full optimizer."
+}
