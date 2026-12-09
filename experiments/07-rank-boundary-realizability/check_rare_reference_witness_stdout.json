@@ -1,0 +1,15 @@
+{
+  "checks": 7,
+  "sqrt_majorants": 4,
+  "x_threshold": "1/14000",
+  "y_threshold": "1/2000000",
+  "first": "147951/200000",
+  "vacuum": "17813061/100000000",
+  "last": "52263/40000000",
+  "score_upper": "183838437/200000000",
+  "score_upper_decimal": 0.919192185,
+  "target_gap_lower": "99/100",
+  "strict_margin": "14161563/200000000",
+  "strict_margin_decimal": 0.070807815,
+  "status": "PASS"
+}
