@@ -10117,7 +10117,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Finite-duration peak-bounded boundary-qubit optimal fidelity is uniformly computable solely from valid computable Jacobi coefficient names and known operator-norm bound. All A39 Pi2/Pi3 completeness classifications extend to coefficient-only inputs. Two successive effective limits suffice and one computable limit cannot yield the fixed H_* fidelity of degree 0''. For every computable t_n->infty and finite duration/peak schedule, liminf F_H*(t_n,T_n,kappa_n)<F_* despite limsup<=F_*; 0' schedule suffices, fixed-accuracy nonuniform schedules exist but no uniform vanishing-error schedule.",
       "scope": "Bounded Jacobi, vacuum+boundary excitation qubit, deterministic local excitation-preserving Hamiltonians, arbitrary finite memories compressed to one, known norm bound. Hardness fixed pure AC full band and optional exact finite calibration. No practical complexity guarantee, unrestricted many-body theorem, universal gap, or hypercomputation.",
-      "evidence": "Uniform first-order cell averaging M0²Th, feasible finite rational control net T delta, certified banded exponential Taylor arithmetic, degree 0'' and Cauchy limit argument. A39 scoped core audit; closest Colbrook spectral decomposition/INF proof compared. Actual 19692 finite floating-point averaging/net diagnostics, source 713129b3c8cd8da48500afa707d91376d0b16cb4, output 1d0d8394dc49f8016f850244f5fe68f4e17b910a. No general optimizer execution or infinite chain simulation.",
+      "evidence": "Uniform first-order cell averaging M0²Th, feasible finite rational control net T delta, certified banded exponential Taylor arithmetic, degree 0'' and Cauchy limit argument. A39 scoped core audit; closest Colbrook spectral decomposition/INF proof compared. Actual 19692 finite floating-point averaging/net diagnostics, source 713129b3c8cd8da48500afa707d91376d0b16cb4, output 1d0d8394dc49f8016f850244f5fe68f4e17b910a. No general optimizer execution or infinite chain simulation. A41 scoped audit at 17b2f2d48fed8c98d77a42c80a5f34e172e91b07.",
       "depends_on": [
         "predictability.a39-exact-recovery-computability-hierarchy",
         "predictability.a32-exact-convex-physical-recovery",
@@ -10132,18 +10132,64 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Scoped analytic derivation and actual finite diagnostic receipt, primary closest spectral computation proof comparison. No independent proof or full priority audit. A41 sec9–10 scoped same-model hostile reconstruction passed, including one-memory compression, finite rational net, banded propagation and deadline/oracle quantifiers. No independent proof or full solver implementation.",
+        "next_step": "Use the standalone A41 scalar proof; independent/formal and priority audit.",
+        "blocker": "No practical full spectral search or implemented finite global solver, independent/formal proof or comprehensive novelty clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A40 and unified proof compression",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a41-direct-continuous-proof-prediction-complexity",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "17b2f2d48fed8c98d77a42c80a5f34e172e91b07",
+        "path": "experiments/06-arithmetic-physical-predictability/A41_DIRECT_CONTINUOUS_PROOF_AND_PREDICTION_COMPLEXITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Standalone scalar continuous-time recovery classification by weak compactness, radial repeated-path amplification, trajectory-controlled smoothing, and direct continuous spectral locality, avoiding sampling/BV and older singular-spectrum dependencies. Reconstructs A39/A40 exact hierarchy and fixed degree 0'' fidelity from published Olevskii theorem plus standard facts. The universal norm-convergent positive-frequency series property on valid computable positive capped arc densities is Pi2-complete, even with exact finite moments.",
+      "scope": "Bounded cyclic scalar H, vacuum plus one excitation, local deterministic excitation-preserving control, finite memory, arbitrary finite duration and positive peak. Prediction complexity valid computable density name promise, not arbitrary analytic characterization. No general multicode, interacting, measurement-feedback or practical runtime result. Internal proof only.",
+      "evidence": "Direct weak compactness and radial saturation, integration-by-parts smoothing bound, Schwartz filter crossing, effective nested balls, regional moments, exact finite horizon net. Actual 24200 finite floating-point checks, source 1f8209f46c94609c0f2a220feff206522187b6c8, output a7474897ec805a2710eedd201cceada0cc0ab6ee. Primary Olevskii theorem and remark4.3 text checked (screenshots failed); Burgarth–Giovannetti pp1–2 screenshots passed, Colbrook spectral hierarchy distinguished. No independent verification or full priority clearance.",
+      "depends_on": [],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: self-contained scalar proof of exact operational noncomputability with fewer load-bearing dependencies and restricted effective weighted-prediction classification. Known mathematical ingredients and closely related prior, full priority pending.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
         "maturity": 3,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped analytic derivation and actual finite diagnostic receipt, primary closest spectral computation proof comparison. No independent proof or full priority audit.",
-        "next_step": "Hostile A40 reconstruction; compress unified core and perform closest-priority/independent or formal audit before submission decision.",
-        "blocker": "No practical full spectral search or implemented finite global solver, independent/formal proof or comprehensive novelty clearance.",
+        "basis": "Complete internal proof compression and actual finite diagnostics, primary prior comparison. New continuous route and prediction classification await hostile audit.",
+        "next_step": "Hostile A41 reconstruction, especially radial saturation and convolution bounds; independent/formal audit and closest weighted prediction priority.",
+        "blocker": "No independent/formal proof, comprehensive novelty clearance, explicit practical infinite witness or executed full search.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Hostile A40 and unified proof compression",
+          "milestone": "Hostile A41 and closest priority",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11912,6 +11958,24 @@
       "to": "predictability.a30-sharp-lp-control-resource-threshold",
       "type": "depends_on",
       "note": "Any positive peak cap attains the same unlimited-duration asymptotic fidelity."
+    },
+    {
+      "from": "predictability.a41-direct-continuous-proof-prediction-complexity",
+      "to": "predictability.a39-exact-recovery-computability-hierarchy",
+      "type": "reproduces",
+      "note": "Independent derivation in the sense of a different proof route, not independent reviewer; standalone scalar core."
+    },
+    {
+      "from": "predictability.a41-direct-continuous-proof-prediction-complexity",
+      "to": "predictability.a40-effective-deadline-obstruction",
+      "type": "reproduces",
+      "note": "Reconstructs coefficient-only finite time and effective deadline theorem."
+    },
+    {
+      "from": "predictability.a41-direct-continuous-proof-prediction-complexity",
+      "to": "predictability.a36-local-szego-microscopic-obstruction",
+      "type": "generalizes",
+      "note": "Restricted universal norm-series equivalence yields exact Pi2 classification, not a stronger microscopic obstruction."
     }
   ]
 }
