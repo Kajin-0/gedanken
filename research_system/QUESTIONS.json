@@ -41,7 +41,8 @@
         {
           "id": "Q-PRED-001-O1",
           "statement": "Audit computable recovery and undecidability reduction",
-          "status": "checked"
+          "status": "checked",
+          "evidence": "Scoped same-model A39 hostile reconstruction: 6fd487019819821f9cc5750a5738ddfe4a4dcda4:experiments/06-arithmetic-physical-predictability/A40_EFFECTIVE_DEADLINES_AND_CONSOLIDATION_AUDIT.md, section 2, blob 34aef5e79811685ddeff10b39e03843453d8d2eb. Not independent/formal verification or priority clearance."
         },
         {
           "id": "Q-PRED-001-O2",
