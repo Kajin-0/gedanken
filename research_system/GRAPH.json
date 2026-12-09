@@ -9840,7 +9840,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Arbitrary measurable spectral locality is false: full-recovery density w and erased w' agree outside arbitrarily small spectral length and mass, share full pure AC band and arbitrarily many exact moments, and can be arbitrarily close in absolute L-infinity norm. Same calibrated moment fiber has residual full recovery in L1 but open dense erased subclass in L-infinity. Removing arbitrarily small spectral mass from uniform erased band by compact nowhere-dense restriction can give full recovery; exact finite-head calibration via moment repair.",
       "scope": "Bounded cyclic scalar H, single port, vacuum plus finite single-excitation code, arbitrary timing and positive peak with unlimited finite duration. Topology of spectral densities, not operator norm H. Moment fiber requires bounded above/below reference with strict cap slack. Restriction is different Hamiltonian, not passive operation on original; spectrum changes in restriction case.",
-      "evidence": "Localized floor repair on tiny positive-measure level set with positive polynomial moment correction; calibrated Baire argument; global domination on compact level set. Actual 223570 finite checks, source 9d6401f85cadba996ac79d7666afd4d6dccf80d3, output dbee9306aefb2f9839d7a43338f529d7da6f8cfb. Primary Olevskii theorem and sec4.2 indicator case text verified, screenshot failed; known harmonic analysis explicitly excluded from novelty. No infinite witness simulation or independent verification.",
+      "evidence": "Localized floor repair on tiny positive-measure level set with positive polynomial moment correction; calibrated Baire argument; global domination on compact level set. Actual 223570 finite checks, source 9d6401f85cadba996ac79d7666afd4d6dccf80d3, output dbee9306aefb2f9839d7a43338f529d7da6f8cfb. Primary Olevskii theorem and sec4.2 indicator case text verified, screenshot failed; known harmonic analysis explicitly excluded from novelty. No infinite witness simulation or independent verification. A36 sec1 records scoped hostile reconstruction at 4f65ec09dc918fd4c62874fc478fe220b599f237.",
       "depends_on": [
         "predictability.a34-spectral-locality-calibrated-fidelity",
         "predictability.a27-generic-recovery-dense-erasure",
@@ -9855,18 +9855,72 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped analytic derivation, actual finite diagnostics, primary weighted expansion theorem and indicator case compared, no independent proof or priority clearance. A36 scoped same-model hostile reconstruction passed: localized floor repair, exact calibration, both relative Baire topologies, compact spectral restriction and comparison. Not independent verification.",
+        "next_step": "Retain measurable-locality counterexample and topology distinction; integrate into unified theorem.",
+        "blocker": "No explicit constructive infinite spectral witness, complete global criterion, independent verification or comprehensive novelty clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A35 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a36-local-szego-microscopic-obstruction",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "4f65ec09dc918fd4c62874fc478fe220b599f237",
+        "path": "experiments/06-arithmetic-physical-predictability/A36_LOCAL_SZEGO_AND_MICROSCOPIC_OBSTRUCTION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Local integrability of log AC density on an open interval protects its entire AC subspace, via Hardy outer factor and smooth cutoff one-sided summability. Explicit density has divergent reciprocal on every open interval but complete erasure. For pure AC full-band Jacobi H, any nonzero recoverability requires infinite Hilbert–Schmidt squared deviation from homogeneous chain and product(2a_n/R)->0 by Killip–Simon. Full recovery iff every target admits norm-convergent positive-frequency series, with arbitrary start, coefficient peak and near-unit suffix bound.",
+      "scope": "Bounded cyclic scalar H, one port, vacuum plus finite single-excitation code, arbitrary timing and positive peak cap, unlimited finite duration. Microscopic necessary conditions not sufficient; full-series equivalence only for full recovery, not asserted for proper recoverable subspace in full measure. No general many-body claim.",
+      "evidence": "Outer factor H² and smooth cutoff convolution, explicit integrable log example, Killip–Simon Theorems 1 and 4' primary PDF pp255,258 screenshots verified, geometric residual exact series. Actual 12171 finite diagnostics; source e1105b1fa67052266ab6fa36ede97c56e80ff38b, output 3f89993e59097a52b5530812e308295502bb3573. No infinite witness simulation or independent verification.",
+      "depends_on": [
+        "predictability.a26-bv-coherent-grid-classification",
+        "predictability.a26-pure-ac-perfect-coherent-recovery",
+        "predictability.a27-generic-recovery-dense-erasure",
+        "predictability.a28-arbitrary-timing-bv-classification",
+        "predictability.a29-operator-norm-discontinuity-robust-erasure",
+        "predictability.a34-spectral-locality-calibrated-fidelity",
+        "predictability.a35-measurable-nonlocality-topology-reversal"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: bridges operational recoverability to local Szegő and microscopic Hilbert–Schmidt sum-rule constraints; global full-recovery series equivalence. Known spectral and harmonic-analysis machinery, physical combination priority unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
         "maturity": 3,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete scoped analytic derivation, actual finite diagnostics, primary weighted expansion theorem and indicator case compared, no independent proof or priority clearance.",
-        "next_step": "Hostile A35 reconstruction; global structural characterization or unified major theorem and full priority audit.",
-        "blocker": "No explicit constructive infinite spectral witness, complete global criterion, independent verification or comprehensive novelty clearance.",
+        "basis": "Complete scoped analytic derivation, primary sum-rule statements and screenshots, finite diagnostic receipt, no independent verification.",
+        "next_step": "Hostile A36 reconstruction, microscopic ell^p threshold beyond p=2, unified theorem and closest-priority audit.",
+        "blocker": "No sufficient microscopic criterion or sharp ell^p threshold, no explicit full-recovery weight, independent proof or comprehensive novelty clearance.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Hostile A35 reconstruction",
+          "milestone": "Hostile A36 reconstruction",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11545,6 +11599,24 @@
       "to": "predictability.a29-operator-norm-discontinuity-robust-erasure",
       "type": "generalizes",
       "note": "Distinct density-topology nonlocality; no new operator-norm approximation asserted."
+    },
+    {
+      "from": "predictability.a36-local-szego-microscopic-obstruction",
+      "to": "predictability.a27-generic-recovery-dense-erasure",
+      "type": "generalizes",
+      "note": "Strictly weaker local log-integrability protection; reciprocal divergence not sufficient."
+    },
+    {
+      "from": "predictability.a36-local-szego-microscopic-obstruction",
+      "to": "predictability.a29-operator-norm-discontinuity-robust-erasure",
+      "type": "generalizes",
+      "note": "Recoverable pure AC full-band witness necessarily compact non-Hilbert–Schmidt with vanishing relative hopping product."
+    },
+    {
+      "from": "predictability.a36-local-szego-microscopic-obstruction",
+      "to": "predictability.a26-pure-ac-perfect-coherent-recovery",
+      "type": "generalizes",
+      "note": "Full recovery iff all targets have norm-convergent causal expansions, including arbitrarily small coefficient and near-unit suffix bounds."
     }
   ]
 }
