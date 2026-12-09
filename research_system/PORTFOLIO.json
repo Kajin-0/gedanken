@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "a172022cd928192529579c350f345a004c0318ba",
+      "observed_commit": "aea0c4d5c2e61f649705372bbcd63462fd1ec8a0",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T46 converge/qualify disposition, linked QUALIFICATION_T46.md consolidates minimal gap-free joint total observable degree theorem, proof dependencies, falsifiers and gates. 1664/1664 exact BigInt graph coefficient checks L64 k0..12. Correctness/verification/originality/achieved significance BLOCKED; consequences/reproducibility scoped PASS. Scalar Markov relative approximation prior art; closest matrix H2 and XXZ full equations inaccessible. Conditional S4, N2 provisional, no M promotion. Park discovery variants, next fresh authorized independent/proof-blind reconstruction B/C or full primary priority comparison; no manuscript.",
+      "next": "T47 qualification: exact positive-measure counterexample shows weak semicircle plus exact M0/M1 and leading intensity dominance insufficient for broadband relative closeness (50% limiting error from O(V^-2) low mass). PROOF_BLIND_REVIEW.md assumptions-only brief archived, no reviewer launched. 1996 matrix H2 report partial text inspected, 2006 Markov full source unavailable; interrupted XXZ mirror access not durably verified. Gates unchanged, conditional S4/N2 provisional. Park routine discovery; fresh authorized reviewer or complete primary comparison, no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
