@@ -8,3 +8,7 @@ Disposition: baseline only, M3/N0/T3/L2/F3, conditional S0-S1 scoped, parent S6,
 
 ## 2026-12-09 — RPD-02
 Candidate continuum matching logarithmic order for mean-energy-bounded one-particle local detection in massless scalar 3+1D. See RPD02_LOGARITHMIC_LAW.md for proof sketches, assumptions, closest prior art and next objections. Upper uses coherent-state phase average and energy-radius relative entropy; lower uses compactly supported Gaussian carrier local canonical mode and a rare high-energy component. M2/N1, conditional scoped S3–S4, achieved unknown. No additional spending; no independent verification; no manuscript. Hard spectral cutoff and physical detector resource closure unresolved. Qualitative limit alone likely standard phase-space compactness consequence; do not claim novelty.
+
+
+## 2026-12-09 — RPD-03
+Reconstructed RPD02 upper/lower; no fatal defect, M3 conservative. Derived entropy-tightness lemma via two-outcome nondestructive conditioning and lsc, applied to bandlimited coherent data to prove candidate F_cutoff=o(log^-1), strict separation from mean-energy candidate. Proof and scoped limitations in RPD03_CUTOFF_SEPARATION.md. New literature: arXiv:2604.18383 and Shirokov continuity/disturbance (abstracts). Full Marzlin PDF inaccessible. No independent audit, numerics, spending or manuscript. M3/N1, achieved unknown. Next quantitative cutoff rate or sharp falsifier, primary reduction.
