@@ -11,3 +11,6 @@ RPD08: exact scalar transfer is prior art (Fewster 2026, arXiv:2508.21426). Fixe
 
 
 Independent review phase 1/2 received 2026-12-09; see RPD05_REVIEW_PHASE1_RAW.md and RPD05_REVIEW_PHASE1_RESPONSE.md. Await actual phase 2 review; retain original bound pending representation-level justification of proposed stronger bound. No routine discovery extensions or qualification promotion.
+
+
+Independent review Phase 2 of 3 received 2026-12-09 (owner corrected count). Original upper/cutoff passes; stronger conformal bound still conditional. Read RPD05_REVIEW_PHASE2_RAW.md and RPD05_REVIEW_PHASE2_RESPONSE.md. Next Phase 3 lower construction, optional probe and consolidated originality/significance verdict; retain pinned original proof. No promotion or routine extensions.
