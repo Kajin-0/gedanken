@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "906cdb6911e5161eceefd0f1af1743520340a78f",
+      "observed_commit": "4d7a397a80ee73da20b2507c8f9f3684b79bc599",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A51: fixed positive port loss, fixed delay 131072 and peak32, original local encoding. Uniform coefficient-program unlimited optimum is 0'-complete on positive bounded analytic densities via moment-matched revival surviving lossy idle; explicit Bell gap207/4096. Effective L1 density + known floor gives computability via stripped density and A48; each family member individually computable. Original A43 supplied-density no-floor fixed-delay optimum open. A50 scoped M4 proposed; A51 M3/N2 conditional S4 combined. Next hostile A51 and central proof/priority synthesis; no routine variants. Local claims/a51.json.",
+      "next": "A52 candidate main gap closure: original A43 J and first-site code, any positive computable port loss, supplied capped positive-a.e. L1-computable full density (no floor), finite peak and optional p>=1 -> computable fixed-delay unlimited optimum via weak compact effective upper search and convex truncation preserving caps; no computable positive-loss schedule reaches exact degree0'' F*. A51 coefficient-only uniform 0' hardness unchanged (even fixed quadratic cap64). A51 scoped M4 proposed; A52 M3/N2 conditional S4 standalone/S4–S5 combined. Highest priority hostile A52 reconstruction, central minimal theorem and closest-priority independent/formal review. Local claims/a52.json.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
