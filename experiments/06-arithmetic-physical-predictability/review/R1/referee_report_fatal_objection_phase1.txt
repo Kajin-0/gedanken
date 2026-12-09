@@ -1,0 +1,89 @@
+# Phase 1: Verdict & Critical Defects (Lemmas A–F)
+
+## 1. Verdict
+
+**MAJOR REVISION** (borderline **REJECT** unless the trajectory-closure mechanism in Lemma D and the exact computational model in Lemma E are substantially repaired).
+
+The overarching strategy—reducing active no-jump quantum recovery on an arbitrary bounded Jacobi chain to an effective, computable inverse-scattering boundary problem parameterized solely by the passive absorption $A_\gamma$—is genuinely original and structurally cohesive. However, **Lemma D contains a fatal algebraic/differential defect** in the exact closure of the reconstructed trajectory, and **Lemma E suffers from a non-uniformity/computability gap** in how weak-* compactness is converted into an effective upper bound. Several secondary steps (notably in Lemmas B and C) rely on unstated regularity or boundary-limit exchanges that require rigorous justification.
+
+---
+
+## 2. Fatal Defects
+
+### Defect 1: Unmatched Port-Source Term in Lemma D Trajectory Closure (Fatal)
+
+In Lemma D, you define the reconstructed reverse chain state on $[0, T_{\max}]$ by:
+
+
+$$\tilde{D}(s) = \rho\bigl[q(s)R(s) - Z(s)\bigr],$$
+
+
+where $q(s) = \frac{1}{N}\sum_{k=1}^N \mathbf{1}_{s < T_k}$ is piecewise constant (with jump discontinuities at $s = T_k$), and $Z(s) = \frac{1}{N}\sum_{k=1}^N Y_{T_k}(s)$ is the average backward adjoint trajectory, where $Y_{T_k}(s) = D(T_k - s)^* R(T_k)$ for $s < T_k$ and $0$ for $s \ge T_k$.
+
+* **What works:** At each jump $s = T_k$, $q(T_k^-) - q(T_k^+) = \frac{1}{N}$, while $Z(T_k^-) - Z(T_k^+) = \frac{1}{N} Y_{T_k}(T_k^-) = \frac{1}{N} R(T_k)$. Thus the jump discontinuities cancel identically: $\tilde{D}(T_k^-) - \tilde{D}(T_k^+) = 0$.
+* **Where it fails:** Between jumps ($s \neq T_k$), differentiate $\tilde{D}(s)$ with respect to $s$. Since $Y_{T_k}(s) = e^{(iJ - \frac{\gamma}{2}P)(T_k - s)} R(T_k)$, we have:
+
+$$Y'_{T_k}(s) = \left(-iJ + \frac{\gamma}{2}P\right) Y_{T_k}(s).$$
+
+
+
+Consequently, $Z'(s) = \left(-iJ + \frac{\gamma}{2}P\right) Z(s)$ away from the jumps. Meanwhile, the relaxed trajectory satisfies $R'(s) = \left(-iJ + \frac{\gamma}{2}P\right) R(s) + a\,\alpha(s)$. Therefore, away from the jumps:
+
+$$\tilde{D}'(s) = \left(-iJ + \frac{\gamma}{2}P\right)\tilde{D}(s) + a\,\bigl[\rho q(s)\alpha(s)\bigr].$$
+
+
+
+You claim: *"The reconstructed chain source is $\tilde{\alpha}(s) = \rho q(s) \alpha(s)$. There is no additive control perturbation."*
+**This contradicts the coupling constraint with the finite-dimensional memory.** In the physical reverse dynamics, the chain source $\tilde{\alpha}(s)$ is *not* an independent free parameter—it is determined strictly by the skew-Hermitian control $K(s)$ acting on the coupled port-memory vector $(\langle a, \tilde{D}(s)\rangle, \tilde{M}(s))^\top$:
+
+$$\tilde{\alpha}(s) = -i \langle a, K(s) \tilde{M}(s) \rangle \quad \text{(or the corresponding off-diagonal block of } i\tilde{K}(s)\text{)}.$$
+
+
+
+Because $\langle a, \tilde{D}(s) \rangle = \rho\bigl[q(s)\langle a, R(s)\rangle - \langle a, Z(s)\rangle\bigr]$ differs from $\rho q(s)\langle a, R(s)\rangle$ by the non-zero perturbation $-\rho \langle a, Z(s)\rangle$, any control $\tilde{K}(s)$ that preserves the target memory norm $\vert{}\tilde{M}(s)\vert{} = r(s)$ while driving $\tilde{D}(s)$ **must** alter the port-memory coupling to account for the shifted port amplitude $\langle a, \tilde{D}(s)\rangle$.
+* Specifically, in a 2-level port-memory system $(\tilde{d}_0(s), \tilde{M}(s)) \in \mathbb{C} \times \mathbb{C}^d$ (or $\mathbb{C}^2$), the generator $i\tilde{K}(s)$ acts on the vector $u(s) = (\tilde{d}_0(s), \tilde{M}(s))^\top$. In step 2 of your construction (*"Correcting its port action with an additional skew-Hermitian exchange term"*), adding a skew-Hermitian exchange term between $\tilde{d}_0(s)$ and $\tilde{M}(s)$ **necessarily modifies $\tilde{M}'(s)$ as well as $\tilde{d}_0'(s)$**.
+* Look at the 2D generator formula you cite: $G = vu^* - uv^* - \langle u,v\rangle I_2$. First, $G$ is skew-Hermitian **if and only if** $\operatorname{Re}\langle u,v\rangle = 0$ and $\Vert{}u\Vert{}=1$ (which holds for the normalized local state), **but** $G$ is only a $2\times 2$ matrix in the span of $\{u, v\}$. When you modify the first component of $v$ (which is $\tilde{\alpha}(s)$) or perturb $u$ by $-\rho\langle a, Z(s)\rangle$, you cannot simultaneously:
+1. Keep $\tilde{\alpha}(s) = \rho q(s)\alpha(s)$ exact (zero additive error in $\tilde{D}'$),
+2. Keep $\vert{}\tilde{M}(s)\vert{}^2 = 1 - \Vert{}\tilde{D}(s)\Vert{}^2 - \gamma \int_s^\infty \vert{}\langle a, \tilde{D}(v)\rangle\vert{}^2 dv$ exact (which requires $\operatorname{Re}\langle \tilde{M}(s), \tilde{M}'(s)\rangle = r(s)r'(s)$), **and**
+3. Absorb the cross-term $\gamma \operatorname{Re}\bigl(\overline{\langle a, \tilde{D}(s)\rangle} \tilde{\alpha}(s)\bigr)$ vs. $\rho^2 q(s)^2 \gamma \operatorname{Re}\bigl(\overline{\langle a, R(s)\rangle}\alpha(s)\bigr)$ without an $O(\varepsilon)$ correction to $\tilde{\alpha}(s)$!
+
+
+* **Check the norm balance:** Differentiating $\Vert{}\tilde{D}(s)\Vert{}^2 + \vert{}\tilde{M}(s)\vert{}^2 = 1 - \gamma\int_s^\infty \vert{}\langle a, \tilde{D}(v)\rangle\vert{}^2 dv$ gives:
+
+$$2\operatorname{Re}\langle \tilde{D}, \tilde{D}'\rangle + 2\operatorname{Re}\langle \tilde{M}, \tilde{M}'\rangle = \gamma \vert{}\langle a, \tilde{D}\rangle\vert{}^2.$$
+
+
+
+Substituting $\tilde{D}' = (-iJ + \frac{\gamma}{2}P)\tilde{D} + a\tilde{\alpha}$ yields:
+
+$$\gamma\vert{}\langle a, \tilde{D}\rangle\vert{}^2 + 2\operatorname{Re}\bigl(\overline{\langle a, \tilde{D}\rangle}\tilde{\alpha}\bigr) + 2\operatorname{Re}\langle \tilde{M}, \tilde{M}'\rangle = \gamma\vert{}\langle a, \tilde{D}\rangle\vert{}^2 \implies \operatorname{Re}\bigl(\overline{\langle a, \tilde{D}\rangle}\tilde{\alpha} + \langle \tilde{M}, \tilde{M}'\rangle\bigr) = 0.$$
+
+
+
+This single real orthogonality condition ($\operatorname{Re}\langle u, v\rangle = 0$ for the unnormalized local state $u = (\langle a, \tilde{D}\rangle, \tilde{M})^\top$ and target tangent $v = (\tilde{\alpha}, \tilde{M}')^\top$) **is** solvable if $\tilde{M}'(s)$ is chosen *after* fixing $\tilde{\alpha}(s) = \rho q(s)\alpha(s)$!
+* **However**, for a skew-Hermitian $K(s)$ acting *only* on the port-memory subspace to map $u(s)$ to $v(s)$ (i.e., $i\tilde{K}(s)u(s) = v(s)$), the norm bound is $\Vert{}\tilde{K}(s)\Vert{} \ge \frac{\Vert{}v(s)\Vert{}}{\Vert{}u(s)\Vert{}}$. Because $\Vert{}u(s)\Vert{}^2 = \vert{}\langle a, \tilde{D}(s)\rangle\vert{}^2 + r(s)^2 \ge r(s)^2 \ge d/4$, if $\vert{}\langle a, \tilde{D}(s)\rangle\vert{}$ is tiny ($O(\varepsilon)$) while $\vert{}\tilde{\alpha}(s)\vert{}$ is $O(1)$ (which happens whenever the original trajectory had $\langle a, R(s)\rangle \approx \langle a, Z(s)\rangle \neq 0$), then:
+* In the original trajectory, $\vert{}\alpha(s)\vert{} \le \Vert{}K(s)\Vert{}\sqrt{\vert{}\langle a, R(s)\rangle\vert{}^2 + \vert{}M(s)\vert{}^2}$.
+* If $\vert{}M(s)\vert{}$ was near $0$ at time $s$ (e.g., near $s=0$ when the memory is almost empty!) while $\vert{}\langle a, R(s)\rangle\vert{} \approx 1$, then $\vert{}\alpha(s)\vert{} \approx \Vert{}K(s)\Vert{} \cdot 1$.
+* Now suppose $\langle a, Z(s)\rangle \approx \langle a, R(s)\rangle$, so $\langle a, \tilde{D}(s)\rangle \approx 0$. Then $\Vert{}u(s)\Vert{} \approx r(s) \approx \sqrt{d}/2$!
+* Then to achieve $\vert{}\tilde{\alpha}(s)\vert{} = \rho q(s)\vert{}\alpha(s)\vert{} \approx \rho \Vert{}K(s)\Vert{}$, you need $\Vert{}\tilde{K}(s)\Vert{} \ge \frac{\vert{}\tilde{\alpha}(s)\vert{}}{\Vert{}u(s)\Vert{}} \approx \frac{\rho \Vert{}K(s)\Vert{}}{\sqrt{d}/2}$, which **blows up as $d \to 0$** and violates $\Vert{}\tilde{K}(s)\Vert{} \le \rho [1 + O(\varepsilon/d)] \Vert{}K(s)\Vert{}$!
+
+
+* **Summary of Defect 1:** Your bound $\Vert{}\tilde{K}\Vert{} \le \rho[1 + 8\rho\varepsilon/d]\Vert{}K\Vert{}$ fails when $\vert{}M(s)\vert{} \ll 1$ and $\vert{}\langle a, \tilde{D}(s)\rangle\vert{} \ll \vert{}\langle a, R(s)\rangle\vert{}$, because the original control used the *chain's* port amplitude $\vert{}\langle a, R(s)\rangle\vert{} \approx 1$ to generate $\alpha(s)$, whereas $\tilde{D}(s)$ has had that port amplitude cancelled by $Z(s)$, forcing $\tilde{K}(s)$ to generate $\tilde{\alpha}(s)$ solely out of the smaller reserve radius $r(s) \approx \sqrt{d}/2$.
+
+
+
+
+
+### Defect 2: Effective Computability of the Upper Bound via Non-Constructive Weak-* Compactness (Lemma E)
+
+In Lemma E, you claim that dovetailing finite-grid outer maxima (which converge to the relaxed optimum by weak-* compactness of the unit ball and Arzelà–Ascoli) with finite-horizon physical lower bounds yields a **terminating approximation procedure** (i.e., a computable real number $C(x)$).
+
+* **The Defect:** Convergence of a monotone decreasing sequence of computable upper bounds $U_k \downarrow C_{\text{rel}}(x)$ alongside a monotone increasing sequence of computable lower bounds $L_k \uparrow C_{\text{phys}}(x)$ yields a computable real number **if and only if** $C_{\text{rel}}(x) = C_{\text{phys}}(x)$ **and** every $U_k$ is genuinely computable.
+1. Because Lemma D fails (Defect 1), $C_{\text{rel}}(x)$ may strictly exceed $C_{\text{phys}}(x)$ when instantaneous or $L^p$ control bounds are active and $\vert{}M(s)\vert{}$ approaches zero, causing the dovetailing algorithm to **never halt**.
+2. Even assuming $C_{\text{rel}}(x) = C_{\text{phys}}(x)$, check whether $U_k$ is actually computable at stage $k$: you impose *"increasingly long finite prefixes of the norm, resource and effective AC escape constraints"* on a finite time window $[0, T_k]$ with rational grid mesh $\eta_k$. However, the AC escape constraint in Lemma C bounds $\vert{}\langle g_\ell, e^{isJ} R(s)\rangle\vert{}$ for $s \in [0, T_k]$, whereas the relaxed trajectories in Lemma D require **weak convergence $V_T \rightharpoonup 0$ as $T \to \infty$** (an asymptotic condition at $s = T \to \infty$, not just at finite $s \le T_k$). A trajectory truncated at $T_k$ without a terminal boundary condition at $s = T_k$ does not automatically satisfy the asymptotic $T \to \infty$ escape condition unless you prove a quantitative finite-time-to-infinity tail transfer bound (which is missing).
+
+
+
+---
+
+*Ready for **Phase 2** (Major Repairable Defects & Individual Audit of Lemmas A–F, Originality, Significance, and Publication Recommendation)? Just say "continue" or "phase 2".*

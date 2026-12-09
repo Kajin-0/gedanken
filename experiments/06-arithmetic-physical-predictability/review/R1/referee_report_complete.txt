@@ -1,0 +1,879 @@
+# **Adversarial mathematical referee report**
+
+**Subject:** Computational equivalence between passive absorption and constrained optimal quantum recovery in half-line Jacobi systems.
+
+## **1. Verdict**
+
+MAJOR REVISION
+
+Independent mathematical assessment
+
+Conditional scientific significance
+
+# **8.5/10**
+
+Current proof completeness
+
+# **7.5/10**
+
+Mathematical originality
+
+# **8/10**
+
+Publication readiness
+
+# **6/10**
+
+The principal theorem appears mathematically viable. I have not identified a counterexample to its central computational-equivalence claim.
+
+More importantly, independent reconstruction of several load-bearing arguments suggests that the proposed resource-preserving trajectory closure is substantive mathematics, rather than an unjustified compactness argument disguised as a controllability result.
+
+Nevertheless, I would not recommend acceptance in its present form. The submitted outline compresses several essential arguments that must be established explicitly, particularly where dissipative scattering, weak trajectory compactness and exact resource preservation interact.
+
+My assessment distinguishes between:
+
+- **A mathematical error:** an assertion that is false as stated.
+- **A proof obligation:** an assertion that may be correct but has not been adequately established.
+- **An abbreviated argument:** an assertion for which I can independently reconstruct a satisfactory proof.
+
+The numerical ratings are reviewer judgments, not statistically calibrated confidence estimates.
+
+## **2. Fatal defects and principal vulnerabilities**
+
+I found **no demonstrated fatal defect in the principal theorem**, assuming the intended model permits arbitrary local Hermitian control on the port and receiver subspace, including diagonal terms.
+
+There are, however, four potentially theorem-invalidating vulnerabilities if left unresolved.
+
+| Vulnerability                                           | Severity | Assessment                    |
+| ------------------------------------------------------- | -------- | ----------------------------- |
+| Strong outgoing convergence on arbitrary spectral types | Critical | Independently repairable      |
+| Resource-preserving endpoint reconstruction             | Critical | Independently reconstructible |
+| Effective compactness of relaxed trajectories           | High     | Requires formal proof         |
+| Uniform late recovery suppression in the converse       | High     | Independently repairable      |
+
+The distinction between arbitrary local Hermitian control and strictly off-diagonal exchange control is particularly important. The submitted reconstruction uses general two-dimensional skew-Hermitian generators. It does not automatically establish the theorem for exchange-only hardware.
+
+The manuscript must specify the admissible control class unambiguously.
+
+## **3. Individual assessment of Lemmas A–F**
+
+A
+
+Effective passive response
+
+PASS
+
+B
+
+Effective correlation densities
+
+PASS
+
+C
+
+Dense effective AC tests
+
+REPAIRABLE
+
+D
+
+Resource-preserving trajectory closure
+
+REPAIRABLE
+
+E
+
+Effective upper and lower computation
+
+INCOMPLETE
+
+F
+
+Converse operational reduction
+
+REPAIRABLE
+
+### **Lemma A — Effective passive response**
+
+**Assessment: PASS.**
+
+The central computable-analysis observation is sound.
+
+Finite-time computability of \\(p(t)\\), together with computability of its exact total squared norm,
+
+\\[ \\|p\\|\_{L^2(0,\infty)}^2=\frac{A\_\gamma}{\gamma}, \\]
+
+provides an effective truncation procedure. For a prescribed error \\(\eta>0\\), search for \\(T\\) satisfying
+
+\\[ \frac{A\_\gamma}{\gamma} -\int_0^T |p(t)|^2\\,dt<\eta^2. \\]
+
+The strict inequality is semidecidable, and the search terminates.
+
+This establishes computability of \\(p\\) as an element of \\(L^2(0,\infty)\\), not merely pointwise computability.
+
+With the convention
+
+\\[ m(z)=\langle a,(J-z)^{-1}a\rangle, \\]
+
+the rank-one resolvent formula is correct:
+
+\\[ n(z)=\frac{m(z)}{1-ihm(z)}. \\]
+
+The boundary identities
+
+\\[ c=1+ihn, \\]
+
+\\[ k=\frac{\operatorname{Im}n-h|n|^2}{\pi} =w|c|^2 \\]
+
+also have the correct signs and normalization.
+
+One technical addition should be made explicit: because
+
+\\[ |n(z)|\leq \frac1h \\]
+
+in the upper half-plane, multiplication by the bounded boundary function \\(n\\) can be handled effectively in the required function-space representations.
+
+There is no substantive defect here.
+
+### **Lemma B — Effective correlation densities**
+
+**Assessment: PASS.**
+
+The two regularization estimates withstand scrutiny.
+
+From
+
+\\[ |f|^2=kw, \qquad |j|^2=kv, \\]
+
+and the inequalities
+
+\\[ k\leq\frac{|c|}{\pi h}, \qquad k\leq\frac{|n|}{\pi}, \\]
+
+one obtains
+
+\\[ \begin{aligned} \\|f-f\_\delta\\|\_2^2 &\leq\int\_{\\{|c|<\delta\\}}kw\\,dE\\\ &\leq\frac{\delta}{\pi h}\int w\\,dE\\\ &\leq\frac{\delta}{\pi h}. \end{aligned} \\]
+
+Similarly,
+
+\\[ \begin{aligned} \\|j-j\_\delta\\|\_2^2 &\leq\int\_{\\{|n|<\delta\\}}kv\\,dE\\\ &\leq\frac{\delta}{\pi}\int v\\,dE\\\ &\leq\frac{\delta}{\pi}. \end{aligned} \\]
+
+The inequalities are robust even when the underlying AC densities are unbounded.
+
+This matters because the manuscript avoids assuming that the full AC spectral density or spectral projection is computable. Recovering the particular weighted densities required for control is substantially weaker than recovering the entire spectral decomposition.
+
+I find this portion of the proof convincing.
+
+### **Lemma C — Dense effective AC tests**
+
+**Assessment: REPAIRABLE. The strong convergence argument can be established directly without invoking a general dissipative asymptotic-completeness theorem.**
+
+#### **C.1. Establishing the strong outgoing limit**
+
+Define
+
+\\[ F(t)=e^{itJ}D(t)a. \\]
+
+In the cyclic spectral representation,
+
+\\[ F(t,E)=1-h\int_0^t e^{iuE}p(u)\\,du. \\]
+
+The restriction to the AC spectral subspace converges weakly to the vector
+
+\\[ g(E)=c(E)\mathbf 1\_{\mathrm{AC}}. \\]
+
+To upgrade this to strong convergence, the essential step is to establish equality of the limiting norms.
+
+The damped Weyl function \\(n\\) is a Herglotz function with
+
+\\[ |n(z)|\leq h^{-1}, \qquad n(z)\sim-\frac1z. \\]
+
+Consequently, its representing measure is absolutely continuous and has total mass one. Therefore,
+
+\\[ \frac1\pi\int\_{\mathbb R}\operatorname{Im}n(E)\\,dE=1. \\]
+
+Plancherel's identity gives
+
+\\[ A\_\gamma =\frac h\pi\int\_{\mathbb R}|n(E)|^2\\,dE. \\]
+
+Combining these identities establishes the sum rule
+
+\\[ \boxed{\int\_{\mathbb R}k(E)\\,dE=1-A\_\gamma.} \\]
+
+But
+
+\\[ \\|g\\|^2 =\int |c|^2w\\,dE =\int k\\,dE, \\]
+
+while
+
+\\[ \lim\_{t\to\infty}\\|F(t)\\|^2=1-A\_\gamma. \\]
+
+Weak convergence against AC tests, together with this equality of norms, establishes
+
+\\[ F(t)\longrightarrow g \\]
+
+strongly in the full Hilbert space.
+
+This argument also excludes a residual singular component. It does not merely establish convergence after projecting onto the AC subspace.
+
+Extension to the entire Hilbert space follows from polynomial cyclicity of \\(a\\) under
+
+\\[ B_0=-iJ-hP, \\]
+
+the contraction bound, and the loss identity. In particular, the port correlations tend to zero because they are square-integrable and uniformly continuous.
+
+**Recommendation:** Use this direct sum-rule proof in the manuscript. It is more transparent than appealing to general scattering completeness results whose assumptions may not cover arbitrary singular-continuous spectra.
+
+#### **C.2. Verification of the effective convergence estimate**
+
+Write
+
+\\[ P_t=\\|p\\|\_{L^2(t,\infty)}. \\]
+
+Since
+
+\\[ k=\frac{\operatorname{Im}n-h|n|^2}{\pi}, \\]
+
+completing the square gives
+
+\\[ 0\leq k\leq\frac1{4\pi h}. \\]
+
+Hence
+
+\\[ \\|f\\|\_2^2=\int kw\\,dE \leq\frac1{4\pi h}. \\]
+
+With the unnormalized Fourier transform convention, this implies
+
+\\[ \\|\langle a,e^{-iuJ}Wa\rangle\\|\_{L^2(\mathbb R)} \leq\frac1{\sqrt\gamma}. \\]
+
+The squared-distance identity and Cauchy–Schwarz then yield
+
+\\[ \\|F(t)-Wa\\|^2 \leq\gamma P_t^2+\sqrt\gamma P_t. \\]
+
+Because \\(\sqrt\gamma P_t\leq1\\),
+
+\\[ \boxed{ \\|F(t)-Wa\\|^2 \leq2\sqrt\gamma P_t. } \\]
+
+Thus the proposed explicit constant is valid.
+
+#### **C.3. Effective late weak constraints**
+
+The proposed weak-escape inequality is also plausible and can be independently reconstructed.
+
+Introduce the decoupled operator
+
+\\[ J_0=J\_{11}\oplus J\_{\mathrm{tail}}. \\]
+
+For an AC test vector \\(g\_\ell\\), write its free evolution as \\(z(s)\\), and its corresponding decoupled outgoing evolution as \\(z_0(s)\\).
+
+Differentiating their overlap and integrating from \\(s\\) to infinity gives
+
+\\[ \\|z(s)-z_0(s)\\|^2 \leq2\beta L_f(s)L_j(s). \\]
+
+The decoupled tail contribution to a physical reverse trajectory can be estimated using the terminal condition and the reverse loss record:
+
+\\[ |\langle z_0(s),R(s)\rangle| \leq\frac{\beta L_j(s)}{\sqrt\gamma}. \\]
+
+The triangle inequality establishes the claimed estimate.
+
+One remaining technical requirement is to explicitly derive the spectral representation of the decoupling wave operator. With conventional incoming/outgoing signs, the relevant generalized spectral multiplier is
+
+\\[ -\frac1{\beta m(E+i0)}. \\]
+
+This produces the density \\(j\\) in the appropriate correlation. The manuscript must carefully distinguish conjugation from reversal of the Fourier-transform sign.
+
+An incorrect choice would replace a positive-time correlation tail by a negative-time tail. Both may be computable, but they are not interchangeable within the claimed inequality.
+
+### **Lemma D — Exact resource-preserving trajectory closure**
+
+**Assessment: REPAIRABLE. This is the strongest and most original part of the proposed work.**
+
+I examined this lemma particularly closely because an error here would invalidate the forward computational reduction.
+
+The averaging construction appears sound. More importantly, the most questionable step—the exact preservation of the control budget—admits a direct quantitative justification.
+
+#### **D.1. Weak convergence of the augmented terminal records**
+
+For any fixed \\(u\\),
+
+\\[ \langle u,Y_T(0)\rangle =\langle D(T)u,R(T)\rangle. \\]
+
+Equivalently,
+
+\\[ \langle u,Y_T(0)\rangle = \langle e^{iTJ}D(T)u,S(T)\rangle. \\]
+
+The first vector converges strongly to \\(Wu\\), which belongs to the AC subspace. The relaxed escape conditions force the pairing with \\(Wu\\) to vanish.
+
+A similar argument applies to \\(y_T(s)\\) for every fixed \\(s\\). Testing first against compactly supported \\(L^2\\) functions and subsequently using the uniform loss-record bound establishes weak convergence of the full augmented records.
+
+Therefore,
+
+\\[ V_T\rightharpoonup0. \\]
+
+The weakly null sequence can be thinned to make the augmented records approximately orthogonal.
+
+The important detail is that the estimate on \\(Z(s)\\) must hold for every active subset of snapshots, not just for their complete average. Pairwise control of the augmented overlaps provides precisely this stronger estimate.
+
+I find no defect in this mechanism.
+
+#### **D.2. Independent verification of the control reconstruction**
+
+Let
+
+\\[ z=\langle a,R\rangle,\qquad t=\rho q(s), \\]
+
+and define the ideal, uncorrected memory radius
+
+\\[ r_0^2 = 1-t^2\\|R(s)\\|^2 -\gamma\rho^2 \int_s^\infty q(v)^2|z(v)|^2\\,dv. \\]
+
+Because \\(q\\) is nonincreasing and the relaxed trajectory obeys the loss identity,
+
+\\[ r_0^2\geq1-t^2+t^2\\|M(s)\\|^2. \\]
+
+Consequently,
+
+\\[ r_0\geq t\\|M(s)\\|, \qquad r_0\geq\sqrt{1-\rho^2}. \\]
+
+Consider the original local control tangent
+
+\\[ (\alpha,v_M)=G(z,M), \\]
+
+where \\(G\\) is skew-Hermitian and
+
+\\[ \\|G\\|=\\|K\\|. \\]
+
+Norm preservation implies
+
+\\[ \operatorname{Re}(\bar z\alpha) +\operatorname{Re}\langle M,v_M\rangle=0. \\]
+
+For the ideal reconstructed local state
+
+\\[ u_0=(tz,r_0), \\]
+
+choose the tangent
+
+\\[ v_0= \left( t\alpha, -\frac{t^2\operatorname{Re}(\bar z\alpha)}{r_0} \right). \\]
+
+It satisfies
+
+\\[ \operatorname{Re}\langle u_0,v_0\rangle=0. \\]
+
+Furthermore,
+
+\\[ \\|v_0\\|\leq t\\|(\alpha,v_M)\\|, \\]
+
+and
+
+\\[ \\|u_0\\|^2 \geq |z|^2+\\|M\\|^2. \\]
+
+The minimum-norm skew-Hermitian tangent construction therefore gives
+
+\\[ \boxed{\\|G_0\\|\leq t\\|K\\|.} \\]
+
+This verifies the crucial ideal-controller inequality.
+
+The proposed explicit generator
+
+\\[ G=vu^\*-uv^\*-\langle u,v\rangle I_2 \\]
+
+also works for normalized \\(u\\) and tangent \\(v\\). In a basis whose first vector is \\(u\\), it is a traceless skew-Hermitian matrix with operator norm \\(\\|v\\|\\).
+
+For nonnormalized local states, the construction must include the corresponding normalization factor.
+
+#### **D.3. Verification of the correction constant**
+
+Let
+
+\\[ d=1-\rho^2. \\]
+
+The augmented correction estimate implies
+
+\\[ |r^2-r_0^2| \leq\rho^2(2\varepsilon+\varepsilon^2). \\]
+
+For the stated choice of sufficiently small \\(\varepsilon\\),
+
+\\[ r\geq\frac{\sqrt d}{2}, \\]
+
+and
+
+\\[ |r-r_0| \leq\frac{3\rho^2\varepsilon}{\sqrt d}. \\]
+
+The local state perturbation consequently satisfies
+
+\\[ \\|\Delta u\\| \leq\rho\varepsilon+ \frac{3\rho^2\varepsilon}{\sqrt d}. \\]
+
+An additional skew-Hermitian exchange term can correct the port action at norm cost at most
+
+\\[ \\|\Delta G\\| \leq\\|G_0\\|\frac{\\|\Delta u\\|}{r}. \\]
+
+Using the radius lower bound yields
+
+\\[ \frac{\\|\Delta u\\|}{r} \leq \frac{2\rho\varepsilon}{\sqrt d} +\frac{6\rho^2\varepsilon}{d} \leq\frac{8\rho\varepsilon}{d}. \\]
+
+Therefore,
+
+\\[ \begin{aligned} \\|\widetilde K\\| &\leq\rho q \left(1+\frac{8\rho\varepsilon}{d}\right)\\|K\\|\\\ &\leq\rho \left(1+\frac{8\rho\varepsilon}{d}\right)\\|K\\|. \end{aligned} \\]
+
+The exact proposed constant survives this reconstruction.
+
+In particular, taking
+
+\\[ \varepsilon\leq\frac{d(1-\rho)}{16} \\]
+
+gives
+
+\\[ \rho\left(1+\frac{8\rho\varepsilon}{d}\right) \leq1. \\]
+
+This establishes pointwise resource domination:
+
+\\[ \boxed{ \\|\widetilde K(s)\\|\leq\\|K(s)\\| \quad\text{a.e.} } \\]
+
+It follows immediately that every integrated \\(p\\)-resource budget is preserved:
+
+\\[ \int_0^\infty\\|\widetilde K(s)\\|^p\\,ds \leq \int_0^\infty\\|K(s)\\|^p\\,ds. \\]
+
+This is significantly stronger than demonstrating convergence with an arbitrarily small resource violation.
+
+#### **D.4. Remaining proof obligations**
+
+The manuscript must explicitly establish the following regularity facts.
+
+- The reconstructed chain is absolutely continuous across the terminal cuts, with exact cancellation of all jumps.
+- The reconstructed radius satisfies\
+  \\[\
+  (r^2)'=-2\operatorname{Re}(\overline{\widetilde z}\widetilde\alpha)\
+  \\]\
+  almost everywhere.
+- The memory phase is obtained through a well-defined measurable phase equation, without introducing an additional Hamiltonian cost.
+- The construction works with the declared receiver dimension, including reduction from a multidimensional receiver to a single memory excitation amplitude.
+
+The positive lower bound on \\(r\\) makes the phase equation manageable. I do not presently see an obstruction to completing these arguments.
+
+**Referee conclusion on Lemma D:** The central inequalities are defensible. The lemma should be retained and expanded into a formal, standalone theorem.
+
+### **Lemma E — Effective upper and lower computation**
+
+**Assessment: INCOMPLETE, but the proposed computational architecture is sound.**
+
+Ordinary compactness does not establish computability. This distinction is essential.
+
+The manuscript must demonstrate that the relaxed feasible set is not merely compact, but effectively compact in a suitable representation.
+
+I recommend the following formulation.
+
+#### **E.1. Effective compactness**
+
+Represent the initial state by its coordinates in the weak unit ball of
+
+\\[ \ell^2(\mathbb N)\oplus\mathbb C^m. \\]
+
+This ball admits a computably compact coordinate representation.
+
+Represent the controls by matrix-valued primitives
+
+\\[ H(t)=\int_0^tK(s)\\,ds. \\]
+
+On every compact time interval, admissible primitives have a common Lipschitz bound. Effective Arzelà–Ascoli compactness then supplies the required compact representation.
+
+The trajectory can be recovered from the primitive through the proposed propagation estimate,
+
+\\[ \\|U_1(T)-U_2(T)\\| \leq e^{MT}(1+2MT)\xi. \\]
+
+I find this estimate consistent with integration by parts in Duhamel's formula.
+
+Finite-coordinate trajectory tests are uniformly computable on the resulting compact parameter space.
+
+#### **E.2. Exact resource constraints**
+
+The integrated resource constraint should be encoded using rational partitions:
+
+\\[ \sum_i \frac{\\|H(t\_{i+1})-H(t_i)\\|^p} {(t\_{i+1}-t_i)^{p-1}} \leq B. \\]
+
+For absolutely continuous primitives, the supremum over partitions recovers the integral of the \\(p\\)-th power of the derivative norm.
+
+This makes the budget an effectively closed condition, including the case \\(p=1\\).
+
+Likewise, finite-coordinate norm inequalities, rational-time escape constraints and the instantaneous Lipschitz ceiling give an effective closed description of the relaxed set.
+
+#### **E.3. Upper semicomputability of the optimum**
+
+The objective
+
+\\[ |\langle x,R(0)\rangle| \\]
+
+is computable and continuous in the weak-ball representation when \\(x\\) is supplied as a norm-computable vector.
+
+An effectively closed subset of a computably compact space is effectively compact in the upper-information representation. Maximization of a computable continuous objective over this set therefore supplies upper semicomputability.
+
+The physical-control enumeration supplies lower semicomputability.
+
+Computational structure of the proposed forward theorem. Exact endpoint closure eliminates the gap between the upper and lower approximations.
+
+Dovetailing the two approximations produces a terminating computation at every prescribed positive error tolerance.
+
+It also produces an actual finite-horizon lower-bound witness. Consequently, the sufficient horizon can be extracted without an explicit analytical convergence rate.
+
+**Important distinction:** A computable sufficient horizon does not imply a useful polynomial, exponential or otherwise practically tractable horizon bound. The theorem should avoid any such complexity claims.
+
+### **Lemma F — Converse operational reduction**
+
+**Assessment: REPAIRABLE. The converse is mathematically credible and constitutes an important part of the result.**
+
+#### **F.1. Admissibility of the prescribed control**
+
+For \\(\\|x\\|\leq1\\),
+
+\\[ |q_x(t)|\leq1. \\]
+
+Therefore, when \\(p\geq2\\),
+
+\\[ \int_0^\infty|q_x(t)|^p\\,dt \leq \int_0^\infty|q_x(t)|^2\\,dt \leq\frac1\gamma. \\]
+
+It follows that the proposed coupling obeys
+
+\\[ \int_0^\infty|b(t)|^p\\,dt \leq\frac{\varepsilon^p}{\gamma} \leq B. \\]
+
+The peak constraint is also satisfied.
+
+The coupling is deterministic and can be calculated from the known initial state. It is not measurement feedback.
+
+#### **F.2. Memory-amplitude lower bound**
+
+The passivity estimate must be stated on the same finite interval as the resulting memory-amplitude inequality:
+
+\\[ \\|p\_{\mathrm{controlled}}-q_x\\|\_{L^2(0,T)} \leq \frac{2\varepsilon}{\gamma} \\|q_x\\|\_{L^2(0,T)}. \\]
+
+This follows from the forced dissipative energy identity.
+
+The memory-amplitude estimate then becomes
+
+\\[ \operatorname{Re}M(T) \geq \varepsilon \left(1-\frac{2\varepsilon}{\gamma}\right) \int_0^T|q_x(t)|^2\\,dt. \\]
+
+Taking the supremum over finite durations yields
+
+\\[ \boxed{ C(x)\geq\frac{\varepsilon}{2\gamma}L\_\gamma(x). } \\]
+
+There is no invalid exchange of optimization and integration here.
+
+#### **F.3. Uniform late recovery suppression**
+
+This is the main obligation in the converse.
+
+Pointwise decay of a passive port correlation is insufficient. The argument needs decay uniform over all admissible future recovery protocols and all recovery durations.
+
+The required result can be obtained using the decoupled outgoing comparison from Lemma C.
+
+For \\(g=Wa\\), let \\(z_0(T)\\) denote the corresponding decoupled outgoing state. Then every physical reverse endpoint \\(R(0)\\) satisfies
+
+\\[ |\langle z_0(T),R(0)\rangle| \leq \frac{\beta}{\sqrt\gamma}L_j(T). \\]
+
+Combining this estimate with the outgoing comparisons gives
+
+\\[ \begin{aligned} C(D(T)a) \leq{}& \\|D(T)a-e^{-iTJ}Wa\\|\\\ &+\sqrt{2\beta L_f(T)L_j(T)}\\\ &+\frac{\beta L_j(T)}{\sqrt\gamma}. \end{aligned} \\]
+
+Every term on the right tends to zero.
+
+This establishes the required uniform statement:
+
+\\[ \boxed{\lim\_{T\to\infty}C(D(T)a)=0.} \\]
+
+No effective decay rate is needed for the converse because access to the recovery values supplies the stopping criterion.
+
+Indeed, the computable finite-time absorption
+
+\\[ A\_{\gamma,T}=1-\\|D(T)a\\|^2 \\]
+
+obeys
+
+\\[ \boxed{ A\_{\gamma,T} \leq A\_\gamma \leq A\_{\gamma,T} +\frac{2\gamma}{\varepsilon}C(D(T)a). } \\]
+
+The interval width tends to zero, so certified approximations to the recovery values determine \\(A\_\gamma\\).
+
+#### **F.4. Why the restriction&#x20;**\\(p\geq2\\)**&#x20;is justified**
+
+For \\(1\leq p<2\\), boundedness and square-integrability of \\(q_x\\) do not imply \\(p\\)-integrability.
+
+The existing argument therefore cannot be extended automatically to this regime.
+
+However, this is a limitation of the proof, not a demonstrated impossibility theorem.
+
+The manuscript should state that the converse is established for \\(p\geq2\\), with the remaining regime left unresolved.
+
+## **4. Assessment of the secondary representation claims**
+
+### **4.1. Strict separation from the AC density**
+
+**Assessment: Credible, with a necessary qualification concerning uniform computability.**
+
+The atom-to-narrow-peak construction is well chosen.
+
+Consider
+
+\\[ \mu_0=(1-\lambda)\nu+\lambda\delta_0, \\]
+
+and
+
+\\[ \mu\_\epsilon=(1-\lambda)\nu+ \frac{\lambda}{2\epsilon} \mathbf 1\_{[-\epsilon,\epsilon]}\\,dE. \\]
+
+Their AC masses are respectively
+
+\\[ M\_{\mathrm{AC}}(\mu_0)=1-\lambda, \\]
+
+\\[ M\_{\mathrm{AC}}(\mu\_\epsilon)=1. \\]
+
+Nevertheless, the corresponding Jacobi coefficients converge as \\(\epsilon\to0\\), and the absorption scalar remains continuous along this family.
+
+The proposed absorption bound is consistent with a direct decomposition into an inner interval of width \\(2\sqrt\epsilon\\) and its complement.
+
+On the inner interval,
+
+\\[ k\leq\frac1{4\pi h} \\]
+
+gives an error contribution at most
+
+\\[ \frac{\sqrt\epsilon}{2\pi h}. \\]
+
+Outside that interval, the symmetry of the continuous peak yields a second-order estimate for the difference of Weyl functions. For sufficiently small \\(\epsilon\\),
+
+\\[ |m\_\epsilon-m_0| \leq2\lambda\sqrt\epsilon. \\]
+
+Using the Lipschitz estimate for the damped multiplier produces the second term,
+
+\\[ 4h\lambda\sqrt\epsilon. \\]
+
+Thus I find the proposed bound defensible:
+
+\\[ \boxed{ |A\_\gamma(\mu\_\epsilon)-A\_\gamma(\mu_0)| \leq \left(\frac1{2\pi h}+4h\lambda\right)\sqrt\epsilon. } \\]
+
+Absorption difference
+
+## **O(√ε) → 0**
+
+AC mass difference
+
+## **λ — nonvanishing**
+
+Schematic representation of the proposed computational separation. The atom is represented symbolically, not as a finite spectral density.
+
+The delayed-halting construction can establish that no uniform algorithm recovers the AC mass from the coefficient and absorption names.
+
+However, this does **not** automatically construct an individual Jacobi operator whose AC mass is noncomputable. Each member of the proposed family could have a computable AC mass when considered nonuniformly.
+
+The distinction must be preserved.
+
+### **4.2. The other direction of the information comparison**
+
+To claim that absorption is *strictly weaker* than the effective AC density, the manuscript must establish both reductions:
+
+\\[ w\Longrightarrow A\_\gamma, \\]
+
+and
+
+\\[ A\_\gamma\not\Longrightarrow w, \\]
+
+relative to the microscopic coefficient data.
+
+The proposed counterexample addresses the second statement.
+
+The first requires a separate effective boundary-value argument. A possible route is to use the supplied \\(L^1\\) density to separate the computable spectral measure into its AC and singular components, and then control boundary Cauchy transforms in measure through weak-type estimates and effective concentration of the singular measure.
+
+I have not fully audited this direction at the same level of detail as Lemmas A–D. It should not be treated as automatically established.
+
+### **4.3. Absorption plus AC mass**
+
+This claim is more straightforward.
+
+Given \\(A\_\gamma\\), the functions \\(c\\) and \\(k\\) are effectively available. Consider
+
+\\[ w\_\delta= \frac{k}{\max(|c|^2,\delta^2)}. \\]
+
+As \\(\delta\downarrow0\\),
+
+\\[ 0\leq w\_\delta\uparrow w \\]
+
+almost everywhere.
+
+If the total AC mass
+
+\\[ M\_{\mathrm{AC}}=\int w\\,dE \\]
+
+is supplied, then
+
+\\[ \\|w-w\_\delta\\|\_1 =M\_{\mathrm{AC}}-\int w\_\delta\\,dE. \\]
+
+This gives an effective stopping criterion.
+
+The claim can therefore be established by monotone regularization and mass control, without computing the full undamped Weyl function.
+
+## **5. Originality and prior-art assessment**
+
+I examined the closest relevant literature in dissipative scattering, computable reachability, spectral computation and computable Radon–Nikodym inversion.
+
+| Prior work                                                                                     | Relevant established result                                     | Does it subsume the principal theorem? |
+| ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | -------------------------------------- |
+| E. B. Davies, *Non-unitary scattering and capture* (1980)                                      | Dissipative dynamics and scattering theory                      | No identified subsumption              |
+| Faupin and Fröhlich, *Asymptotic completeness in dissipative scattering theory* (2018)         | Wave operators and dissipative scattering completeness          | No identified subsumption              |
+| Pieter Collins, *Optimal Semicomputable Approximations to Reachable and Invariant Sets* (2007) | Upper and lower semicomputable reachability constructions       | No identified subsumption              |
+| Matthew J. Colbrook, *Computing Spectral Measures and Spectral Types* (2021)                   | Spectral decomposition algorithms and computational limitations | No identified subsumption              |
+| Hoyrup, Rojas and Weihrauch, *Computability of the Radon-Nikodym Derivative* (2012)            | Computational complexity of density reconstruction              | No identified subsumption              |
+| Grünbaum et al., *Recurrence for Discrete Time Unitary Evolutions* (2013)                      | Spectral characterization of monitored recurrence               | No identified subsumption              |
+
+The dissipative scattering literature supplies important analytical foundations.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.numdam.org\&sz=32)
+
+numdam.org+1
+
+&#x20;Collins's work supplies closely related computational machinery for reachable and invariant sets.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://link.springer.com\&sz=32)
+
+Springer+1
+
+
+
+Colbrook's spectral-computation results and the work of Hoyrup, Rojas and Weihrauch are particularly relevant to the secondary representation claims. They establish important computational limitations involving spectral measures and density reconstruction.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://link.springer.com\&sz=32)
+
+Springer+1
+
+
+
+The monitored recurrence literature also establishes relationships between absorption-like observations and spectral type, although in different dynamical settings.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arXiv
+
+
+
+### **What appears genuinely original**
+
+The contribution is not any of these individual mathematical ingredients.
+
+Rather, it is their combination through an exact endpoint-closure theorem that converts passive spectral information into a certified unlimited-horizon active-control optimum.
+
+Principal contribution for peak-only controls or integrated budgets with p ≥ 2, relative to the known microscopic data.
+
+I did not identify an existing theorem establishing this specific equivalence.
+
+The literature examination was targeted rather than exhaustive. Priority and absolute novelty therefore remain provisional.
+
+## **6. Scientific significance**
+
+**Conditional significance: 8.5/10.**
+
+Conceptual novelty
+
+9/10
+
+Mathematical depth
+
+9/10
+
+Generality within the model
+
+8.5/10
+
+Computational significance
+
+9/10
+
+Physical applicability
+
+7/10
+
+Immediate experimental utility
+
+5.5/10
+
+The most significant insight is that one scalar passive observable contains precisely the additional computational information needed to solve a substantially more complicated infinite-horizon active-control problem.
+
+The result is especially notable because it accommodates arbitrary spectral types without requiring an effective full spectral decomposition.
+
+It also demonstrates that:
+
+- Infinite-horizon optimization can become computable without an independently supplied escape-time modulus.
+- Relaxed infinite trajectories can be approximated by finite physical protocols without increasing their resource budgets.
+- Active recovery values can recover information about passive absorption that finite-time passive propagation alone does not necessarily provide effectively.
+
+I would not classify it as a universal breakthrough in quantum optimal control. The rank-one boundary geometry, bounded Jacobi operator, ideal receiver and permissive local Hamiltonian class are substantive restrictions.
+
+Within mathematical physics and computable quantum dynamics, however, this is a potentially strong research contribution.
+
+## **7. Publication recommendation**
+
+### **Retain the principal theorem**
+
+The smallest coherent and scientifically worthwhile publication should contain:
+
+**Theorem I — Effective optimal recovery.**
+
+Relative to the microscopic Jacobi data and a Cauchy name of \\(A\_\gamma\\), the unlimited-horizon recovery value \\(C(x)\\) and an accuracy-sufficient finite recovery horizon are uniformly computable for peak-bounded control, optionally with an integrated \\(p\\)-resource budget for \\(1\leq p<\infty\\).
+
+**Theorem II — Resource-preserving endpoint closure.**
+
+The norm closure of physical finite reverse endpoints coincides with the relaxed endpoint set, under the effective AC escape constraints, without enlargement of the admissible control budgets.
+
+**Theorem III — Converse operational reduction.**
+
+For peak-only control or integrated budgets with \\(p\geq2\\),
+
+\\[ A\_\gamma \equiv_T \\{C(D(n)a)\\}\_{n\in\mathbb N}, \\]
+
+relative to the microscopic data, where the sequence of recovery values is supplied uniformly to arbitrary certified precision.
+
+The equivalence should be formulated in terms of represented real numbers and uniformly available value oracles, not isolated statements about computability of individual real values.
+
+### **Claims to narrow or remove**
+
+| Claim                                                  | Recommendation                                       |
+| ------------------------------------------------------ | ---------------------------------------------------- |
+| Arbitrary singular-continuous spectra                  | Retain                                               |
+| Exact integrated resource preservation                 | Retain and fully prove                               |
+| Converse for \\(p\geq2\\)                              | Retain                                               |
+| Converse for \\(p<2\\)                                 | Leave open                                           |
+| Exchange-only hardware applicability                   | Exclude unless separately proved                     |
+| Strict information separation from AC density          | Retain conditionally upon completing both reductions |
+| Practical computational efficiency                     | Do not claim                                         |
+| Finite experimental reconstruction of exact absorption | Do not claim                                         |
+
+## **8. Required revisions before acceptance**
+
+| Priority | Required revision           | Acceptance criterion                                                              |
+| -------- | --------------------------- | --------------------------------------------------------------------------------- |
+| P0       | Strong outgoing-limit proof | Explicit sum rule and strong convergence covering singular spectra                |
+| P0       | Endpoint-closure theorem    | Complete augmented-record, tangent, radius and phase arguments                    |
+| P0       | Effective compactness       | Formal represented spaces and effective closedness of all constraints             |
+| P1       | Converse uniformity         | Recovery suppression uniform over controls and durations                          |
+| P1       | Receiver model              | Explicit admissible Hamiltonians and receiver-dimension treatment                 |
+| P1       | Representation separation   | Both computational reductions and correct uniformity claims                       |
+| P2       | Prior-art positioning       | Direct comparison against existing spectral computation and reachability theorems |
+
+## **9. Final referee determination**
+
+**Principal mathematical claim**
+
+Survives review
+
+**Demonstrated fatal counterexamples**
+
+0
+
+**Resource-preserving reconstruction**
+
+Independently supported
+
+**Publication verdict**
+
+MAJOR REVISION
+
+I would not recommend abandoning this research or substantially changing its scientific direction.
+
+The most vulnerable mathematical construction—the resource-preserving endpoint closure—survived an independent quantitative reconstruction, including verification of its principal control-norm bound. The strong outgoing convergence estimate and converse stopping mechanism also appear defensible.
+
+The remaining work is predominantly proof completion, formalization and precise computational representation, rather than discovery of a replacement mechanism.
+
+This review is based on the submitted theorem outline, independent analytical reconstruction and targeted literature searches. I did not inspect a full manuscript or repository, perform machine-verified proofs, or conclusively establish priority over the entire literature.
+
+**My publication recommendation is to complete the existing theorem rigorously rather than expand its scope. The current principal result is sufficiently significant to justify a dedicated mathematical physics paper.**
