@@ -1,0 +1,13 @@
+{
+  "single_step_inputs": 960,
+  "switched_paths": 48,
+  "switched_steps": 3840,
+  "total_steps": 4800,
+  "local_pair_checks": 78000,
+  "branch_merging_checks": 4800,
+  "min_forced_gain_over_bound": 4,
+  "max_recovery_loss_over_bound": 0.0972391422418075,
+  "max_mass_balance_error": 1.1102230246251565e-15,
+  "max_positive_dissipation_violation": 0,
+  "status": "PASS"
+}
