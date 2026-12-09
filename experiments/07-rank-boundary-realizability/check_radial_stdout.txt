@@ -1,0 +1,7 @@
+Poisson radial moment cases 120; max scaled cross bias 0.013356851747141133 max scaled transverse bias 0.29789237731387885 max original scaled cross bias 0.13384726018560505 max normalization residual 1.4418555238648878e-10
+Rank-changing quadratic moment identity cases 100 max relative error 6.287814437184213e-15
+Orbit/sign/attenuation cases 1200 max transverse/noise norm ratio 0.9942377781343161 min tapped carrier/sqrt(log s) 7.777586419746805
+alpha 0.1 beta 0.225 gamma 0.1125 amplifier exponent slack 0.45000000000000007 multiphoton exponent slack 0.55
+alpha 0.5 beta 0.125 gamma 0.0625 amplifier exponent slack 0.25 multiphoton exponent slack 0.75
+alpha 0.9 beta 0.024999999999999994 gamma 0.012499999999999997 amplifier exponent slack 0.04999999999999999 multiphoton exponent slack 0.95
+UTC 2026-12-09T01:23:10.141355+00:00 NumPy 2.3.5 SciPy 1.17.0
