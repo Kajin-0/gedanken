@@ -1,0 +1,62 @@
+{
+  "manifest": {
+    "schema_version": 1,
+    "audit": {
+      "commit": "f7b007ddbfedee83bbf460c4b8b57b56f6448cf5",
+      "path": "research_system/audits/a56_2026-12-08/AUDIT.md",
+      "sha256": "02d604cc34fca368890584c3d458d81786fd8afb40a046d64eb45640ea7c6246"
+    },
+    "method": "Same-model fresh-context analytical reconstruction and finite numerical diagnostics; external metric theorem statement checked.",
+    "independence": "same_model_fresh_context",
+    "verdict": "pass_scoped",
+    "limitations": "Fixed-size small-error asymptotics; no uniform-in-size or fixed-accuracy exponential bound, independent verification, formal proof, priority clearance, or downstream promotion. Recommend M4, retain N2 and achieved unknown.",
+    "claim_id": "predictability.a6-prepared-bath-exponential",
+    "proof": {
+      "commit": "dc3e2dd5f3b98fda669bc452bdd2298adb900039",
+      "path": "experiments/06-arithmetic-physical-predictability/A6_PREPARED_BATH_OBSERVABILITY.md",
+      "sha256": "fd511e275f2014c8d7d289fb8ba7a4e5d45ec2d0f091091eb83dd2d94b352b6b"
+    },
+    "assumptions": "A5 finite conserved-bath chain, fixed full-support bath distribution independent of probe input, vacuum on other active sites, one boundary-qubit input with reference allowed, predetermined continuous nominal time >=1, unknown static fractional clock error; fixed positive weights and spectrum. Known-sector and zero-hopping cases separately scoped.",
+    "dependencies": [
+      {
+        "claim_id": "predictability.a5-bounded-degree-exponential",
+        "source": {
+          "commit": "f89205c43f5214c614853d245e8c5e8e8ff5aed3",
+          "path": "experiments/06-arithmetic-physical-predictability/A5_BOUNDED_DEGREE_ARITHMETIC_COMPLEXITY.md",
+          "sha256": "5a43c3a5e098efc1e237de8aeae91a9a3acc696757d2eb8f45a7b9383bcf7d9a"
+        },
+        "certificate_id": "50132f33fc299ed6987a7d93e1e1dde70e2c1760a6c0c2cbc69a0536dd9718a1"
+      },
+      {
+        "claim_id": "predictability.a2-calibration-exponents",
+        "source": {
+          "commit": "6c0f93d0d7271e0fd3f24bd43a66ed960086a5db",
+          "path": "experiments/06-arithmetic-physical-predictability/A2_ROBUST_CHANNEL_ARITHMETIC.md",
+          "sha256": "a36ec076fd312f77f7e8081bd1875845abf3c5396521b7eb38be685bc5663a77"
+        },
+        "certificate_id": "d3f8285dd4cfb11a63f4ffbc85d9525bfecbfd3c5110b0af20a5cf734e0abd8e"
+      }
+    ],
+    "obligations": [
+      {
+        "id": "A6.1",
+        "statement": "Exact prepared channel and positive real-loss bounds",
+        "status": "checked",
+        "evidence": "Audit section 4"
+      },
+      {
+        "id": "A6.2",
+        "statement": "Continuous retiming and first-order clock obstruction, inverse exponent law",
+        "status": "checked",
+        "evidence": "Audit section 4"
+      },
+      {
+        "id": "A6.3",
+        "statement": "A5 full support and known-sector exponent consequences; discrete sufficiency and measure limitations",
+        "status": "checked",
+        "evidence": "Audit section 5"
+      }
+    ]
+  },
+  "certificate_id": "2926873a5ae441049777dff87058788c80c775014484ea62548794cfc72f9108"
+}
