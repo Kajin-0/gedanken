@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "actual_run": "local container Python/scipy, OPENBLAS_NUM_THREADS=1, 2026-12-09 EST",
+  "exact_constant_checks": 6,
+  "revival_cases": 16,
+  "min_normalized_revival": 0.13530255159036952,
+  "max_moment_residual": 1.3636198685255141e-14,
+  "finite_idle_cases": 4,
+  "max_idle_error_to_energy_bound": 0.018134237221098047,
+  "AC_mass_cases": [
+    0.01,
+    0.25,
+    0.5,
+    0.9
+  ],
+  "revival_summary": [
+    {
+      "M": 2,
+      "n": 62,
+      "projection_coeff_l1": 0.030798092947087446,
+      "normalized_revival": 0.13530255159036955,
+      "moment_residual": 3.2897627294185665e-15
+    },
+    {
+      "M": 4,
+      "n": 153,
+      "projection_coeff_l1": 0.03120117872044511,
+      "normalized_revival": 0.14788388119358292,
+      "moment_residual": 1.3636198685255141e-14
+    },
+    {
+      "M": 8,
+      "n": 459,
+      "projection_coeff_l1": 0.031201568984517668,
+      "normalized_revival": 0.1455198797060898,
+      "moment_residual": 8.070823537469205e-15
+    },
+    {
+      "M": 12,
+      "n": 927,
+      "projection_coeff_l1": 0.031242054217539977,
+      "normalized_revival": 0.14492299808412756,
+      "moment_residual": 1.2910217201726423e-14
+    }
+  ],
+  "scope": "Transcribed summary of actual local run; full stdout reproducible from source. Six exact rational constant checks, 16 numerical revival checks and four discrete mixed-spectrum idle checks. Initial fixed-range search 41..250 failed for a later degree; corrected via spherical-Bessel derivative and wider range, then reran. Not certified continuum quadrature, not simulation at theorem delay, not independent proof or full solver."
+}
