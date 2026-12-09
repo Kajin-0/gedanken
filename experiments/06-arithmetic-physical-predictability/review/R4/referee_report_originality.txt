@@ -1,0 +1,177 @@
+# Adversarial Originality and Significance Assessment — Revision R4
+
+(Quick check of R4 edits: the four minor edits made since R3—rational $\Omega$, the $2\times 2$ parameter box $[-\kappa_*-1,\kappa_*+1]^4$ with $\sqrt{6}\,\delta_{\mathrm{param}} < b_m$, contraction error subtraction for $x_k$, signed weak-$(1,1)$ wording, and the explicit Lipschitz modulus $3/(\pi\delta^2)+1/(2\pi\delta^3)$ for $w_\delta$—introduce no new mathematical defects.)
+
+---
+
+## 1. Originality Verdict
+
+**PASS** *(no direct priority collision and no material overlap that subsumes the principal contribution, though targeted bibliographic additions are needed to situate Theorems 1–3 accurately against adjacent literature).*
+
+No single published theorem—and no straightforward composition of known theorems across dissipative scattering, infinite-dimensional bilinear control, effective spectral theory, computable measure theory, and quantum memory theory—implies the paper's core resource-preserving endpoint closure (Section 5) or the resulting passive–active computational equivalence (Theorems 1–2) and representation separation (Theorem 3).
+
+---
+
+## 2. Closest Competing Results and Attempted Reductions
+
+*(Verification disclosure: This audit was conducted without live database/web search or direct PDF access to external papers. All core statements of the cited works below are well-established, but exact theorem numbers marked "locator unverified" and any 2024–2026 preprints not in static training knowledge could not be independently checked and should be verified by the authors before submission.)*
+
+### A. Dissipative Scattering, Rank-One Perturbations, and Monitored Survival
+
+* **Closest Primary Results:**
+* **E. B. Davies**, *Two-channel Hamiltonians and the optical model of nuclear scattering*, Ann. Inst. H. Poincaré A 29 (1978), 395–413; and *Non-unitary scattering and capture. I. Hilbert space theory*, Commun. Math. Phys. 71 (1980), 277–288 (esp. §§2–3; exact theorem locators unverified). Establishes existence of $W = \operatorname{s-lim}_{t\to\infty} e^{itH_0}e^{-iHt}$ for $H = H_0 - iV$ ($V \ge 0$ trace-class/rank-one), $\operatorname{Ran} W \subset \mathcal{H}_{\text{ac}}(H_0)$, and the survival/capture identity $\Vert{}W\psi\Vert{}^2 = 1 - 2\int_0^\infty \Vert{}V^{1/2}e^{-iHt}\psi\Vert{}^2 dt$.
+* **B. Simon**, *Spectral analysis of rank one perturbations and applications*, CRM Proc. Lecture Notes 8 (1995), 109–149; **B. Simon**, *Tosio Kato's work on non-relativistic quantum mechanics: part 2* (2018), §13 (Theorems 13.2–13.3, already cited as [1]). Standard rank-one resolvent formulas, Aronszajn–Donoghue boundary theory, and finite-rank wave-operator completeness.
+
+
+* **F. A. Grünbaum, L. Velázquez, A. H. Werner, and R. F. Werner**, CMP 320 (2013) (cited as [6]); **S. Dhar, S. Dasgupta, A. Dhar, and D. Sen**, Phys. Rev. A 91 (2015), 062115; **F. Thiel, E. Barkai, and D. A. Kessler**, Phys. Rev. Lett. 120 (2018), 040502. Establish total detection/absorption probabilities $A_\gamma$ and their spectral-type dependence ($A_\gamma = 1$ iff $\mu$ is purely singular) under uncontrolled boundary monitoring/dissipation.
+
+
+
+
+* **Attempted Reduction to R4:**
+* Combining Davies (1980), Simon (1995), and Kato–Rosenblum reproduces the passive resolvent $n = m/(1-ihm)$, the outgoing sum rule $\int k = 1 - A_\gamma$, and the qualitative existence of $W$ and $V$ (established machinery in Sections 2–3).
+* **Where the reduction fails:** These theorems are purely *passive* and *qualitative*. They yield neither the regularized $L^2$-computable pair $(f_\delta, j_\delta)$ bypassing $w$ and $m_+$ to produce control-independent escape deadlines (Eq. (1)), nor any active control closure (Section 5) or equivalence to $C(x)$.
+
+
+
+
+
+### B. Computable Analysis, Effective Spectral Theory, and the SCI Hierarchy
+
+* **Closest Primary Results:**
+* **M. J. Colbrook**, *Computing spectral measures and spectral types*, Commun. Math. Phys. 384 (2021), 433–501; **M. J. Colbrook, A. Horning, and A. Townsend**, *Computing spectral measures of self-adjoint operators*, SIAM Review 63(3) (2021), 489–524 (main SCI classification theorems for spectral decompositions and Radon–Nikodym densities of banded/Jacobi operators; exact theorem numbers unverified). Shows that for banded self-adjoint operators, smoothed spectral measures are computable in one limit ($\Delta_1^A$), whereas the AC density $w \in L^1$ and AC mass $\mu_{\text{ac}}(\mathbb{R})$ are not computable in one limit ($\text{SCI} > 1$) without extra regularity promises.
+* **M. B. Pour-El and J. I. Richards**, *Computability in Analysis and Physics*, Springer (1989), Ch. 4; **K. Weihrauch**, *Computable Analysis*, Springer (2000). General TTE framework and non-computability of spectral projections.
+* **P. Collins**, *Continuity and computability of reachable sets*, TCS 341 (2005), 162–195; *Optimal semicomputable approximations to reachable and invariant sets*, Theory Comput. Syst. 41 (2007), 33–48 (cited as [3,4]). Shows that inner reachable sets are lower semicomputable and outer viable/chain-reachable approximations are upper semicomputable, yielding computability when inner and outer sets agree.
+
+
+
+
+* **Attempted Reduction to R4:**
+* Trying to derive Theorem 1 by plugging the bilinear chain dynamics into Collins's inner/outer semicomputability framework fails for three reasons: (i) the state space $\ell^2(\mathbb{N}_0)$ is non-compact in norm, (ii) the horizon is unbounded ($T \in [0,\infty)$), so naive finite-time outer approximations lack the asymptotic AC escape condition, and (iii) Collins's abstract theory provides no mechanism to prove zero relaxation gap ($C_{\text{rel}} = C_{\text{phys}}$) under hard pointwise and $L^p$ control bounds.
+* Trying to derive Theorem 3's negative direction from Colbrook (2021) fails because Colbrook's lower bounds deny computing $w$ or $\mu_{\text{ac}}(\mathbb{R})$ from the matrix entries of $J$ *alone*; they do not address whether adding the passive absorption oracle $A_\gamma$ (which already yields $k = w\vert{}c\vert{}^2 \in L^1$ and $n \in L^2$) breaks the obstruction.
+
+
+
+
+
+### C. Computability of Radon–Nikodym Derivatives and Effective Harmonic Analysis
+
+* **Closest Primary Results:**
+* **M. Hoyrup, C. Rojas, and K. Weihrauch**, *Computability of the Radon–Nikodym derivative*, *Computability* 1 (2012), 3–13 (locator for exact theorem number unverified); **M. Hoyrup and C. Rojas**, *Computability of probability measures and Martin-Löf randomness over metric spaces*, Inf. Comput. 207 (2009), 830–847. Proves that given a computable probability measure $\mu$ (in the weak representation) that is *known* to be purely AC ($\mu \ll \lambda$, i.e., $\mu_{\text{ac}}(\mathbb{R}) = 1$), the Radon–Nikodym derivative $w = d\mu/d\lambda$ is still **not** uniformly computable in $L^1$ without an additional modulus of uniform integrability.
+* **E. M. Stein**, *Singular Integrals and Differentiability Properties of Functions*, Princeton (1970) (cited as [2]); **H. Boche and U. J. Mönich** (recent papers on Turing computability of the Hilbert transform in $L^p$/$C$; exact bibliographic details unverified).
+
+
+
+
+* **Attempted Reduction to R4:**
+* Hoyrup–Rojas–Weihrauch (2012) actually makes **Theorem 3 more interesting rather than subsuming it**: from a weak name of $\mu$ plus $\mu_{\text{ac}}(\mathbb{R})$, $w \in L^1$ is *not* computable; adding $A_\gamma$ upgrades $\mu$ to $k = w\vert{}c\vert{}^2 \in L^1$, making $(J,\Omega,\gamma,A_\gamma,\mu_{\text{ac}}(\mathbb{R})) \to w \in L^1$ uniformly computable (Section 8.3). Conversely, Section 8.2's proof that $(J, \Omega, w \in L^1)$ computes $A_\gamma$ *despite an arbitrary uncomputed singular part $\mu_s$* via weak-$(1,1)$ open-cover splitting does not follow from standard $L^1$/$L^2$ Hilbert-transform computability.
+
+
+
+
+
+### D. Infinite-Dimensional Bilinear Optimal Control
+
+* **Closest Primary Results:**
+* **J. M. Ball, J. E. Marsden, and M. Slemrod**, *Controllability for distributed bilinear systems*, SIAM J. Control Optim. 20(4) (1982), 575–597 (Theorem 3.6 on empty interior/compactness of reachable sets; Theorem 2.1 on weak-to-strong continuity for bounded controls); **H. O. Fattorini**, *Infinite Dimensional Optimization and Control Theory*, Cambridge (1999); **X. Li and J. Yong**, *Optimal Control Theory for Infinite Dimensional Systems*, Birkhäuser (1995).
+* **M. Mirrahimi**, *Lyapunov control of a quantum particle in a decaying potential*, Ann. Inst. H. Poincaré Anal. Non Linéaire 26 (2009), 1743–1765; **U. Boscain, M. Caponigro, T. Chambrion, and M. Sigalotti**, CMP 311 (2012), 423–455.
+
+
+* **Attempted Reduction to R4:**
+* On any *fixed finite horizon* $[0, T]$, weak-* compactness of bounded measurable controls and strong/norm convergence of propagators under finite-rank perturbations (Section 6's integration-by-parts Duhamel step) are standard bilinear-control machinery.
+* **Where the reduction fails (decisive gap):** When the horizon $T \in [0,\infty)$ is unbounded, weak limits of finite-horizon adjoint columns lose their terminal condition $R(T)=0, \Vert{}M(T)\Vert{}=1$. Standard null-controllability or finite-horizon steering arguments fail here because $R(T)$ does not vanish in norm (it only satisfies $V_T \rightharpoonup 0$ via the AC escape bounds) and the control is subject to hard pointwise ($\Vert{}K\Vert{} \le \kappa$) and $L^p$ constraints. No result in distributed bilinear control subsumes Section 5's Banach–Saks multi-cut cancellation $\widetilde{R} = \rho(qR - Z)$ with exact jump cancellation and pointwise norm contraction $\Vert{}\widetilde{K}\Vert{} \le \frac{1+\rho}{2}\Vert{}K\Vert{}$.
+
+
+
+
+
+### E. Quantum Memory Recovery and Passive Input–Output Systems
+
+* **Closest Primary Results:**
+* **A. V. Gorshkov, A. André, M. D. Lukin, and A. S. Sørensen**, *Photon storage in $\Lambda$-type optically dense atomic media. I–IV*, Phys. Rev. A 76 (2007), 033804–033807. Optimal pulse shaping for single-excitation capture from a Markovian/flat AC continuum.
+* **N. Yamamoto and M. R. James**, *Zero-dynamics principle for perfect quantum memory in linear networks*, New J. Phys. 16 (2014), 073032 (cited as [5]); **O. Staffans**, *Well-Posed Linear Systems*, Cambridge (2005); **J. C. Willems**, *Dissipative dynamical systems*, Arch. Ration. Mech. Anal. 45 (1972), 321–393.
+
+
+
+
+* **Attempted Reduction to R4:**
+* Unconstrained passive available-storage theory (Willems/Staffans) cannot subsume Theorems 1–2: removing the control cap ($\kappa = \infty$) trivializes recovery ($C_{\kappa=\infty}(a) = 1$ instantaneously for every chain, decoupling $C$ completely from $A_\gamma$).
+* Likewise, Gorshkov et al. and Yamamoto–James treat purely AC Markovian continua or finite-dimensional time-invariant networks rather than arbitrary mixed-spectrum chains under bounded time-dependent bilinear control.
+* In Theorem 2 (Section 7), the weak-pulse lower bound $C(x) \ge \frac{\varepsilon}{2\gamma}L_\gamma(x)$ is elementary perturbative matched-filtering, **but** proving the stopping criterion $C(D(n)a) \to 0$ uniformly over *all* nonlinear active controls and *all* horizons requires Section 3's control-independent scattering bound (Eq. (1)) and does not follow from passive pulse-shaping theory.
+
+
+
+
+
+---
+
+## 3. Subsumption Summary for Theorems 1–3
+
+| Theorem | Established Machinery Used | Subsumed? | Unsubsumed Core |
+| --- | --- | --- | --- |
+| **Theorem 1** *(Forward reduction)* | Rank-one resolvent; Davies wave-operator & sum rule; Kato–Rosenblum; finite-horizon bilinear compactness; Collins inner/outer paradigm | **No** | Regularized $P_{\text{ac}}$-free escape bounds (Sec. 3); exact resource-preserving weak-to-norm endpoint closure (Sec. 5); explicit infinite-horizon matrix-grid outer closure (Sec. 6)
+
+ |
+| **Theorem 2** *(Converse, peak or $p\ge 2$)* | Energy-balance passivity; weak-coupling matched filtering | **No** | Uniform active-control erasure $C(D(n)a) \to 0$ via shifted Eq. (1), yielding exact two-way equivalence between $A_\gamma$ and $(C(D(n)a))_{n\ge 0}$
+
+ |
+| **Theorem 3** *(Representation)* | Rank-one Möbius transform (Sec. 8.1); Stein weak-$(1,1)$ Hilbert bound; atom-vs.-peak weak perturbation (cf. Colbrook, Hoyrup–Rojas–Weihrauch) | **No** *(Sec. 8.1 is an elementary corollary; Secs. 8.2–8.3 are not subsumed)* | Uniform computability of $A_\gamma$ from $w \in L^1$ with arbitrary uncomputed $\mu_s$ (Sec. 8.2); persistence of non-computability of $\mu_{\text{ac}}(\mathbb{R})$ *given $A_\gamma$*, contrasted with $L^1$ reconstruction from $(A_\gamma, \mu_{\text{ac}}(\mathbb{R}))$ (Sec. 8.3)
+
+ |
+
+---
+
+## 4. Smallest Defensible Original Scientific Contribution
+
+The smallest indivisible original scientific contribution of R4 is the **combination of two results**:
+
+1. **Exact resource-preserving infinite-horizon endpoint closure (Sections 3–5):** For a bounded half-line Jacobi chain with rank-one boundary loss and arbitrary mixed spectrum, the relaxed infinite-horizon reverse trajectories constrained only by effective $L^2$-regularized AC weak-escape deadlines (computed from $A_\gamma$ without knowing $P_{\text{ac}}$ or $w$) have the exact same endpoint closure as finite-horizon physical trajectories—preserving both the pointwise norm ceiling $\kappa$ and every $L^p$ budget ($1 \le p < \infty$) strictly.
+
+
+2. **Sharp passive–active computational equivalence below the AC-density threshold (Theorems 1–3):** Under peak-only or $p \ge 2$ budgets, the single passive absorption scalar $A_\gamma$ is computationally equivalent (relative to microscopic parameters) to the active optimal recovery functional $C(\cdot)$—even though $A_\gamma$ is strictly weaker uniformly than the $L^1$ AC spectral density $w$ (or even the AC mass $\mu_{\text{ac}}(\mathbb{R})$).
+
+
+
+---
+
+## 5. Scientific Significance (Strict 1–10 Scale)
+
+**Rating: 6.5 / 10.**
+
+* **Why it clearly exceeds incremental work (5/10):**
+* **Conceptual sharpness:** Discovering that a single passive decay probability captures the *exact* non-computable information required for an infinite-horizon, resource-constrained bilinear quantum control problem across arbitrary singular-continuous and pure-point spectra—and sits strictly below the $L^1$ AC-density threshold—is genuinely surprising and mathematically clean.
+* **Transferable proof technique:** Section 5's Banach–Saks jump-canceling closure with the port-removed norm control and Section 3's $P_{\text{ac}}$-free regularized scattering tests are original analytical tools that could plausibly inspire analogous results in 1D open-system control and effective scattering.
+
+
+* **Why a strict calibration caps it below 7.5–8/10:**
+* **Restricted physical scope:** Confined to single-excitation, bounded scalar half-line Jacobi chains with a single rank-one loss port, ideal noiseless memory, and full local Hermitian detuning/exchange controls. Extending the rank-one Schur/resolvent engine to multi-port, higher-dimensional, or interacting many-body systems is entirely open.
+
+
+* **Pure Type-2 computability (no complexity or quantitative horizon rates):** Section 6's brute-force matrix-grid dovetailing yields existence of a computable procedure with no quantitative convergence modulus or realistic computational complexity.
+
+
+* **Converse caveats:** Theorem 2 requires an infinite sequence of residual-state values $C(D(n)a)$ rather than $C(a)$ alone, and leaves $1 \le p < 2$ open.
+
+
+* **Specialized impact footprint:** The result sits in a deep but relatively narrow intersection of computable analysis, 1D spectral theory, and infinite-dimensional quantum control.
+
+
+
+---
+
+## 6. Publication Recommendation and Required Adjustments to Novelty Claims
+
+**Recommendation:** **Publishable in a strong specialized journal in mathematical physics, control theory, or computability** (e.g., *Annales Henri Poincaré*, *Journal of Mathematical Physics*, *SIAM Journal on Control and Optimization*, or *Computability*; borderline reach for *Communications in Mathematical Physics* given the 1D scalar single-excitation restriction, though technically solid enough to submit if positioned crisply).
+
+### Required Adjustments to Novelty Claims and Positioning (Section 9 & References)
+
+R4's novelty claims are already refreshingly restrained and honest—no major claims need to be retracted. Make the following targeted refinements before submission:
+
+1. **Expand Section 9 and References to explicitly distinguish the closest missing literature:**
+* Cite **Davies (1978, 1980)** alongside Simon [1] for dissipative contraction-semigroup wave operators and the survival/capture sum rule, noting explicitly that Section 2's contribution is the effective norm-convergence rate and $P_{\text{ac}}$-free $L^2$ construction rather than the existence of $W$.
+* Cite **Colbrook (CMP 2021)** and **Hoyrup–Rojas–Weihrauch (2012)** in Section 8/9: explicitly contrast Theorem 3 with Hoyrup–Rojas–Weihrauch (where weak $\mu$ plus $\mu_{\text{ac}}(\mathbb{R})=1$ fails to compute $w \in L^1$, whereas adding $A_\gamma$ succeeds) and Colbrook (where matrix entries alone fail to compute $w$ or $\mu_{\text{ac}}(\mathbb{R})$ in one limit, and R4 shows the obstruction persists even given $A_\gamma$).
+* Cite **Ball–Marsden–Slemrod (1982)** (and a standard infinite-dimensional control monograph such as Fattorini 1999) when framing Section 5–6, clarifying that finite-horizon bilinear compactness is standard while the unbounded-horizon resource-preserving endpoint closure (Section 5) is the new analytical step.
+* Cite **Gorshkov et al. (PRA 2007)** and **Dhar et al. (PRA 2015) / Thiel et al. (PRL 2018)** alongside [5,6] to distinguish active mixed-spectrum control from Markovian optical-memory pulse shaping and uncontrolled monitored survival.
+
+
+2. **Modulate the framing of Theorem 3's loss-rate equivalence (Section 8.1):** Explicitly note in Section 9 that Section 8.1 ($A_\gamma \equiv A_{\gamma'}$) is a straightforward corollary of the rank-one Möbius resolvent identity, keeping the novelty focus squarely on Section 5 (endpoint closure), Theorems 1–2 (passive–active equivalence), and Sections 8.2–8.3 (separation from $w \in L^1$ and uncomputed singular-measure handling).
