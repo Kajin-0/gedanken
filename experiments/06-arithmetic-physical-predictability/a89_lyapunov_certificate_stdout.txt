@@ -1,0 +1,4 @@
+hypothesis 0 leading minors [10483/576, 3431303/10368, 472536173/1327104, 476868461/1327104] trace(P) 5641/144 trace(P^-1) 17/8
+hypothesis 1 leading minors [4489151/49152, 79643479/165888, 45823982485/84934656, 52675621261/84934656] trace(P) 31172593/294912 trace(P^-1) 17/8
+M 18 alpha 1/424 eta_ceiling 1/256 k_ceiling 1/10000
+kernel_absorption 25281/781250 fixed_point_shift 477/3125000 disk_radius 1/848 fixed_point_lipschitz 50562/390625
