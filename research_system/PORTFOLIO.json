@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "b622c749d120a5e470e8c79b3ca26907e9926f0d",
+      "observed_commit": "6a8f77b42205f370363f37baa0e7cf482bb8a5f4",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T40 M3 finite-range enlarged reference counterexample: O_(V,eps,gamma)(L) orbitals, zero additional proper degree incl pi, exact density/number/M0/M1/M2 via fixed-V momentum equicontinuity, positive de-taper reserve and soft covariance repair. Range/orbitals per site may grow with V; dense one-orbital open. 4/5 synthetic patch tests positive, 1 reserve failure; smaller-mix W40 sampled 3.47% error, not uniform certificate. T39 scoped M4 proposed. Conditional S4, N2 provisional. Next hostile audit B-E and independent/primary closure; only genuine uniform-in-V/dense-one-orbital/total-resource leverage, no manuscript.",
+      "next": "T41 M3 architecture-fair total observable degree law: ordered V,L then eps->0, Theta_gamma(d log(1/eps)), exact M0/M1/M2 positive upper, arbitrary mixing lower. At gamma1 5% n_x/d>=5/3 (200 interval checks) and <=506 sufficient; 147 Gram tests, 27 synthetic quadratures, 9072 samples. T40 scoped M4 proposed. Prior Loewner/Gauss/Markov approximation explicit; N2 provisional, conditional S4. Next independent/formal and primary priority closure; no coefficient churn, no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
