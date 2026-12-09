@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "3ce4350130d4977f84af5ec4b8b0a1dfa86b663f",
+      "observed_commit": "ad2f2ecb0a1709dfcaaa70518be4caf599d34c3d",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T17 closed finite-range Hermitian flat reference, exact site density/full gauge-free rank, O(d) globally passive correction vs standard KS Theta(d²) for same ordinary target. Changes hopping and uses affine acceleration to match output f-sum; two-energy reference cannot itself match target full f-sum. Number-conserving reset realizes shifted reference but adds local density relaxation; unchanged-current pure-state Markovian dissipator trivial. Next master theorem synthesis, generalized TDDFT high-frequency prior-art audit or multi-energy f-sum-matched reference; park if no leverage. No manuscript.",
+      "next": "T18 enlarged 3L/2-orbital local trimer reference exactly matches density and full f-sum, zero inverse memory, globally passive O(d) bounded high-frequency correction. One-orbital positive nearest-neighbor density+f-sum rigidity via log-hopping convexity, rescaled metallic reference retains Theta(d²) passive bounded correction. Same conventional target; keDFT 2018 prior-art reduction. Next consolidate master theorem, audit priorities/resource accounting, generalize only if substantive; moderate negativity exact-reference upper open. No manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
