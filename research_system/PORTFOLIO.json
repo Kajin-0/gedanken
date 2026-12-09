@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "a988d28e66c5250c968fd66eaf1fd62305e15ae9",
+      "observed_commit": "cfc251b5ebbe374b326cdf02fcba3f0b4e5b8d4a",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T21 separate 25% modulus-scaled dispersion and absorption-relative tolerances retain quadratic vs extensive passive separation using finite-rank exceptional-channel bound, with narrower sufficient linewidth than T20. 540 synthetic checks passed; moderate-V finite-volume gap unresolved. Stop incremental tolerance variants; next master theorem dependency reconstruction (T09/T05), proof-level priority audit, or park pending concrete physical leverage. No manuscript.",
+      "next": "T22 same-agent master fixed-accuracy proof reconstruction using only first relative spectral moment, fixed five-sample positive filter and elementary spectral grid upper; fresh NSY primary gap audit; 1044 checks passed. Integrates concurrent static ordinary-relative low-window escape. Scoped M4, achieved originality unknown, no independent audit/moderate V/broadband. Park incremental variants; prioritize independent proof/priority or concrete physical application. No manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
