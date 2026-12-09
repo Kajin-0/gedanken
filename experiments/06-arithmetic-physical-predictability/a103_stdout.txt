@@ -1,0 +1,4 @@
+Four-state exact barrier covariance, minimality, boundary, current and affinity: PASS
+Finite-affinity witness: activity 4, entropy gap (3/16)*log(55/7), maximum affinity log(5/2)
+Distinct-profile perturbation: stationary law and escape profiles (1+d,1,2) verified
+Exact moment-polynomial reconstruction: 30 generators; 995 matrix entries PASS
