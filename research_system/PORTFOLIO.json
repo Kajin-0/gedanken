@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "d534e66775688abef413376819183ab6ed59ff98",
+      "observed_commit": "6c485b32cf663b34f1e25611ae2a837f1202739c",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T50 M3 candidate scope change: paired ±V all-upper-half-plane two-sided Loewner blocks extend Omega(d log(1/eps)) physical-z lower to arbitrary rational matrix outputs, without positivity/reciprocity/moment matching; positive exact-moment upper retained. 105 high-precision Cauchy cases, 36 complex rational rank checks, 12 synthetic paired resonance cases. R1 immutable, T50 unreviewed addendum; no independent report. Conditional S4/N2 provisional; qualification blocked. Park pending revision-specific review or decisive new evidence; no manuscript.",
+      "next": "T51 review-ready R2 standalone packet pinned blob a195fe50f9af4902f3bcceb8f26773d4b2ebdd29, adds arbitrary-rational physical-z lower and classical Hankel comparison; R1 unchanged. PREPARED only, no separate authorized reviewer runtime. No new theorem or score; qualification blocked, conditional S4/N2 provisional. Park routine work until actual revision-specific review or concrete new falsifier/primary evidence. Human relay R2 with bounded prompt, then adjudicate and repair. No manuscript/submission.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
