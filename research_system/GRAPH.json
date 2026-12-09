@@ -10266,7 +10266,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Single computable pure AC full-band Jacobi chain, arbitrary exact finite head calibration, has late Bell fidelity 1/4 for every 1<=p<=2 and identical F* of exact Turing degree 0'' for all p>2 and peak-only, with any fixed positive integrated p-cost and peak budgets. Effective simultaneous superquadratic event switch, open interval gluing. Finite horizon p-budget optimum computable for computable p>=1; sharp Pi2/Pi3 hierarchy for p>2. Duration lower T>=[c/(B^(1/p)L_t)]^(2p/(p-2)) for positive capture and AC L2 correlation tail L_t.",
       "scope": "Bounded scalar cyclic Jacobi, vacuum plus boundary excitation qubit, deterministic local excitation-preserving controls, arbitrary finite duration/memory. Fixed physical units; generator norm cost not dissipated energy. No general p=1 dual, singular continuous or interacting model, constructive efficiency, matching duration scaling or experimental result.",
-      "evidence": "Strengthened effective strict witnesses ell^(2+1/n)<2^-n, Olevskii same weight all p>2 theorem/proof re-read, calibrated nested switching, locality and digit encoding, Jensen and strict net slack, Holder lower. Actual 21056 exact integer checks, source 3352acf61dc16fb80f1f23257eac58a3a557c4f6, output 5ec43108413cd393dd47ad98725374b94e334fa0. No actual infinite spectral search or independent verification; primary PDF screenshot failed.",
+      "evidence": "Strengthened effective strict witnesses ell^(2+1/n)<2^-n, Olevskii same weight all p>2 theorem/proof re-read, calibrated nested switching, locality and digit encoding, Jensen and strict net slack, Holder lower. Actual 21056 exact integer checks, source 3352acf61dc16fb80f1f23257eac58a3a557c4f6, output 5ec43108413cd393dd47ad98725374b94e334fa0. No actual infinite spectral search or independent verification; primary PDF screenshot failed. A44 scoped audit at affe017108327993c0d2249a3f047d9e5df86ae1.",
       "depends_on": [
         "predictability.a42-integrated-resource-dual-classification",
         "predictability.a41-direct-continuous-proof-prediction-complexity",
@@ -10281,14 +10281,14 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped analytical derivation and exact finite diagnostic receipt, primary theorem text verified; no independent verification or comprehensive priority clearance.",
-        "next_step": "Hostile A43 and compress joint result into standalone scalar proof; closest prior and independent/formal review.",
+        "basis": "Scoped analytical derivation and exact finite diagnostic receipt, primary theorem text verified; no independent verification or comprehensive priority clearance. A44 scoped same-model proof reconstruction passed conditional on previously verified Olevskii theorem; no fresh PDF or independent audit.",
+        "next_step": "Consolidate with A44 loss obstruction and independent/priority review.",
         "blocker": "No actual full spectral search, practical witness, independent proof, comprehensive novelty clearance or noise robustness.",
         "likelihood": {
           "band": "unknown",
@@ -10484,6 +10484,56 @@
           "milestone": "Consolidate and hostile audit trimer construction, state accounting and keKS priority.",
           "horizon": "next bounded research cycle",
           "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a44-loss-regularization-effective-cutoff",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "affe017108327993c0d2249a3f047d9e5df86ae1",
+        "path": "experiments/06-arithmetic-physical-predictability/A44_LOSS_REGULARIZATION_AND_EFFECTIVE_CUTOFF.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Uniform positive Markovian chain excitation loss during recovery alone forces AC late Bell fidelity 1/4 even with unrestricted finite integrable local control strengths and durations. Forward stopping gives C_infty²-C_T²<=(1-C_T²)/(1+gamma T), making fixed-delay unlimited lossy optimum computable for finite computable peak and optional integrated budget. On A43 hard H no computable positive-loss schedule at diverging delays converges to F*, even with unlimited duration.",
+      "scope": "Uniform amplitude damping to vacuum, lossless storage and memory, unobserved loss, deterministic excitation-preserving control, single encoded excitation. Not arbitrary dephasing, localized loss or active correction.",
+      "evidence": "Damped reverse-source integration by parts, forward energy balance and stopping, compressed control net, degree 0'' contradiction; 600 finite RK4/Simpson diagnostic assertions in a44_verify.js and a44_stdout.json at pinned source commit. Not certified numerics or infinite simulation. Adjacent prior screened; independent and comprehensive novelty audit pending.",
+      "depends_on": [
+        "predictability.a41-direct-continuous-proof-prediction-complexity",
+        "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+        "predictability.a40-effective-deadline-obstruction"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S4 physical limitation, effective horizon and noncomputable vanishing-loss obstruction; novelty unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 4,
+        "leverage": 4,
+        "falsifiability": 4,
+        "confidence": "medium",
+        "basis": "Scoped analytic derivation and executed finite diagnostics; not independent.",
+        "next_step": "Hostile A44 and integrate loss caveat into consolidated theorem; independent and priority review.",
+        "blocker": "Independent verification, comprehensive priority, practical witness and general noise classification outstanding.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A44 and consolidated physical scope",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
         },
         "cost": {
           "inference_minutes": null,
@@ -12328,6 +12378,24 @@
       "to": "tddft.fsum-homogeneous-passive-memory",
       "type": "restricts",
       "note": "Enlarged orbital architecture escapes the one-orbital reference obstruction; not a contradiction."
+    },
+    {
+      "from": "predictability.a44-loss-regularization-effective-cutoff",
+      "to": "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+      "type": "restricts",
+      "note": "Uniform positive recovery loss eliminates AC transition."
+    },
+    {
+      "from": "predictability.a44-loss-regularization-effective-cutoff",
+      "to": "predictability.a41-direct-continuous-proof-prediction-complexity",
+      "type": "depends_on",
+      "note": "Source model, decoder, compression."
+    },
+    {
+      "from": "predictability.a44-loss-regularization-effective-cutoff",
+      "to": "predictability.a40-effective-deadline-obstruction",
+      "type": "generalizes",
+      "note": "Effective horizon extends deadline obstruction to lossy unlimited schedules."
     }
   ]
 }

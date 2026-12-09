@@ -64,9 +64,10 @@
         "predictability.a40-effective-deadline-obstruction",
         "predictability.a41-direct-continuous-proof-prediction-complexity",
         "predictability.a42-integrated-resource-dual-classification",
-        "predictability.a43-joint-critical-resource-noncomputable-fidelity"
+        "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+        "predictability.a44-loss-regularization-effective-cutoff"
       ],
-      "scope_note": "A43 candidate joint critical resource exponent and exact degree 0'' fidelity, A42 scoped M4. Microscopic sharpness, independent verification and comprehensive originality open."
+      "scope_note": "A43 scoped M4; A44 candidate uniform recovery loss obstruction and effective cutoff. Independent proof, priority and general noise robustness open."
     },
     {
       "id": "Q-OPT-001",
