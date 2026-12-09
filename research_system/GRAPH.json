@@ -10817,6 +10817,146 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "finite-reference.width-lifetime-upper",
+      "campaign": "finite-reference-detection",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "1474a71adec8ab5ab52891e6d7365aea0079a536",
+        "path": "experiments/08-finite-reference-detection/SPECTRAL_WIDTH_LIFETIME.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For arbitrary adaptive covariant fresh-qubit detection with retained spectral width W and uniform expected advantage a, floor(log2 N)<=4(1/2-a²) W²/(a² Delta²).",
+      "scope": "All-null histories, no fresh asymmetry, full retained finite memory, arbitrary degeneracy, width at every cut; exponential upper, not polynomial.",
+      "evidence": "Virtual remote qubits, equal-block cut pullback/commutator inequality, dyadic telescoping; original 332 finite diagnostic cases. Initial graph indexing, no new hostile audit.",
+      "depends_on": [],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Scoped resource lifetime bound or methodological obstruction; originality and independent assessment unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Virtual remote qubits, equal-block cut pullback/commutator inequality, dyadic telescoping; original 332 finite diagnostic cases. Initial graph indexing, no new hostile audit.",
+        "next_step": "Seek higher-order cut or degeneracy-independent entropy-loss bound; do not repeat second-moment relaxation.",
+        "blocker": "Matching general-width polynomial converse or superquadratic protocol open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Genuinely stronger higher-mode or information-loss argument",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "finite-reference.narrow-span-optimal-lifetime",
+      "campaign": "finite-reference-detection",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "9a2a5dcee0f1fd2fd503606cc0f3579a5ea7a8bb",
+        "path": "experiments/08-finite-reference-detection/NARROW_SPAN_OPTIMAL_LIFETIME.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For Delta<=W<2Delta the adaptive detection lifetime at advantage a has exact backward thresholds g1=4, g_(n+1)=g_n+1+1/(g_n-1), N=max{n:g_n<=1/(4a²)}, attained by a two-level four-Kraus instrument.",
+      "scope": "Fresh independent qubit, all-null histories, arbitrary degeneracies and adaptive instruments, all memory widths <2Delta. No arbitrary ROC or wider span claim.",
+      "evidence": "Pinned SVD-pair retention proof, exact saturating instrument, 755 original diagnostic cases. Initial graph indexing.",
+      "depends_on": [],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped resource lifetime bound or methodological obstruction; originality and independent assessment unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Pinned SVD-pair retention proof, exact saturating instrument, 755 original diagnostic cases. Initial graph indexing.",
+        "next_step": "Reuse exact narrow result; avoid narrow variants.",
+        "blocker": "General width, independent audit and full priority open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Genuinely stronger higher-mode or information-loss argument",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "finite-reference.dyadic-relaxation-obstruction",
+      "campaign": "finite-reference-detection",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "b6dbdec88316793874d212f2cdb5c12d80e0b91c",
+        "path": "research_system/audits/REFERENCE_WIDTH_DYADIC_RELAXATION_OBSTRUCTION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Positive separable remote qubit states with global coherence modes at most Delta satisfy all prior equal-block second-moment cut inequalities for N=exp(O(W²/(a² Delta²))) with fixed 0<a<1/4, but violate higher-order causal cut mode vanishing. Integer-ladder pinching reduces actual detector performance to K+1=floor(W/Delta)+1 energy levels with arbitrary degeneracy.",
+      "scope": "Counterexample to scalar second-moment relaxation only, not actual sequential protocol. Exact reduction for original covariant all-null model, no bound on degeneracy.",
+      "evidence": "Hierarchical sign mixture and bandlimited phase distribution; reflected high-mode product correlation; exact residue pinching and log(K+1) asymmetry budget. 5461 equal-block cuts, 638 reflected scale cases, 94 positive high-order cases.",
+      "depends_on": [
+        "finite-reference.width-lifetime-upper"
+      ],
+      "significance": {
+        "potential": 3,
+        "achieved": null,
+        "rationale": "Scoped resource lifetime bound or methodological obstruction; originality and independent assessment unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 2,
+        "leverage": 3,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Hierarchical sign mixture and bandlimited phase distribution; reflected high-mode product correlation; exact residue pinching and log(K+1) asymmetry budget. 5461 equal-block cuts, 638 reflected scale cases, 94 positive high-order cases.",
+        "next_step": "Only pursue concrete higher-order cut or uniform entropy-loss bound, otherwise park general-width question.",
+        "blocker": "No physical superquadratic witness or polynomial upper; non-superadditivity and degeneracy-dependent entropy loss unresolved.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Genuinely stronger higher-mode or information-loss argument",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -12757,6 +12897,24 @@
       "to": "rank-boundary.finite-moving-support-eb-separation",
       "type": "generalizes",
       "note": "Classifies both rate regimes by pointwise kernel cross derivative."
+    },
+    {
+      "from": "finite-reference.dyadic-relaxation-obstruction",
+      "to": "finite-reference.width-lifetime-upper",
+      "type": "depends_on",
+      "note": "Tests the exact second-moment inequalities of the existing dyadic upper."
+    },
+    {
+      "from": "finite-reference.dyadic-relaxation-obstruction",
+      "to": "finite-reference.width-lifetime-upper",
+      "type": "restricts",
+      "note": "Exponential relaxation witness rules out polynomial conclusion from these scalar constraints alone."
+    },
+    {
+      "from": "finite-reference.narrow-span-optimal-lifetime",
+      "to": "finite-reference.width-lifetime-upper",
+      "type": "restricts",
+      "note": "Sharp narrow-span frontier improves exponential bound only for width <2Delta."
     }
   ]
 }
