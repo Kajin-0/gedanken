@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "b64673e64aaef3f78fbfb337b384dced15f235d4",
+      "observed_commit": "974f26ec7e5e83d7ba213d57484c42126ce4faff",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A54 proof-level Collins 2007/BMS 1982 comparison: generic upper computation literally reducible to viability theorem; quantum no-gap separate. Explicit positive-loss norm-only relaxation gap >=0.71003168 Bell-map units; A52 gives computable weak endpoint closure and uniform projected finite horizon. 64 actual finite diagnostics. Combined conditional S4–S5 N2 unchanged, A52 scoped M4 proposed. Next minimal internal proof consolidation and independent/formal verification or concrete finite witness. Audit 2a576a1b303663296b3c555fff1cf76079c989bf.",
+      "next": "A55 consolidated minimal flagship proof: direct continuous block saturation removes A42 discrete dual/interpolation dependencies. Actual exact U1+ P1 generic first-stage relative ball witness for M=1, eight rational coefficients and 18/18 exact certificate checks; not event-switch stage or full hard density. Combined conditional S4–S5 N2 unchanged, A52 scoped M4 proposed. Next independent/formal audit or concrete stronger nested witness; no routine variants. Proof 24d64f1dc22206e399e90db6be0f4096431cf0ed.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
