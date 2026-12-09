@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "checks": 18,
+  "scope": "exact BigInt rational enclosures, U_1^+ and P_1 relative moment fiber M=1, one finite generic stage only; not an A43 event-switch stage or infinite hard weight",
+  "weight": {
+    "interval": [
+      "-1/4",
+      "1/4"
+    ],
+    "inner": [
+      "-1/8",
+      "1/8"
+    ],
+    "innerDensity": "999/1000",
+    "outerDensity": "1/1000",
+    "mass": "1/4",
+    "relativeBallRadius": "1/10000"
+  },
+  "coefficients": [
+    "44145/100000",
+    "28934/100000",
+    "4908/100000",
+    "-17860/100000",
+    "-16128/100000",
+    "-4909/100000",
+    "11861/100000",
+    "8937/100000"
+  ],
+  "ell3CubedExact": "30690708661089/250000000000000",
+  "ell3Norm": 0.49699913855129374,
+  "endpointSquaredUpper": 0.22394520205662288,
+  "endpointErrorUpper": 0.4732284882132762,
+  "maxSuffixSquaredUpper": 0.4635720641691385,
+  "maxSuffixNormUpper": 0.6808612664626609,
+  "ballEndpointSquaredUpper": 0.22620491138158288,
+  "ballSuffixSquaredUpper": 0.4643303174940985,
+  "ballP1Upper": 0.37491278101588255,
+  "certificateArithmetic": "Machin alternating rational bounds for pi; squared rational sqrt2 bounds; exact sine table and rational interval operations. Decimal display values rounded, strict comparisons exact."
+}
