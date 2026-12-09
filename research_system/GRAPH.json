@@ -10540,6 +10540,54 @@
           "cpu_minutes": null
         }
       }
+    },
+    {
+      "id": "tddft.general-homogeneous-passive-memory",
+      "campaign": "tddft-memory",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "63a55fd3d464d08f2bfa8ec4c5302e3bffe87480",
+        "path": "research_system/audits/TDDFT_GENERAL_HOMOGENEOUS_REFERENCE_OBSTRUCTION_2026-12-08.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "For every real translation-invariant uniformly bounded fixed-range one-orbital reference with unique half-filled ground and exact full ring f-sum, the ordinary sufficiently strong-coupling t-V target requires Theta(d²) globally passive rational correction degree at sufficiently small fixed normalized response error, including all longer odd hopping and disconnected Fermi pockets. Exact matched mass allows bounded high-frequency correction.",
+      "scope": "L=4j+2, d=L-1; reference centered norm <=B and fixed range R0, target gap Delta>2B outside finite q exclusions, imported T08–T10 gap/conditioning and T04/T05 compression. No uniform practical tolerance, arbitrary inhomogeneity, flux or growing range.",
+      "evidence": "Compactness of coefficient and Fermi cutoffs, nonzero continuous inverse spectral density, uniform positive mass in small O(1/L) residues, selected-submeasure rank budget; 129 channel and 3657 inverse-atom ingredient cases passed on arbitrary real dispersions (not all f-sum matched).",
+      "depends_on": [
+        "tddft.conventional-passive-memory"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Closes all real homogeneous fixed-range same-site dispersion modifications as an escape under matched f-sum/global passivity, preserving contrast with enlarged orbitals.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 1,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped same-agent derivation and actual finite diagnostic receipt; independent hostile audit and comprehensive priority not performed.",
+        "next_step": "Hostile reconstruction of continuum small-atom compactness and selected-submeasure rank bound; consolidate T19 and seek meaningful tolerance or priority.",
+        "blocker": "Imported strong-coupling gap, nonexplicit error threshold, arbitrary spatially inhomogeneous reference and comprehensive priority remain open.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Scoped hostile audit and priority",
+          "horizon": "next bounded research cycle",
+          "rationale": "No calibrated forecast."
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
     }
   ],
   "relationships": [
@@ -12396,6 +12444,18 @@
       "to": "predictability.a40-effective-deadline-obstruction",
       "type": "generalizes",
       "note": "Effective horizon extends deadline obstruction to lossy unlimited schedules."
+    },
+    {
+      "from": "tddft.general-homogeneous-passive-memory",
+      "to": "tddft.conventional-passive-memory",
+      "type": "depends_on",
+      "note": "Uses conventional target gap, conditioning, spectral filter and compression."
+    },
+    {
+      "from": "tddft.general-homogeneous-passive-memory",
+      "to": "tddft.fsum-homogeneous-passive-memory",
+      "type": "generalizes",
+      "note": "Removes parity and contiguous Fermi-sea restrictions in the homogeneous class."
     }
   ]
 }
