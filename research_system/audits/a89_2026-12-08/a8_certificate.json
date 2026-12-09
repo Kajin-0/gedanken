@@ -1,0 +1,37 @@
+{
+  "manifest": {
+    "schema_version": 1,
+    "claim_id": "predictability.a8-uniform-holder-concentration",
+    "proof": {
+      "commit": "be3a44639b286b407ae5fe2e09a1c6c499dfcd6e",
+      "path": "experiments/06-arithmetic-physical-predictability/A8_QUANTITATIVE_BOUNDARY_CONCENTRATION.md",
+      "sha256": "a254e3b8a3cc3ed6b91820ac1c8e2c59d5719ea0b96889634256b80f53dbdcec"
+    },
+    "audit": {
+      "commit": "ad6e7d13ecbef7283840bf671a56d2d292a6d169",
+      "path": "research_system/audits/A19_A8_FOUNDATIONAL_2026-12-08.md",
+      "sha256": "35938fc4bf81c9909cb45a49058cac8d491a97b6ba4c3fdd1d643415153f3f0b"
+    },
+    "assumptions": "Independent nonstationary binary onsite potentials, fixed p0>0, compact parameter boxes, uniformly nonzero hopping and shifts, finite or half-line Jacobi boundary spectral probability. Concentration scope only.",
+    "dependencies": [],
+    "method": "Reuse existing main-branch same-model A8 audit; external GK theorem import checked there; not a new reconstruction.",
+    "independence": "same_model_fresh_context",
+    "obligations": [
+      {
+        "id": "A8.2",
+        "statement": "Compact paired transfer laws and GK fixed-vector growth hypotheses",
+        "status": "checked",
+        "evidence": "Existing audit A8 section"
+      },
+      {
+        "id": "A8.3",
+        "statement": "Orthogonal polynomial mass estimate, rounding, finite and infinite scope",
+        "status": "checked",
+        "evidence": "Existing audit A8 section"
+      }
+    ],
+    "verdict": "pass_scoped",
+    "limitations": "Existing M4 scope only, existential constants, no pointwise Fourier decay, no independent or formal proof, no priority clearance. Existing diagnostics not counted again."
+  },
+  "certificate_id": "9f02121ec899ca2af5c1df73c9565d8d5629fc331883615a7909e9d00c1e252c"
+}
