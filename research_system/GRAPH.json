@@ -9891,7 +9891,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Local integrability of log AC density on an open interval protects its entire AC subspace, via Hardy outer factor and smooth cutoff one-sided summability. Explicit density has divergent reciprocal on every open interval but complete erasure. For pure AC full-band Jacobi H, any nonzero recoverability requires infinite Hilbert–Schmidt squared deviation from homogeneous chain and product(2a_n/R)->0 by Killip–Simon. Full recovery iff every target admits norm-convergent positive-frequency series, with arbitrary start, coefficient peak and near-unit suffix bound.",
       "scope": "Bounded cyclic scalar H, one port, vacuum plus finite single-excitation code, arbitrary timing and positive peak cap, unlimited finite duration. Microscopic necessary conditions not sufficient; full-series equivalence only for full recovery, not asserted for proper recoverable subspace in full measure. No general many-body claim.",
-      "evidence": "Outer factor H² and smooth cutoff convolution, explicit integrable log example, Killip–Simon Theorems 1 and 4' primary PDF pp255,258 screenshots verified, geometric residual exact series. Actual 12171 finite diagnostics; source e1105b1fa67052266ab6fa36ede97c56e80ff38b, output 3f89993e59097a52b5530812e308295502bb3573. No infinite witness simulation or independent verification.",
+      "evidence": "Outer factor H² and smooth cutoff convolution, explicit integrable log example, Killip–Simon Theorems 1 and 4' primary PDF pp255,258 screenshots verified, geometric residual exact series. Actual 12171 finite diagnostics; source e1105b1fa67052266ab6fa36ede97c56e80ff38b, output 3f89993e59097a52b5530812e308295502bb3573. No infinite witness simulation or independent verification. A37 sec1 records scoped hostile reconstruction at 8619c9ed2be8606a8d93cda701bed7581b45d517.",
       "depends_on": [
         "predictability.a26-bv-coherent-grid-classification",
         "predictability.a26-pure-ac-perfect-coherent-recovery",
@@ -9909,18 +9909,70 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped analytic derivation, primary sum-rule statements and screenshots, finite diagnostic receipt, no independent verification. A37 scoped same-model hostile reconstruction passed: local outer factor, explicit log example, full-series equivalence and primary Killip–Simon screenshots rechecked. Not independent verification.",
+        "next_step": "Use stronger spatial variation obstruction and investigate constructive microscopic sharpness.",
+        "blocker": "No sufficient microscopic criterion or sharp ell^p threshold, no explicit full-recovery weight, independent proof or comprehensive novelty clearance.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A36 reconstruction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a37-spatial-variation-scattering-invariance",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "8619c9ed2be8606a8d93cda701bed7581b45d517",
+        "path": "experiments/06-arithmetic-physical-predictability/A37_SPATIAL_VARIATION_AND_SCATTERING_INVARIANCE.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Asymptotically homogeneous/periodic Jacobi chains with square-summable period-step spatial variation protect their entire AC subspace by local entropy and A36; any nonzero AC recovery in homogeneous limit requires infinite variation at every integer stride. Explicit pure AC critical Schatten chain a_n=(R/2)(1-c/sqrt n), b=0 lies in every S_p p>2 but not S2, has vanishing hopping product and complete late erasure. Finite boundary port enlargement preserves recoverable subspace, and finite-head changes preserve AC recoverable projection under complete outgoing wave-operator identification.",
+      "scope": "Bounded irreducible Jacobi, fixed finite head and vacuum-preserving single-excitation coherent control, arbitrary finite duration/memory; asymptotic positive peak cap via A30. Scattering covariance AC only, not same-code fidelity, finite-time capped control or nonlocal trace-class changes. Existence of recoverable pure AC critical Schatten example still open.",
+      "evidence": "Kaluzhny–Shamis local entropy proof pp7,9,13–15, PDF screenshots verified; explicit non-HS monotone example, polynomial Fourier-filter reduction, local drift compensation and Kato–Rosenblum. Actual 4563 finite diagnostics, source e88bb60150235b53f42164828245300a7b0146ea, output 370490388453a81a2fe3d1f3e641f19c208f307b. No infinite-chain simulation, independent verification or priority clearance.",
+      "depends_on": [
+        "predictability.a26-bv-coherent-grid-classification",
+        "predictability.a28-arbitrary-timing-bv-classification",
+        "predictability.a30-sharp-lp-control-resource-threshold",
+        "predictability.a34-spectral-locality-calibrated-fidelity",
+        "predictability.a36-local-szego-microscopic-obstruction"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S4: structural obstruction stronger than square-summable amplitude alone, explicit critical-class negative example and finite-head operational scattering invariance; pure AC constructive sharpness and full novelty unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
         "maturity": 3,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete scoped analytic derivation, primary sum-rule statements and screenshots, finite diagnostic receipt, no independent verification.",
-        "next_step": "Hostile A36 reconstruction, microscopic ell^p threshold beyond p=2, unified theorem and closest-priority audit.",
-        "blocker": "No sufficient microscopic criterion or sharp ell^p threshold, no explicit full-recovery weight, independent proof or comprehensive novelty clearance.",
+        "basis": "Scoped analytical derivations, primary spectral proof screenshots and actual finite diagnostics; independent proof and full prior comparison pending.",
+        "next_step": "Hostile A37 reconstruction; constructive pure AC recovery in all S_p p>2 or stronger structural obstruction, priority review.",
+        "blocker": "No positive critical Schatten recovery construction, explicit full-recovery weight, independent verification or comprehensive novelty clearance.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Hostile A36 reconstruction",
+          "milestone": "Hostile A37 reconstruction",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -11617,6 +11669,24 @@
       "to": "predictability.a26-pure-ac-perfect-coherent-recovery",
       "type": "generalizes",
       "note": "Full recovery iff all targets have norm-convergent causal expansions, including arbitrarily small coefficient and near-unit suffix bounds."
+    },
+    {
+      "from": "predictability.a37-spatial-variation-scattering-invariance",
+      "to": "predictability.a36-local-szego-microscopic-obstruction",
+      "type": "generalizes",
+      "note": "Spatial variation protection and explicit critical Schatten counterexample to necessity conditions being sufficient."
+    },
+    {
+      "from": "predictability.a37-spatial-variation-scattering-invariance",
+      "to": "predictability.a34-spectral-locality-calibrated-fidelity",
+      "type": "generalizes",
+      "note": "Finite-port equivalence via polynomial spectral multipliers."
+    },
+    {
+      "from": "predictability.a37-spatial-variation-scattering-invariance",
+      "to": "predictability.a28-arbitrary-timing-bv-classification",
+      "type": "generalizes",
+      "note": "AC recoverable projection covariance under locally compensable finite-head perturbation and outgoing scattering map."
     }
   ]
 }
