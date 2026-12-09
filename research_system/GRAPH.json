@@ -4977,7 +4977,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For prepared boundary qubit evolving in conserved bath Y, retain ell active spins and a d-dimensional cq bath record sigma_y. With q=E||v_y||² and X=E v_y tensor sigma_y, the optimal deterministic final recovery Bell fidelity is exactly (1+q+2||X||_1)/4, achieved by a polar-isometry syndrome decoder.",
       "scope": "Vacuum plus one excitation, record independent of probe input; nonorthogonal quantum label records permitted; arbitrary final CPTP decoder; Bell overlap rather than exact diamond optimum. No active intervention or input bypass.",
-      "evidence": "A10 analytic proof and final 1420 executed finite diagnostics with matching source hash; no independent reconstruction or experiments.",
+      "evidence": "A10 analytic proof and final 1420 executed finite diagnostics with matching source hash; no independent reconstruction or experiments.; exact primal-dual certificate and 1200 executed finite diagnostic cases in pinned scoped audit.",
       "depends_on": [],
       "significance": {
         "potential": 3,
@@ -4987,15 +4987,15 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 2,
         "tractability": 2,
         "leverage": 3,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "A10 derivation, scoped dependency checks and finite diagnostics; primary searches at abstract/statement level, full novelty audit incomplete.",
-        "next_step": "Audit closest exact recovery formulas and use optimum in a genuinely restricted control problem.",
-        "blocker": "Independent reconstruction and full priority audit open.",
+        "basis": "A10 derivation, scoped dependency checks and finite diagnostics; primary searches at abstract/statement level, full novelty audit incomplete.; 2026-12-08 scoped same-model fresh-session hostile reconstruction via exact primal-dual SDP certificate, 1200 finite diagnostic cases passed; no independent review or novelty promotion.",
+        "next_step": "Reuse exact scoped decoder certificate; audit closest recovery prior art when material and prioritize unresolved downstream proof obligations.",
+        "blocker": "Independent reconstruction/formal verification and full priority audit open; scoped M4 certificate preserved.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Audit closest exact recovery formulas and use optimum in a genuinely restricted control problem.",
@@ -5006,6 +5006,10 @@
           "inference_minutes": null,
           "cpu_minutes": null
         }
+      },
+      "audit_source": {
+        "commit": "2ed61e3f1c92c8059ca012634a6a668ec87eb980",
+        "path": "research_system/audits/A10_DECODER_DUAL_2026-12-08.md"
       }
     },
     {
