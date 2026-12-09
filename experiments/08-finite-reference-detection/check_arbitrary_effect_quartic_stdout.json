@@ -1,0 +1,11 @@
+{
+  "configurations": 800,
+  "local_pair_label_checks": 1120000,
+  "positive_overlap_cases": 776,
+  "zero_loss_cases": 3,
+  "max_mass_balance_residual": 7.997075224253081e-16,
+  "max_root_error_ratio": 0.49999999999999994,
+  "max_weighted_curvature_ratio": 0.014558945870373846,
+  "min_dissipation_over_required": 1250.0000000000007,
+  "status": "PASS"
+}
