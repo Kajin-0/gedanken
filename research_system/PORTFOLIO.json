@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "d2b7a21bb2fdd5a6ade4dc1b9e0cb24937d85dd5",
+      "observed_commit": "a791ddb52a4b09998167604c5de2f2591e464d80",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T06 exact moment-compression instability and global equilibrium-passive finite-resolution Omega(N) cancellation lower bound for abstract scalar response pairs, including continuous positive output spectra. T05 broadened result unchanged. Next: physical density-matched witness or matrix residue-curvature obstruction; no manuscript.",
+      "next": "T07 matrix residue-rank budget and Theta(d²) global equilibrium-passive memory in engineered canonical density-matched fermions with correlated hopping. Not ordinary Hubbard/density-density or T05 grand canonical class; conservative fixed tolerance. Hostile proof/priority audit and conventional density-density witness; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
