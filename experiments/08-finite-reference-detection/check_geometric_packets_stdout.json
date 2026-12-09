@@ -1,0 +1,15 @@
+{
+  "exact_integer_purity_cases": 4320,
+  "roof_superposition_and_chord_checks": 9720,
+  "physical_packet_configurations": 81,
+  "direct_charge_block_inverse_checks": 2439,
+  "random_rank_two_gram_checks": 400,
+  "scalar_spectral_drift_checks": 64,
+  "max_rld_error": 7.318590178329032e-13,
+  "max_geometric_error": 8.668621376273222e-13,
+  "max_purity_identity_error": 3.3306690738754696e-16,
+  "max_gram_error": 3.0588864774472313e-12,
+  "min_sampled_geometric_loss_over_advantage_squared": 1.0110402637923452,
+  "max_drift_ratio": 1,
+  "status": "PASS"
+}
