@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "f9ba66e3b61b253406f83dc4e746d821f4673252",
+      "observed_commit": "75909502f573198e8acce6fa950f77f6fb016d28",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T25 normalized geometric five-frequency filter and shared f-sum scale reduce T24 crossover certificate gap: same-system ratio <=2.904e8, uniform worst-case <=5.903e14 at gamma=1 (old 3.095e27); improved kinetic bounds and separated-support variance. Strong-coupling prerequisites still impractical; no moderate-V claim. Ten physical ground states, 120 filter and 972 synthetic frequency checks passed. Consolidate T22–T25; stop constant variants absent new material leverage; independent verification/priority or park. No manuscript.",
+      "next": "T26 uniform Vc→2, scaled spectral moments concentrate at lambda/V²=1, free variance exact; factor-two asymptotic crossover bracket Lambda/(2 gamma²) vs Lambda/gamma² for epsilon V^6, Lambda=1024 pi^4/45, strict margins V then L. 18 physical configurations/162 momentum moments/964 free checks. Nonexplicit gap threshold, no finite-V practical guarantee or exact optimum; M3, originality unknown. Next optimal passive analytic correction/minimax or independent audit/priority; park if no concrete leverage. No manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
