@@ -1,0 +1,84 @@
+{
+  "profiles": 140,
+  "endpointProfiles": 39,
+  "rayleigh": 2800,
+  "eigenchecks": 7196,
+  "minRatio": 15.334203155446605,
+  "minRayRatio": 0.12811782411572273,
+  "maxResidual": 2.682216201680305e-16,
+  "maxSumRatio": 0.0004400841275184475,
+  "maxAbsorptionRatio": 1,
+  "stationary": [
+    {
+      "K": 1,
+      "gap": 0.2928932188134524,
+      "gap_times_Kplus1_fourth": 4.686291501015239,
+      "max_expected_mode_survival": 3.414213562373096,
+      "trace": 3.414213562373096
+    },
+    {
+      "K": 2,
+      "gap": 0.13691252817363037,
+      "gap_times_Kplus1_fourth": 11.08991478206406,
+      "max_expected_mode_survival": 7.303933491987054,
+      "trace": 9.076316195303855
+    },
+    {
+      "K": 3,
+      "gap": 0.07121173765994451,
+      "gap_times_Kplus1_fourth": 18.230204840945795,
+      "max_expected_mode_survival": 14.13644851965469,
+      "trace": 18.011740896496594
+    },
+    {
+      "K": 4,
+      "gap": 0.04007311893960466,
+      "gap_times_Kplus1_fourth": 25.045699337252913,
+      "max_expected_mode_survival": 25.177137407279215,
+      "trace": 31.51049962457069
+    },
+    {
+      "K": 8,
+      "gap": 0.007130552191542934,
+      "gap_times_Kplus1_fourth": 46.78355292871319,
+      "max_expected_mode_survival": 142.50289521538846,
+      "trace": 161.39200513656039
+    },
+    {
+      "K": 16,
+      "gap": 0.0008748652626489346,
+      "gap_times_Kplus1_fourth": 73.06962160170167,
+      "max_expected_mode_survival": 1154.421145556092,
+      "trace": 1215.0647308270252
+    },
+    {
+      "K": 32,
+      "gap": 0.0000829039765979072,
+      "gap_times_Kplus1_fourth": 98.31756683096671,
+      "max_expected_mode_survival": 12111.906545761598,
+      "trace": 12324.230184420938
+    },
+    {
+      "K": 64,
+      "gap": 0.0000066061465415472725,
+      "gap_times_Kplus1_fourth": 117.92384460820728,
+      "max_expected_mode_survival": 151581.3315692808,
+      "trace": 152369.41078462044
+    },
+    {
+      "K": 128,
+      "gap": 4.723873081886182e-7,
+      "gap_times_Kplus1_fourth": 130.81485433142703,
+      "max_expected_mode_survival": 2117751.625350203,
+      "trace": 2120778.7062671785
+    },
+    {
+      "K": 256,
+      "gap": 3.172244458955753e-8,
+      "gap_times_Kplus1_fourth": 138.3882255693073,
+      "max_expected_mode_survival": 31526832.14246406,
+      "trace": 31538684.119820546
+    }
+  ],
+  "status": "PASS"
+}
