@@ -1,0 +1,9 @@
+{
+  "exact_chain_inverse_cases": 1048,
+  "exact_psd_feature_cases": 7700,
+  "exact_high_contact_secants": 55,
+  "binomial_midpoint_cases": 144,
+  "max_poisson_endpoint_ratio": 2.2,
+  "max_binomial_endpoint_ratio": 2.199997119972352,
+  "status": "PASS"
+}
