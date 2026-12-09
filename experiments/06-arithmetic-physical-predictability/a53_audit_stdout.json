@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "checks": 48207,
+  "tangentCases": 12000,
+  "zeroComponentCases": 1630,
+  "maxScaleRatio": 0.9842967467833099,
+  "maxPerturbRatio": 0.42452531124346327,
+  "exactCylinderCases": 207,
+  "representativeCellsVisited": 54043,
+  "scope": "floating point adversarial tangent/scale perturbation with extreme gamma and rho, exact integer finite-cylinder coverage including missing endpoints/singletons; not execution of A52 infinite compactness search or independent proof"
+}
