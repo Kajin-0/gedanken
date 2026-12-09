@@ -52,12 +52,12 @@
       "title": "Arithmetic spectral engineering",
       "repository": "Kajin-0/gedanken",
       "branch": "research/04-arithmetic-spectral-engineering",
-      "observed_commit": "6f6be9314be418525ddeba9382f3565c3e67bede",
+      "observed_commit": "367f7d79fe9831aa7a831fcdc5bfca7991ff692a",
       "state": "experiments/04-arithmetic-spectral-engineering/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Resolve live HANDOFF; B43/B44 finite-collision core and B45/B46 finite networks audited M4, wider continuum/receiver hierarchy M3. Audit B33/QSDE and B32/B37/B40–B42 if using those results. B32–B42 indexing remains partial; see audit record.",
+      "next": "B48 candidate uniform microscopic Kerr/postloss equivalence at M_N<=C N^(2/3), r_N N^(2/3)->infinity, transmissivity bounded away from zero; exact fixed-positive-loss critical curve conditional on B18/B47. Scoped M3/N1; B43–B46 earlier M4 scope retained. Next reconstruct B18/B47/B48 and compare closest prior art or genuinely non-diagonal near-dark receiver. No routine grid optimization or manuscript.",
       "entrypoint": "experiments/04-arithmetic-spectral-engineering/HANDOFF.md",
-      "active_frontier": "Microscopic harmonic-limit resource theory; B43–B46 scoped mathematical audit and rank-deficient critical curve; follow live handoff."
+      "active_frontier": "B48 microscopic Kerr loss-equivalence; dependency and primary-priority closure, or non-diagonal receiver frontier."
     },
     {
       "id": "quantum-thermalization",
@@ -86,10 +86,10 @@
       "title": "Joint unitary realizability of singular quantum-state models",
       "repository": "Kajin-0/gedanken",
       "branch": "research/rank-boundary-realizability",
-      "observed_commit": "19ef710df96c210409d3ea51185d47836946184f",
+      "observed_commit": "dc83d7d4331e6243527a281732057c3a11a85931",
       "state": "experiments/07-rank-boundary-realizability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "Universal sharp real coherent-to-quadratic-Poisson CPTP rate: SOS exact, all non-SOS Theta(1/(r log r)), no angular assumptions. Preserve finite moving-support factory. Hostile proof/priority audit, finite iid universal upper or EB classification. No manuscript.",
+      "next": "Finite microscopic scalar adaptive weak-cover candidate conditionally closes bounded scalar question (M3/N1); preserve earlier known-phase universal non-SOS and EB results. Park scalar variants pending independent/priority review; Q-RANK-001 phase-reference resource tradeoff remains open. Coordinate with Q-REF-001 only on a precise resource-accounted reduction or counterexample. No manuscript.",
       "entrypoint": "experiments/07-rank-boundary-realizability/HANDOFF.md"
     },
     {
