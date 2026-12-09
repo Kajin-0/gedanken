@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "314c8af13b8edf118160177006b54ca992945166",
+      "observed_commit": "e9c43292502eaa4532395c8293354399766a3534",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T09 closes T08 periodic gap hypothesis for sufficiently strong fixed t-V coupling via Nachtergaele–Sims–Young symmetry-restricted finite-volume gap stability. Candidate Theta(d²) globally passive vs O(d) broadened memory separation in conventional zero-T model; same-agent source/proof audit, no explicit coupling threshold, conservative accuracy. Next hostile independent-style audit, closest full-text priority and sharper threshold; no manuscript.",
+      "next": "T10 same-agent hostile audit survives, three-sample curvature proof using relative spectral tails, explicit free-ring variance limit. Constants remain impractically conservative; priority incomplete. Next sharpen strong-coupling moments and explore quantified relaxed passivity/global stability; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
