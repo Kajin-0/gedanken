@@ -1,0 +1,3 @@
+2026-12-09 EST, actual local command OPENBLAS_NUM_THREADS=1 python /tmp/rpiq6/check.py, exit 0. Seed 20261209; scalar inequality and tuning diagnostics only, not full lattice simulation.
+scalar high-frequency coercivity cases 96000 minimum ratio 2.215252291238229
+tuning cases 400 max relative imaginary residual 1.8351107641056088e-16
