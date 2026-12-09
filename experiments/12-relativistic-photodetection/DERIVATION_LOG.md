@@ -20,3 +20,7 @@ New independent-of-coherent-entropy method: BDL known energy-modular norm bound,
 
 ## 2026-12-09 — RPD-05
 Reconstructed RPD04 both fields. Read exact BDL PDF p32 eq(9.7) and Longo–Morinelli–Preta–Rehren pp15–16 screenshots; Maxwell BGL/Wightman identification closed at source level. Re-read Falcone–Conti eqs1–9. Full 2611.35128 PDF and 2610.30473 HTML unavailable; abstracts only. Added optional two-level algebraically local JC probe with eta>=w(1-nu)/(1+nu), no dynamical resource claim. Same-model scoped M4/N2 provisional, achieved unknown. Graduation disposition converge/qualify; standalone RPD05_REVIEW_PACKET.md and bounded reviewer prompt, no manuscript. Independent review requires owner relay, no agent launched. No numerical tests/new spend. Next adjudicate report, priority and physical closure only after core gates.
+
+
+## 2026-12-09 — RPD-06
+Qualification-side physical architecture discriminator: derive exact Gaussian global ROC and local matching p log(1/p) order, independent of spectral moments; conditional separation from RPD05. Characteristic-function proof and source access in RPD06_GAUSSIAN_OBSTRUCTION.md. M3/N1 scoped S2–S3, joint S4 conditional, achieved unknown. FJR and MN full publisher HTML selected sections read; distinguish expectation tomography and single-shot effects, no resource closure. Gulla–Skaar/Marzlin full inaccessible. RPD05 frozen review revision unchanged; independent review still pending. No tests, spending, manuscript or reviewer launched.
