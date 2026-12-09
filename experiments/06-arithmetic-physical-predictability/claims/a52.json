@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "campaign": "arithmetic-predictability",
+  "source_commit": "53d2c20aef4703589e61c94136293c139345084f",
+  "claims": [
+    {
+      "id": "predictability.a52-effective-weak-compactness-full-density",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "53d2c20aef4703589e61c94136293c139345084f",
+        "path": "experiments/06-arithmetic-physical-predictability/A52_EFFECTIVE_WEAK_COMPACTNESS_FULL_DENSITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Original A43 unchanged hard Jacobi chain with supplied capped L1-computable positive-a.e. full spectral density has computable fixed-delay unlimited optimum under any positive computable first-site loss and finite computable peak, optional finite p budget. No positive density floor or regular stripped measure required. No computable positive-loss schedule converges to degree-0'' lossless F*.",
+      "scope": "Scalar bounded irreducible Jacobi, pure AC full measure, norm-computable recovery input, deterministic single-excitation boundary control, ideal memory, positive port-only loss during recovery. Effective spectral data essential; coefficient-only uniform hardness A51 unaffected. No practical runtime, dephasing/general bulk loss or multi-excitation claims.",
+      "evidence": "A50 effective weak late erasure, full bounded observation, almost orthogonal snapshot and observation selection, convex finite truncation, strict scaling and minimal skew tangent preserve peak and p>=2 cost; effective compact weak initial/primitive parameter space and co-c.e. closed constraints yield upper semicomputability, finite-horizon lower. Direct quadratic cutoff for p<=2. 161705 actual finite checks, not independent or full infinite algorithm.",
+      "depends_on": [
+        "predictability.a51-fixed-delay-coefficient-halting-obstruction",
+        "predictability.a50-inverse-scattering-calibration-obstruction",
+        "predictability.a43-joint-critical-resource-noncomputable-fidelity"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S4 standalone/S4–S5 combined: closes original hard-chain positive-loss effective regularization without extra site/encoding/floor, directly separates fixed-H degree0'' from positive-loss computable and coefficient-only 0' uniform. Novelty and independent verification pending.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 5,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped derivation with compactness upper-search and physical feasibility, actual finite diagnostics, standard Kato/compactness literature and adjacent control abstracts; not independent review.",
+        "next_step": "Hostile A52 proof reconstruction, consolidate central theorem and closest-priority, independent/formal audit.",
+        "blocker": "Independent proof, comprehensive novelty clearance, no practical effective compact-cover solver or hard spectral construction execution.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Independent central proof and priority consolidation",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "from": "predictability.a52-effective-weak-compactness-full-density",
+      "to": "predictability.a51-fixed-delay-coefficient-halting-obstruction",
+      "type": "generalizes",
+      "note": "Removes positive density floor in density-input positive result; coefficient-only hardness unchanged."
+    },
+    {
+      "from": "predictability.a52-effective-weak-compactness-full-density",
+      "to": "predictability.a50-inverse-scattering-calibration-obstruction",
+      "type": "depends_on",
+      "note": "Effective weak late erasure supplies closed deadline constraints."
+    },
+    {
+      "from": "predictability.a52-effective-weak-compactness-full-density",
+      "to": "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+      "type": "depends_on",
+      "note": "Exact original degree-0'' hard observable and lossless critical p result."
+    }
+  ]
+}
