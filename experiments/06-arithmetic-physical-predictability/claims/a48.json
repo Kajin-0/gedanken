@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "campaign": "arithmetic-predictability",
+  "source_commit": "734420bd9c82592d31485659d81ed9fc0ba5970f",
+  "claims": [
+    {
+      "id": "predictability.a48-separated-windows-hard-bulk-regularization",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "734420bd9c82592d31485659d81ed9fc0ba5970f",
+        "path": "experiments/06-arithmetic-physical-predictability/A48_SEPARATED_WINDOWS_HARD_BULK_REGULARIZATION.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Bounded two-sided tail observation and effective L2 response/forcing tails imply effective recovery horizon under positive port loss without L1 response. Original A43 hard bulk plus a switched additional access site has lossless degree-0'' late fidelity, computable positive-port-loss fixed-delay unlimited optimum, and no computable positive-loss schedule converging to F*.",
+      "scope": "Lossless tail, fixed positive port-only loss during recovery, deterministic single-excitation local controls, ideal memory; finite computable cap for computability. Added site disconnected during storage, permanently coupled during recovery; not original unmodified A43 chain. No integrated-budget lossless lower beyond peak-only stated.",
+      "evidence": "Separated quiet windows, Plancherel bounded observation, HS finite-past cross block, effective L2 spectral data, A37 finite-head invariance and outgoing scattering, local sink dilation and degree contradiction. 1150 finite floating-point checks actually executed; no infinite simulation/independent proof.",
+      "depends_on": [
+        "predictability.a47-effective-quiet-cut-regularization",
+        "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+        "predictability.a44-loss-regularization-effective-cutoff"
+      ],
+      "significance": {
+        "potential": 4,
+        "achieved": null,
+        "rationale": "Conditional S4: connects the actual hard bulk to localized-loss effective regularization and noncomputable vanishing-loss schedules in explicitly modified architecture. Not full unmodified-chain classification.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
+        "maturity": 3,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped derivation, actual finite diagnostics, Kato primary statement-level comparison; no independent reconstruction.",
+        "next_step": "Hostile A48, consolidate central proof and priority; unmodified chain only if new leverage.",
+        "blocker": "Stripped tail of original A43 chain not shown bounded; independent proof and comprehensive originality audit, no practical hard witness.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Consolidated proof and priority assessment",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "from": "predictability.a48-separated-windows-hard-bulk-regularization",
+      "to": "predictability.a47-effective-quiet-cut-regularization",
+      "type": "generalizes",
+      "note": "Alternative effective horizon with bounded observation, L2 tails and no L1 memory requirement; lossless tail scope."
+    },
+    {
+      "from": "predictability.a48-separated-windows-hard-bulk-regularization",
+      "to": "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+      "type": "depends_on",
+      "note": "Hard bulk spectral construction and exact degree-0'' observable."
+    },
+    {
+      "from": "predictability.a48-separated-windows-hard-bulk-regularization",
+      "to": "predictability.a44-loss-regularization-effective-cutoff",
+      "type": "generalizes",
+      "note": "Replicates vanishing-loss obstruction with a switched single lossy access site and lossless hard bulk."
+    }
+  ]
+}
