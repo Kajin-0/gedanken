@@ -1,0 +1,17 @@
+m 3 F 0.35 exact uncoupled 0.00701237683261 coupled derivative 0.00714895001914 ratio 1.01947602 residual 1.49e-14
+m 3 F 0.55 exact uncoupled 0.0256266308394 coupled derivative 0.0260701917541 ratio 1.01730859 residual 1.61e-14
+m 3 F 0.8 exact uncoupled 0.0704717856572 coupled derivative 0.0714428088186 ratio 1.01377889 residual 3.19e-14
+pair 3 energy difference 0.000714429691901 central derivative relative error 2.24475e-06
+m 4 F 0.35 exact uncoupled 0.000876094939822 coupled derivative 0.000899655645078 ratio 1.02689287 residual 1.13e-14
+m 4 F 0.55 exact uncoupled 0.00503120581405 coupled derivative 0.00514566992433 ratio 1.02275083 residual 1.66e-14
+m 4 F 0.8 exact uncoupled 0.0201244094266 coupled derivative 0.0204941840266 ratio 1.01837443 residual 2.34e-14
+pair 4 energy difference 0.000204942608923 central derivative relative error 3.75061e-06
+m 5 F 0.35 exact uncoupled 9.6465089148e-05 coupled derivative 0.000100205041838 ratio 1.03877001 residual 4.93e-15
+m 5 F 0.55 exact uncoupled 0.000870533977941 coupled derivative 0.000895028010386 ratio 1.02813679 residual 7.07e-15
+m 5 F 0.8 exact uncoupled 0.00506482081179 coupled derivative 0.00517887107441 ratio 1.02251812 residual 9.19e-15
+pair 5 energy difference 5.17888889506e-05 central derivative relative error 3.44103e-06
+m 6 F 0.35 exact uncoupled 9.6042942215e-06 coupled derivative 1.02589399056e-05 ratio 1.06816177 residual 2.9e-15
+m 6 F 0.55 exact uncoupled 0.000136199545357 coupled derivative 0.000140954507344 ratio 1.03491173 residual 6.69e-15
+m 6 F 0.8 exact uncoupled 0.00115260716147 coupled derivative 0.00118302842874 ratio 1.02639344 residual 6.04e-15
+pair 6 energy difference 1.18303108052e-05 central derivative relative error 2.24152e-06
+uncoupled analytic cases 12 max abs error 1.117812439832555e-16 coupled cases 12 max residual 3.191424162639168e-14
