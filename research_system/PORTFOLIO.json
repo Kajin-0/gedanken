@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "b5c9d89d80a6a0c04bfd6b51a4a80506b42889b4",
+      "observed_commit": "f770218a6687b7c1a863eae24dde1e48999e1272",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T28 scoped same-agent M4 audit of T26–27, 116896 physical finite-ring frequency evaluations with continuum taper; exact higher-moment constraint changes sharp threshold in mono-pole surrogate (Lambda/gamma² instead of Lambda*3sqrt3/(8gamma²)), not actual interacting M1-constrained theorem. Corso proof-level comparison and passive approximation prior art, novelty incomplete. Park threshold refinements; only higher-moment physical closure, independent review/priority, or pivot. No manuscript.",
+      "next": "T29 exact M0,M1 preservation for actual interacting chain via positive centroid compression + untapered retention: asymptotic coefficient bracket [128sqrt3 pi^4/(15 gamma²),1024pi^4/(45 gamma²)], not exact constrained threshold. Conditional exact M2 upper if target inverse mass reserve >= reference outside O(1) channels; uniform reserve unproved. 1200 synthetic and 20810 physical frequency checks, coarse target compression not V^-7. Next only new spectral redistribution/reserve leverage or independent proof/priority; otherwise park. No manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
