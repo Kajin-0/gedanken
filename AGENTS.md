@@ -1,5 +1,9 @@
 # AGENTS.md — Canonical Repository Recovery Protocol
 
+## Assigned role precedes the default mission
+
+Read [research_system/DIRECTOR.md](research_system/DIRECTOR.md) for role-aware coordination. A director or verification assignment remains in force on a bare proceed/continue/resume; do not silently switch to campaign discovery. The default below applies to a fresh authorized discovery session without a narrower task. Compare live handoffs and existing proof evidence before undertaking overlapping work. Read-only requests remain read-only. This protocol does not alter scientific freezes, authorization or frontier-only constraints.
+
 ## Default mission — autonomous scientific discovery
 
 **Research OS v3:** Read [CONVERGENCE.md](research_system/CONVERGENCE.md) and [QUESTIONS.json](research_system/QUESTIONS.json) alongside the existing autonomy and assessment rules. Use the dependency and novelty queues for evidence-backed frontier selection; central questions guide research, not theorem quotas.

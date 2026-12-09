@@ -6,7 +6,22 @@
 [CONVERGENCE.md](CONVERGENCE.md) adds question-centered research, anti-circularity, scientific compression and adversarial novelty reduction. [QUESTIONS.json](QUESTIONS.json) is the initial prospective question map. Run `python3 research_system/convergence.py` for dependency-aware proof and novelty queues and explicit missing-index coverage. `compile_graph.py` combines explicit pinned local fragments per [CLAIM_FRAGMENT.md](CLAIM_FRAGMENT.md), without replacing the existing authoritative snapshot.
 
 **Historical research:** Consult [the dated cross-repository significance review](HISTORICAL_SIGNIFICANCE_REVIEW_2026-12-08.md) during frontier selection and synthesis; the local campaign registry does not include the whole historical portfolio. Candidate significance is conditional, not established. Preserve all source-repository freezes.
-Read [AUTONOMY.md](AUTONOMY.md) for the discovery-first decision policy and bounded autonomous loop. Run `python3 research_system/recover.py` from a local clone for live branch routing; `--campaign ID` retrieves the selected pinned entrypoint. If the script cannot recover an entrypoint, use direct branch-pinned reads. It is not a scheduler or a proof checker. Existing science and freezes are unchanged.
+Read [DIRECTOR.md](DIRECTOR.md) for owner-assigned role boundaries; a bare resume does not switch roles. Read [AUTONOMY.md](AUTONOMY.md) for the discovery-first decision policy and bounded autonomous loop. Run `python3 research_system/recover.py` from a local clone for live branch routing; `--campaign ID` retrieves the selected pinned entrypoint. If the script cannot recover an entrypoint, use direct branch-pinned reads. It is not a scheduler or a proof checker. Existing science and freezes are unchanged.
+
+### Bounded recovery and live registry views
+
+`recover.py --campaign ID` now prints a verbatim, line-addressed checkpoint section for six known archive layouts (arithmetic-spectra, arithmetic-predictability, rank-boundary-realizability, quantum-thermalization, finite-reference-detection and tddft-memory). These are routing views, not proof summaries. Unrecognized or oversize archive sections remain explicit blockers, including nonmatching trailing top-level sections in append-style files. Heading recognition is a routing heuristic, not a guarantee of semantic freshness. On older branches obtain both recover.py and recovery_view.py from the same live governance revision before running. Read the pinned full source, local rules and load-bearing dependencies before relying on a result. Keep new HANDOFF files concise; do not append full historical archives to them. No archive is deleted or rewritten by the selector.
+
+From a clone with origin configured, generate a disposable, branch-pinned registry using:
+
+```bash
+python3 research_system/live_registry.py --output-dir /tmp/gedanken-live-unique
+python3 research_system/convergence.py --graph /tmp/gedanken-live-unique/GRAPH.json --portfolio /tmp/gedanken-live-unique/PORTFOLIO.json --questions /tmp/gedanken-live-unique/QUESTIONS.json
+```
+
+The collector pins main and each indexed branch, enumerates only campaign-local claims/ JSON fragments, and reuses the strict existing compiler. It records retrieval revisions and missing coverage, and emits no compiled graph on any collection or compilation error. Branch pins are individually observed, not an atomic portfolio snapshot. An empty fragment directory is not zero scientific progress; the central index is still selective. Campaign status in the manifest is the indexed status, not a live authorization decision. Resolve live handoffs and constraints before selection. Never auto-promote M/N/S or overwrite source files. The output directory must be new.
+
+Local tests: `python3 research_system/recovery_view.py -v` and `python3 -m unittest discover -s research_system -p test_live_registry.py -v`. These exercise the recovery selection and collector control flow, not remote Git access or mathematical validity.
 
 ## Scientific assessment
 The [historical assessment inventory](HISTORICAL_ASSESSMENTS.json) retains the twelve previously reviewed research families with pinned cross-repository provenance and separate assessment axes. Use `python3 research_system/assessment.py --historical --json` for both inventories. Family and claim counts overlap; do not sum them. Resolve live source branches and respect freezes before research.
@@ -58,3 +73,13 @@ New agents should read this protocol and the active campaign's local rules. Pres
 
 ## Recovery overhead (2026-12-07 benchmark)
 Measured connector-side wall time, not agent inference or total task latency: initial B3 retrieval of 2 branch heads and 7 files took 2.181 s and returned 43,247 JS string characters (not tokens). Post-update portfolio-wide lookup of 4 unique branch heads and 6 verified entry files took 1.057 s. Active broadband HANDOFF is 3,406 characters versus historical CURRENT_STATE 65,627 characters before the new pointer (94.8% reduction in entry-text size); proofs remain intact and are loaded as needed. Melting already has a 3,723-character HANDOFF. Other campaigns retain existing entrypoints rather than manufacture new summaries. These are single-batch measurements, not general latency claims. Refresh observations after meaningful work; do not run administrative benchmarks as a substitute for science.
+
+### Reusable verification certificates
+
+For a revision-bound audit manifest, use `python3 research_system/verification.py PATH_TO_CERTIFICATE --dependency PATH_TO_DEPENDENCY` from a clone with the pinned objects available. Repeat --dependency as needed. The integrity check binds proof/audit/dependency bytes and manifest scope, not mathematical truth or reviewer independence. Reopen only on a material scope change or concrete objection; do not auto-promote registry ratings. Tests: `python3 -m unittest discover -s research_system -p test_verification.py -v`. Previously recorded scientific certificates remain on their original evidence branch and are not adopted by this tooling integration.
+
+### Director routing and integration verification
+
+The [dated portfolio checkpoint](DIRECTOR_CHECKPOINT_2026-12-08.md) contains advisory cross-campaign opportunities and concrete closure gates. Read it for director/synthesis selection, not as a second science registry or authorization to duplicate an active investigation. Check live handoffs before using it.
+
+Run `python3 -m unittest discover -s research_system -p test_governance_integration.py -v` for the local Git end-to-end fixture. It uses the actual recovery, registry collector, compiler, validator, convergence and certificate modules; it checks a branch-only fragment, conflict rejection, unchanged refs/working tree, exclusive output and pinned bytes. Integration receipt (2026-12-08): 14 recovery tests, 6 collector tests, 10 certificate tests and 3 local Git integration tests passed on local copies with Git blob hashes matched against the reviewed remote files. GitHub transport was not exercised by the fixture; the connector was used to verify repository persistence separately. These tests do not establish scientific validity or exhaustive indexing.
