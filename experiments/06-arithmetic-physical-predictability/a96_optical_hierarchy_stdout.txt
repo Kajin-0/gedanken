@@ -1,0 +1,11 @@
+m 3 ground signed walk difference 4 dipole norm 2.23606797749979
+m 4 ground signed walk difference 4 dipole norm 2.2360679774997902
+m 5 ground signed walk difference 4 dipole norm 2.23606797749979
+m 6 ground signed walk difference 4 dipole norm 2.23606797749979
+m 7 ground signed walk difference 4 dipole norm 2.23606797749979
+m 8 ground signed walk difference 4 dipole norm 2.23606797749979
+m 9 ground signed walk difference 4 dipole norm 2.2360679774997902
+m 10 ground signed walk difference 4 dipole norm 2.2360679774997894
+m 11 ground signed walk difference 4 dipole norm 2.2360679774997902
+m 12 ground signed walk difference 4 dipole norm 2.23606797749979
+lower correlators 585 max discrepancy 0.0 max dipole spectrum discrepancy 3.552713678800501e-15 min first differing ground moment 4 exact determinant coefficients checked 4
