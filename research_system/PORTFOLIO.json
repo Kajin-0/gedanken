@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "8f7c0d906bed0fcc72be2a9713c256877d79c883",
+      "observed_commit": "610f1b0201d0c149123efab28d939ddf9106bf48",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A71 distinct same-context physical no-gap reconstruction via trace-free tangent and phase-gauged corrective exchange, exact pointwise budget bound. 6 actual finite forward tests/306 local evaluations, not infinite weak selection. Two primary stabilization comparisons checked, priority incomplete. A70/A71 scoped planned audits completed, combined correctness provisional; verification/originality/achieved significance blocked. Fresh-context problem-only challenge prepared at FRESH_CONTEXT_QUALIFICATION_CHALLENGE.md; suspend duplicate work pending genuinely fresh authorized/formal review or closest-priority evidence. Conditional S4–S5/N2, publication NO-GO. Proof c2779e7e7619db9fa471dfcd2c538764f5cb1c9e.",
+      "next": "A72 primary-source qualification: Riberi arXiv2605.08056v4 same passive uniform sink, exact absorption 2-4/pi matched analytically, revised duality asymptotic only; Grunbaum et al Theorem1 spectral recurrence and Collins Thm4.10 robust reachability prior. No direct subsumption of A69 constrained passive-active computational equivalence by inspected results. Priority incomplete, two related primary PDFs inaccessible. No new numerical tests, independent review or full solver. PARK routine duplicate work pending fresh authorized challenge, concrete closest theorem or new defect. Conditional S4–S5/N2, publication NO-GO. Comparison 8e2151c7d4b741fd66504a9cc52dc45ceda63052.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
