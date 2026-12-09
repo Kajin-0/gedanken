@@ -4,6 +4,7 @@ import argparse
 import json
 import subprocess
 import sys
+from recovery_view import select_view
 
 def git(*args):
     return subprocess.check_output(["git", *args], text=True, stderr=subprocess.PIPE)
@@ -61,10 +62,16 @@ def main():
                 content = read_at(sha, path)
                 local_rules = c["state"].rsplit("/", 1)[0] + "/AGENTS.md"
                 print("Read campaign-local rules if present:", local_rules)
-                if len(content) <= args.max_chars:
-                    print(content)
+                view, first, last, disposition = select_view(c["id"], content, args.max_chars)
+                print("Entrypoint archive size:", len(content), "characters")
+                if view:
+                    print("Recovery view:", disposition, "lines", first, "through", last,
+                          "from pinned", sha + ":" + path)
+                    if disposition != "full":
+                        print("PARTIAL ROUTING VIEW ONLY. Read the full relevant proof, dependencies, local rules and earlier context before research.")
+                    print(view)
                 else:
-                    print("ENTRYPOINT NOT PRINTED:", len(content), "characters; read in full via git show", sha + ":" + path)
+                    print("ENTRYPOINT NOT PRINTED:", disposition, "; inspect pinned source via git show", sha + ":" + path)
                     failures += 1
         except (subprocess.CalledProcessError, ValueError, KeyError) as exc:
             print("RECOVERY BLOCKED:", exc, file=sys.stderr)
