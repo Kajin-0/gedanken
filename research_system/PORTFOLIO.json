@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "3c426cfed4b535b80752f2d29a3b94693c9d4e32",
+      "observed_commit": "6007832cafa3282d3864e611990355adc65ba906",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A58 stronger exact dual: late constant target in second ball requires >=171467765 nonzero coefficients, and TV(w-w0)>38 independent of support. General BV/displacement p scaling, 5112 exact checks. No feasible third event or modified-weight search. Stop brute force/easy events; compressed analytic block witness only with concrete leverage, otherwise independent/formal central audit or pivot. Conditional S4–S5 N2 unchanged. Proof 03f527544e86a85b8e13947ac56d14b264b4287b.",
+      "next": "A59 explicit symbolic third event, hard constant target onset2, M=2, true nonzero calibrated density displacement<=5.2e-7 inside second ball; analytic Fejer seed and prior localized triangle blocks, suffix<.81, error<.29, l3<.06, exact relative radius/positivity. 23 exact scalar/toy checks; giant moments/coefficients NOT materialized, no efficiency claim. Stop finite-event quotas; central independent/formal audit or genuinely efficient new mechanism. Conditional S4–S5 N2 unchanged. Proof e28d7a47b08bac143fc7e7d01acdce40e2c05734.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
