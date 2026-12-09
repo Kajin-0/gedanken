@@ -9256,7 +9256,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "Every finite-dimensional PSD homogeneous quadratic F on real controls and fixed ball admits uniform real coherent-to-ordered-quantum-Poisson CPTP error O(1/(r log r)), without angular positivity or smooth angular Gram assumptions. Prior non-SOS lower matches Theta(1/(r log r)); SOS targets exact for sufficiently large r. A single smooth angular Gram need not exist (embedded Choi at nonzero base).",
       "scope": "Fixed F, finite real coherent controls, finite mark space and fixed positive radius. Adaptive spectral chart with four independent coherent legs, unrestricted operations and all outcomes included. No finite iid universal upper, general EB classification, complex control extension, model-uniform constants or apparatus result.",
-      "evidence": "Exact local normalized Schur split, scaled derivative bounds, independent localization and bias-corrected affine coherent synthesis, full-count rare-event amplification without clipping, exact Poisson superposition. Actual 1440 real spectral-chart cases and 1000 finite count-amplification algebra cases passed; sampled not uniform/certified. Prior audited non-SOS lower reused.",
+      "evidence": "Exact local normalized Schur split, scaled derivative bounds, independent localization and bias-corrected affine coherent synthesis, full-count rare-event amplification without clipping, exact Poisson superposition. Actual 1440 real spectral-chart cases and 1000 finite count-amplification algebra cases passed; sampled not uniform/certified. Prior audited non-SOS lower reused.; scoped reconstruction and exact 7415 finite count-algebra diagnostics in pinned audit.",
       "depends_on": [
         "rank-boundary.sharp-log-coherent-eb-conversion",
         "rank-boundary.smooth-angular-coherent-conversion"
@@ -9269,15 +9269,15 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
-        "maturity": 3,
+        "maturity": 4,
         "novelty_evidence": 1,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Scoped complete same-agent derivation and actual JS diagnostic receipt; previous M4 lower reused. No independent proof or comprehensive closest priority.",
-        "next_step": "Hostile reconstruct uniform chart, conditional independence, rare amplification; then finite iid universal upper or EB classification.",
-        "blocker": "Closest proof-level priority, hostile audit, finite-source generalization and EB classification unresolved.",
+        "basis": "Scoped complete same-agent derivation and actual JS diagnostic receipt; previous M4 lower reused. No independent proof or comprehensive closest priority.; 2026-12-08 fresh-session scoped hostile reconstruction PASS of spectral chart, conditional affine synthesis, all-count amplification and noncommuting interleaving; reused pinned M4 non-SOS lower, rechecked exact SOS sufficiency. 7415 finite count-algebra cases passed. No independent verification or priority clearance.",
+        "next_step": "Reuse pinned scoped proof; audit closest quantum conversion/Poisson literature, finite-iid universal upper or experimentally constrained consequences if material.",
+        "blocker": "Proof-level priority, independent/formal verification, finite-source universal upper and EB classification unresolved.",
         "likelihood": {
           "band": "unknown",
           "milestone": "Hostile audit and finite-source/EB frontier selection",
@@ -9288,6 +9288,10 @@
           "inference_minutes": null,
           "cpu_minutes": null
         }
+      },
+      "audit_source": {
+        "commit": "c59720df118f8e9bbe90aeb18d9854d51c82afa6",
+        "path": "research_system/audits/UNIVERSAL_COHERENT_AND_PREDICTION_PRIORITY_2026-12-08.md"
       }
     },
     {
