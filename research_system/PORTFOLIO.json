@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "15360f56936ebfae8c510c161d24dd01eb6f917f",
+      "observed_commit": "44392ccf22835dcbd7cccc46b16454c11437e202",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A56 Jensen/Parseval cardinality obstruction to original geometric witness schedule (stage2>=638349, stage3>=5.7e14); equivalent fixed-error/fixed-budget dense-target requirements preserve exact arithmetic switch; actual revised first-event certificate at reference with zero movement, radius1e-5, 12 coefficients, 50 exact checks. Original nearby-weight search through512 failed, not universal infeasibility. No second event or full hard construction. Combined S4–S5 conditional N2 unchanged; next independent/formal review or bounded later revised witness. Proof 7de7903a2382b015aaef01283bf19689fd666121.",
+      "next": "A57 actual second nested A56 event (linear target, onset2), 32 rational coefficients, zero center movement, radius9e-6 inside1e-5; 1048 exact checks. Fair enumeration prefix explicit. Constant target onset>=2 impossible at exact reference with fixed l3 budget1 (error>.55), rigorous >=3807 coefficient bound in second ball. No hard density or independent proof; conditional S4–S5 N2 unchanged. Next genuine weight modification for late constant target or independent/formal audit, no easy-event quotas. Proof c5ac710bb45818e74172c6fa285e71264c3dc756.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
