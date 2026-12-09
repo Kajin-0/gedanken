@@ -1,0 +1,68 @@
+{
+  "manifest": {
+    "schema_version": 1,
+    "claim_id": "predictability.a9-information-timing-converse",
+    "proof": {
+      "commit": "b34d0430f29d6b3e3643eb60de83f4e3d6db20d7",
+      "path": "experiments/06-arithmetic-physical-predictability/A9_INFORMATION_REVERSIBILITY_TRADEOFF.md",
+      "sha256": "057d05e9d7ce9bfd8b877897e414748c243bbeb6517f78172e9f8eb0f478d2b2"
+    },
+    "audit": {
+      "commit": "7e2d38f2bd938fdcd7c49b68c9aa32207f0cb8ff",
+      "path": "research_system/audits/a89_2026-12-08/AUDIT.md",
+      "sha256": "78356f27e4ce55111f4c8bb1947a14b78cca3d56ce4beb2856658ebf0c670674"
+    },
+    "assumptions": "Prepared boundary channel, classical noninvasive bath record R, Markov R-Y-E, conditional timing density at most A relative to uniform window, 0<eta<1/2; finite records for leakage bound, standard Borel records for Shannon bound. A8 independent binary bath conditions for rate.",
+    "dependencies": [
+      {
+        "claim_id": "predictability.a8-uniform-holder-concentration",
+        "source": {
+          "commit": "be3a44639b286b407ae5fe2e09a1c6c499dfcd6e",
+          "path": "experiments/06-arithmetic-physical-predictability/A8_QUANTITATIVE_BOUNDARY_CONCENTRATION.md",
+          "sha256": "a254e3b8a3cc3ed6b91820ac1c8e2c59d5719ea0b96889634256b80f53dbdcec"
+        },
+        "certificate_id": "9f02121ec899ca2af5c1df73c9565d8d5629fc331883615a7909e9d00c1e252c"
+      },
+      {
+        "claim_id": "predictability.a6-prepared-bath-exponential",
+        "source": {
+          "commit": "dc3e2dd5f3b98fda669bc452bdd2298adb900039",
+          "path": "experiments/06-arithmetic-physical-predictability/A6_PREPARED_BATH_OBSERVABILITY.md",
+          "sha256": "fd511e275f2014c8d7d289fb8ba7a4e5d45ec2d0f091091eb83dd2d94b352b6b"
+        },
+        "certificate_id": "2926873a5ae441049777dff87058788c80c775014484ea62548794cfc72f9108"
+      }
+    ],
+    "method": "Fresh-context same-model reconstruction, continuous-kernel and exact rational diagnostics, primary prior-art reduction.",
+    "independence": "same_model_fresh_context",
+    "obligations": [
+      {
+        "id": "A9.2",
+        "statement": "Spectral Fourier operator bound and shell estimate",
+        "status": "checked",
+        "evidence": "Audit section 2"
+      },
+      {
+        "id": "A9.3",
+        "statement": "Finite-record chi-square and maximal leakage converse",
+        "status": "checked",
+        "evidence": "Audit section 3"
+      },
+      {
+        "id": "A9.4",
+        "statement": "Arbitrary-record Shannon information converse",
+        "status": "checked",
+        "evidence": "Audit section 4"
+      },
+      {
+        "id": "A9.5",
+        "statement": "Achievability example and timing limitations",
+        "status": "checked",
+        "evidence": "Audit section 5"
+      }
+    ],
+    "verdict": "pass_scoped",
+    "limitations": "Original A9 scope only. Recommend M4, retain N2 and achieved unknown. Standard information inequalities prior art; physical reduction priority unresolved. No independent or formal proof, fixed-time impossibility, actual-chain achievability or explicit GK constants. Refinement documented separately."
+  },
+  "certificate_id": "06a99f539912ca8487a31327fa35f39ad21a6f8becb7dcfdd20de0cc79d86230"
+}
