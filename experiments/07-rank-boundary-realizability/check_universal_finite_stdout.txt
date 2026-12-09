@@ -1,0 +1,4 @@
+spectral charts {'empty': 150, 'mixed': 143, 'full': 157} max decomposition 3.635137371353162e-15 max first derivative 2.0802516181015327 max scaled second 1.1531682116192943 max scaled third 1.634167398911474
+local rotation cases 720 max inversion error 3.597533769998862e-16 max local expansion ratio 0.9999995663143654
+occupation embedding cases 23 max discrepancy/((1+a^2)/n) 0.31622539433276314
+UTC 2026-12-09T01:50:51.469904+00:00 numpy 2.3.5
