@@ -103,12 +103,14 @@ def snapshot(portfolio, graph, registry):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--graph", default=ROOT/"GRAPH.json", type=Path)
+    p.add_argument("--portfolio", default=ROOT/"PORTFOLIO.json", type=Path)
+    p.add_argument("--questions", default=ROOT/"QUESTIONS.json", type=Path)
     p.add_argument("--json", action="store_true")
     p.add_argument("--limit", type=int, default=10)
     a = p.parse_args()
     if a.limit < 0:
         p.error("--limit must be nonnegative")
-    d = snapshot(load(ROOT/"PORTFOLIO.json"),load(a.graph),load(ROOT/"QUESTIONS.json"))
+    d = snapshot(load(a.portfolio),load(a.graph),load(a.questions))
     if a.json:
         print(json.dumps(d,indent=2,ensure_ascii=False))
     else:
