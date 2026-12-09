@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "4225c69fad21804ab2021183763b178e77d43686",
+      "observed_commit": "b64673e64aaef3f78fbfb337b384dced15f235d4",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A53 audit: A52 scoped M4 proposed, no fatal defect; explicit uniform tangent perturbation constants and rational finite-cylinder upper certificate, parallel searches resolve arbitrary computable p branching at 2. Collins 2007 reachable/invariant semicomputability precedent found, generic machinery prior; residual no-gap quantum truncation and exact transition. 48207 actual diagnostics. N2 unchanged, combined conditional S4–S5. Next closest proof-level priority or independent/formal review, not routine variants. Audit pinned 51a02cb63bd8679c9445d2bbcfc8d7b69b1701cd.",
+      "next": "A54 proof-level Collins 2007/BMS 1982 comparison: generic upper computation literally reducible to viability theorem; quantum no-gap separate. Explicit positive-loss norm-only relaxation gap >=0.71003168 Bell-map units; A52 gives computable weak endpoint closure and uniform projected finite horizon. 64 actual finite diagnostics. Combined conditional S4–S5 N2 unchanged, A52 scoped M4 proposed. Next minimal internal proof consolidation and independent/formal verification or concrete finite witness. Audit 2a576a1b303663296b3c555fff1cf76079c989bf.",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
