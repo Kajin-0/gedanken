@@ -1,0 +1,17 @@
+{
+  "quadratic_centers": 600,
+  "exact_quadratic_entries": 9600,
+  "exact_kernel_derivative_entries": 4884,
+  "rank_counts": [
+    161,
+    139,
+    0,
+    160,
+    140
+  ],
+  "regularized_choi_witness": -1.4625,
+  "threshold_ladders": 30,
+  "finite_scalar_relative_derivatives": 120,
+  "max_scaled_scalar_second_derivative": 2,
+  "status": "PASS"
+}
