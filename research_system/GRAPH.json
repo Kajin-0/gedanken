@@ -10218,7 +10218,7 @@
       "reproducibility": "actual_receipt_no_independent_replication",
       "statement": "For 1<p<infinity and conjugate q, late resource-dependent recoverable subspace A_p is orthogonal complement of closure of limits of BV sequences h_j with port residual E_j*h_j in ell^q. Hahn–Banach on bounded suffixes and ell^p coefficients yields limiting support dist(g,B_p) independent of every positive coefficient budget. Strict-oversampling interpolation, repeated paths and smoothing transfer exactly to continuous physical controls with any positive integrated p-cost and peak ceilings, one logical excitation and finite port. A_p increases with p, all atomic components recover, bounded AC erased for p<=2. Direct clock equivalence also holds for unbudgeted scalar A.",
       "scope": "Bounded H, finite port, one logical excitation, vacuum-preserving deterministic local excitation-preserving control, arbitrary finite duration/memory. Positive fixed cost and peak ceilings. No p=1 claim, multi-code theorem, singular continuous classification, practical runtime or noise robustness.",
-      "evidence": "Discrete c0+ell^p Hahn–Banach dual; tail Holder/summation by parts; Schwartz interpolation cutoff bound and Lp-to-ell^p estimate; exact atomic smoothing and complex memory reconstruction. Actual 7525 finite diagnostics, source 76cfa57edac925b5e7ca1939d4d90a5a1de74afc, output fef5625b4bdf12d75eb076bbd6ceca07286c7f69. No simulation of infinite witness or independent verification. Standard mathematical tools and adjacent control prior distinguished, full priority pending.",
+      "evidence": "Discrete c0+ell^p Hahn–Banach dual; tail Holder/summation by parts; Schwartz interpolation cutoff bound and Lp-to-ell^p estimate; exact atomic smoothing and complex memory reconstruction. Actual 7525 finite diagnostics, source 76cfa57edac925b5e7ca1939d4d90a5a1de74afc, output fef5625b4bdf12d75eb076bbd6ceca07286c7f69. No simulation of infinite witness or independent verification. Standard mathematical tools and adjacent control prior distinguished, full priority pending. A43 scoped audit at 1d1bcc5929e1bcf3dbc11f09170b7c547ae2da13.",
       "depends_on": [
         "predictability.a41-direct-continuous-proof-prediction-complexity"
       ],
@@ -10230,18 +10230,69 @@
       },
       "assessment": {
         "assessed_on": "2026-12-08",
+        "maturity": 4,
+        "novelty_evidence": 2,
+        "tractability": 3,
+        "leverage": 4,
+        "falsifiability": 3,
+        "confidence": "medium",
+        "basis": "Complete scoped derivation and executed finite diagnostics, related primary prior screened. Not independent/formal. A43 scoped same-model hostile reconstruction: Hahn–Banach dual, suffix summation by parts, interpolation signs and crossing count, smoothing and budget transfer, open locality and atomic recovery checked; no fatal defect. Not independent or formal.",
+        "next_step": "Retain exact resource classification; review independent proof and closest priority.",
+        "blocker": "No independent verification, comprehensive novelty clearance, explicit practical witness or singular continuous classification.",
+        "likelihood": {
+          "band": "unknown",
+          "milestone": "Hostile A42 and joint resource/computability construction",
+          "horizon": "next bounded cycle",
+          "rationale": "No calibrated forecast"
+        },
+        "cost": {
+          "inference_minutes": null,
+          "cpu_minutes": null
+        }
+      }
+    },
+    {
+      "id": "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+      "campaign": "arithmetic-predictability",
+      "kind": "theorem",
+      "status": "candidate",
+      "correctness": "same_agent_proof_checked",
+      "novelty": "unverified",
+      "source": {
+        "commit": "1d1bcc5929e1bcf3dbc11f09170b7c547ae2da13",
+        "path": "experiments/06-arithmetic-physical-predictability/A43_JOINT_CRITICAL_RESOURCE_AND_NONCOMPUTABLE_FIDELITY.md"
+      },
+      "empirical": "not_tested",
+      "reproducibility": "actual_receipt_no_independent_replication",
+      "statement": "Single computable pure AC full-band Jacobi chain, arbitrary exact finite head calibration, has late Bell fidelity 1/4 for every 1<=p<=2 and identical F* of exact Turing degree 0'' for all p>2 and peak-only, with any fixed positive integrated p-cost and peak budgets. Effective simultaneous superquadratic event switch, open interval gluing. Finite horizon p-budget optimum computable for computable p>=1; sharp Pi2/Pi3 hierarchy for p>2. Duration lower T>=[c/(B^(1/p)L_t)]^(2p/(p-2)) for positive capture and AC L2 correlation tail L_t.",
+      "scope": "Bounded scalar cyclic Jacobi, vacuum plus boundary excitation qubit, deterministic local excitation-preserving controls, arbitrary finite duration/memory. Fixed physical units; generator norm cost not dissipated energy. No general p=1 dual, singular continuous or interacting model, constructive efficiency, matching duration scaling or experimental result.",
+      "evidence": "Strengthened effective strict witnesses ell^(2+1/n)<2^-n, Olevskii same weight all p>2 theorem/proof re-read, calibrated nested switching, locality and digit encoding, Jensen and strict net slack, Holder lower. Actual 21056 exact integer checks, source 3352acf61dc16fb80f1f23257eac58a3a557c4f6, output 5ec43108413cd393dd47ad98725374b94e334fa0. No actual infinite spectral search or independent verification; primary PDF screenshot failed.",
+      "depends_on": [
+        "predictability.a42-integrated-resource-dual-classification",
+        "predictability.a41-direct-continuous-proof-prediction-complexity",
+        "predictability.a39-exact-recovery-computability-hierarchy",
+        "predictability.a40-effective-deadline-obstruction"
+      ],
+      "significance": {
+        "potential": 5,
+        "achieved": null,
+        "rationale": "Conditional S4–S5: unifies critical integrated resource transition with maximal operational noncomputability in one fixed microscopically computable AC chain. Prior weighted Fourier threshold known; novelty of calibrated physical combination unresolved.",
+        "assessed_on": "2026-12-08"
+      },
+      "assessment": {
+        "assessed_on": "2026-12-08",
         "maturity": 3,
         "novelty_evidence": 2,
         "tractability": 3,
         "leverage": 4,
         "falsifiability": 3,
         "confidence": "medium",
-        "basis": "Complete scoped derivation and executed finite diagnostics, related primary prior screened. Not independent/formal.",
-        "next_step": "Hostile A42 reconstruction, effective simultaneous superquadratic constraints and closest priority; keep scalar core compact.",
-        "blocker": "No independent verification, comprehensive novelty clearance, explicit practical witness or singular continuous classification.",
+        "basis": "Scoped analytical derivation and exact finite diagnostic receipt, primary theorem text verified; no independent verification or comprehensive priority clearance.",
+        "next_step": "Hostile A43 and compress joint result into standalone scalar proof; closest prior and independent/formal review.",
+        "blocker": "No actual full spectral search, practical witness, independent proof, comprehensive novelty clearance or noise robustness.",
         "likelihood": {
           "band": "unknown",
-          "milestone": "Hostile A42 and joint resource/computability construction",
+          "milestone": "Hostile A43 and joint proof consolidation",
           "horizon": "next bounded cycle",
           "rationale": "No calibrated forecast"
         },
@@ -12046,6 +12097,24 @@
       "to": "predictability.a28-arbitrary-timing-bv-classification",
       "type": "generalizes",
       "note": "Adds integrated p-cost and direct continuous/grid transfer."
+    },
+    {
+      "from": "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+      "to": "predictability.a42-integrated-resource-dual-classification",
+      "type": "depends_on",
+      "note": "Exact resource-dependent locality and budget-independent limiting subspace."
+    },
+    {
+      "from": "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+      "to": "predictability.a39-exact-recovery-computability-hierarchy",
+      "type": "generalizes",
+      "note": "Same maximal noncomputable observable for every superquadratic exponent, computable erasure below threshold."
+    },
+    {
+      "from": "predictability.a43-joint-critical-resource-noncomputable-fidelity",
+      "to": "predictability.a30-sharp-lp-control-resource-threshold",
+      "type": "generalizes",
+      "note": "One computable calibrated chain jointly realizes resource threshold and degree 0''."
     }
   ]
 }

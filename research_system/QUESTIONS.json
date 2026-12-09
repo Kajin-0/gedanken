@@ -12,7 +12,8 @@
         {
           "id": "Q-RANK-001-O1",
           "statement": "Audit universal non-SOS sharp rate and assumptions",
-          "status": "checked", "evidence": "Scoped same-model M4 reconstruction of universal fixed-real-coherent sharp rate and exact SOS sufficiency, with pinned prior M4 lower; c59720df118f8e9bbe90aeb18d9854d51c82afa6:research_system/audits/UNIVERSAL_COHERENT_AND_PREDICTION_PRIORITY_2026-12-08.md, sections 2–8. No independent/formal proof or priority clearance."
+          "status": "checked",
+          "evidence": "Scoped same-model M4 reconstruction of universal fixed-real-coherent sharp rate and exact SOS sufficiency, with pinned prior M4 lower; c59720df118f8e9bbe90aeb18d9854d51c82afa6:research_system/audits/UNIVERSAL_COHERENT_AND_PREDICTION_PRIORITY_2026-12-08.md, sections 2–8. No independent/formal proof or priority clearance."
         },
         {
           "id": "Q-RANK-001-O2",
@@ -62,9 +63,10 @@
         "predictability.a39-exact-recovery-computability-hierarchy",
         "predictability.a40-effective-deadline-obstruction",
         "predictability.a41-direct-continuous-proof-prediction-complexity",
-        "predictability.a42-integrated-resource-dual-classification"
+        "predictability.a42-integrated-resource-dual-classification",
+        "predictability.a43-joint-critical-resource-noncomputable-fidelity"
       ],
-      "scope_note": "A41 scoped M4; A42 candidate exact global resource-dependent classification for 1<p<infinity. Microscopic sufficient condition/sharp Schatten existence, independent proof and comprehensive priority still open."
+      "scope_note": "A43 candidate joint critical resource exponent and exact degree 0'' fidelity, A42 scoped M4. Microscopic sharpness, independent verification and comprehensive originality open."
     },
     {
       "id": "Q-OPT-001",
