@@ -106,7 +106,7 @@
         {
           "id": "Q-TDDFT-001-O1",
           "statement": "Noncollapsing spectral band and physically observable error",
-          "status": "open"
+          "status": "partial"
         },
         {
           "id": "Q-TDDFT-001-O2",
@@ -124,9 +124,10 @@
         "tddft.fsum-same-sublattice-rigidity",
         "tddft.fsum-homogeneous-passive-memory",
         "tddft.enlarged-orbital-matched-fsum",
-        "tddft.general-homogeneous-passive-memory"
+        "tddft.general-homogeneous-passive-memory",
+        "tddft.static-window-relative-escape"
       ],
-      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail. T18 enlarged trimer exact f-sum O(d), and same-sublattice rigidity/homogeneous Theta(d²) companion at 667f858b9db89e8a5556326c5721f27f2d1a3924; M3 initial indexing, independent/priority and long odd hopping open. Real homogeneous fixed-range one-orbital long-odd-hop obstruction at 63a55fd3d464d08f2bfa8ec4c5302e3bffe87480; M3, uniform small-atom mass and selected submeasure proof pending hostile audit; inhomogeneous and flux cases open."
+      "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail. T18 enlarged trimer exact f-sum O(d), and same-sublattice rigidity/homogeneous Theta(d²) companion at 667f858b9db89e8a5556326c5721f27f2d1a3924; M3 initial indexing, independent/priority and long odd hopping open. Real homogeneous fixed-range one-orbital long-odd-hop obstruction at 63a55fd3d464d08f2bfa8ec4c5302e3bffe87480; M3, uniform small-atom mass and selected submeasure proof pending hostile audit; inhomogeneous and flux cases open. T20 ordinary-relative low-window strengthening falsified at sufficiently strong coupling: O(d) additional correction via static shift, loss-sensitive lower retained; 0cd9a83c5c6f1ed2e5f969a48352f37be4cf912d. Practical broadband/moderate-V threshold and priority remain open."
     },
     {
       "id": "Q-REF-001",
