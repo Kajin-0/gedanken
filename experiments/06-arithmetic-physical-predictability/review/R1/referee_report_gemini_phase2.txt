@@ -1,0 +1,178 @@
+# Phase 2: Spectral & Scattering Foundations (Lemmas A, B, and C)
+
+Overall assessment of Phase 2: **Lemmas A, B, and C are mathematically sound in their core analytical architecture**, and several non-trivial bounds (most notably the $L^2$ regularization rates in Lemma B, the wave-operator rate in Lemma C, and the decoupled-chain comparison inequality in Lemma C) hold with the exact constants claimed. However, **Lemma C contains a concrete Fourier-sign / conjugation mismatch** that would evaluate the wrong time tail under any uniform Fourier convention, and **Lemma B omits two essential computability justifications** (Nemytskii $L^2$-continuity and spectral-support truncation to $[-M, M]$).
+
+---
+
+## Lemma A: Effective Passive Response
+
+### Verified Obligations
+
+1. **Finite-time and $L^2(\mathbb{R}_+)$ computability of $p(t) = \langle a, D(t)a\rangle$.**
+* $B_0 = -iJ - hP$ ($h = \gamma/2$) is bounded with computable norm bound $\Vert{}B_0\Vert{} \le M + h$ and tridiagonal matrix elements, so $B_0^k a$ has finite support $\{0,\dots,k\}$ and the Taylor series for $D(t)a$ gives an explicit modulus of convergence on $[0, T]$.
+* From $\frac{d}{dt}\Vert{}D(t)a\Vert{}^2 = -\gamma \vert{}\langle a, D(t)a\rangle\vert{}^2$, one obtains $\Vert{}p\Vert{}_{L^2(0,\infty)}^2 = A_\gamma/\gamma$. Because $I(T) = \int_0^T \vert{}p(t)\vert{}^2\,dt$ is computable for each rational $T$ and increases monotonically to the supplied computable real $A_\gamma/\gamma$, an unbounded search for $T \in \mathbb{N}$ satisfying $A_\gamma/\gamma - I(T) < \varepsilon^2$ terminates and yields an effective $L^2(\mathbb{R}_+)$ name for $p$ (and uniformly computable tail norms $\Vert{}p\Vert{}_{L^2(t,\infty)}$).
+
+
+2. **Rank-one resolvent and Laplace identities.**
+* Adopting the physics inner-product convention (linear in the second slot) and the Weyl function $m(z) = \langle a, (J - z)^{-1}a\rangle$ for $z \in \mathbb{C}_+$, integration gives:
+
+$$i\int_0^\infty e^{izt} e^{(-iJ - hP)t}\,dt = (J - ihP - z)^{-1} \implies n(z) = \langle a, (J - ihP - z)^{-1}a\rangle.$$
+
+
+* The second resolvent identity $R(z) - R_0(z) = ih R_0(z) P R(z)$ yields $n(z) = m(z)/(1 - ihm(z))$. Since $\operatorname{Im} m(z) > 0$ on $\mathbb{C}_+$, $\operatorname{Re}(1 - ihm(z)) = 1 + h\operatorname{Im} m(z) > 1$, so the denominator never vanishes on $\mathbb{C}_+$.
+* Moreover, $\vert{}1 - ihm(z)\vert{}^2 = 1 + 2h\operatorname{Im} m(z) + h^2\vert{}m(z)\vert{}^2 > h^2\vert{}m(z)\vert{}^2$, giving the uniform a priori bounds $\vert{}n(z)\vert{} \le 1/h$ and $\vert{}c(z)\vert{} = \vert{}1 - ihm(z)\vert{}^{-1} \le 1$ throughout $\mathbb{C}_+$.
+
+
+3. **Boundary identities under arbitrary singular spectra.**
+* Since $p \in L^2(\mathbb{R}_+)$, $n \in H^2(\mathbb{C}_+)$ and its non-tangential boundary values agree a.e. with the $L^2(\mathbb{R})$ Fourier transform of $p$, which is computable in $L^2(\mathbb{R})$.
+* Because $m$ is Herglotz, $m(E + i0)$ exists and is finite with $\operatorname{Im} m(E + i0) = \pi w(E) \ge 0$ for Lebesgue-a.e. $E \in \mathbb{R}$. Wherever $m(E+i0)$ is finite, $1 - ihm(E+i0) \neq 0$, so $c = 1 + ihn = (1 - ihm)^{-1}$ and
+
+$$k = \frac{\operatorname{Im} n - h\vert{}n\vert{}^2}{\pi} = \frac{\operatorname{Im} m}{\pi \vert{}1 - ihm\vert{}^2} = w\vert{}c\vert{}^2$$
+
+
+
+hold Lebesgue-a.e. regardless of any pure-point or singular-continuous components of $\mu$ (on the Lebesgue-null set where $m(E+i0) = \infty$, one has $n = i/h$ and $c = k = 0$).
+
+
+
+### Required Clarifications (Minor)
+
+* Explicitly fix the inner-product linearity convention (linear in the second argument) and the sign of $m(z) = \langle a, (J - z)^{-1}a\rangle$; reversing either convention flips the sign in $n(z) = m(z)/(1 - ihm(z))$ and propagates into Lemma C.
+
+---
+
+## Lemma B: Effective Correlation Densities
+
+### Verified Obligations
+
+1. **Stripped-chain and correlation identities.**
+* Schur complement gives $\beta^2 m_1(z) = \alpha_0 - z - 1/m(z)$. Taking imaginary parts as $z \to E + i0$ yields $v = w/(\beta^2 \vert{}m\vert{}^2)$ on $\{w > 0\}$, and conversely $\{v > 0\} = \{w > 0\}$ up to a Lebesgue-null set.
+* Since $n = mc$ and $k = wc\overline{c}$, the identities $f = cw = k/\overline{c}$ and $j = cr = -k/(\beta\overline{n})$ hold a.e. (with zero extension on $\{w = 0\}$), together with $\vert{}f\vert{}^2 = kw$ and $\vert{}j\vert{}^2 = kv$.
+
+
+2. **Pointwise bounds and regularization error estimates.**
+* From $\operatorname{Im} m = \pi w \ge 0$ and $\vert{}1 - ihm\vert{} \ge 1 + h\pi w > h\pi w$, we get $h\pi w\vert{}c\vert{} < 1$, whence $k = w\vert{}c\vert{}^2 < \vert{}c\vert{}/(\pi h)$. Directly from $h\vert{}n\vert{}^2 \ge 0$, we get $k = (\operatorname{Im} n - h\vert{}n\vert{}^2)/\pi \le \vert{}n\vert{}/\pi$.
+* On $\{\vert{}c\vert{} \ge \delta\}$, $f_\delta = f$; on $\{\vert{}c\vert{} < \delta\}$, $f - f_\delta = f(1 - \vert{}c\vert{}^2/\delta^2)$, so
+
+$$\Vert{}f - f_\delta\Vert{}_2^2 \le \int_{\{\vert{}c\vert{}<\delta\}} kw\,dE \le \frac{\delta}{\pi h}\int_{\mathbb{R}} w(E)\,dE \le \frac{\delta}{\pi h}.$$
+
+
+* Analogously, $j - j_\delta = 0$ on $\{\vert{}n\vert{} \ge \delta\}$ and $\vert{}j - j_\delta\vert{}^2 \le kv$ on $\{\vert{}n\vert{} < \delta\}$, giving
+
+$$\Vert{}j - j_\delta\Vert{}_2^2 \le \int_{\{\vert{}n\vert{}<\delta\}} kv\,dE \le \frac{\delta}{\pi}\int_{\mathbb{R}} v(E)\,dE \le \frac{\delta}{\pi}.$$
+
+
+* Both constants are exact.
+
+
+
+### Major Repairable Defects / Missing Computability Proofs
+
+1. **Unjustified Nemytskii continuity ($n \mapsto f_\delta, j_\delta$ in $L^2$).**
+* Knowing $n$ is computable in $L^2(\mathbb{R})$ does not automatically make a nonlinear rational combination of $n, \overline{n}$ computable in $L^2(\mathbb{R})$ unless the pointwise map is shown to be continuous with a computable modulus on $L^2(\mathbb{R})$.
+* **Repair:** Prove that $\Phi_\delta(z) = \frac{(\operatorname{Im} z - h\vert{}z\vert{}^2)(1 + ihz)}{\pi \max(\vert{}1+ihz\vert{}^2, \delta^2)}$ and $\Psi_\delta(z) = -\frac{(\operatorname{Im} z - h\vert{}z\vert{}^2)z}{\pi\beta \max(\vert{}z\vert{}^2, \delta^2)}$ vanish at $0$ and are globally Lipschitz on $\mathbb{C}$ with explicit Lipschitz constants depending on $(\delta, h, \beta)$ (or, even cleaner, exploit the a priori bound $\vert{}n(E)\vert{} \le 1/h$ a.e. by clamping any rational $L^2$-approximant $\tilde{n}$ to $\{\vert{}z\vert{} \le 1/h\}$ before applying $\Phi_\delta, \Psi_\delta$).
+
+
+2. **Missing spectral-support truncation needed for Lemma C.**
+* Lemma C computes the Fourier transforms of $E^\ell f$ and $E^\ell j$ in $L^2(\mathbb{R})$ for $\ell \ge 1$. Multiplication by $E^\ell$ is **unbounded** on $L^2(\mathbb{R})$: approximating $f$ in $L^2(\mathbb{R})$ by $f_\delta(\tilde{n})$ does *not* approximate $E^\ell f$ in $L^2(\mathbb{R})$ unless the approximants are truncated to a bounded interval.
+* **Repair:** Because $\Vert{}J\Vert{} \le M$ is known, $\operatorname{supp}(w) \subset [-M, M]$ and hence $f = j = 0$ outside $[-M, M]$. Explicitly define $f_\delta, j_\delta$ with the cutoff $\mathbf{1}_{[-M, M]}(E)$; then $\Vert{}E^\ell(f - f_\delta)\Vert{}_2 \le M^\ell \Vert{}f - f_\delta\Vert{}_2$, restoring uniform $L^2$-computability for all $\ell \ge 0$.
+
+
+
+---
+
+## Lemma C: Dense Effective AC Tests
+
+### Verified Obligations
+
+1. **Existence, AC range, and spectral representation of $W = \operatorname{s-lim}_{t\to\infty} e^{itJ}D(t)$.**
+* Because $n(z)$ is a bounded Herglotz function ($\vert{}n(z)\vert{} \le 1/h$) with $n(z) = -z^{-1} + O(z^{-2})$, its Herglotz measure is purely AC with density $\frac{1}{\pi}\operatorname{Im} n(E)$ and total mass $1$. By Plancherel, $\frac{h}{\pi}\Vert{}n\Vert{}_2^2 = \gamma\Vert{}p\Vert{}_2^2 = A_\gamma$, so
+
+$$\int_{\mathbb{R}} \vert{}c(E)\vert{}^2 w(E)\,dE = \int_{\mathbb{R}} k(E)\,dE = 1 - A_\gamma = \lim_{t\to\infty}\Vert{}D(t)a\Vert{}^2.$$
+
+
+* In the cyclic spectral representation $U: \mathcal{H} \to L^2(\mathbb{R}, d\mu)$, $(U e^{itJ}D(t)a)(E) = 1 - h\int_0^t p(s)e^{isE}\,ds \to 1 + ihn(E) = c(E)$ in $L^2(\mathbb{R}, dE)$, which implies $P_{\text{ac}} e^{itJ}D(t)a \rightharpoonup u_0 := U^{-1}(c\mathbf{1}_{\text{ac}})$. Because $\Vert{}u_0\Vert{}^2 = 1 - A_\gamma = \lim_{t\to\infty}\Vert{}e^{itJ}D(t)a\Vert{}^2$, strong convergence $e^{itJ}D(t)a \to u_0 = Wa \in \mathcal{H}_{\text{ac}}$ follows directly—without needing the somewhat vague "compact finite-time outgoing differences" step in the sketch.
+* Since $J$ is irreducible and $P(J^k a) \in \mathbb{C}a$, $\operatorname{span}\{B_0^k a : 0 \le k \le n\} = \operatorname{span}\{J^k a : 0 \le k \le n\}$ is dense. Using $e^{itJ}D(t)B_0 a = -iJ e^{itJ}D(t)a - h p(t) e^{itJ}a$ and $p(t) \to 0$ (as $p \in L^2$ and $p'$ is bounded), induction yields $W B_0^k a = (-iJ)^k Wa \in \mathcal{H}_{\text{ac}}$, and uniform contractivity $\Vert{}e^{itJ}D(t)\Vert{} \le 1$ extends strong convergence and $\operatorname{Ran} W \subset \mathcal{H}_{\text{ac}}$ to all of $\mathcal{H}$.
+
+
+2. **Effective wave-operator rate for $Wa$.**
+* Writing $W(t) = e^{itJ}D(t)$, we have:
+
+$$\Vert{}W(t)a - Wa\Vert{}^2 = \bigl(\Vert{}D(t)a\Vert{}^2 - \Vert{}Wa\Vert{}^2\bigr) + 2\operatorname{Re}\langle Wa, Wa - W(t)a\rangle.$$
+
+
+* The first term equals $\gamma\Vert{}p\Vert{}_{L^2(t,\infty)}^2 \le \sqrt{\gamma}\Vert{}p\Vert{}_{L^2(t,\infty)}$ (since $\Vert{}p\Vert{}_{L^2(0,\infty)} \le 1/\sqrt{\gamma}$).
+* For the second term, $Wa - W(t)a = -h\int_t^\infty p(s) e^{isJ}a\,ds$, and intertwining $e^{-isJ}W = WD(s)$ gives $\langle Wa, e^{isJ}a\rangle = \langle a, D(s)^* W^* a\rangle$. By the adjoint loss identity $\gamma\int_0^\infty \vert{}\langle a, D(s)^* W^* a\rangle\vert{}^2 ds \le \Vert{}W^* a\Vert{}^2 \le 1$ and Cauchy–Schwarz:
+
+$$2\bigl\vert{}\operatorname{Re}\langle Wa, Wa - W(t)a\rangle\bigr\vert{} \le 2h\Vert{}p\Vert{}_{L^2(t,\infty)} \cdot \frac{1}{\sqrt{\gamma}} = \sqrt{\gamma}\Vert{}p\Vert{}_{L^2(t,\infty)}.$$
+
+
+* Summing gives $\Vert{}e^{itJ}D(t)a - Wa\Vert{}^2 \le 2\sqrt{\gamma}\Vert{}p\Vert{}_{L^2(t,\infty)}$ exactly. Hence $Wa$ and $g_\ell = J^\ell Wa$ are norm-computable. Because $c(E) \neq 0$ Lebesgue-a.e. and $\sigma(J) \subset [-M, M]$ is bounded, polynomials times $c$ are dense in $L^2(\mathbb{R}, w\,dE)$, so $\overline{\operatorname{span}}\{g_\ell\} = \mathcal{H}_{\text{ac}}$.
+
+
+3. **Decoupled-chain comparison inequality (modulo the sign repair below).**
+* For a physical reverse-adjoint trajectory $R(s)$ on $[0, T]$ with $R(T) = 0$ and $R' = (-iJ + hP)R + a\alpha$, projecting onto $Q = I - P$ removes both $hP$ and $a\alpha$, leaving $(QR)' = -iJ^{(1)}(QR) - i\beta\langle a, R\rangle e_1$. Integrating backward from $T$ yields
+
+$$e^{isJ^{(1)}} Q R(s) = i\beta \int_s^T \langle a, R(v)\rangle e^{ivJ^{(1)}} e_1\,dv.$$
+
+
+* Let $J_0 = \alpha_0 P \oplus J^{(1)}$, $V = J - J_0 = \beta(\vert{}a\rangle\langle e_1\vert{} + \vert{}e_1\rangle\langle a\vert{})$, and $\Omega_+ = \operatorname{s-lim}_{t\to+\infty} e^{itJ_0} e^{-itJ} P_{\text{ac}}(J)$. Since $\Omega_+ g_\ell \in Q\mathcal{H}$:
+* **Term 1:** Using $\gamma\int_s^T \vert{}\langle a, R(v)\rangle\vert{}^2 dv \le 1$ and Cauchy–Schwarz,
+
+$$\vert{}\langle e^{-isJ_0}\Omega_+ g_\ell, R(s)\rangle\vert{} = \left\vert{}\beta \int_s^T \langle a, R(v)\rangle \langle \Omega_+ g_\ell, e^{ivJ^{(1)}} e_1\rangle\,dv\right\vert{} \le \frac{\beta}{\sqrt{\gamma}} \left(\int_s^\infty \vert{}\phi_2(v)\vert{}^2 dv\right)^{1/2},$$
+
+
+
+where $\phi_2(u) := \langle e_1, e^{-iuJ^{(1)}}\Omega_+ g_\ell\rangle$.
+* **Term 2:** Differentiating $F(u) = \Vert{}e^{-iuJ}g_\ell - e^{-iuJ_0}\Omega_+ g_\ell\Vert{}^2$ and using $\langle a, e^{-iuJ_0}\Omega_+ g_\ell\rangle = 0$ kills one rank-one term of $V$, giving $F'(u) = 2\beta \operatorname{Im}\bigl(\overline{\phi_1(u)}\phi_2(u)\bigr)$ with $\phi_1(u) := \langle a, e^{-iuJ}g_\ell\rangle$. Integrating from $s$ to $\infty$ (where $F(\infty) = 0$) and using $\Vert{}R(s)\Vert{} \le 1$ yields
+
+$$\vert{}\langle e^{-isJ}g_\ell - e^{-isJ_0}\Omega_+ g_\ell, R(s)\rangle\vert{} \le \sqrt{F(s)} \le \sqrt{2\beta L_f(s) L_j(s)}.$$
+
+
+
+
+* Summing both terms reproduces $\vert{}\langle g_\ell, S(s)\rangle\vert{} \le \sqrt{2\beta L_f(s) L_j(s)} + \beta L_j(s)/\sqrt{\gamma}$ with exact constants.
+
+
+
+### Major Repairable Defect in Lemma C: Fourier-Sign / Conjugation Mismatch
+
+* **The Error:** Evaluating $\Omega_+$ via the stationary Abelian formula $\langle y, \Omega_+ x\rangle = \lim_{\varepsilon\downarrow 0}\frac{\varepsilon}{\pi}\int_{\mathbb{R}} \langle R_0(E+i\varepsilon)y, R(E+i\varepsilon)x\rangle\,dE$ and $Q R(z)a = -\beta m(z) R_0(z)e_1$ gives $(U_1 \Omega_+ g_\ell)(E) = -\beta m(E+i0) E^\ell c(E)$ in $L^2(\mathbb{R}, v\,dE)$. Since $-\beta m(E+i0)v(E) = -w(E)/(\beta\overline{m(E+i0)}) = r(E)$, the two correlations are:
+
+$$\phi_1(u) = \int_{\mathbb{R}} e^{-iuE} E^\ell f(E)\,dE, \qquad \phi_2(u) = \int_{\mathbb{R}} e^{-iuE} E^\ell j(E)\,dE.$$
+
+
+
+The manuscript instead claims that the two correlations are *"Fourier transforms of $E^\ell f$ and $\overline{E^\ell j}$"*. Under **any single** Fourier convention $\mathcal{F}_\pm[g](u) = \int_{\mathbb{R}} e^{\pm iuE} g(E)\,dE$, conjugating only $E^\ell j$ flips the time direction of one of the two functions relative to the other:
+* Under $\mathcal{F}_-$, $\mathcal{F}_-[\overline{E^\ell j}](u) = \overline{\phi_2(-u)}$, so its positive-time tail $\int_s^\infty \vert{}\mathcal{F}_-[\overline{E^\ell j}](u)\vert{}^2 du$ equals the **negative-time** tail $\int_{-\infty}^{-s} \vert{}\phi_2(v)\vert{}^2 dv$.
+* Under $\mathcal{F}_+$, $\mathcal{F}_+[\overline{E^\ell j}](u) = \overline{\phi_2(u)}$ (correct), while $\mathcal{F}_+[E^\ell f](u) = \phi_1(-u)$ (wrong time direction for $h > 0$, since $c(E) - 1 \in H^2(\mathbb{C}_+)$ is one-sided in time).
+
+
+* **Concrete Counterexample to Equivalence of Tails:** For the free half-line Jacobi chain ($\alpha_n = 0, \beta_n = 1$) at $h = 0$, $g_0 = a$, $f(E) = w(E) = \frac{1}{\pi}\sqrt{1 - E^2/4}$, and $j(E) = r(E) = \frac{1}{\pi}(\frac{E}{2} - i\sqrt{1 - E^2/4})\sqrt{1 - E^2/4}$. Direct evaluation gives
+
+$$\phi_2(u) = -i\left[\frac{J_2(2u)}{u} + \frac{2}{\pi u^2}\left(\frac{\sin(2u)}{2u} - \cos(2u)\right)\right],$$
+
+
+
+which is neither even nor odd in modulus: $\vert{}\phi_2(+1)\vert{} \approx 0.907$ while $\vert{}\phi_2(-1)\vert{} \approx 0.202$. Thus the positive- and negative-time $L^2$ tails are genuinely distinct, and using the wrong sign invalidates the bound.
+* **Repair:** Replace *"Fourier transforms of $E^\ell f$ and $\overline{E^\ell j}$"* with the explicit unnormalized Fourier transforms $\phi_1(u) = \int_{\mathbb{R}} e^{-iuE} E^\ell f(E)\,dE$ and $\phi_2(u) = \int_{\mathbb{R}} e^{-iuE} E^\ell j(E)\,dE$ (no conjugation on $E^\ell j$, and explicitly unnormalized so the constants $\sqrt{2\beta}$ and $\beta/\sqrt{\gamma}$ remain valid).
+
+---
+
+### Phase 2 Obligation Ledger
+
+| Lemma | Obligation | Status |
+| --- | --- | --- |
+| **A** | $L^2(\mathbb{R}_+)$ computability of $p$ from $A_\gamma$ | **Verified** |
+| **A** | Resolvent $n = m/(1-ihm)$, $c = 1+ihn$, $k = w\vert{}c\vert{}^2$ | **Verified** *(fix inner-product & $m(z)$ conventions)* |
+| **B** | $v = w/(\beta^2\vert{}m\vert{}^2)$, $f, j$ identities & $k$-bounds | **Verified** |
+| **B** | $\Vert{}f - f_\delta\Vert{}_2^2 \le \delta/(\pi h)$, $\Vert{}j - j_\delta\Vert{}_2^2 \le \delta/\pi$ | **Verified** |
+| **B** | Effective $L^2$ computability of $f_\delta, j_\delta$ and $E^\ell f, E^\ell j$ | **Repairable gap** *(prove Lipschitz continuity + truncate to $[-M, M]$)* |
+| **C** | Strong existence & AC range of $W$; density of $\{J^\ell Wa\}$ | **Verified** *(replace vague compactness sketch with norm-limit proof)* |
+| **C** | Quantitative rate $\Vert{}e^{itJ}D(t)a - Wa\Vert{}^2 \le 2\sqrt{\gamma}\Vert{}p\Vert{}_{L^2(t,\infty)}$ | **Verified** |
+| **C** | Identification of Fourier transforms of $E^\ell f$ and $\overline{E^\ell j}$ | **Defect (Repairable)** *(conjugation/sign mismatch; drop conjugate on $E^\ell j$ and fix $e^{-iuE}$ normalization)* |
+| **C** | Outgoing comparison bound for $\vert{}\langle g_\ell, S(s)\rangle\vert{}$ | **Verified** *(exact once Fourier convention is corrected)* |
+
+---
+
+Ready for **Phase 3 (Lemmas D and E: Exact Trajectory Closure & Effective Upper/Lower Approximation)** whenever you say **"start Phase 3"**.
