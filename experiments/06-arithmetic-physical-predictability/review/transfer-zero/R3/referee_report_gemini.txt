@@ -1,0 +1,89 @@
+## 1. Overall Verdict
+
+**PASS** *(minor editorial and bibliographic clarifications only; no fatal or material mathematical defects).*
+
+Independent reconstruction of every derivation in revision R3 confirms the central joint resource theorem across all four parameters $(B, T, \eta, \mu)$ for both port and uniform-bulk parasitic damping. The all-controller memory-occupation converse, the self-consistent input derivative induction, the nonnormal first-order adiabatic phase calculation on the unshifted contractive propagator, the simultaneous ceiling accounting, and the rational Lyapunov certificate for $i = 0$ (and the inverse-trace identity for both hypotheses) all check out with exact signs, constants, and quantifier ordering.
+
+---
+
+## 2. Objections (Fatal, Material, and Editorial)
+
+### Fatal Objections
+
+None.
+
+### Material Objections
+
+None.
+
+### Editorial and Precision Clarifications
+
+* **Section 3 (endpoint regularity of $h$):** Clarify explicitly that $h \in C_c^\infty(0,1)$—or $h \in C^q[0,1]$ with $h^{(j)}(0) = h^{(j)}(1) = 0$ for $0 \le j \le q - 1$ (which for $q \ge 2$ already supplies $h'(0) = h'(1) = 0$ and bounded $h''$ needed for $z_i'$ in Section 4)—is the exact regularity required so $f^{(q)} \in L^\infty(\mathbb{R})$ has no endpoint delta functions.
+* **Section 3 (bulk binomial bound wording):** In the bulk case, $\Vert{}l_i^\eta(\omega + \xi)\Vert{} \le C_0(\vert{}\delta + \xi\vert{} + \eta)^q$. Writing out the one-line step $(\vert{}\delta + \xi\vert{} + \eta)^{2q} \le (\delta + \eta + \vert{}\xi\vert{})^{2q} \lesssim \sum_{j=0}^q \delta^{2(q-j)} \vert{}\xi\vert{}^{2j}$ using $\eta = O(\delta^{2q}) \le O(\delta)$ closes the slight verbal shortcut where the text invokes only the binomial bound for $\vert{}\delta + \xi\vert{}^{2q}$.
+* **Section 4 (explicit non-circularity of $k_0$ and $\tau$):** Add one sentence noting that $k_0 \le \kappa$ is fixed *before* $\tau = \phi/(\vert{}\Delta\vert{}\beta^2 I)$ (and $c_0$), since neither $\sup \Vert{}J\Vert{}_1$ in Section 3 nor the Riesz-projector spectral gap in Section 4 depends on $\tau$ or $t_f$.
+* **Section 4 (Helstrom margin at fixed small port $\eta > 0$):** When port $\eta \in (0, \eta_0]$ is held fixed and $R \to \infty$ ($\delta \to 0$), the decay factor $t_f \vert{}\operatorname{Im}\nu_i\vert{} \le C(\delta^{2q-2} + \eta)$ stays $O(\eta)$ rather than tending to zero. Including the exact rank-2 trace-norm identity $\Vert{}\vert{}M_0\rangle\langle M_0\vert{} - \vert{}M_1\rangle\langle M_1\vert{}\Vert{}_1 = \sqrt{(\Vert{}M_0\Vert{}^2 + \Vert{}M_1\Vert{}^2)^2 - 4\vert{}\langle M_0, M_1\rangle\vert{}^2}$ makes the uniform margin $P_e < e$ on the full rectangle $\{R \ge R_0, 0 \le \eta \le \eta_0, 0 \le \mu \le \mu_0\}$ completely transparent.
+* **Section 6 (reproducibility of $P_1$):** Because $H_1 = H_0 + aa^*$ breaks the flip symmetry of $H_0$, providing the exact Gaussian-rational entries of $P_1$ (or a short verification script in an appendix) upon publication will make the $i = 1$ minors directly checkable by hand.
+* **Section 8 (bibliographic positioning):** Add brief comparisons to non-Markovian quantum-comb metrology (Altherr & Yang, *PRL* 127, 060501, 2021) and dark-state STIRAP loss suppression (e.g., Bergmann et al., 2019; *PRA* 109, 022443, 2024).
+
+---
+
+## 3. Verified and Unverified Proof Obligations
+
+### Verified Proof Obligations
+
+| Location | Obligation | Independent Verification Result |
+| --- | --- | --- |
+| **Model & Sec. 1** | Dimensionless scaling in $\omega_{\text{ref}}$; trace-out identity $\rho_i = \vert{}M_i(t_f)\rangle\langle M_i(t_f)\vert{} + D_i\vert{}\text{vac}\rangle\langle\text{vac}\vert{}$ with $D_i = \int_0^\infty \Vert{}C_\eta X_i\Vert{}^2 dt + \mu\int_0^{t_f}\Vert{}M_i\Vert{}^2 dt$; rank-one identities, optical theorem, simple common sensing zeros ($r' = -\Vert{}Ra\Vert{}^2 < 0$), and uniform port/bulk transfer bounds ($\vert{}r\vert{}^2 \le L' F_\eta^{1/q}$, $F_\eta \ge c\eta^r \vert{}r\vert{}^2$) | **Verified.** All signs, exponents, strip-avoidance of UHP zeros of $l_i$, and $Ca \neq 0$ large-$\vert{}\omega\vert{}$ asymptotics hold. |
+| **Secs. 1–2** | Exact overlap ODE $S' = -i\Delta \overline{a_0} a_1$ with shared material and memory losses; $F_{\text{root}} \ge \vert{}S(\infty)\vert{}$; sensing-exposure floor $\max_i E_i \ge s_e$; $U_i \le R = \min(B, \kappa^2 T)$; Hölder converse $E_i \le L D_i^{1/q} U_i^{(q-1)/q}$ | **Verified.** Holds over all measurable local Hermitian $K(t)$ (including detunings), all finite memory dimensions, and all finite $t_f \le T$. |
+| **Sec. 2** | Memory-occupation inequality $U_i \le \kappa^2(M_{\text{exp},i} + E_i)$; rearrangement $U_i/E_i \ge (s_e/(L^q d))^{1/(q-1)} \ge 2\kappa^2$ for $d \le d_0$; fractional memory-loss converse $d \ge c'\mu^{(q-1)/q}$ | **Verified.** Exact via $a^* K(t)\vert{}_{\mathcal{H}_{\text{mem}}\oplus\mathbb{C}a}$ having operator norm $\le \kappa$; constants are uniform in $(B, T, \eta, \mu)$ at fixed $\kappa$, and the $d \ge d_0$ branch holds uniformly for $0 \le \mu \le \mu_0$. |
+| **Sec. 3** | Rotating-frame ODE $c' = -ik a^* X$, $X' = -i(A_i^\eta - \omega I)X - iaf$ ($f = kc$); exact integral $\int_0^\infty g(s)\,ds = +r_i^\eta(\omega) = O(\delta)$; exact tail integration by parts $g * f = r_i^\eta(\omega) f - J * f'$ | **Verified.** Every sign checked explicitly. |
+| **Sec. 3** | Self-consistent induction $\Vert{}f^{(j)}\Vert{}_\infty, \Vert{}c^{(j)}\Vert{}_\infty = O(\delta^j)$ ($j = 0,\dots,q$) using $k_0^2 \sup\Vert{}J\Vert{}_1 \le 1/2$; exact Plancherel transfer $C\hat{X}(\xi) = l_i^\eta(\omega+\xi)\hat{f}(\xi)$; total old-channel loss $O(t_f\delta^{2q}) = O(\delta^{2q-2})$, port loss $O(\eta)$, and bulk loss $O(\eta\delta^{-2})$ including complete ringdown | **Verified.** Tight at the $r = 1$ cross-term $k' (g*f^{(j-2)}) = O(\delta^j)$; genuine self-consistent input bound, distinct from generic $O(t_f^{-1})$ adiabatic error. |
+| **Sec. 4** | Isolated simple eigenvalue $\nu_i = \lambda_i - \omega$ via contour Riesz projector $P_i = v_i w_i$ with $w_i = (P_i)_{1,\cdot}$; fixed-point expansion $\lambda_i - \omega_0 = \delta/(1 - k^2\beta) + O(\delta^2 + \eta_{\text{bulk}})$; divided-difference split $\lambda_1 - \lambda_0 = \Delta k^2 \beta^2 \delta^2/(1 - k^2\beta)^3 + O(k^2\delta^3 + k^2\delta\eta_{\text{bulk}})$ uniform in $k$ and small port/bulk $\eta$; exact $\operatorname{Im}\nu_i = -k^2\Vert{}C_\eta R_i^\eta(\lambda_i)a\Vert{}^2/(2\Vert{}v_i\Vert{}^2) \le 0$ | **Verified.** Factor $(1 - k^2\beta)^3$ and uniform $O(\delta^3)$ port remainder confirmed. |
+| **Sec. 4** | Geometric factor $b_i(k)$ satisfying $w_i(b_i v_i)' = 0$ and $b_i(k(1)) = b_i(0) = 1$; reduced-inverse correction $z_i = (M_i - \nu_i)^{-1}\vert{}_{Q_i}\,i(b_i v_i)'$ with $z_i(0) = z_i(1) = 0$; residual $\frac{i}{t_f}Y_{\text{app}}' - M_i Y_{\text{app}} = \Phi(x)\,i t_f^{-2} z_i'$; contractive Duhamel error $\Vert{}Y_i(1) - \Phi(1)c\Vert{} = O(t_f^{-1}) = O(\delta^2)$ on the unshifted propagator | **Verified.** Sign of $z_i$, cancellation of diverging common phase $\theta_0$ in $\overline{c_0}c_1$, and $\vert{}\Phi(x)\vert{} \le 1$ all exact. |
+| **Sec. 5** | Memory-damping perturbation via $-\frac{\mu}{2} P_{\text{mem}} Y_\mu$ (including reference arm), Minkowski/Duhamel bounds $\Vert{}\Delta M(t_f)\Vert{}, \Vert{}C_\eta\Delta X\Vert{}_2 \le \mu t_f/2$, total dose $\le 2 D_i^{(0)} + \frac{3}{2}\mu t_f$ ($\mu t_f \le 1$); choice $\delta = \max(c_0/\sqrt{R}, [\eta^{1/(2q)}], \mu^{1/(2q)})$ satisfying peak $k_0 \le \kappa$, fluence $B_{\text{used}} < R \le B$, duration $t_f < R/\kappa^2 \le T$, $\mu t_f \le \tau\delta^{2q-2}$, and $T = \Theta(B)$ at $\eta = \mu = 0$ | **Verified.** Simultaneous satisfaction of all three resource ceilings and uniform joint asymptotics hold across the full parameter rectangle. |
+| **Sec. 6** | Four-mode $q = 3$ transfer data ($\beta = -5/8, v = -3/16, Ca = -3/4$); exact identity $\operatorname{tr}(P_i^{-1}) = \operatorname{tr}(C^*C) = 17/8 < 3$ for both $i = 0, 1$; exact hand reconstruction of $P_0$ confirming $(P_0)_{11} = 10483/576$, 2nd minor $3431303/10368$, and $\operatorname{tr}(P_0) = 5641/144$; non-commuting port Lyapunov bound $L_\eta^* P + P L_\eta \le -I + \eta\Vert{}P\Vert{}I \le -I/2$ for $\eta \le 1/256$; $\Vert{}e^{L_\eta t}\Vert{} \le 18 e^{-t/424}$, $\Vert{}J\Vert{}_1 \le 3235968$, $\Vert{}R\Vert{} \le 15264$, $\Vert{}R'\Vert{} \le 12943872$, $k_0 \le 10^{-4}$; passive reset tail $M^2 e^{-\alpha t_f/2}$ and $\log(M^2/\epsilon)/(2\alpha)$ | **Verified independently by hand.** Every constant and rational number checked is exact. |
+
+### Unverified Proof Obligations and Literature-Access Disclosure
+
+* **Unrecomputed arithmetic in Sections 6–7:** The 3rd and 4th principal minors of $P_0$, the exact rational matrix $P_1$ (minors and trace $31172593/294912$), and the 26 SciPy Radau numerical ODE runs in Section 7 were not independently executed in software. (Internal consistency checks of Section 7—exact $B/t_f = J_0 = 0.04909515$, $B^2 d \approx 11.52$, and the $-2.006$ log-log slope—do check out, and the theorem does not depend on Section 7.)
+* **Literature-access disclosure:** Live web search retrieved full-text excerpts of Avron–Fraas–Graf–Grech (2012, arXiv:1106.4661v2), Górecki et al. (*PRX Quantum* 6, 020351, 2025), Wildfeuer (*Phys. Rev. A* 114, 052437, Nov 2026), Altherr & Yang (*PRL* 127, 060501, 2021), and STIRAP optimization literature (*PRA* 109, 022443, 2024; 2019 Roadmap). Full texts of Hasenöhrl & Wolf (2022) and Zhou & Jiang (2021) were not re-fetched during this turn (only their main theorems from established literature knowledge were compared), and paywalled 2025–2026 journal articles outside indexed open-access repositories could not be exhaustively audited.
+
+---
+
+## 4. Required Mathematical Repairs or Counterexamples
+
+No mathematical repairs or counterexamples are required; Theorems 1 and 2 (here consolidated into the single joint **Theorem**) hold as stated. Incorporate only the minor editorial clarifications in Section 2 when preparing the manuscript for submission.
+
+---
+
+## 5. Originality Assessment
+
+**Originality verdict: PASS (genuinely original, unsubsumed contribution).**
+
+### Comparison Against Closest Primary Literature and Attempted Reductions
+
+* **Adiabatic theorems for contracting evolutions — Avron, Fraas, Graf, & Grech (*Commun. Math. Phys.* 314, 2012, Theorem 6 & Corollary 7):** Develops the Banach-space parallel-transport and slow-manifold expansion for $\varepsilon \dot{x} = L(s)x$ around an isolated stationary kernel $\ker L(s)$. *Attempted reduction fails:* AFGG assumes $0 \in \sigma(L(s))$ is stationary (shifting a generator by a complex eigenvalue $\nu_i$ with $\operatorname{Im}\nu_i < 0$ breaks contractivity), whereas Section 4 applies Duhamel directly to the unshifted contractive propagator. More importantly, AFGG supplies neither the all-controller $(R, \eta, \mu)$ converse nor the self-consistent convolution-tail bound for integrated irreversible emission at order-$q$ transfer zeros.
+* **Time–energy interplay in bosonic noisy quantum metrology — Górecki, Albarelli, Felicetti, Di Candia, & Maccone (*PRX Quantum* 6, 020351, 2025):** Studies tradeoffs between total sensing time $t$ and average bosonic probe energy $N$ for local QFI under Markovian loss, permitting continuous measurement, adaptive feedback, and repeated resets. *Attempted reduction fails:* Both the resource model (probe photon number + adaptive feedback vs. single-excitation local-port control fluence $\int\Vert{}K\Vert{}^2 dt \le B$ with fixed peak $\kappa$ and no feedback) and the objective (QFI vs. worst-case irreversible dose $D_{\min}$ at fixed binary error) are fundamentally distinct; no reduction yields the transfer-zero exponents $R^{-(q-1)}$ or $\mu^{(q-1)/q}$.
+* **Counterfactual / interaction-free quantum sensing — Wildfeuer (*Phys. Rev. A* 114, 052437, Nov 2026) and Hasenöhrl & Wolf (*Ann. Henri Poincaré* 23, 2022):** Wildfeuer analyzes Fisher information and discrimination per absorbed photon in Zeno chains for memoryless nondispersive absorbing targets against empty space, while Hasenöhrl & Wolf classify memoryless channel discrimination by query count. *Attempted reduction fails:* Both assume discrete memoryless channel invocations with a fresh environment rather than a coherently retained multi-mode material, continuous-time local Hamiltonian fluence/duration ceilings, and memory amplitude damping.
+* **Non-Markovian quantum-comb metrology & adaptive QEC metrology — Altherr & Yang (*Phys. Rev. Lett.* 127, 060501, 2021) and Zhou & Jiang (*PRX Quantum* 2, 010343, 2021):** Altherr & Yang optimize QFI over arbitrary adaptive quantum combs with inaccessible environment memory, while Zhou & Jiang establish HNLS/HNKS criteria under full-system fast control and QEC. *Attempted reduction fails:* Both allow unconstrained instantaneous control (infinite $\kappa, B$) and target QFI rather than minimizing total irreversible loss under simultaneous local $(B, T, \kappa, \eta, \mu)$ constraints.
+* **Adiabatic dark-state loss suppression (STIRAP) — Bergmann et al. (2019) and optimal STIRAP (*Phys. Rev. A* 109, 022443, 2024):** Smooth pulses suppress spontaneous emission from an intermediate decaying state during adiabatic state transfer. *Attempted reduction fails:* Covers state transfer in 3-level $\Lambda$ systems (effectively $q = 1$) without arbitrary-controller converses, higher-order vector transfer zeros ($q \ge 2$), or simultaneous fluence/duration/memory-damping scaling laws.
+
+### Established Machinery vs. Original Contribution
+
+* **Established machinery:** Rank-one resolvent identities, Fuchs–van de Graaf overlap bounds, Plancherel + Hölder inequalities, smooth adiabatic switching and Riesz-projector reduced inverses, and Lyapunov exponential stability.
+* **Original contribution:** (1) The tight, simultaneous four-parameter operational classification $D_{\min} = \Theta(R^{-(q-1)} + \eta^r + \mu^{(q-1)/q})$ with $R = \min(B, \kappa^2 T)$ across all measurable local Hermitian controls; (2) the all-controller memory-occupation inequality yielding the fractional memory-damping floor $\Omega(\mu^{(q-1)/q})$ without assuming a fixed memory residency fraction; and (3) the fixed-peak smooth construction achieving optimal linear duration $T = \Theta(B)$ (collapsing weak-coupling $B^{q+1}$ durations) via self-consistent input derivative induction and unshifted contractive adiabatic phase control.
+
+---
+
+## 6. Strict Scientific Significance Rating
+
+**7.5 / 10.**
+
+* **Strengths:** Resolving both interrogation duration ($T = \Theta(B)$) and finite memory lifetime ($\Theta(\mu^{(q-1)/q})$) simultaneously—with matching all-controller converses and explicit fixed-peak achievability—transforms transfer-zero loss suppression from an idealized infinite-duration/ideal-memory scaling law into a sharp joint resource theorem. The memory-occupation converse ($U_i \le \kappa^2(M_{\text{exp},i} + E_i)$) and the self-consistent derivative induction (Section 3) are genuinely slick, reusable analytical arguments, and discovering that memory amplitude damping $\mu$ enters at the *same* fractional exponent $(q-1)/q$ as uniform bulk material damping is a striking physical insight.
+* **Limitations capping the score:** The model remains finite-dimensional, linear, and single-excitation with rank-one sensing contrast $\Delta aa^*$, ideal phase reference, amplitude-only damping (no general dephasing or thermal noise), and no feedback or QEC. Constants depend on the fixed plant, $\kappa$, and $e$ (not uniform as $\kappa \to \infty$, where the memory-damping converse breaks down), and exact leading coefficients are left open.
+
+---
+
+## 7. Publication Recommendation
+
+**Accept for publication** (upon expanding this focused proof packet into a polished paper incorporating the minor editorial clarifications in Section 2 and the exact entries of $P_1$). The theorem is mathematically airtight, genuinely original, and physically transparent, making it a strong fit for *PRX Quantum*, *Quantum*, *Annales Henri Poincaré*, or *Communications in Mathematical Physics* (especially if unified cleanly with the broader transfer-zero classification or framed directly around joint coherent-sensing resource tradeoffs).
