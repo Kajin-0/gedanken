@@ -1,0 +1,9 @@
+{
+  "hybrid_scalar_cases": 1536,
+  "max_relative_remainder_ratio": 0.1271517219570515,
+  "max_damping_ratio": 1,
+  "chernoff_exponent_cases": 60,
+  "likelihood_domination_cases": 270,
+  "midpoint_cases": 135,
+  "status": "PASS"
+}
