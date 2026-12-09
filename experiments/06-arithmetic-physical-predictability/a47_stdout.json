@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "cases": 120,
+  "losslessTailCases": 60,
+  "dampedTailCases": 60,
+  "semicircleCases": 100,
+  "checks": 940,
+  "maxIdentity": 2.167779754565684e-16,
+  "maxBudgetError": 0,
+  "maxQuietRatio": 0.3211570701607198,
+  "maxCutoffRatio": 0.011341158235780245,
+  "maxCrossRatio": 0.048910249287023665,
+  "maxDuhamel": 0.00002165900765684624,
+  "maxBesselRatio": 0.32999423909987935,
+  "scope": "finite 3-site plus memory RK4 and trapezoid, finite-interval kernel bounds for lossless tails; semicircle Simpson diagnostics; not certified integration or infinite-chain optimal control"
+}
