@@ -1,0 +1,282 @@
+{
+  "secular": [
+    {
+      "r": 1,
+      "lambda_min": 2,
+      "half_time_over_gamma": 0.34657359027997264,
+      "frequency": 0,
+      "zero_block_gap": 2,
+      "nonzero_block_gap": null,
+      "groups": 1,
+      "largest_group": 4
+    },
+    {
+      "r": 2,
+      "lambda_min": 1.0000000000000004,
+      "half_time_over_gamma": 0.693147180559945,
+      "frequency": 0,
+      "zero_block_gap": 1.0000000000000004,
+      "nonzero_block_gap": 3,
+      "groups": 7,
+      "largest_group": 6
+    },
+    {
+      "r": 3,
+      "lambda_min": 0.5930643142275704,
+      "half_time_over_gamma": 1.1687555024495557,
+      "frequency": 0,
+      "zero_block_gap": 0.5930643142275704,
+      "nonzero_block_gap": 1.4226497308103743,
+      "groups": 13,
+      "largest_group": 16
+    },
+    {
+      "r": 4,
+      "lambda_min": 0.4581157862460925,
+      "half_time_over_gamma": 1.5130392825790937,
+      "frequency": -8.881784197001252e-16,
+      "zero_block_gap": 0.4581157862460925,
+      "nonzero_block_gap": 1.1679497056621553,
+      "groups": 99,
+      "largest_group": 26
+    },
+    {
+      "r": 5,
+      "lambda_min": 0.345956066939223,
+      "half_time_over_gamma": 2.003569952371196,
+      "frequency": -9.769962616701378e-15,
+      "zero_block_gap": 0.345956066939223,
+      "nonzero_block_gap": 1.083027031150085,
+      "groups": 235,
+      "largest_group": 64
+    },
+    {
+      "r": 6,
+      "lambda_min": 0.2907694121454079,
+      "half_time_over_gamma": 2.3838380228705636,
+      "frequency": -3.1086244689504383e-15,
+      "zero_block_gap": 0.2907694121454079,
+      "nonzero_block_gap": 1.0468931975311584,
+      "groups": 1723,
+      "largest_group": 108
+    },
+    {
+      "r": 7,
+      "lambda_min": 0.236614575878888,
+      "half_time_over_gamma": 2.9294356781922644,
+      "frequency": -6.217248937900877e-15,
+      "zero_block_gap": 0.236614575878888,
+      "nonzero_block_gap": 1.0290012406837648,
+      "groups": 4033,
+      "largest_group": 256
+    }
+  ],
+  "uniform_approximation": {
+    "approximation_cases": 24,
+    "max_boundary_dissipator_error": 2.6645352591003757e-15,
+    "max_intertwining_defect": 7.0710678118654755,
+    "max_error_over_bound": 0.22810446354961805,
+    "max_error": 0.6775432606716363,
+    "rows": [
+      {
+        "n": 2,
+        "r": 1,
+        "gamma": 8,
+        "s": 0.1,
+        "error": 0.6775432606716363,
+        "bound": 2.9703200460356394
+      },
+      {
+        "n": 2,
+        "r": 1,
+        "gamma": 8,
+        "s": 1,
+        "error": 0.27722432936748265,
+        "bound": 5.018315638888734
+      },
+      {
+        "n": 2,
+        "r": 1,
+        "gamma": 32,
+        "s": 0.1,
+        "error": 0.07208219923107455,
+        "bound": 0.5766615572731739
+      },
+      {
+        "n": 2,
+        "r": 1,
+        "gamma": 32,
+        "s": 1,
+        "error": 0.054917099149944755,
+        "bound": 1.25
+      },
+      {
+        "n": 2,
+        "r": 1,
+        "gamma": 128,
+        "s": 0.1,
+        "error": 0.017234711319649466,
+        "bound": 0.14375
+      },
+      {
+        "n": 2,
+        "r": 1,
+        "gamma": 128,
+        "s": 1,
+        "error": 0.012997743073074861,
+        "bound": 0.3125
+      },
+      {
+        "n": 3,
+        "r": 1,
+        "gamma": 8,
+        "s": 0.1,
+        "error": 0.6773986831965035,
+        "bound": 2.9703200460356394
+      },
+      {
+        "n": 3,
+        "r": 1,
+        "gamma": 8,
+        "s": 1,
+        "error": 0.2758966727338329,
+        "bound": 5.018315638888734
+      },
+      {
+        "n": 3,
+        "r": 1,
+        "gamma": 32,
+        "s": 0.1,
+        "error": 0.07203748325700327,
+        "bound": 0.5766615572731739
+      },
+      {
+        "n": 3,
+        "r": 1,
+        "gamma": 32,
+        "s": 1,
+        "error": 0.05502409096616356,
+        "bound": 1.25
+      },
+      {
+        "n": 3,
+        "r": 1,
+        "gamma": 128,
+        "s": 0.1,
+        "error": 0.01723489912507498,
+        "bound": 0.14375
+      },
+      {
+        "n": 3,
+        "r": 1,
+        "gamma": 128,
+        "s": 1,
+        "error": 0.013006331334448326,
+        "bound": 0.3125
+      },
+      {
+        "n": 3,
+        "r": 2,
+        "gamma": 8,
+        "s": 0.1,
+        "error": 0.6775424962193182,
+        "bound": 2.9703200460356394
+      },
+      {
+        "n": 3,
+        "r": 2,
+        "gamma": 8,
+        "s": 1,
+        "error": 0.27698477382493797,
+        "bound": 5.018315638888734
+      },
+      {
+        "n": 3,
+        "r": 2,
+        "gamma": 32,
+        "s": 0.1,
+        "error": 0.07206624198609188,
+        "bound": 0.5766615572731739
+      },
+      {
+        "n": 3,
+        "r": 2,
+        "gamma": 32,
+        "s": 1,
+        "error": 0.06306980996309336,
+        "bound": 1.25
+      },
+      {
+        "n": 3,
+        "r": 2,
+        "gamma": 128,
+        "s": 0.1,
+        "error": 0.01728006262054293,
+        "bound": 0.14375
+      },
+      {
+        "n": 3,
+        "r": 2,
+        "gamma": 128,
+        "s": 1,
+        "error": 0.015105941707797993,
+        "bound": 0.3125
+      },
+      {
+        "n": 4,
+        "r": 2,
+        "gamma": 8,
+        "s": 0.1,
+        "error": 0.6773978833234399,
+        "bound": 2.9703200460356394
+      },
+      {
+        "n": 4,
+        "r": 2,
+        "gamma": 8,
+        "s": 1,
+        "error": 0.275652832468409,
+        "bound": 5.018315638888734
+      },
+      {
+        "n": 4,
+        "r": 2,
+        "gamma": 32,
+        "s": 0.1,
+        "error": 0.07202151233447707,
+        "bound": 0.5766615572731739
+      },
+      {
+        "n": 4,
+        "r": 2,
+        "gamma": 32,
+        "s": 1,
+        "error": 0.0630983526990052,
+        "bound": 1.25
+      },
+      {
+        "n": 4,
+        "r": 2,
+        "gamma": 128,
+        "s": 0.1,
+        "error": 0.01727998942468207,
+        "bound": 0.14375
+      },
+      {
+        "n": 4,
+        "r": 2,
+        "gamma": 128,
+        "s": 1,
+        "error": 0.01511150519670547,
+        "bound": 0.3125
+      }
+    ]
+  },
+  "status": "PASS",
+  "receipt": {
+    "original_local_stdout_git_blob": "54c78d323ed4529b77f688f9923b55805580360c",
+    "original_local_stdout_sha256": "4f52ad66d311bf8f41af62bdaf6eaa12309209032849b386cd04cfa2555fb613",
+    "source_git_blob": "7500affe9b62a0764aec08f072049ca956e7559f",
+    "format": "Numeric values transcribed from actual Python stdout; reformatted JSON with receipt, not a byte-identical copy of raw stdout."
+  }
+}
