@@ -1,0 +1,34 @@
+{
+  "tail_cases": 225,
+  "max_log_excess": -2.5518343390178444,
+  "worst": {
+    "d": 6,
+    "ell": 256
+  },
+  "moment_cases": 225,
+  "min_sampled_moment_ratio": 0.0078125,
+  "illustrative_envelope_crossings": [
+    {
+      "d": 2,
+      "ell": 285.29258566743727,
+      "log10_s_min": 123.90099568327874
+    },
+    {
+      "d": 3,
+      "ell": 287.3159171722415,
+      "log10_s_min": 124.77971739087621
+    },
+    {
+      "d": 8,
+      "ell": 292.197240548082,
+      "log10_s_min": 126.89964919738911
+    },
+    {
+      "d": 16,
+      "ell": 295.6359491900234,
+      "log10_s_min": 128.3930613854573
+    }
+  ],
+  "status": "PASS",
+  "notes": "Gamma-tail majorant (not exact polynomial or error); crossings omit prefactors and all other proof constants; not certified practical onset."
+}
