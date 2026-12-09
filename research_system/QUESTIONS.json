@@ -244,7 +244,7 @@
       "campaign": "excitonic-quantum-geometry",
       "target": "Establish or falsify a controlled interaction-dependent finite-momentum bound-exciton polarization displacement beyond known correlated shift-vector and photon-drag mechanisms.",
       "potential": 5,
-      "status": "open",
+      "status": "parked",
       "obligations": [
         {
           "id": "Q-EXC-001-O1",
@@ -263,7 +263,33 @@
         }
       ],
       "claim_ids": [],
-      "scope_note": "Owner-approved unstarted campaign, prospective conditional S4–S5 potential, achieved unknown; no scientific results yet. Read live handoff and external frontier review; no new spend, no manuscript, no overlapping DFT or saturation investigation."
+      "scope_note": "Owner-approved park after EQG-06: full neutral-sector coefficient and matched-H0 contrast, but filled-band free emulator refutes unrestricted isolated-line correlation signature. O1/O2 partial, O3 not cleared; conditional scoped S2–S3, achieved unknown."
+    },
+    {
+      "id": "Q-RPI-001",
+      "campaign": "retarded-collective-photonic-interface",
+      "target": "Establish or falsify a physically distinct achievable transfer/entanglement scaling law for finite passive retarded photonic interfaces under aperture, loss, spectral memory and local-control constraints.",
+      "potential": 5,
+      "status": "open",
+      "obligations": [
+        {
+          "id": "Q-RPI-001-O1",
+          "statement": "Explicit finite-band model with exact operational response, resource accounting and frozen/Markov comparator.",
+          "status": "partial"
+        },
+        {
+          "id": "Q-RPI-001-O2",
+          "statement": "Close open aperture/edge leakage and local control; derive constructive scaling or precise obstruction versus physically comparable architecture.",
+          "status": "open"
+        },
+        {
+          "id": "Q-RPI-001-O3",
+          "statement": "Closest primary theorem reduction, hostile checks and falsifiable realistic optical comparison.",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [],
+      "scope_note": "RPI-01 periodic finite-lattice sufficient bound, not open aperture or Maxwell closure; conditional scoped S2–S3 M3/N1, achieved unknown. Owner-approved pivot, zero new expenditure, no overlap with B48 or TDDFT, no manuscript."
     }
   ]
 }

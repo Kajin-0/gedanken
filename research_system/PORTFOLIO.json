@@ -119,11 +119,22 @@
       "title": "Finite-momentum excitonic quantum geometry",
       "repository": "Kajin-0/gedanken",
       "branch": "research/excitonic-quantum-geometry",
-      "observed_commit": "62d1ef9a00ecc68c8204350e6963ee11c8ba6363",
+      "observed_commit": "97ada9cb701a22d1f2b52fb9a4e28294f8a1d23c",
       "state": "experiments/10-excitonic-quantum-geometry/CURRENT_STATE.md",
-      "status": "explore",
-      "next": "Owner-approved new constructive frontier; unstarted, no scientific claims. Q-EXC-001/O1: reproduce published vertical excitonic selection rule and finite-q independent-particle benchmark in a gauge-consistent minimal lattice model. Seek a controlled correlation-dependent prompt polarization displacement or precise no-go beyond known photon drag. Stop on direct priority collision or absent analytic leverage; no manuscript.",
+      "status": "parked",
+      "next": "Parked following owner-approved transition; EQG-01–06 constructive matched-H0 null, full neutral-sector quadratic response, filled-band isolated-line free emulator. Conditional S2–S3, achieved unknown. Reopen only on concrete calibrated material discriminator or substantive priority residual; no manuscript.",
       "entrypoint": "experiments/10-excitonic-quantum-geometry/HANDOFF.md"
+    },
+    {
+      "id": "retarded-collective-photonic-interface",
+      "title": "Finite-aperture retarded collective photonic interfaces",
+      "repository": "Kajin-0/gedanken",
+      "branch": "research/retarded-collective-photonic-interface",
+      "observed_commit": "c38eb98aead751b3b683494738c926428fc4186c",
+      "state": "experiments/11-retarded-collective-photonic-interface/CURRENT_STATE.md",
+      "status": "explore",
+      "next": "RPI-01 explicit finite periodic multimode transfer bound, T~L^2 log(L/a)/A sufficient at scaled absorption, frozen emitter-only prediction differs. M3/N1 conditional S2–S3, achieved unknown. Next open aperture/edge leakage with local couplings and closest cavity-bus priority comparison. No manuscript.",
+      "entrypoint": "experiments/11-retarded-collective-photonic-interface/HANDOFF.md"
     }
   ]
 }
