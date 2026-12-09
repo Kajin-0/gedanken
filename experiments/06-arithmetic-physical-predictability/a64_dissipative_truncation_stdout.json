@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "finite_paths": 12,
+  "cut_cases": 96,
+  "max_augmented_gram_residual": 1.3877787807814457e-17,
+  "max_correction_energy_residual": 5.551115123125783e-17,
+  "max_differentiation_residual": 1.213514677448348e-10,
+  "max_truncated_chain_norm": 0.1322531398818572,
+  "max_control_ratio": 0.3465120131992257,
+  "unbounded_density_clipping": [
+    {
+      "cap": 1,
+      "high_density_mass": 0.6299605249474366,
+      "clipped_L2_squared": 0.3474703937105774
+    },
+    {
+      "cap": 8,
+      "high_density_mass": 0.3149802624737183,
+      "clipped_L2_squared": 1.7648815748423097
+    },
+    {
+      "cap": 64,
+      "high_density_mass": 0.15749013123685915,
+      "clipped_L2_squared": 7.434526299369239
+    },
+    {
+      "cap": 512,
+      "high_density_mass": 0.07874506561842959,
+      "clipped_L2_squared": 30.113105197476955
+    },
+    {
+      "cap": 4096,
+      "high_density_mass": 0.039372532809214794,
+      "clipped_L2_squared": 120.82742078990782
+    }
+  ],
+  "scope": "Finite spectral grid reverse paths and backward dissipative corrections, numerical quadrature and finite differences. Does not establish infinite weak convergence, general no-gap, effective Hilbert transform, or independent proof. Clipping formula analytic decimal evaluation."
+}
