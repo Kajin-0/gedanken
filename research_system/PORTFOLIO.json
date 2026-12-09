@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "2ce4377341b068df4347d7145cf3c671d575e14b",
+      "observed_commit": "b5c9d89d80a6a0c04bfd6b51a4a80506b42889b4",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T27 closes T26 factor-two asymptotic bracket: kappa*=128 sqrt(3) pi^4/(15 gamma²), strict lower Theta(d²) vs upper O(d) for epsilon=kappa V^-6, fixed V then L. Complex positive filter and positive high-band semicircle taper preserve exact passivity/mass. 20,001 circle/3612 filter/216 frequency tests, 9 positive synthetic cases. Endpoint, finite V, independent reconstruction and originality unresolved. M3; prioritize T26–T27 hostile audit/priority, no more incremental refinements; no manuscript.",
+      "next": "T28 scoped same-agent M4 audit of T26–27, 116896 physical finite-ring frequency evaluations with continuum taper; exact higher-moment constraint changes sharp threshold in mono-pole surrogate (Lambda/gamma² instead of Lambda*3sqrt3/(8gamma²)), not actual interacting M1-constrained theorem. Corso proof-level comparison and passive approximation prior art, novelty incomplete. Park threshold refinements; only higher-moment physical closure, independent review/priority, or pivot. No manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     }
   ]
