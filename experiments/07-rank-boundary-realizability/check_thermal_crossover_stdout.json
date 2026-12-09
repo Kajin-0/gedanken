@@ -1,0 +1,12 @@
+{
+  "covariance_identities": 20,
+  "max_covariance_residual": 1.1102230246251565e-16,
+  "thermal_witness_cases": 108,
+  "min_normalized_witness_slack": 0.5544473842928523,
+  "gaussian_midpoint_cases": 1000,
+  "max_log_identity_error": 1.7520707107365752e-15,
+  "qubit_reverse_mixture_cases": 600,
+  "max_reverse_identity_error": 2.220446049250313e-16,
+  "min_mixture_weight": 0.10671756281207004,
+  "status": "PASS"
+}
