@@ -238,6 +238,32 @@
       ],
       "claim_ids": [],
       "scope_note": "Initial prospective target; obligations not independently assessed. Live campaign restrictions and handoffs prevail."
+    },
+    {
+      "id": "Q-EXC-001",
+      "campaign": "excitonic-quantum-geometry",
+      "target": "Establish or falsify a controlled interaction-dependent finite-momentum bound-exciton polarization displacement beyond known correlated shift-vector and photon-drag mechanisms.",
+      "potential": 5,
+      "status": "open",
+      "obligations": [
+        {
+          "id": "Q-EXC-001-O1",
+          "statement": "Reproduce published vertical selection and independent-particle finite-q baseline in a gauge-consistent microscopic model; establish symmetry and observable definitions.",
+          "status": "open"
+        },
+        {
+          "id": "Q-EXC-001-O2",
+          "statement": "Derive a controlled new correlation-dependent crossover, invariant, or precise nontrivial no-go with explicit quantitative scope.",
+          "status": "open"
+        },
+        {
+          "id": "Q-EXC-001-O3",
+          "statement": "Establish a falsifiable matched optical comparison, closest-priority reduction and hostile mathematical checks.",
+          "status": "open"
+        }
+      ],
+      "claim_ids": [],
+      "scope_note": "Owner-approved unstarted campaign, prospective conditional S4–S5 potential, achieved unknown; no scientific results yet. Read live handoff and external frontier review; no new spend, no manuscript, no overlapping DFT or saturation investigation."
     }
   ]
 }
