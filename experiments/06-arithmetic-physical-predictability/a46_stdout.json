@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "cases": 180,
+  "counts": {
+    "separatorOnly": 60,
+    "summable": 60,
+    "coerciveTail": 60
+  },
+  "checks": 1081,
+  "maxIdentity": 9.238093884604513e-13,
+  "maxBalance": 2.697275128943355e-11,
+  "maxReciprocity": 5.259218770392465e-17,
+  "maxBoundRatio": 0.045662922927269096,
+  "maxReferenceBalance": 1.2115863867734333e-11,
+  "maxCoercivityViolation": 4.440892098500626e-16,
+  "scope": "finite seven-site plus one-memory RK4/Simpson diagnostics, angular frequency, not infinite AC simulation or validated integration"
+}
