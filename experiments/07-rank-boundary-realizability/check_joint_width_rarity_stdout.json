@@ -1,0 +1,15 @@
+{
+  "budget_cases": 343,
+  "moment_cases": 128,
+  "orbit_gate_cases": 3000,
+  "far_phase_exponent_cases": 29,
+  "sector_normalization_cases": 40,
+  "minimum_sampled_joint_scale_ratio": 0.000244081034903588,
+  "minimum_sampled_moment_log_ratio": 0.010124044566800234,
+  "maximum_sampled_log_cap_proxy": 7.761035410141815,
+  "maximum_alignment_error_over_noise": 0.9993428211448422,
+  "maximum_bad_gate_polynomial_ratio": 2.395483009183917e-7,
+  "maximum_sector_normalization_error": 2.220446049250313e-16,
+  "status": "PASS",
+  "notes": "Checks of rate arithmetic, alignment and exact sector normalization only. No full conversion simulation. Cap proxy omits fixed model constants; positive values at small scales expected."
+}
