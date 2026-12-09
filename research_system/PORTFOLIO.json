@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "dfb2319ffd83fce0a6ef904296bcbc9ad8aee06f",
+      "observed_commit": "e19e99d90c996444462cddf56b8500d9657a8187",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T43 M3 alternate joint resonance proof via current Ward identity, local rotating-frame averaging and LR commutators; T36/T38/T41/T42 lower no longer require T09 gap or high-order spectral-flow/moment transfer if new proof holds. Exact M2 upper retains gap/low-order moment dependencies. 648 physical Lanczos evaluations, 1072 defect graph solves; fixed-small-ring coherent vs mixed discrepancy preserved. ADHH 2017 prethermal averaging prior art; Ishimura-Shiba line shape prior art. Conditional S4, N2 provisional. Next hostile audit T43 and remaining upper dependencies, independent/formal and priority closure; no manuscript.",
+      "next": "T44 M3 candidate gap-free matching total observable complexity law: third-order local normal form + variational dressed defect density O(V^-8) gives second-moment convergence and low oscillator mass o(V^-2); compress all low poles together, exact M0/M1/M2 upper n_x <= (Bk+6)d. Combined T43/T41 lower now neither side requires interacting gap or spectral flow; older sharp crossover still does. 12 microscopic normal-form and 45 synthetic compression cases, 21015 samples. SW/commuting-term prethermal normal form established prior art. Conditional S4, N2 provisional. Next hostile audit T44 normal-form/variational coefficient transfer, consolidated clean proof and primary comparison; no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
