@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "checks": 23,
+  "scope": "Exact rational arithmetic for symbolic uniform inequalities and a separate small toy moment-repair calculation. Does not expand giant polynomial, evaluate its giant exceptional set, materialize its exact moments or execute the infinite construction.",
+  "parameters": {
+    "a": "1/100000000",
+    "L": "10000000000000000",
+    "D": "400000000000000000000000000000000",
+    "A": "2^(16 L)",
+    "K": "4096 A^3",
+    "truncationDegree": "100 K^2 A",
+    "baseDegree": "8 D L",
+    "floor": "1/(10^6 (K A)^2)",
+    "radius": "floor/1600"
+  },
+  "bounds": {
+    "rawL1Movement": "13/25000000",
+    "endpoint": "559/2000",
+    "suffix": "12811/16000",
+    "ell3": "91/1600",
+    "ballSquaredIncrement": "1/100000000",
+    "positivityUpper": "59/900"
+  }
+}
