@@ -75,10 +75,10 @@
       "title": "Arithmetic Limits of Physical Predictability",
       "repository": "Kajin-0/gedanken",
       "branch": "research/arithmetic-physical-predictability",
-      "observed_commit": "567c916f4cc24c95fde9d76a4fc3cfce060af950",
+      "observed_commit": "a425a0b08c027d43e2bbe07bc2358e31e0d52cf4",
       "state": "experiments/06-arithmetic-physical-predictability/CURRENT_STATE.md",
       "status": "explore",
-      "next": "A74 original five-phase Gemini review complete: MAJOR REVISION, conditional 7.5/10, both preliminary fatal flags withdrawn. R3 standalone manuscript (6565 words, exact blob 8389c88434e324a20f2c783c6f62011e1ed201b7) consolidates uniform Fourier convention, explicit Lipschitz/cutoff, simpler real-memory tangent, grid schedule, dovetailed searches and moment oracle. Phase5 raw and detailed adjudication pinned. R3 targeted review prepared, not dispatched; R2 unchanged/never reviewed. No score promotion, publication NO-GO. Next focused R3 review/repair, not rediscovery. 567c916f4cc24c95fde9d76a4fc3cfce060af950",
+      "next": "A75: owner-mediated Gemini exact R3 re-review PASS, all major objections resolved, significance 8/10 reviewer rating. Four minor corrections applied to R4 (blob 434be2e856011f60342b6e5380408be53be02ad8); raw report byte-exact, R3 unchanged. Scoped correctness/verification PASS, not formal M5 or journal acceptance. Originality/achieved significance and final rendered audit outstanding; next bounded closest-priority reduction, not duplicate mathematical review. No automatic score promotion, freeze or submission. a425a0b08c027d43e2bbe07bc2358e31e0d52cf4",
       "entrypoint": "experiments/06-arithmetic-physical-predictability/HANDOFF.md"
     },
     {
