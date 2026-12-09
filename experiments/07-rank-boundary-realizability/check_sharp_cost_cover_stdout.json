@@ -1,0 +1,11 @@
+{
+  "angular_qp_cases": 3600,
+  "residual_perturbation_cases": 14400,
+  "min_qp_objective": 0,
+  "max_negative_residual_ratio": 0.9168642648953209,
+  "hard_selection_tie_cases": 5,
+  "max_hard_selection_negative_ratio": 216506.4759522997,
+  "uncovered_midpoint_cases": 75,
+  "min_scaled_midpoint_gap": 0.000006109463260954777,
+  "status": "PASS"
+}
