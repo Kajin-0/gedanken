@@ -73,6 +73,7 @@ class GitIntegrationTests(unittest.TestCase):
         refs = self.git(self.clone,"show-ref")
         out = self.run_tool("recover.py","--campaign",self.campaign,"--max-chars",100)
         self.assertIn("latest marker",out)
+        self.assertIn("research_system/QUALIFICATION.md",out)
         self.assertNotIn("old marker",out)
         self.assertIn(self.head,out)
         dest = self.root/"view"

@@ -36,7 +36,7 @@ def main():
     portfolio = json.loads(read_at(main_sha, "research_system/PORTFOLIO.json"))
     print("Live governance:", main_sha)
     print(read_at(main_sha, "research_system/AUTONOMY.md"))
-    print("Also read pinned AGENTS.md, research_system/DIRECTOR.md and research_system/README.md; assigned role and campaign rules remain binding.")
+    print("Also read pinned AGENTS.md, research_system/DIRECTOR.md, research_system/README.md and research_system/QUALIFICATION.md (v4); assigned role, campaign rules and flagship qualification gates remain binding.")
     campaigns = portfolio["campaigns"]
     if args.campaign:
         campaigns = [c for c in campaigns if c["id"] == args.campaign]
