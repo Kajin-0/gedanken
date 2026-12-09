@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "piecewiseDensityCases": 100,
+  "spectralSamplesPerCase": 2048,
+  "abelCases": 80,
+  "freeCoefficients": 48,
+  "checks": 409830,
+  "maxDensityResidual": 6.661338147750939e-16,
+  "maxRatioBound": 0.9999999999999697,
+  "maxRegErrorRatio": 0.153037538183267,
+  "maxAbelResidual": 8.332896140736385e-10,
+  "maxFreeNormExcess": 0,
+  "freeResidual": 1.1102230246251565e-15,
+  "freePartialNormSquared": 0.9999999974542871,
+  "scope": "piecewise constant density exact log Cauchy boundary formula, sampled algebra and regularization, Simpson Abel integrals, homogeneous sine-transform midpoint coefficients; not certified quadrature or hard spectral construction"
+}
