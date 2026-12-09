@@ -108,10 +108,10 @@
       "title": "Fundamental memory limits of time-dependent density functional theory",
       "repository": "Kajin-0/gedanken",
       "branch": "research/tddft-memory-complexity",
-      "observed_commit": "0fd706bcc945a90fbed412a3bdfd1d3570274a75",
+      "observed_commit": "b622c749d120a5e470e8c79b3ca26907e9926f0d",
       "state": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md",
       "status": "explore",
-      "next": "T39 M3 enlarged-orbital counterexample: exact density/fsum and output M0/M1/M2, fixed broadband tolerance, additional degree O_V(1) via spectral embedding with O(L²) reference orbitals, memory relocated. Dense one-orbital trace route unresolved (high-energy orbital fraction O(V^-2) does not bound transition rank). T38 algebra scoped M4 proposed. 71 successful scalar deformations, 15 explicit reference cases, 3 small-ring reserve failures; tiny analytic gaps below floating resolution. Conditional S4 principal, T39 S3-S4, N2 provisional. Next hostile/independent proof and priority closure; dense one-orbital only with new leverage. No manuscript.",
+      "next": "T40 M3 finite-range enlarged reference counterexample: O_(V,eps,gamma)(L) orbitals, zero additional proper degree incl pi, exact density/number/M0/M1/M2 via fixed-V momentum equicontinuity, positive de-taper reserve and soft covariance repair. Range/orbitals per site may grow with V; dense one-orbital open. 4/5 synthetic patch tests positive, 1 reserve failure; smaller-mix W40 sampled 3.47% error, not uniform certificate. T39 scoped M4 proposed. Conditional S4, N2 provisional. Next hostile audit B-E and independent/primary closure; only genuine uniform-in-V/dense-one-orbital/total-resource leverage, no manuscript.",
       "entrypoint": "experiments/09-tddft-memory-complexity/CURRENT_STATE.md"
     },
     {
