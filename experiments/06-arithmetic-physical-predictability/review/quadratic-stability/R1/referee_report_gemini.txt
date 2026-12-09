@@ -1,0 +1,131 @@
+## 1. Overall Verdict
+
+**PASS** *(minor editorial clarifications only; no fatal or material mathematical defects).*
+
+Independent reconstruction of every derivation in revision R1 confirms Proposition 1, the quadratic-budget saturation theorem (Section 2), and the uniform continuum obstruction (Section 4), including all signs, constants, quantifiers, and limit orders. In particular, the negative construction genuinely separates the **optimized** recovery values $C_p$ across all finite durations, all finite receiver dimensions, and all admissible local Hermitian controls—not merely fixed control protocols.
+
+---
+
+## 2. Objections (Fatal, Material, and Editorial)
+
+### Fatal Objections
+
+None.
+
+### Material Objections
+
+None.
+
+### Editorial and Precision Clarifications
+
+* **Section 1 (Claim and scope, Proposition 1):** State explicitly in Proposition 1 that compared plants share the same loss rate $\gamma$ (in addition to port dimension $d$ and resource parameters $\kappa, B, p$), and note that $C_p(J,x)$ suppresses its dependence on $A, \gamma, \kappa, B$.
+* **Section 1 (Riesz–Thorin for $\mathbb{C}^d$-valued $L^p$):** Add one clause noting that Riesz–Thorin interpolation holds with constant $1$ on Hilbert-space-valued $L^p(\mathbb{R}; \mathbb{C}^d)$ (complex interpolation / vector-valued Riesz–Thorin), so the $d > 1$ step is completely explicit.
+* **Section 3 (Overloading of $v$ vs. $\Vert{}v\Vert{}$):** The symbol $v$ denotes both the constant scalar value (as in $v^2 = h(1-\varepsilon^2)/I_\mu$ and Section 4's $v^2\int_{-W}^W \vert{}\mathcal{F}Z_0 - \mathcal{F}Z\vert{}^2\,dE$) and the constant function in $L^2(\mu)$ (whose squared norm is $\Vert{}v\Vert{}^2 = v^2\mu(\mathbb{R})$). While mathematically consistent—because $\mu_{\text{ref}}(\mathbb{R}) = 1$ gives $\Vert{}v_{\text{ref}}\Vert{}^2 = v_{\text{ref}}^2$, whereas $\mu_{\text{cont}}(\mathbb{R}) = 2W \neq 1$ only uses $\Vert{}v_{\text{cont}}\Vert{}$ in the $\delta$ and $\Vert{}J_\varepsilon\Vert{}$ bounds—writing $v = v_0 \mathbf{1}$ with scalar $v_0 > 0$ eliminates any risk of a reader misreading $\Vert{}v\Vert{}^2 = v^2$ on $[-W, W]$.
+* **Section 3 (Variation-of-constants peak bound and Arendt–Batty):**
+* For $\vert{}z(t)\vert{} \le \varepsilon\max(1, \Vert{}v\Vert{}/h)$, noting the one-line step $e^{-\Phi(t)} \le e^{-ht}$ and $\int_0^t e^{-(\Phi(t)-\Phi(s))}\,ds \le (1 - e^{-ht})/h$ (with $\Phi'(s) = h + cm(s) \ge h$) makes the convex-combination bound immediate.
+* For Arendt–Batty on reflexive spaces, noting explicitly that $\sigma_p(G^*)\cap i\mathbb{R} = \emptyset$ holds identically (both by mean ergodicity on reflexive spaces and directly from $G^* = iJ - hP$) closes any hesitation over the dual-spectrum hypothesis.
+
+
+* **Section 4 (Choice of $W$ for peak-only and $p > 2$):** Paragraph 2 selects $W$ via $f > 1/(1+b)$ where $b = B/\gamma$, which is undefined in the peak-only case. Explicitly add "Fix any $W > 0$ (e.g., $W = h$)" at the start of the $p > 2$ / peak-only paragraph.
+* **Section 4 (Exact monotonicity check in the numerical example):** For $h = 1, \gamma = B = 2, W = 10$, adding the one-line justification that the minimizer $\ell_0 = \frac{a}{1+a}\sqrt{f} < \frac{\sqrt{f}}{1+f} \le \frac{1}{2} < 0.68$ makes the claimed monotonicity of the loss-plus-residual lower bound on $\ell \ge 0.68$ self-contained.
+
+
+
+---
+
+## 3. Verified and Unverified Proof Obligations
+
+### Verified Proof Obligations
+
+| Section | Obligation | Independent Verification Result |
+| --- | --- | --- |
+| **Sec. 1** | Controlled contractivity and passive $L^2$ bounds $\Vert{}q_j\Vert{}_2^2 \le 1/\gamma$, $\Vert{}r_j\Vert{}_{L^2(op)}^2 \le d/\gamma$ | Verified. |
+| **Sec. 1** | Trial-state comparison $(\widetilde X_2, M_1)$, forcing $+iK(e,0)$, and adjoint pairing with $\Vert{}f(t)\Vert{} \le k(t)$, $\Vert{}u_1(t)\Vert{} \le k(t)$ | Verified; exact across distinct plant Hilbert spaces and arbitrary finite $m, T$. |
+| **Sec. 1** | Passivity identity $\operatorname{Re}\langle b, R_j(s)b\rangle = (\operatorname{Re}s)\Vert{}w\Vert{}^2 + h\Vert{}R_j(s)b\Vert{}^2$, $\Vert{}I - 2hR_j(s)\Vert{}_{op} \le 1$, $\Vert{}R_2 - R_1\Vert{}_{op} \le 1/h$, and $L^2 \to L^2$ multiplier norm $\le 2/\gamma$ | Verified; exponential regularization + Plancherel + a.e. subsequence preserves the operator-norm bound. |
+| **Sec. 1** | Young ($L^{4/3}\to L^4$ norm $\le \delta$), vector-valued Riesz–Thorin ($L^p \to L^{p'}$ norm $\le \delta^\alpha(2/\gamma)^{1-\alpha}$, $\alpha = 4/p - 2$), $p \le 4/3$ norm bound $\Vert{}k\Vert{}_{4/3}^2 \le B^{3/2}\kappa^{2-3p/2}$, and exact value inequality | Verified; all constants, exponents, and physical dimensions match exactly. Exact-data identifiability ($e=0 \implies M_2(T)=M_1(T)$) also verified. |
+| **Sec. 2** | Quadratic upper bound $C_2 \le s\sqrt{B/(B+\gamma)}$ for arbitrary finite receiver dimension and local Hermitian $K$ | Verified; radial derivative satisfies $\Vert{}M\Vert{}' \le k\Vert{}z\Vert{}$ a.e. (including on $\{\Vert{}M\Vert{}=0\}$). |
+| **Sec. 2** | Prescribed nonlinear ODE $X'=(-iJ-(h+cm)P)X$, $m'=c\Vert{}A^*X\Vert{}^2$, invariant $\Vert{}X\Vert{}^2 + m^2 + (\gamma/c)m = s^2$, global existence, linear exchange realization $K = \left(\begin{smallmatrix}0&ib\\-ib^*&0\end{smallmatrix}\right)$, cost $cm \le B$, peak $\le cs$ | Verified; all signs match under conjugate-linear first slot, and uniqueness identifies the open-loop linear trajectory with $(X, m)$. |
+| **Sec. 2** | Strong-stability convergence $X(t) \to 0$ via $\Vert{}X(t)-D(t-S)X(S)\Vert{}^2 \le \gamma^{-1}\int_S^t \Vert{}u\Vert{}^2$ and $t\to\infty$ then $S\to\infty$ | Verified; exact by completing the square in $\frac{d}{dt}\Vert{}Y\Vert{}^2$, yielding $C_2 = s\sqrt{B/(B+\gamma)}$ whenever the pulse fits $\kappa$. |
+| **Sec. 3** | Block Friedrichs operator $J_\varepsilon$, unit norm $\Vert{}x_\varepsilon\Vert{} = 1$, exact eigenstate $(-iJ_\varepsilon - hP)x_\varepsilon = -h\varepsilon^2 x_\varepsilon$, identical $q_\varepsilon(t) = \varepsilon e^{-h\varepsilon^2 t}$ ($\eta = 0$), and $\gamma\Vert{}q_\varepsilon\Vert{}_2^2 = 1$ | Verified for both symmetric measures regardless of total mass $\mu(\mathbb{R})$. |
+| **Sec. 3** | Cyclicity of $a$ for $J_\varepsilon$, real Gram–Schmidt realization as scalar real half-line Jacobi chains with strictly positive bonds ($J_{00} = J_{nn} = 0$, $J_{01} = \varepsilon\Vert{}v\Vert{} > 0$, $J_{n,n+1} = \varepsilon^2 b_{n-1}(\mu) > 0$), and $\Vert{}J_\varepsilon\Vert{} \le \varepsilon\Vert{}v\Vert{} + \varepsilon^2\Vert{}H\Vert{} \to 0$ | Verified. |
+| **Sec. 3** | Schur complement $R(h) = (2h + \varepsilon^2 L)^{-1}$, $L \in [0, \Vert{}v\Vert{}^2/h]$, and $\Vert{}r - e^{-ht}\Vert{}_2^2 \le \varepsilon^2\Vert{}v\Vert{}^2/(2h^3)$, giving $\delta = O(\varepsilon)$ | Verified; signs and constants exact. |
+| **Sec. 3** | Compactness of $G = -iJ_{\varepsilon,\text{ref}} - hP$, absence of $i\mathbb{R}$ eigenvalues (including $0$), Arendt–Batty strong stability, and pulse peak bound $\vert{}z(t)\vert{} \le \sqrt{2}\varepsilon$ via $I_{\mu_{\text{ref}}} \ge 1/(2h)$ | Verified; guarantees arbitrary fixed $\kappa > 0$ fits for small $\varepsilon$. |
+| **Sec. 4** | Uncontrolled bulk equation, rescaled Fourier identity $\Vert{}X_{\text{tail}}(T)\Vert{}^2 = v^2\int_{-W}^W \vert{}\mathcal{F}Z_0 - \mathcal{F}Z\vert{}^2\,dE$, Plancherel, and universal residual-energy inequality $m^2 + \ell^2 + \frac{1-\varepsilon^2}{f}(\sqrt{f}-\ell)_+^2 \le 1$ | Verified; holds for all finite $T$, all finite receiver dimensions, and all local Hermitian controls (including detunings). |
+| **Sec. 4** | Uniform $p = 2$ gap via compactness of feasible set excluding $(m_*, \ell_*)$; $p > 2$ and peak-only gap ($C_p(\text{ref}) \to 1$ via arbitrary fixed $Q$, continuum $m^2 \le 1 - af/(1+a)$ uniformly $< 1$ for $\varepsilon \le 1/4$); valid quantifier/limit order | Verified; $W$ (and $Q$ for $p > 2$) are fixed before $\varepsilon \downarrow 0$, with no circularity. |
+| **Sec. 4** | Explicit numerical witness ($h=1, \gamma=B=2, W=10$): $f > 0.93$, $\sqrt{f} > 0.964$, $2(0.68)^2 + \frac{15}{16}(0.964-0.68)^2 = 1 + 83/200000$, gap $\ge 0.0376$ | Verified to the last digit ($1.000415$).
+
+ |
+
+### Unverified Obligations (Literature Access Disclosure)
+
+* **External bibliographic verification:** This review was conducted without live database search or direct PDF access to external papers. All mathematical arguments in R1 were verified from first principles, but exact theorem/equation locators in the cited references (Arendt–Batty 1988, Gorshkov et al. 2007 Eqs. (9)–(14), Guţă–Yamamoto 2016 Theorem 3.1, Redmann 2021 Corollary 4.3, Redmann–Pontes Duff Theorem 4.5) and any 2024–2026 preprints outside static training knowledge could not be checked against original PDFs.
+
+
+* **Computability remark in Section 3:** The parenthetical aside that moments and vector coordinates are computable by convergent quadrature/atomic sums was not formally audited, as it is explicitly unused by Proposition 1.
+
+
+
+---
+
+## 4. Originality Assessment
+
+**Originality verdict: Genuine, unsubsumed contribution** (no priority collision found among accessible primary literature; Section 5's prior-art scoping is accurate and restrained).
+
+### Closest Competing Primary Literature and Attempted Reductions
+
+1. **Bilinear Generalized $\mathcal{H}_2$ and Model-Order Reduction (Redmann, *SIAM J. Control Optim.* 59, 2021; Redmann & Pontes Duff, *Int. J. Control*, arXiv:2107.04269; Benner & Breiten, *SIMAX* 33, 2012):**
+* *What they prove:* Output error bounds for bilinear control systems (including nonzero initial states) in terms of bilinear Gramians / generalized $\mathcal{H}_2$ norms encoding the full Volterra kernel hierarchy, typically for $L^2$-bounded controls.
+* *Attempted reduction:* Fails to subsume either half of Proposition 1. The positive bound in R1 uses *only* the linear passive impulse and initial-state responses $(r, q)$ (bypassing bilinear Gramians via the local port-feedback trial state $(\widetilde X_2, M_1)$ and passivity interpolation), and the negative result proves that for $p \ge 2$ the linear $\mathcal{H}_2$ data $(r, q)$ are provably insufficient for uniform continuity of $C_p$.
+
+
+
+
+2. **Input–Output Passivity and Gap-Metric Robust Control (Desoer & Vidyasagar, *Feedback Systems*, 1975; Georgiou & Smith, *IEEE TAC* 35, 1990; Vinnicombe, *Uncertainty and Feedback*, 2001; Staffans, *Well-Posed Linear Systems*, 2005):**
+* *What they prove:* Because the plant–receiver loop is a passive LTI plant $z = q + r * u$ coupled to a lossless time-varying local feedback controller $K(t)$, standard input–output theory identifies the $\mathcal{H}_\infty$ (or graph/gap) metric $\sup_\omega \Vert{}R_2(i\omega) - R_1(i\omega)\Vert{}_{op}$—not the $\mathcal{H}_2$ impulse-response norm $\delta = \Vert{}r_2 - r_1\Vert{}_{L^2}$—as the natural topology for closed-loop continuity against arbitrary passive controllers.
+* *Attempted reduction:* Explains the conceptual mechanism behind R1 (a $p \ge 2$ budget permits narrow-band pulses of amplitude $O(\varepsilon)$ and duration $O(\varepsilon^{-2})$ that probe an $O(1)$ $\mathcal{H}_\infty$ discrepancy despite $\delta = O(\varepsilon)$, whereas $p < 2$ penalizes such pulses by $\varepsilon^{p-2} \to \infty$), but does **not** subsume Proposition 1. Classical robust-control theory does not derive the subquadratic $L^p$-budgeted interpolation bound ($1 \le p < 2$) nor prove an exact separation of *optimized* capture values on Jacobi chains at $p = 2$.
+
+
+
+
+3. **Quantum Memory Storage and Passive Linear Quantum System Identification (Gorshkov et al., *Phys. Rev. A* 76, 033804, 2007; Guţă & Yamamoto, *IEEE TAC* 61, 2016; Yamamoto & James, *New J. Phys.* 16, 2014):**
+* *What they prove:* Gorshkov et al. derive the cooperativity efficiency $C/(1+C)$ for atomic-ensemble optical memories (a static branching ratio independent of pulse fluence); Guţă–Yamamoto establish exact transfer-function identifiability of minimal passive linear quantum systems up to unitary equivalence; Yamamoto–James characterize zero-dynamics subspaces for perfect storage.
+* *Attempted reduction:* None subsumes Section 2's infinite-dimensional fluence-budget saturation theorem $C_2 = s\sqrt{B/(B+\gamma)}$ under strong stability (which holds across arbitrary strongly stable Hamiltonians, not just a single damped cavity), nor Section 3–4's uniform continuum obstruction separating optimized values at $\eta = 0, \delta \to 0$.
+
+
+
+
+4. **Finite-Dimensional Dissipative Bilinear Optimal Control (Boscain et al., *J. Math. Phys.* 43, 2002; Sugny, Kontz & Jauslin, *Phys. Rev. A* 76, 2007) and Dissipative Semigroup Stability (Arendt & Batty, *Trans. AMS* 306, 1988):**
+* *What they prove:* Minimum-energy/time optimal transfer on damped 2- and 3-level systems via Pontryagin's maximum principle, and Tauberian strong stability of contraction semigroups.
+* *Attempted reduction:* While the upper bound $m^2 \le s^2 B/(B+\gamma)$ reduces to a two-line Cauchy–Schwarz inequality analogous to damped 2-level fluence bounds, achieving exact saturation on arbitrary strongly stable infinite-dimensional chains via the global nonlinear precomputed ODE—and proving that complete passive absorption of $x$ alone fails to saturate $C_2$ on a continuum chain—is not contained in these works.
+
+
+
+
+
+### Distinction Between Machinery and Original Contribution
+
+* **Standard machinery:** Passivity bounded-real inequality, Young + Riesz–Thorin interpolation, Arendt–Batty strong stability, block Friedrichs/Fano–Anderson coupling, and Plancherel's theorem.
+
+
+* **Original contribution:** (i) The exact $p = 2$ stability threshold classifying uniform continuity of the optimized recovery value $C_p$ in passive $L^2$ data $(r, q)$ across all finite receiver dimensions and horizons; (ii) the infinite-dimensional quadratic-budget saturation theorem under strong stability (Section 2); and (iii) the moving-pair Friedrichs construction combining identical initial passive responses ($\eta = 0$), vanishing $\delta = O(\varepsilon)$, atomic-chain saturation, and the control-independent Plancherel continuum residual-energy bound (Sections 3–4).
+
+
+
+---
+
+## 5. Scientific Significance Rating
+
+**6 / 10** *(strict scale).*
+
+* **Justification for strength (above incremental 5/10):** The classification is mathematically sharp (exact critical exponent $p = 2$ with matching positive and negative regimes), conceptually illuminating (pinpointing the exact $L^p$ frequency-concentration barrier between $\mathcal{H}_2$ and $\mathcal{H}_\infty$ passive-system conditioning), and proved with unusual elegance and economy—especially the infinite-dimensional saturation ODE in Section 2 and the control-independent Plancherel residual-energy inequality in Section 4.
+
+
+* **Justification for strict cap (below 7+/10):** The positive bound (Section 1) is an elementary assembly of passivity, Young's inequality, and Riesz–Thorin interpolation (with no claim of sharp Hölder exponent); the physical model is restricted to the single-excitation sector with an ideal noiseless receiver and full local Hermitian controls; and the negative construction uses degenerating moving pairs whose Hamiltonian norm and bond strengths vanish as $\varepsilon \downarrow 0$ with weakly null $q_\varepsilon \rightharpoonup 0$, rather than fixed-bandwidth chains or pointwise discontinuity. Overall, this is a crisp, high-craft specialized note rather than a broad general theory.
+
+
+
+---
+
+## 6. Publication Recommendation
+
+**Accept for publication as a concise research paper or mathematical note** after incorporating the minor editorial clarifications in Section 2 and adding a brief paragraph in Section 5 linking the $p = 2$ threshold to classical $\mathcal{H}_2$-vs.-$\mathcal{H}_\infty$ passivity / robust-control sensitivity (e.g., Desoer–Vidyasagar, Vinnicombe, or Staffans). Suitable target venues include *Journal of Mathematical Physics*, *Letters in Mathematical Physics*, *IEEE Control Systems Letters*, *Systems & Control Letters*, or *SIAM Journal on Control and Optimization* (as a short paper/note).
