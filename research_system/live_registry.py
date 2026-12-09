@@ -1,6 +1,7 @@
 """Compile a disposable pinned portfolio graph; never promote scientific claims."""
 import argparse
 import json
+from collections import Counter
 from pathlib import Path
 
 
@@ -13,9 +14,12 @@ def collect(main, read, head, paths, compile_graph):
                 "campaigns": [], "errors": []}
     heads = {"main": main}
     fragments = []
+    base_by_campaign = Counter(n["campaign"] for n in inputs["GRAPH.json"]["claims"])
     for campaign in inputs["PORTFOLIO.json"]["campaigns"]:
         row = {"campaign": campaign["id"], "branch": campaign["branch"],
-               "indexed_status": campaign["status"], "fragments": []}
+               "indexed_status": campaign["status"], "fragments": [],
+               "observed_commit": campaign["observed_commit"],
+               "base_indexed_claims": base_by_campaign[campaign["id"]]}
         manifest["campaigns"].append(row)
         try:
             if campaign["repository"] != "Kajin-0/gedanken":
@@ -49,6 +53,24 @@ def collect(main, read, head, paths, compile_graph):
             manifest["errors"].append(f"strict compilation: {exc}")
     manifest["base_claims"] = len(inputs["GRAPH.json"]["claims"])
     manifest["compiled_claims"] = None if graph is None else len(graph["claims"])
+    compiled_by_campaign = (Counter(n["campaign"] for n in graph["claims"])
+                            if graph is not None else None)
+    for row in manifest["campaigns"]:
+        row["fragment_files"] = len(row["fragments"]) if row["coverage"] != "failed" else None
+        row["compiled_indexed_claims"] = (compiled_by_campaign[row["campaign"]]
+                                           if compiled_by_campaign is not None else None)
+        row["new_indexed_claims"] = (row["compiled_indexed_claims"] - row["base_indexed_claims"]
+                                    if row["compiled_indexed_claims"] is not None else None)
+    rows = manifest["campaigns"]
+    manifest["coverage_summary"] = dict(
+        indexed_campaigns=len(rows),
+        campaigns_with_fragments=sum(r["coverage"] == "fragments_found" for r in rows),
+        campaigns_without_fragments=sum(r["coverage"] == "no_fragments_found_not_zero_claims" for r in rows),
+        campaigns_failed=sum(r["coverage"] == "failed" for r in rows),
+        head_matches=sum(r.get("matches_index_observation") is True for r in rows),
+        head_differs=sum(r.get("matches_index_observation") is False for r in rows),
+        head_unknown=sum("matches_index_observation" not in r for r in rows),
+        scope="Head difference is not scientific staleness; indexed counts are not a complete scientific census.")
     return manifest, graph, inputs
 
 

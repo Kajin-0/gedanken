@@ -47,13 +47,29 @@ def select_view(campaign, content, limit):
             if h:
                 headings.append((i, len(h.group(1))))
     matches = [(i, level) for i, level in headings if re.match(pattern, lines[i])]
-    if not matches or (direction == "first" and matches[0] != headings[0]):
-        return "", 0, 0, "missing_checkpoint"
-    start, level = matches[0 if direction == "first" else -1]
-    end = next((i for i, d in headings if i > start and d <= level), len(lines))
+    disposition = "section"
+    supplement = r"^# Current supplement — A\d+\b"
+    if (campaign == "arithmetic-predictability" and headings
+            and re.match(supplement, lines[headings[0][0]])):
+        # A current supplement is meaningful only with its underlying live handoff.
+        # Include the contiguous prefix, never skip an unknown top-level section.
+        top = [(i, level) for i, level in headings if level == 1]
+        base = next(((i, level) for i, level in top
+                     if not re.match(supplement, lines[i])), None)
+        if base is None or not re.match(pattern, lines[base[0]]):
+            return "", 0, 0, "missing_checkpoint"
+        start, level = top[0]
+        checkpoint_start = base[0]
+        disposition = "supplement_and_checkpoint"
+    else:
+        if not matches or (direction == "first" and matches[0] != headings[0]):
+            return "", 0, 0, "missing_checkpoint"
+        start, level = matches[0 if direction == "first" else -1]
+        checkpoint_start = start
+    end = next((i for i, d in headings if i > checkpoint_start and d <= level), len(lines))
     # Some prepend-style handoffs have an explicit previous-handoff marker.
     if direction == "first":
-        end = next((i for i, _ in headings if start < i < end
+        end = next((i for i, _ in headings if checkpoint_start < i < end
                     and lines[i].strip().lower() == "## previous handoff"), end)
     if direction == "last" and end != len(lines):
         return "", start + 1, end, "unrecognized_trailing_section"
@@ -62,7 +78,7 @@ def select_view(campaign, content, limit):
         return "", start + 1, end, "checkpoint_oversize"
     if fence is not None and end == len(lines):
         return "", start + 1, end, "unclosed_fence"
-    return view, start + 1, end, "section"
+    return view, start + 1, end, disposition
 
 
 if __name__ == "__main__":
@@ -73,6 +89,28 @@ if __name__ == "__main__":
             s = "# Live handoff A51\nnew\n# Live handoff A50\nold\n"
             self.assertEqual(select_view("arithmetic-predictability", s, 100),
                              ("# Live handoff A51\nnew\n", 1, 2, "section"))
+
+        def test_current_supplement(self):
+            current = "# Current supplement — A72 (2026-12-09 EST)\npriority\n\n# Live handoff — A71 physical qualification\nproof pointer\n\n"
+            old = "# Live handoff — A70\n" + "old\n" * 30000
+            self.assertEqual(select_view("arithmetic-predictability", current + old, 12000),
+                             (current, 1, 6, "supplement_and_checkpoint"))
+
+        def test_multiple_current_supplements(self):
+            current = "# Current supplement — A73\nnew\n# Current supplement — A72\nprior\n# Live handoff — A71\nbase\n"
+            self.assertEqual(select_view("arithmetic-predictability", current, 200)[0], current)
+
+        def test_supplement_unknown_base_fails_closed(self):
+            s = "# Current supplement — A72\nnew\n# Unknown format\nunknown\n# Live handoff — A71\nold\n"
+            self.assertEqual(select_view("arithmetic-predictability", s, 12000)[3], "missing_checkpoint")
+
+        def test_supplement_oversize_fails_closed(self):
+            s = "# Current supplement — A72\nnew\n# Live handoff — A71\n" + "x" * 12000
+            self.assertEqual(select_view("arithmetic-predictability", s, 12000)[3], "checkpoint_oversize")
+
+        def test_supplement_without_base_fails_closed(self):
+            s = "# Current supplement — A72\nnew\n"
+            self.assertEqual(select_view("arithmetic-predictability", s, 12000)[3], "missing_checkpoint")
 
         def test_append(self):
             s = "# T28\nold\n# T29\n## proof\nnew\n"
