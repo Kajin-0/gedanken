@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checks": 21056,
+  "resourceCases": 96,
+  "digitMasks": 1024,
+  "maxCoefficientPowerEnclosureWidth": 3.552713678800501e-15,
+  "scope": "exact integer enclosures for finite rational coefficient power sums and digit decoding; not spectral search, infinite-chain simulation, or independent proof"
+}
