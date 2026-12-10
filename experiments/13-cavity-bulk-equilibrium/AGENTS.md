@@ -1,0 +1,2 @@
+# Local campaign constraints
+Follow live main governance and S5–S6-first problem mining. Parent ambition conditional, no achieved claim. No new expenditure, manuscript or external submission until qualification. Distinguish exact pure-gradient Peierls model from full Pauli–Fierz/QEDFT material physics and physically normalized continuum modes. Do not infer topology, phase identity or published error from equality of free-energy density. Preserve other campaigns and existing publication freezes.
