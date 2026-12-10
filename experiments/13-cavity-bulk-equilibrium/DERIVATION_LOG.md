@@ -5,3 +5,6 @@
 
 
 2026-12-09 — CBE-03: exact five-level matching of energy and dipole spectra, all-temperature bare uniform linear optical correlations and current contact response; inequivalent cycle signs give fourth-order cavity energy difference -160381/1689534. Exact unitary transformed Hamiltonian with self-polarization, perturbation recursion, extensive independent-mode configuration bias witness with opposite phase shifts. Actual local 32-level numerical check five couplings exit 0; output stored. Search excerpts only, no primary proof clearance. M3/N1 S2–S3 conditional, achieved unknown. No continuum Maxwell realization, finite-q matching or independent audit. Reassess before further routine extensions. CBE01/02 preserved, no spend/manuscript.
+
+
+2026-12-09 — CBE-04: reviewed live A96 and A101 plus handoff; arbitrary-order dipole hierarchy already present, no other campaign edits. Derived single-particle spatial inverse identity, many-body local response counterexample via hypercube excitation distance and exact quantized cavity perturbation/Feynman-Hellmann positive coefficient. d=2 coefficient 1/15, local deterministic 6 diagonalizations and rational check archived. Web search excerpts only, no priority clearance. M3/N1 S2–S3 conditional. Park routine CBE variants; no continuum/shared Maxwell phase closure. No spending or manuscript.
