@@ -1,0 +1,9 @@
+2026-12-09 local deterministic container execution: exit status 0.
+Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0.
+Command: python with stdin equal to CBE02_check.py excluding the descriptive first comment.
+Columns L, direct quadrature D_L, asymptotic D_L, ratio.
+  5 4.446055654252e-05 4.386490844929e-05 1.01357915
+ 10 2.744203852500e-06 2.741556778080e-06 1.00096554
+ 20 1.713582307508e-07 1.713472986300e-07 1.00006380
+ 40 1.070924957741e-08 1.070920616438e-08 1.00000405
+ 80 6.693255567847e-10 6.693253852735e-10 1.00000026
