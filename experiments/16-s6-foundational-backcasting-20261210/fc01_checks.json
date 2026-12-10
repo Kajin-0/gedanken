@@ -1,0 +1,109 @@
+{
+  "status": "PASS: finite deterministic checks; universal claims are analytic",
+  "numpy": "2.4.2",
+  "script_sha256": "e666ddeac28d78ef3527e9559c4161f10b235cf3d93553a1545fa9ed0b756e10",
+  "units": "hbar=1; oscillator and data gaps=1",
+  "halfplane_vertices": 8241,
+  "four_step_max_weight_ratios": [
+    "2",
+    "8",
+    "4",
+    "1"
+  ],
+  "finite_cylinder_vertices": 1080,
+  "finite_strip_reports": [
+    {
+      "height": 1,
+      "local_dimension": 16,
+      "top_bit_gap": 2,
+      "microprefix_max_weight_ratio": "4",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 2,
+      "local_dimension": 64,
+      "top_bit_gap": 16,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 3,
+      "local_dimension": 256,
+      "top_bit_gap": 32,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 4,
+      "local_dimension": 1024,
+      "top_bit_gap": 256,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 5,
+      "local_dimension": 4096,
+      "top_bit_gap": 512,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 6,
+      "local_dimension": 16384,
+      "top_bit_gap": 4096,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 7,
+      "local_dimension": 65536,
+      "top_bit_gap": 8192,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 8,
+      "local_dimension": 262144,
+      "top_bit_gap": 65536,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 9,
+      "local_dimension": 1048576,
+      "top_bit_gap": 131072,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 10,
+      "local_dimension": 4194304,
+      "top_bit_gap": 1048576,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 11,
+      "local_dimension": 16777216,
+      "top_bit_gap": 2097152,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    },
+    {
+      "height": 12,
+      "local_dimension": 67108864,
+      "top_bit_gap": 16777216,
+      "microprefix_max_weight_ratio": "8",
+      "qubit_flow_bottom_plus_top": 0
+    }
+  ],
+  "enumerated_local_two_cycles": 5208,
+  "maximum_local_gate_energy_ratio": "4",
+  "continuous_two_cycle_grid_max_gain": 4.0,
+  "two_cycle_unitarity_residual": 3.1646195818235833e-16,
+  "pure_error_formula_max_residual": 2.7755575615628914e-17,
+  "random_coherent_error_checks": 1000,
+  "maximum_random_distance_over_bound": 0.9998866011531898,
+  "seed": 20261210,
+  "limits": "No proof assistant, independent review, implementation bandwidth, physical experiment, or universal inference from finite strips. The remote top counterflow is explicitly retained."
+}

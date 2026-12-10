@@ -1,0 +1,107 @@
+{
+  "status": "PASS: exact finite group operations and rational channel checks",
+  "script_sha256": "9d7708737f502cd689ff792f4446d89f9a8e2beefa9a282c3ec4f2acb079547e",
+  "units": "H=word length squared, fixed energy unit",
+  "words_through_length10": 3070,
+  "shell_counts": {
+    "0": 1,
+    "1": 3,
+    "2": 6,
+    "3": 12,
+    "4": 24,
+    "5": 48,
+    "6": 96,
+    "7": 192,
+    "8": 384,
+    "9": 768,
+    "10": 1536
+  },
+  "left_right_exact_commutation_checks": 27630,
+  "length_and_sqrt_energy_transfer_checks": 18420,
+  "rational_radial_steps_checked": 60,
+  "full_group_vs_radial_steps_checked": 6,
+  "heating": [
+    {
+      "steps": 1,
+      "mean_distance": 0.5,
+      "mean_energy": 0.5,
+      "analytic_energy_lower": 0.027777777777777776,
+      "analytic_energy_upper": 1
+    },
+    {
+      "steps": 2,
+      "mean_distance": 0.8333333333333334,
+      "mean_energy": 1.1666666666666667,
+      "analytic_energy_lower": 0.1111111111111111,
+      "analytic_energy_upper": 4
+    },
+    {
+      "steps": 5,
+      "mean_distance": 1.5941358024691359,
+      "mean_energy": 3.7685185185185186,
+      "analytic_energy_lower": 0.6944444444444444,
+      "analytic_energy_upper": 25
+    },
+    {
+      "steps": 10,
+      "mean_distance": 2.633938352575827,
+      "mean_energy": 9.638540793451202,
+      "analytic_energy_lower": 2.7777777777777777,
+      "analytic_energy_upper": 100
+    },
+    {
+      "steps": 20,
+      "mean_distance": 4.482067807026867,
+      "mean_energy": 26.236801631774306,
+      "analytic_energy_lower": 11.11111111111111,
+      "analytic_energy_upper": 400
+    },
+    {
+      "steps": 40,
+      "mean_distance": 7.937520228179879,
+      "mean_energy": 77.14572992075693,
+      "analytic_energy_lower": 44.44444444444444,
+      "analytic_energy_upper": 1600
+    },
+    {
+      "steps": 60,
+      "mean_distance": 11.308662006882365,
+      "mean_energy": 150.75924267709553,
+      "analytic_energy_lower": 100.0,
+      "analytic_energy_upper": 3600
+    }
+  ],
+  "partition_diagnostics": [
+    {
+      "beta": 0.02,
+      "partial_Z": 7625.561910990437,
+      "cutoff": 256,
+      "log_analytic_geometric_tail_bound_float_evaluation": -1142.435642219533
+    },
+    {
+      "beta": 0.05,
+      "partial_Z": 129.66183309168207,
+      "cutoff": 256,
+      "log_analytic_geometric_tail_bound_float_evaluation": -3123.905709487973
+    },
+    {
+      "beta": 0.1,
+      "partial_Z": 26.415726801683572,
+      "cutoff": 256,
+      "log_analytic_geometric_tail_bound_float_evaluation": -6426.355709487986
+    },
+    {
+      "beta": 0.5,
+      "partial_Z": 3.773143085917616,
+      "cutoff": 256,
+      "log_analytic_geometric_tail_bound_float_evaluation": -32845.955709487986
+    },
+    {
+      "beta": 1.0,
+      "partial_Z": 2.2150157760066094,
+      "cutoff": 256,
+      "log_analytic_geometric_tail_bound_float_evaluation": -65870.45570948799
+    }
+  ],
+  "limits": "Does not verify von Neumann factor classification, universal filtration theorem, MIP*=RE, or local-affiliation factor theorem. No finite table in this model claimed outside tensor-correlation closure. Floating partition evaluations are not interval certificates."
+}

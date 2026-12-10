@@ -1,0 +1,47 @@
+{
+  "request_id": "FC01-R1-proof-and-priority",
+  "revision": "R1",
+  "prepared_utc": "2026-12-10T15:12:22.344265+00:00",
+  "dispatch_status": "prepared_only_not_dispatched",
+  "relay": "manual owner relay only; Gemini has no allowance",
+  "review_mode": "standalone adversarial proof and closest-prior-art review",
+  "artifacts": [
+    {
+      "path": "FC01_OSCILLATOR_WORKSPACE.md",
+      "role": "standalone proof",
+      "sha256": "c0d9163afcd6dd02400b2b993f8b285c20c2cd1bdc5f275594e94eee767b1efb",
+      "bytes": 14727
+    },
+    {
+      "path": "FC01_REVIEW_PROMPT_R1.txt",
+      "role": "copy-ready bounded review task",
+      "sha256": "dd504f582a7dd1bef295699e32a99eb36bc2398b7397583ef43b67467a0b1438",
+      "bytes": 4083
+    }
+  ],
+  "dependencies": {
+    "live_main": "94ecf3fd499d98b8e5ccd9c56b309ae46e01ee64",
+    "primary_sources": "SOURCES.md with versions, locators, actual access and download hashes",
+    "standard_imports": "GNVW trace flow; chiral SWAP permutation; infinite-factor stabilization as prior art; basic quadratic form and trace-distance inequalities"
+  },
+  "obligations": [
+    "infinite tensor-product and local algebra domains",
+    "exact eight-microlayer permutation and oscillator return",
+    "bounded local generators and uniform energy form estimates",
+    "finite-cutoff counterflow, arbitrary-reference upper and coherent lower bounds",
+    "conservation-throughout sector and Hamiltonian trace-flow obstruction",
+    "full closest-proof originality comparison for the limited fixed-spectrum combination"
+  ],
+  "known_gaps": [
+    "no independent correctness audit",
+    "no exhaustive priority clearance",
+    "no bounded bandwidth, finite control complexity or hardware realization",
+    "no general bosonic classification"
+  ],
+  "author_model": "gpt-6.1-sol xhigh, actual session turn_context",
+  "author_prior_exposure": "full authored derivation, finite checks and listed sources; no independent reconstruction claimed",
+  "external_reviewer": null,
+  "external_report": null,
+  "permitted_tools": "Only review-session owner authorized resources. No new spending, workers, author contact, submission or dispatch from this session.",
+  "stop_condition": "One bounded report with verdict, exact defects, checked/unchecked obligations, source access and smallest defensible claim; no research campaign."
+}
