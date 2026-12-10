@@ -1,0 +1,11 @@
+m=3, P=3, exact inverse/remainder PASS; inverse inf-norm=45
+m=4, P=5, exact inverse/remainder PASS; inverse inf-norm=2005.21
+m=5, P=7, exact inverse/remainder PASS; inverse inf-norm=100515
+m=6, P=9, exact inverse/remainder PASS; inverse inf-norm=4.80456e+06
+m=7, P=11, exact inverse/remainder PASS; inverse inf-norm=2.64314e+08
+m=8, P=13, exact inverse/remainder PASS; inverse inf-norm=1.42835e+10
+Unknown-slope Newton identities: 6/6 PASS
+delta=0.125000, scaled highest coefficient=0.0001999225723, low-degree residual/δ^P=2.03e-07
+delta=0.062500, scaled highest coefficient=0.0001997059017, low-degree residual/δ^P=4.401e-09
+delta=0.031250, scaled highest coefficient=0.0001996969222, low-degree residual/δ^P=2.855e-08
+delta=0.015625, scaled highest coefficient=0.0001997185755, low-degree residual/δ^P=1.886e-08
