@@ -1,0 +1,2 @@
+# Local constraints
+Follow live main research governance. No new expenditure, manuscript, external submission or other campaign modifications. Distinguish fixed-target global fidelity from topological mixed-state order, local errors and thermodynamic preparation. No novelty claim for pure-state support condition or established quadratic no-go. No claim universal interacting chiral obstruction without proof.
