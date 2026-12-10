@@ -1,0 +1,81 @@
+{
+  "checked_utc": "2026-12-10T21:44:51.634767+00:00",
+  "original_checkout_head": "b141d37a20b207c5b36cfe56e10886f3f108ac35",
+  "original_checkout_clean": true,
+  "unchanged_base_trees": {
+    "AGENTS.md": "b815963fdedda0e721506cf51fdfea1d6d7ca697",
+    "research_system": "406cc70120fc8f0a3e09493ea3eab42e31d797a7",
+    "experiments/01-causal-quantum-branch-information": "3d707def0050821bc21370820cd03b82d6439128",
+    "experiments/02-passive-gravitational-throughput": "ebeea4e835c7ab9c72d075e6a18edca6fdde13b5"
+  },
+  "prior_campaigns": [
+    {
+      "branch": "s6-autonomy-20261210",
+      "head": "f71344a0e0dc8c987b9950567e45ecee1cd131bd",
+      "clean": true,
+      "review_files_preserved": {
+        "experiments/15-s6-autonomy-20261210/REVIEW_PROMPT_R2.txt": "63699d9e8f9854ca17e9394a99d7ea48c1ddad2c1a32e02d38f4573d4c1de277",
+        "experiments/15-s6-autonomy-20261210/REVIEW_PROMPT_R1.txt": "cca7d1bb73a724a16a66d3002dacf6a16c7736576afa5a5f55209a2dec0a0646",
+        "experiments/15-s6-autonomy-20261210/REVIEW_REQUEST_R2.json": "e1421cec1b1ebb49f00cac3559665316cbb375f06690fb53f1130e62109c6982"
+      },
+      "reachable_refs": [
+        "refs/heads/research/s6-autonomy-20261210",
+        "refs/remotes/origin/research/s6-autonomy-20261210"
+      ]
+    },
+    {
+      "branch": "s6-foundational-backcasting-20261210",
+      "head": "3b5109a26df87f7db0db3e601e78af6b8b897f84",
+      "clean": true,
+      "review_files_preserved": {
+        "experiments/16-s6-foundational-backcasting-20261210/FC01_REVIEW_PROMPT_R1.txt": "dd504f582a7dd1bef295699e32a99eb36bc2398b7397583ef43b67467a0b1438",
+        "experiments/16-s6-foundational-backcasting-20261210/REVIEW_MANIFEST_R1.json": "647b6525f6176a23e9aeaabf74060473f32417265a6fa174238b77439f5c4a7d"
+      },
+      "reachable_refs": [
+        "refs/heads/research/s6-foundational-backcasting-20261210",
+        "refs/remotes/origin/research/s6-foundational-backcasting-20261210"
+      ]
+    },
+    {
+      "branch": "s6-primitive-inquiry-20261210",
+      "head": "8fea053cda0057d9a103e974e9dc3d818be96195",
+      "clean": true,
+      "review_files_preserved": {
+        "experiments/17-s6-primitive-inquiry-20261210/REVIEW_MANIFEST_PI02_R1.json": "aea277587d7874cf003fd2147e809dac9d9b2656ba619e5d2b74f68fd7300f17",
+        "experiments/17-s6-primitive-inquiry-20261210/REVIEW_PROMPT_PI02_R1.txt": "c54e8e4755d2f0bde9815c2c2748bdef42470c050fbb2cd470c602bc93e46a26"
+      },
+      "reachable_refs": [
+        "refs/heads/research/s6-primitive-inquiry-20261210",
+        "refs/remotes/origin/research/s6-primitive-inquiry-20261210"
+      ]
+    },
+    {
+      "branch": "s6-principle-collision-20261210",
+      "head": "abf816ef0531f1851182f0381761fbd34d37cfe2",
+      "clean": true,
+      "review_files_preserved": {
+        "experiments/18-s6-principle-collision-20261210/REVIEW_PROMPT_C01_R1.txt": "3d42f52cb31812b1f4d3ccb4e79da30a656e4548cf3d38d877daefd2acd3240d",
+        "experiments/18-s6-principle-collision-20261210/REVIEW_MANIFEST_C01_R1.json": "0712a6178f0cf1f7b38c23df0be3c248182529117c8ebab5017b0f6a2efe91b2"
+      },
+      "reachable_refs": [
+        "refs/heads/research/s6-principle-collision-20261210",
+        "refs/remotes/origin/research/s6-principle-collision-20261210"
+      ]
+    },
+    {
+      "branch": "s6-casimir-inverse-response-20261210",
+      "head": "da0eed999ad47933a56a66e87c69e17989d079b9",
+      "clean": true,
+      "review_files_preserved": {
+        "experiments/19-s6-casimir-inverse-response-20261210/REVIEW_PROMPT_IR01_R1.txt": "568777476028c4faf0b9bf12d208e227e681377f3cc2fe549ded511ddd152c3b",
+        "experiments/19-s6-casimir-inverse-response-20261210/REVIEW_MANIFEST_IR01_R1.json": "0e5aef489e71828520edfcf9dde1ea66918578161d8bc8ecb256d16e8cb0f88c"
+      },
+      "reachable_refs": [
+        "refs/heads/research/s6-casimir-inverse-response-20261210",
+        "refs/remotes/origin/research/s6-casimir-inverse-response-20261210"
+      ]
+    }
+  ],
+  "active_worktree_retained": true,
+  "cleanup": "Only exact mktemp Git verification directories removed; paths in external remote receipts."
+}

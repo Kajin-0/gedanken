@@ -91,6 +91,30 @@ For example epsilon<=1/16 and eta<=1/2048 make its right side at most15/32<1/2. 
 
 Static-ensemble exclusion does **not** exclude externally time-dependent classical noise, classical models with backaction, all noncontextual models, or all notions of classicality. Time-dependent random phases can be chosen to agree at a finite set of times. There is no device-independent claim. Positivity of the constructed Hamiltonian, finite energy, fixed normal product state and autonomous dynamics are exact.
 
+### Linear dual form: direct use with measured data
+
+The arithmetic--geometric mean bound in(6) gives an especially simple linear inequality. Define
+
+    W=4 Re[phi_01(tau)+phi_12(tau)-phi_02(tau)]
+        +Re phi_01(2tau)+Re phi_12(2tau).
+
+Every positive static diagonal ensemble obeys W<=6. There is an explicit pointwise certificate:
+
+    6-[4(cos x+cos y-cos(x+y))+cos(2x)+cos(2y)]
+      =4(1-cos x)(1-cos y)+2(sin x-sin y)^2>=0.            (8)
+
+For arbitrary static member Hamiltonians, the rounding argument gives
+
+    W(C)<=6+32 sqrt(2eta).                                (9)
+
+If each of the five measured real coefficients has an absolute error at most epsilon, then |W_hat-W(C)|<=14epsilon. Thus the directly applicable data certificate is
+
+    W_hat>6+32 sqrt(2 eta_upper)+14epsilon.                 (10)
+
+Here eta_upper must already include the population-calibration uncertainty. No target fitting is required. Equation(7) describes exclusion of every static candidate within epsilon of the exact target; it is not a promise that an arbitrary noisy realization meets(10). This distinction avoids counting or omitting the measurement uncertainty twice.
+
+The exact model has W=8. For dephasing channels,8 is also the immediate quantum upper bound: the Gram geometry above bounds the three-correlation expression by3/2, and each second-time real coherence is at most1. This is the same established elliptope geometry, not a new universal quantum bound or a claim about other temporal-correlation frameworks.
+
 ## 5. What remains of the original parent
 
 D01--D07 remain the semigroup investigation; they are preserved and not replaced by a claim about revivals. D08's inverse ambiguity showed that a different observable or representation can be more informative than another attempted complex-mode construction. The finite nine-dimensional model and inequality(7) give a direct operational consequence of that insight. They warrant bounded adversarial/priority review before further elaboration. Closest questions: known mixed-Hermitian-unitary channel geometry, static versus dynamic Hamiltonian ensembles, classicality witnesses for dephasing, and correlation-polytope/Leggett--Garg results. A general static inverse problem may inherit cut-polytope complexity through(3), but a primary-proof-level complexity import has **not** been completed, so no NP-completeness or gap-hardness claim is made here.

@@ -1,0 +1,40 @@
+{
+  "prepared_utc": "2026-12-10T21:41:53.089892+00:00",
+  "requests": [
+    {
+      "task_key": "sixth-stability-r1",
+      "neutral_revision": "SL-R1",
+      "packet": "STABILITY_PROOF_R1.md",
+      "packet_sha256": "883879c355b87f7b84815ca214aba5d06629d9a67c4da6242b3801bb8af77ec1",
+      "prompt": "STABILITY_REVIEW_PROMPT_R1.txt",
+      "prompt_sha256": "a5b3f85cfd078d14bca406837790658cfd9d3143cb86bb13f55e385cb18c5281",
+      "status": "prepared_only_not_dispatched",
+      "mode": "manual_owner_relay_bounded_proof_review",
+      "reviewer": null,
+      "report": null
+    },
+    {
+      "task_key": "sixth-inverse-r1",
+      "neutral_revision": "ID-R1",
+      "packet": "INVERSE_PROOF_R1.md",
+      "packet_sha256": "4932e8052d2bf1a59db899a0060f555d710fef3dff17bcdfce35558a4f65907e",
+      "prompt": "INVERSE_REVIEW_PROMPT_R1.txt",
+      "prompt_sha256": "2714a1fedab7126088540bbf31bab665d7efe5781aa618441aad332b581de865",
+      "status": "prepared_only_not_dispatched",
+      "mode": "manual_owner_relay_bounded_proof_review",
+      "reviewer": null,
+      "report": null
+    }
+  ],
+  "source_artifacts": {
+    "D01_LOCAL_NOISE_OBSTRUCTION.md": "3ca2fb1436447815d50db56e790ad61b16cfefe3d311e0476b8973f7286ae927",
+    "D03_THERMAL_QUBIT_CLASSIFICATION.md": "7b7294256eba93c108ab676d82a5248aa7c102d21b426ea159661beca5d96538",
+    "D04_REAL_SPECTRUM_SUFFICIENCY.md": "7e3f95eba90145cb91cf7545123ba941f74c6e48380897bb5019876829207169",
+    "D07_NOISE_BOUNDARY_VIA_POSITIVE_FACTORS.md": "f97483bf6e0e7f5fd8fcbcd0e69032bf4cfee250f27e44bd708112a42ed56e91",
+    "D08_OBSERVABLE_QUOTIENT_AND_FINITE_WITNESS.md": "f876957b2edcf4a6451c98b48c26fa4cd83ae9bb65241940f2fbd8e7bfa1e747",
+    "D09_REVIVAL_SLICE_AND_SMALL_FINITE_BATH.md": "98f6b2b88c3868673c6fe9488497ee68d96caf8744afb87ac74db7e969041684"
+  },
+  "transport": "No dispatch. Owner may relay actual packet and its copy-ready prompt manually.",
+  "independence": "All proofs/checks currently from one exposed campaign context; no external or formal validation.",
+  "resource_boundary": "No additional workers, spending, paid fallback, scheduling or external submission."
+}

@@ -115,6 +115,15 @@
       "resolved": "https://arxiv.org/pdf/1309.3678",
       "bytes": 414252,
       "sha256": "4b38bc1b0ff95327413f48c67c497fbb28e1038f35934b46c563bba3a983bade"
+    },
+    {
+      "stem": "davies1972-BF00532512",
+      "requested": "https://link.springer.com/content/pdf/10.1007/BF00532512.pdf",
+      "retrieved_utc": "2026-12-10T21:40:22.590687+00:00",
+      "resolved": "https://link.springer.com/content/pdf/10.1007/BF00532512.pdf",
+      "bytes": 575754,
+      "sha256": "2264e9c890c3099af70f9c3f298bb0326670d192c9e46b96660fc8d2b78a1f00",
+      "resolved_query_omitted": true
     }
   ],
   "additional_access_utc": "2026-12-10T20:54:24.971015+00:00"

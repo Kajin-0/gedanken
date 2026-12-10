@@ -1,0 +1,97 @@
+{
+  "indexed_utc": "2026-12-10T21:44:51.422530+00:00",
+  "checks": [
+    {
+      "script": "check_reset_lift.py",
+      "script_sha256": "e83cfeed3b9d09cb619ef3db3ac0fdd245f7cae09a13dc5b9668ff576df7209f",
+      "receipt": "reset_lift_receipt.json",
+      "receipt_sha256": "ceaf08eeb1a705e6b22c8acec01f82bc70992bc64fb288283f5ec8dad108130f",
+      "interpreter": "/home/User/numpy_venv/bin/python",
+      "execution_status": "Executed in this campaign; unchanged prior checks reused, not independently replicated",
+      "limits": "Cauchy Fourier identity, positive direct-integral self-adjointness and infinite mean energy require analytic proof. No stochastic sampling or experiment."
+    },
+    {
+      "script": "check_noise_obstruction.py",
+      "script_sha256": "d7b88da70fe0ee9b259f8c17aa56ed625e49d1843bb79b7127c0b32bb32b6856",
+      "receipt": "noise_obstruction_receipt.json",
+      "receipt_sha256": "c1ef7200797a3891616cf54b9215b3031e0fadfec41df2b4eac945263a20e3ca",
+      "interpreter": "/home/User/numpy_venv/bin/python",
+      "execution_status": "Executed in this campaign; unchanged prior checks reused, not independently replicated",
+      "limits": "Finite matrix checks cannot establish the half-line Fourier lemma or rule out every microscopic model. Exact-law boundary obstruction, not a finite-noise certificate."
+    },
+    {
+      "script": "check_cyclic_lift.py",
+      "script_sha256": "ed9e2ff02b26c981bcbf8d357d825fbebeb96b4d868f0f7eb94fbc8ff7336dad",
+      "receipt": "cyclic_lift_receipt.json",
+      "receipt_sha256": "4a661792623f00900ca7089e0809ac796bec8f92a1caa24437bc21694b492cd8",
+      "interpreter": "/home/User/numpy_venv/bin/python",
+      "execution_status": "Executed in this campaign; unchanged prior checks reused, not independently replicated",
+      "limits": "Infinite-dimensional self-adjointness and exact Cauchy integral are analytic. No actual experiment or stable-law classification established."
+    },
+    {
+      "script": "check_boolean_lift.py",
+      "script_sha256": "ca0a0cdae9800447ec719cbe10c057b8ed76623fc48257ff61bca80054be184b",
+      "receipt": "boolean_lift_receipt.json",
+      "receipt_sha256": "a16d5a5f36dc547b7dd0e15c64f500757ef836be7fcd6af2ffdd27f8163e7e8f",
+      "interpreter": "/usr/bin/python3",
+      "execution_status": "Executed in this campaign; unchanged prior checks reused, not independently replicated",
+      "limits": "No exponential-size full Hamiltonian allocated. Exact fractions certify all distinct Hamming-weight vertex channels in the listed finite lifts; universal asymptotic bounds, direct integral and covariance extension are analytic."
+    },
+    {
+      "script": "check_real_spectrum_fixture.py",
+      "script_sha256": "f268e598115fb373b74a389daf0cf8323dca172e971b5ab9004982f459cb574a",
+      "receipt": "real_spectrum_fixture_receipt.json",
+      "receipt_sha256": "eb98cc979292e3992b37a55760b08ad2726bfa119a7c265fe8f39d0a7f478d71",
+      "interpreter": "/usr/bin/python3",
+      "execution_status": "Executed in this campaign; unchanged prior checks reused, not independently replicated",
+      "limits": "All33 distinct Hamming-weight Choi blocks certified by exact principal minors. No full2^32 code allocated; the universal theorem, self-adjointness and Fourier average are analytic."
+    },
+    {
+      "script": "check_nonmetric_dephasing.py",
+      "script_sha256": "7f9e5fc8c906fb1681d9d707d1d2d50f70c7c68cb6c9b53fabda7f020ec08fb5",
+      "receipt": "nonmetric_dephasing_receipt.json",
+      "receipt_sha256": "ab061a37d1a644a424636a31598e272dd8747bc7cb125d8c4e638a69a1dd7a48",
+      "interpreter": "/home/User/numpy_venv/bin/python",
+      "execution_status": "Executed in this campaign; unchanged prior checks reused, not independently replicated",
+      "limits": "No full process-tensor or experiment; positive direct integral and Cauchy averaging are analytic. Static commuting-energy exclusion is not an exclusion of time-dependent classical noise."
+    },
+    {
+      "script": "check_cyclic_complex.py",
+      "script_sha256": "2afbaf14a2fd27ed26f03767d28ccb858f6d5c185017656e1b598ae4c97b5340",
+      "receipt": "cyclic_complex_receipt.json",
+      "receipt_sha256": "d648bc8eebc46f1373112b9369ef470a6e0e64cddaad37810400057cfe154a13",
+      "interpreter": "/usr/bin/python3",
+      "execution_status": "Executed in this campaign; unchanged prior checks reused, not independently replicated",
+      "limits": "Exact arithmetic for one CP-but-no-commuting-static instance; full sharp mixability theorem is a primary-source import."
+    },
+    {
+      "script": "check_boundary_channel.py",
+      "script_sha256": "55f7c4fba13fbeaab13ec3c1df9bbe8d554394c5e4d7ccea09aa09cdf58b1d47",
+      "receipt": "boundary_channel_receipt.json",
+      "receipt_sha256": "ed64e255ae53cddcf6fa9834bd56ae49ba4f9134bbbef7371a1686aa7ac85a10",
+      "interpreter": "/usr/bin/python3",
+      "execution_status": "Executed in this campaign; unchanged prior checks reused, not independently replicated",
+      "limits": null
+    },
+    {
+      "script": "check_inverse_quotient.py",
+      "script_sha256": "fd3470d3ec788c0457c9bb9d76f45bb602cf8e2ab055cc245d55b8fb3c47c4a9",
+      "receipt": "inverse_quotient_receipt.json",
+      "receipt_sha256": "b202eb1b99209395114fa9df8b09be2f6fd7664a6b036dd265e0767a463a29bd",
+      "interpreter": "/usr/bin/python3",
+      "execution_status": "Executed in this campaign; unchanged prior checks reused, not independently replicated",
+      "limits": "Analytic proofs establish all-time nullspace, global density positivity and the universal witness. Exact arithmetic checks the finite instantiated certificate. No independent review or experiment."
+    },
+    {
+      "script": "check_revival_slice.py",
+      "script_sha256": "3e58c336d1e87ffd186fdfcbae15655416389a738a0f5f0cdc9864fef9e0cb89",
+      "receipt": "revival_slice_receipt.json",
+      "receipt_sha256": "2b1325c7f91a53cca3ac85b6b11ebd8f1fac9f2b8501c8418fd2f126cfe5a5ec",
+      "interpreter": "/usr/bin/python3",
+      "execution_status": "Executed in this campaign; unchanged prior checks reused, not independently replicated",
+      "limits": "No laboratory data, independent review, full classicality theorem or novelty clearance."
+    }
+  ],
+  "review_packet_hashes": "REVIEW_MANIFEST_R1.json",
+  "not_independent": true
+}
