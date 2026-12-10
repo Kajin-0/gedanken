@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-10T22:49:55.626834+00:00",
+  "main": "97b3e03ce9bd0d0dace55fa2d04067d43df126be",
+  "prior_campaigns": [
+    {
+      "branch": "refs/heads/research/s6-autonomy-20261210",
+      "head": "f71344a0e0dc8c987b9950567e45ecee1cd131bd",
+      "preserved_evidence_hashes_match": true
+    },
+    {
+      "branch": "refs/heads/research/s6-foundational-backcasting-20261210",
+      "head": "3b5109a26df87f7db0db3e601e78af6b8b897f84",
+      "preserved_evidence_hashes_match": true
+    },
+    {
+      "branch": "refs/heads/research/s6-primitive-inquiry-20261210",
+      "head": "8fea053cda0057d9a103e974e9dc3d818be96195",
+      "preserved_evidence_hashes_match": true
+    },
+    {
+      "branch": "refs/heads/research/s6-principle-collision-20261210",
+      "head": "abf816ef0531f1851182f0381761fbd34d37cfe2",
+      "preserved_evidence_hashes_match": true
+    },
+    {
+      "branch": "refs/heads/research/s6-casimir-inverse-response-20261210",
+      "head": "da0eed999ad47933a56a66e87c69e17989d079b9",
+      "preserved_evidence_hashes_match": true
+    },
+    {
+      "branch": "refs/heads/research/s6-foundational-depth-20261210",
+      "head": "cd9e9bc165d05f7ab72b38b428e87471bf820b10",
+      "preserved_evidence_hashes_match": true
+    }
+  ],
+  "other_tracked_or_untracked_worktree_paths_clean": true,
+  "original_checkout_clean": true,
+  "original_checkout_head": "b141d37a20b207c5b36cfe56e10886f3f108ac35",
+  "ignored_evidence": [],
+  "source_bodies": "Retained privately outside Git; hashes and access ledger archived; no copyrighted article bodies pushed."
+}

@@ -1,0 +1,24 @@
+{
+  "request_id": "CLOCK-R1",
+  "task_key": "clock-transform-univalence-and-finite-Markov-realization",
+  "utc": "2026-12-10T22:48:37.794333+00:00",
+  "status": "prepared_only_manual_owner_relay",
+  "dispatch": false,
+  "mode": "standalone exposed-proof adversarial review",
+  "independent_validation": false,
+  "base_main": "97b3e03ce9bd0d0dace55fa2d04067d43df126be",
+  "files": {
+    "CLOCK_PROOF_R1.md": "45e57f4fc442a83338c1d685d59af73a27fe516cda255a28b9df5533463357a4",
+    "STRUCTURAL_CONSEQUENCES_R1.md": "aae13411fec9023ebc877d1be8847fdb682899360b275fd8a2e0856ee92496ec",
+    "check_exact.py": "c1396939587caa24d994981b28125f33b2d46eccfbeee695ad6d7c0d56155438",
+    "EXACT_RECEIPT.json": "7ee96bb47fec346f274a38c7ae31ebf8e50c2ea7e72ec84dd203820a3f7e3e10",
+    "REVIEW_PACKET_CLOCK_R1.md": "4920d3f58676e400d7bd3bbcd296cfa75844e17711d8652f9829ac8b508d3182",
+    "REVIEW_PROMPT_CLOCK_R1.txt": "79a7465ae3896cc05f2f46d9a3d2bf4a23e50530f1e6271f44285b511c7f5ddd"
+  },
+  "gaps": [
+    "independent correctness review",
+    "full closest-priority audit",
+    "sharp optimal unlabeled clock variance",
+    "finite-noise stability and physical capability"
+  ]
+}

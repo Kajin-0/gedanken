@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-10T22:42:55.066209+00:00",
+  "arithmetic": "Exact Q(sqrt(3)), rational pairs and squared sign comparisons",
+  "dimension": 12,
+  "similarity_parameter": "1/1000",
+  "strict_off_diagonal_entries_per_generator": 132,
+  "minimum_Q0_entry_a_plus_b_sqrt3": [
+    "7/12",
+    "-1/3"
+  ],
+  "minimum_Q1_entry_a_plus_b_sqrt3": [
+    "7/12",
+    "-1001/2997"
+  ],
+  "activity_a_plus_b_sqrt3": [
+    "77/12",
+    "1/3"
+  ],
+  "Q0_sha256": "1d2dc9344060a1203673f521b21c06f4583ffecfed947b3bd01e7387fac6f7e7",
+  "Q1_sha256": "0a8e9a0d7518cc66249f3c416d6034a8de7f68935864558e4232fa87ea49599c",
+  "equal_Erlang3_inverse_kernels_cube_sha256": "64f0d48827f8baf5d62456e15767d653d32c64d31bb06b2d23d807bdf64423d7",
+  "equal_mean_Erlang2_distinguishes": true,
+  "p_quarter_collision_value": "-1/125",
+  "mixture_boundary_CV_squared": "13/32",
+  "status": "PASS; finite witness only, not general theorem verification"
+}

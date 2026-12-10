@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://arxiv.org/html/2412.15642v2",
+    "bytes": 553285,
+    "sha256": "7da4bb2792aa4a182c32a3b54a30ea4bcce7cb545406b5336420feb548b87338",
+    "utc": "2026-12-10T22:31:22.494042+00:00"
+  },
+  {
+    "utc": "2026-12-10T22:43:14.058092+00:00",
+    "url": "https://arxiv.org/pdf/1007.4537",
+    "final_url": "https://arxiv.org/pdf/1007.4537",
+    "path": "/home/User/research/gedanken-s6-emergent-structure-20261210/bellomo-et-al1007.4537v2.pdf",
+    "bytes": 727019,
+    "sha256": "34532d1bfa3943f4951006353c92e604caa1270cc0b5861c545efc1670e7e5e1",
+    "content_type": "application/pdf",
+    "filename_correction": "Author label corrected after reading primary metadata; content unchanged."
+  },
+  {
+    "utc": "2026-12-10T22:43:14.341016+00:00",
+    "url": "https://home.uchicago.edu/~lhansen/newstuff8.pdf",
+    "final_url": "https://home.uchicago.edu/~lhansen/newstuff8.pdf",
+    "path": "/home/User/research/gedanken-s6-emergent-structure-20261210/hansen-newstuff8.pdf",
+    "bytes": 270426,
+    "sha256": "dc60f996720808d4c4f5d0ab76ecac0f161a49c3d4edb3a503164451ea210ce0",
+    "content_type": "application/pdf"
+  },
+  {
+    "utc": "2026-12-10T22:43:17.109062+00:00",
+    "url": "https://www3.stat.sinica.edu.tw/statistica/oldpdf/A23n210.pdf",
+    "final_url": "https://www3.stat.sinica.edu.tw/statistica/oldpdf/A23n210.pdf",
+    "path": "/home/User/research/gedanken-s6-emergent-structure-20261210/srivastava-sengupta2013.pdf",
+    "bytes": 481287,
+    "sha256": "6bbdadfef8693690d80a8f6c7428c3b96b3b11aaa5f4c3785e5ef1ad1a9f9846",
+    "content_type": "application/pdf"
+  },
+  {
+    "utc": "2026-12-10T22:44:34.034514+00:00",
+    "url": "https://archive.org/download/aliasfreesamplin00shap/aliasfreesamplin00shap_djvu.txt",
+    "path": "/home/User/research/gedanken-s6-emergent-structure-20261210/shapiro-silverman1959_djvu.txt",
+    "bytes": 98996,
+    "sha256": "c9e47beb92a8adec848fa6200e4d50266b752537932a9607a9a4bf47f3898418",
+    "scope": "Public 1959 primary technical-report OCR; not asserted identical to final 1960 journal article."
+  }
+]

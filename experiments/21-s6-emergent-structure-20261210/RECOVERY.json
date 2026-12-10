@@ -1,0 +1,118 @@
+{
+  "utc": "2026-12-10T22:31:03.108750+00:00",
+  "main": "97b3e03ce9bd0d0dace55fa2d04067d43df126be",
+  "prior_campaigns": [
+    {
+      "branch": "s6-autonomy-20261210",
+      "head": "f71344a0e0dc8c987b9950567e45ecee1cd131bd",
+      "clean": true,
+      "preserved_evidence": {
+        "experiments/15-s6-autonomy-20261210/REVIEW_PROMPT_R2.txt": "63699d9e8f9854ca17e9394a99d7ea48c1ddad2c1a32e02d38f4573d4c1de277",
+        "experiments/15-s6-autonomy-20261210/HANDOFF.md": "b3730b8c4b76c052156e991f337e1e23001ec58dcdd6c75dd64f30bf81075929",
+        "experiments/15-s6-autonomy-20261210/REVIEW_PROMPT_R1.txt": "cca7d1bb73a724a16a66d3002dacf6a16c7736576afa5a5f55209a2dec0a0646",
+        "experiments/15-s6-autonomy-20261210/REVIEW_REQUEST_R2.json": "e1421cec1b1ebb49f00cac3559665316cbb375f06690fb53f1130e62109c6982"
+      }
+    },
+    {
+      "branch": "s6-foundational-backcasting-20261210",
+      "head": "3b5109a26df87f7db0db3e601e78af6b8b897f84",
+      "clean": true,
+      "preserved_evidence": {
+        "experiments/16-s6-foundational-backcasting-20261210/FC01_REVIEW_PROMPT_R1.txt": "dd504f582a7dd1bef295699e32a99eb36bc2398b7397583ef43b67467a0b1438",
+        "experiments/16-s6-foundational-backcasting-20261210/HANDOFF.md": "ea900e114c8c137c44214dde7baa4e64bed485c0023e3c80717a1925094face7",
+        "experiments/16-s6-foundational-backcasting-20261210/REVIEW_MANIFEST_R1.json": "647b6525f6176a23e9aeaabf74060473f32417265a6fa174238b77439f5c4a7d"
+      }
+    },
+    {
+      "branch": "s6-primitive-inquiry-20261210",
+      "head": "8fea053cda0057d9a103e974e9dc3d818be96195",
+      "clean": true,
+      "preserved_evidence": {
+        "experiments/17-s6-primitive-inquiry-20261210/REVIEW_MANIFEST_PI02_R1.json": "aea277587d7874cf003fd2147e809dac9d9b2656ba619e5d2b74f68fd7300f17",
+        "experiments/17-s6-primitive-inquiry-20261210/REVIEW_PROMPT_PI02_R1.txt": "c54e8e4755d2f0bde9815c2c2748bdef42470c050fbb2cd470c602bc93e46a26",
+        "experiments/17-s6-primitive-inquiry-20261210/SOURCE_MANIFEST.json": "5af0d9bf24064676e6c5b00c1b3a763d8d42f3681765c2c273b5ad477ddfd264",
+        "experiments/17-s6-primitive-inquiry-20261210/HANDOFF.md": "ed32f4b32ea2555fe85f8d83fe303bc0fb3b207895a5c557dd865c2dd817e224"
+      }
+    },
+    {
+      "branch": "s6-principle-collision-20261210",
+      "head": "abf816ef0531f1851182f0381761fbd34d37cfe2",
+      "clean": true,
+      "preserved_evidence": {
+        "experiments/18-s6-principle-collision-20261210/SOURCE_MANIFEST.json": "ae3e433533d2e66287e0f9aa219720fdfb67f89af73ba339a3f895aa5aed4fa3",
+        "experiments/18-s6-principle-collision-20261210/REVIEW_PROMPT_C01_R1.txt": "3d42f52cb31812b1f4d3ccb4e79da30a656e4548cf3d38d877daefd2acd3240d",
+        "experiments/18-s6-principle-collision-20261210/HANDOFF.md": "6a57204f7a4374f379fb2e8d8c2deae37420bbe455749e3f742cd6bcd93b10b2",
+        "experiments/18-s6-principle-collision-20261210/REVIEW_MANIFEST_C01_R1.json": "0712a6178f0cf1f7b38c23df0be3c248182529117c8ebab5017b0f6a2efe91b2"
+      }
+    },
+    {
+      "branch": "s6-casimir-inverse-response-20261210",
+      "head": "da0eed999ad47933a56a66e87c69e17989d079b9",
+      "clean": true,
+      "preserved_evidence": {
+        "experiments/19-s6-casimir-inverse-response-20261210/SOURCE_MANIFEST.json": "c73998fc4fdf22aa7cf34e415e99c453006463d262a13990b19af41b7e30c46a",
+        "experiments/19-s6-casimir-inverse-response-20261210/REVIEW_PROMPT_IR01_R1.txt": "568777476028c4faf0b9bf12d208e227e681377f3cc2fe549ded511ddd152c3b",
+        "experiments/19-s6-casimir-inverse-response-20261210/HANDOFF.md": "b537590c3e06a598b820cddc0e4f87f0f4999ea386e4635c80574b045e3a6c87",
+        "experiments/19-s6-casimir-inverse-response-20261210/REVIEW_MANIFEST_IR01_R1.json": "0e5aef489e71828520edfcf9dde1ea66918578161d8bc8ecb256d16e8cb0f88c"
+      }
+    },
+    {
+      "branch": "s6-foundational-depth-20261210",
+      "head": "cd9e9bc165d05f7ab72b38b428e87471bf820b10",
+      "clean": true,
+      "preserved_evidence": {
+        "experiments/20-s6-foundational-depth-20261210/build_review_packets.py": "3861a740b602ded67029485218446353998e525341aef70b59c6b75070d56a51",
+        "experiments/20-s6-foundational-depth-20261210/INVERSE_PROOF_R1.md": "4932e8052d2bf1a59db899a0060f555d710fef3dff17bcdfce35558a4f65907e",
+        "experiments/20-s6-foundational-depth-20261210/STABILITY_REVIEW_PROMPT_R1.txt": "a5b3f85cfd078d14bca406837790658cfd9d3143cb86bb13f55e385cb18c5281",
+        "experiments/20-s6-foundational-depth-20261210/SOURCE_MANIFEST.json": "b1c1a45a15be488587d573bcd9fd75c8b8e1cb717c2617374e516ef9149dc761",
+        "experiments/20-s6-foundational-depth-20261210/HANDOFF.md": "837a79e379df9dd37604793c4a7f6f27abbd7deeb3735e0c22fdafa2dfe69f08",
+        "experiments/20-s6-foundational-depth-20261210/INVERSE_REVIEW_PROMPT_R1.txt": "2714a1fedab7126088540bbf31bab665d7efe5781aa618441aad332b581de865",
+        "experiments/20-s6-foundational-depth-20261210/REVIEW_MANIFEST_R1.json": "a56efd584fd2cf3377876c46c79c550b186e941beae1b88e740878a4fd909fdc",
+        "experiments/20-s6-foundational-depth-20261210/STABILITY_PROOF_R1.md": "883879c355b87f7b84815ca214aba5d06629d9a67c4da6242b3801bb8af77ec1"
+      }
+    }
+  ],
+  "remote_heads": [
+    "6ac6922c02a4ebd7be4f9f336d47e97fc7d6a793\trefs/heads/agent/exp03-interface-cpr-envelope",
+    "5a812b1c625d8d456e718829d87a79764bcbe1e7\trefs/heads/agent/exp03-rfsquid-bifurcation",
+    "ede38c0ebec6fe50ba4a22dae867f1a972c6a4eb\trefs/heads/agent/experiment-03-superconducting-photon-flux",
+    "fe9ffcb93d6f12d4ef76b6e6314126b3956f53e7\trefs/heads/agent/nonlinear-c1-preflight-2026-08-17",
+    "5124293ff77d68c7e503fb26c80f632743dd60c3\trefs/heads/experiment-02-ai-adversarial-review-2026-08-09",
+    "876daf3a326ba7885c1516e1084617cf7bc7e7e0\trefs/heads/experiment-02-external-review-package-2026-08-09",
+    "b1fdafc6707c819bda8e109d4785089e33c1b23a\trefs/heads/experiment-02-manuscript-compression-2026-08-09",
+    "b376558f95d68e392de7913875441640b967ea50\trefs/heads/experiment-02-manuscript-v1-checkpoint",
+    "b1fdafc6707c819bda8e109d4785089e33c1b23a\trefs/heads/experiment-02-novelty-audit-2026-08-09",
+    "b376558f95d68e392de7913875441640b967ea50\trefs/heads/experiment-02-passive-gravitational-throughput",
+    "710d1e1685013633c7676686d70aceb70e891107\trefs/heads/experiment/harness-ablation-h01-20261210",
+    "969fef9ecf152341bfc900740c91ae9da78ef11f\trefs/heads/governance/director-coordination-20261208",
+    "a779bcfa57c1c8095455a601385106ea1a75e0a4\trefs/heads/governance/live-recovery-verification-20261208",
+    "53d7f7de1291fc6dd274a1c2392ef451069015a5\trefs/heads/governance/publication-closure-20261209",
+    "bdb9f1f79f4184702ee207ad5ccee5aee7669a05\trefs/heads/governance/research-os-v3-20261208",
+    "cf05510adc6c83c19a9dd44eb3e30edb8755052a\trefs/heads/governance/research-os-v4-20261209",
+    "97b3e03ce9bd0d0dace55fa2d04067d43df126be\trefs/heads/main",
+    "0cd25a0511a0a0b7572a0cbb98b1b8d4dad74acf\trefs/heads/prd-v7-science-freeze-2026-08-08",
+    "367f7d79fe9831aa7a831fcdc5bfca7991ff692a\trefs/heads/research/04-arithmetic-spectral-engineering",
+    "fd8011b6dbc7f07574f9953ee6d2b3bb2cab6b1c\trefs/heads/research/arithmetic-physical-predictability",
+    "6ed914d768081b439fd39cfbed60ebee6903eb40\trefs/heads/research/cavity-bulk-equilibrium",
+    "a125231290bce5f565f6077b1be31c88b7b257de\trefs/heads/research/dissipative-topological-purity",
+    "97ada9cb701a22d1f2b52fb9a4e28294f8a1d23c\trefs/heads/research/excitonic-quantum-geometry",
+    "fa20e5b054d5c294c47cbc4cd121aa7b92e1816b\trefs/heads/research/finite-reference-detection",
+    "c289285fc55c40df3ea5a598748a109847c995fc\trefs/heads/research/infrastructure-v1",
+    "dee97f55db539169d4513b6a0af6e0626a773b28\trefs/heads/research/intrinsic-quantity-structure",
+    "3ea6c6ae083396fbb2308c2660addbe8f50780b2\trefs/heads/research/melting-identifiability",
+    "24e96a327482b387f7640607a67839072c462ae0\trefs/heads/research/quantum-thermalization",
+    "01d736389c612a4d94d72267aacaeda7ba9ed136\trefs/heads/research/rank-boundary-realizability",
+    "7fe617111fd583fa6d4332085c41639939a9c857\trefs/heads/research/relativistic-photodetection",
+    "4d40317df71bea813d52a0e77e5046d46338b928\trefs/heads/research/retarded-collective-photonic-interface",
+    "f71344a0e0dc8c987b9950567e45ecee1cd131bd\trefs/heads/research/s6-autonomy-20261210",
+    "da0eed999ad47933a56a66e87c69e17989d079b9\trefs/heads/research/s6-casimir-inverse-response-20261210",
+    "3b5109a26df87f7db0db3e601e78af6b8b897f84\trefs/heads/research/s6-foundational-backcasting-20261210",
+    "cd9e9bc165d05f7ab72b38b428e87471bf820b10\trefs/heads/research/s6-foundational-depth-20261210",
+    "8fea053cda0057d9a103e974e9dc3d818be96195\trefs/heads/research/s6-primitive-inquiry-20261210",
+    "abf816ef0531f1851182f0381761fbd34d37cfe2\trefs/heads/research/s6-principle-collision-20261210",
+    "edf1f7b58592895ca850e6b05216ca2cddd5bab3\trefs/heads/research/tddft-memory-complexity"
+  ],
+  "IQ_head": "dee97f55db539169d4513b6a0af6e0626a773b28",
+  "sixth_science": "f693f50c6d91702091560f107906bee199be5ffa",
+  "scope": "New experiment21 only. Existing frontier inference, deterministic computation, native Git transport. No worker/spend/dispatch/governance edits."
+}
