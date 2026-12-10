@@ -1,0 +1,65 @@
+{
+  "recorded_at_utc": "2026-12-10T17:30:23.156614+00:00",
+  "private_dataset": "/home/User/research/gedanken-s6-casimir-inverse-response-20261210",
+  "primary_downloads": [
+    {
+      "stem": "dhital-v2",
+      "requested": "https://arxiv.org/html/2611.25856v2",
+      "resolved": "https://arxiv.org/html/2611.25856v2",
+      "bytes": 366715,
+      "sha256": "9719286942b6db176a019b6c1f76015fde90350ca6280ecc761afe98d11d5c01"
+    },
+    {
+      "stem": "dhital-v1",
+      "requested": "https://arxiv.org/html/2611.25856v1",
+      "resolved": "https://arxiv.org/html/2611.25856v1",
+      "bytes": 366456,
+      "sha256": "8d0731d9df7ea67adb570d35f7cc3d647e3459bfcce92a059cf3ea66764683d1"
+    },
+    {
+      "stem": "wang-2502.10656v1",
+      "requested": "https://arxiv.org/html/2502.10656v1",
+      "resolved": "https://arxiv.org/html/2502.10656v1",
+      "bytes": 416426,
+      "sha256": "43c0f573d6c61f293e2d058f4f1589f886d19e84a2bfc17e58aab7290daa8f64"
+    },
+    {
+      "stem": "grabovsky-2101.02775v5",
+      "requested": "https://arxiv.org/html/2101.02775v5",
+      "resolved": "https://arxiv.org/html/2101.02775v5",
+      "bytes": 758811,
+      "sha256": "50b2cd940a26f029311fe66f6c149d3219801a5d4a35e7937ae996e526690a00",
+      "access_level": "selected sections inspected, not complete proof audit"
+    },
+    {
+      "stem": "bolotnikov-sakhnovich",
+      "requested": "https://www.math.wm.edu/~vladi/bs.pdf",
+      "resolved": "https://www.math.wm.edu/~vladi/bs.pdf",
+      "bytes": 362787,
+      "sha256": "006c6f007c895418bb3ea3be376bb54a591b4a21026f48842864c5311b821b47",
+      "access_level": "selected sections inspected, not complete proof audit"
+    }
+  ],
+  "source_archive": {
+    "requested": "https://arxiv.org/src/2611.25856v2",
+    "resolved": "https://arxiv.org/src/2611.25856v2",
+    "sha256": "83e717ff0c1392147fb50944a0d4ce346ae7bb9a04d7197732184ceb2805e516",
+    "bytes": 923388,
+    "archive_entries": [
+      "00README.json",
+      "arxDKMMcor.tex",
+      "figDKMM-1.ps",
+      "figDKMM-2.ps",
+      "figDKMM-3.ps",
+      "figDKMM-4.ps",
+      "figDKMM-5.ps",
+      "figDKMM-6.ps",
+      "figDKMM-7.ps",
+      "figDKMM-8.ps"
+    ],
+    "candidate_data_files": [
+      "00README.json"
+    ]
+  },
+  "limits": "No raw trial/calibration covariance found in inspected Dhital archive; not a global nonavailability claim. Literature excerpts/selected sections, no entire numerical code audit."
+}

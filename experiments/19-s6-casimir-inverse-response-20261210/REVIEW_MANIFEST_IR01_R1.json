@@ -1,0 +1,29 @@
+{
+  "task_key": "IR01-R1-bounded-adversarial-proof",
+  "revision": "R1",
+  "prepared_at_utc": "2026-12-10T17:32:41.807612+00:00",
+  "dispatch_state": "prepared only, manual owner relay; not dispatched",
+  "review_mode": "exposed-proof adversarial review, independent validation not yet obtained",
+  "proof": {
+    "file": "IR01_BOUNDARY_SPECTRAL_INVERSE.md",
+    "sha256": "56755644695798b00c3d04e37d2eb6d85271cedd46ea583095ee263862966665"
+  },
+  "prompt": {
+    "file": "REVIEW_PROMPT_IR01_R1.txt",
+    "sha256": "568777476028c4faf0b9bf12d208e227e681377f3cc2fe549ded511ddd152c3b"
+  },
+  "optional_evidence": {
+    "finite_disk_probe.py": "5d36a33fef4558b7accf284a672e07efb6ebe4cd220e4a76c47d65998df2d26a",
+    "finite_disk_receipt.json": "fca04c73b001eb9103ed2eb540ff44cf6c854868fb7b170715a73f3b9e6752e0",
+    "inverse_checks.py": "cf2a9cdf43382996d8b0f507f3ca6baa78e4d09dc9ef56a289eea082e5e4665b",
+    "inverse_checks_receipt.json": "5f32d46d35a5d21e430590888de870a6289b32b8950f3a620a4ef2fbdf48e7b7",
+    "SOURCE_MANIFEST.json": "c73998fc4fdf22aa7cf34e415e99c453006463d262a13990b19af41b7e30c46a"
+  },
+  "dependencies": {
+    "live_main": "d1c5df6b0e459de9986e262daff93ed250a04170",
+    "preserved_C01_R1_commit": "abf816ef0531f1851182f0381761fbd34d37cfe2"
+  },
+  "reviewer_identity": null,
+  "independent_validation": false,
+  "limits": "Packet is a conditional Ohmic-port inverse proof, not a microscopic Au theory, actual-data certificate, or originality clearance."
+}

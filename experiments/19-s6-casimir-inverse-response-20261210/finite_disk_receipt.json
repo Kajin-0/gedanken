@@ -1,0 +1,360 @@
+{
+  "status": "COMPLETED numerical boundary probe, not an experimental certificate",
+  "script_sha256": "5d36a33fef4558b7accf284a672e07efb6ebe4cd220e4a76c47d65998df2d26a",
+  "parameters": {
+    "conductivity_S_per_m": 57700000.0,
+    "thickness_m": 0.025,
+    "moment_A_m2": 0.00298
+  },
+  "reports": [
+    {
+      "radius_m": 0.15,
+      "radial_cells": 24,
+      "depth_cells": 8,
+      "spectral_k_nodes": 512,
+      "spectral_k_max_per_m": 2000.0,
+      "minimum_L_over_R_eigenvalue_s": 4.2069153260573035e-05,
+      "maximum_L_over_R_eigenvalue_s": 0.04282616581129072,
+      "samples": [
+        {
+          "h_m": 0.042,
+          "x_m": 0.042,
+          "frequency_Hz": 12.0,
+          "finite_disk": {
+            "real_nT": 187.63996523800907,
+            "imag_nT": -122.83533999469883,
+            "magnitude_nT": 224.27054489195524,
+            "phase_degrees": -33.21008740436923
+          },
+          "infinite_slab": {
+            "real_nT": 186.23506419261906,
+            "imag_nT": -123.65438742448025,
+            "magnitude_nT": 223.5484436630065,
+            "phase_degrees": -33.58294444752442
+          },
+          "relative_complex_difference": 0.00727456731553191,
+          "relative_magnitude_difference": 0.0032301778402772374
+        },
+        {
+          "h_m": 0.042,
+          "x_m": 0.042,
+          "frequency_Hz": 50.0,
+          "finite_disk": {
+            "real_nT": 292.94790496140746,
+            "imag_nT": -92.75392721550949,
+            "magnitude_nT": 307.2812490783937,
+            "phase_degrees": -17.568964004081334
+          },
+          "infinite_slab": {
+            "real_nT": 292.5684950132748,
+            "imag_nT": -93.95256811827457,
+            "magnitude_nT": 307.28392299362423,
+            "phase_degrees": -17.803390999316022
+          },
+          "relative_complex_difference": 0.004091511520110944,
+          "relative_magnitude_difference": -8.701773931085732e-06
+        },
+        {
+          "h_m": 0.062,
+          "x_m": 0.062,
+          "frequency_Hz": 12.0,
+          "finite_disk": {
+            "real_nT": 81.01580722054419,
+            "imag_nT": -36.6545774609506,
+            "magnitude_nT": 88.92198304377388,
+            "phase_degrees": -24.34377247290345
+          },
+          "infinite_slab": {
+            "real_nT": 79.50454396653093,
+            "imag_nT": -36.15263024869174,
+            "magnitude_nT": 87.33833743107702,
+            "phase_degrees": -24.452435997681466
+          },
+          "relative_complex_difference": 0.01823300996321993,
+          "relative_magnitude_difference": 0.018132307750265975
+        },
+        {
+          "h_m": 0.062,
+          "x_m": 0.062,
+          "frequency_Hz": 50.0,
+          "finite_disk": {
+            "real_nT": 105.16185265771634,
+            "imag_nT": -22.723283384626438,
+            "magnitude_nT": 107.5888603071028,
+            "phase_degrees": -12.192965758318364
+          },
+          "infinite_slab": {
+            "real_nT": 104.17418116249387,
+            "imag_nT": -22.87595441410802,
+            "magnitude_nT": 106.65631397733769,
+            "phase_degrees": -12.385191350560069
+          },
+          "relative_complex_difference": 0.009370298827225818,
+          "relative_magnitude_difference": 0.008743470451859636
+        }
+      ]
+    },
+    {
+      "radius_m": 0.15,
+      "radial_cells": 36,
+      "depth_cells": 12,
+      "spectral_k_nodes": 768,
+      "spectral_k_max_per_m": 3000.0,
+      "minimum_L_over_R_eigenvalue_s": 1.8069796287153913e-05,
+      "maximum_L_over_R_eigenvalue_s": 0.04283526342782475,
+      "samples": [
+        {
+          "h_m": 0.042,
+          "x_m": 0.042,
+          "frequency_Hz": 12.0,
+          "finite_disk": {
+            "real_nT": 187.7837770946875,
+            "imag_nT": -123.08960181834168,
+            "magnitude_nT": 224.53016950010343,
+            "phase_degrees": -33.24427280842546
+          },
+          "infinite_slab": {
+            "real_nT": 186.23506419261906,
+            "imag_nT": -123.65438742448025,
+            "magnitude_nT": 223.5484436630065,
+            "phase_degrees": -33.58294444752442
+          },
+          "relative_complex_difference": 0.007374162114186555,
+          "relative_magnitude_difference": 0.004391557467413376
+        },
+        {
+          "h_m": 0.042,
+          "x_m": 0.042,
+          "frequency_Hz": 50.0,
+          "finite_disk": {
+            "real_nT": 293.38349722878104,
+            "imag_nT": -93.36217529695662,
+            "magnitude_nT": 307.88045118579686,
+            "phase_degrees": -17.6524084501588
+          },
+          "infinite_slab": {
+            "real_nT": 292.5684950132748,
+            "imag_nT": -93.95256811827457,
+            "magnitude_nT": 307.28392299362423,
+            "phase_degrees": -17.803390999316022
+          },
+          "relative_complex_difference": 0.0032750682561445968,
+          "relative_magnitude_difference": 0.0019412932064948318
+        },
+        {
+          "h_m": 0.062,
+          "x_m": 0.062,
+          "frequency_Hz": 12.0,
+          "finite_disk": {
+            "real_nT": 81.04117784896614,
+            "imag_nT": -36.71550797634614,
+            "magnitude_nT": 88.97022554264375,
+            "phase_degrees": -24.37278740280393
+          },
+          "infinite_slab": {
+            "real_nT": 79.50454396653093,
+            "imag_nT": -36.15263024869174,
+            "magnitude_nT": 87.33833743107702,
+            "phase_degrees": -24.452435997681466
+          },
+          "relative_complex_difference": 0.018737275795056147,
+          "relative_magnitude_difference": 0.0186846711257187
+        },
+        {
+          "h_m": 0.062,
+          "x_m": 0.062,
+          "frequency_Hz": 50.0,
+          "finite_disk": {
+            "real_nT": 105.26986308924134,
+            "imag_nT": -22.862863499209606,
+            "magnitude_nT": 107.7239741293047,
+            "phase_degrees": -12.253397035552803
+          },
+          "infinite_slab": {
+            "real_nT": 104.17418116249387,
+            "imag_nT": -22.87595441410802,
+            "magnitude_nT": 106.65631397733769,
+            "phase_degrees": -12.385191350560069
+          },
+          "relative_complex_difference": 0.01027374832742046,
+          "relative_magnitude_difference": 0.01001028548758831
+        }
+      ]
+    },
+    {
+      "radius_m": 0.2121320344,
+      "radial_cells": 36,
+      "depth_cells": 12,
+      "spectral_k_nodes": 768,
+      "spectral_k_max_per_m": 3000.0,
+      "minimum_L_over_R_eigenvalue_s": 2.0886104056437776e-05,
+      "maximum_L_over_R_eigenvalue_s": 0.06301278614871555,
+      "samples": [
+        {
+          "h_m": 0.042,
+          "x_m": 0.042,
+          "frequency_Hz": 12.0,
+          "finite_disk": {
+            "real_nT": 186.31830822426562,
+            "imag_nT": -123.29009226821177,
+            "magnitude_nT": 223.41655899027856,
+            "phase_degrees": -33.49330519818054
+          },
+          "infinite_slab": {
+            "real_nT": 186.23506419261906,
+            "imag_nT": -123.65438742448025,
+            "magnitude_nT": 223.5484436630065,
+            "phase_degrees": -33.58294444752442
+          },
+          "relative_complex_difference": 0.001671606661152459,
+          "relative_magnitude_difference": -0.0005899601471919258
+        },
+        {
+          "h_m": 0.042,
+          "x_m": 0.042,
+          "frequency_Hz": 50.0,
+          "finite_disk": {
+            "real_nT": 292.414977922221,
+            "imag_nT": -93.44886784686311,
+            "magnitude_nT": 306.9840553108801,
+            "phase_degrees": -17.722642540051854
+          },
+          "infinite_slab": {
+            "real_nT": 292.5684950132748,
+            "imag_nT": -93.95256811827457,
+            "magnitude_nT": 307.28392299362423,
+            "phase_degrees": -17.803390999316022
+          },
+          "relative_complex_difference": 0.001713643894223075,
+          "relative_magnitude_difference": -0.0009758651862511458
+        },
+        {
+          "h_m": 0.062,
+          "x_m": 0.062,
+          "frequency_Hz": 12.0,
+          "finite_disk": {
+            "real_nT": 79.97115058050913,
+            "imag_nT": -36.006473054273584,
+            "magnitude_nT": 87.70319849913454,
+            "phase_degrees": -24.23933582505545
+          },
+          "infinite_slab": {
+            "real_nT": 79.50454396653093,
+            "imag_nT": -36.15263024869174,
+            "magnitude_nT": 87.33833743107702,
+            "phase_degrees": -24.452435997681466
+          },
+          "relative_complex_difference": 0.005598478635711959,
+          "relative_magnitude_difference": 0.004177559119961982
+        },
+        {
+          "h_m": 0.062,
+          "x_m": 0.062,
+          "frequency_Hz": 50.0,
+          "finite_disk": {
+            "real_nT": 104.50232569589593,
+            "imag_nT": -22.741048890573254,
+            "magnitude_nT": 106.94807796540597,
+            "phase_degrees": -12.27689396517077
+          },
+          "infinite_slab": {
+            "real_nT": 104.17418116249387,
+            "imag_nT": -22.87595441410802,
+            "magnitude_nT": 106.65631397733769,
+            "phase_degrees": -12.385191350560069
+          },
+          "relative_complex_difference": 0.0033265106989609165,
+          "relative_magnitude_difference": 0.0027355528912267335
+        }
+      ]
+    },
+    {
+      "radius_m": 0.3,
+      "radial_cells": 48,
+      "depth_cells": 12,
+      "spectral_k_nodes": 768,
+      "spectral_k_max_per_m": 3000.0,
+      "minimum_L_over_R_eigenvalue_s": 2.1258661608976127e-05,
+      "maximum_L_over_R_eigenvalue_s": 0.09172295339493952,
+      "samples": [
+        {
+          "h_m": 0.042,
+          "x_m": 0.042,
+          "frequency_Hz": 12.0,
+          "finite_disk": {
+            "real_nT": 186.0519230579609,
+            "imag_nT": -123.40415765337072,
+            "magnitude_nT": 223.25748408441623,
+            "phase_degrees": -33.55544350737203
+          },
+          "infinite_slab": {
+            "real_nT": 186.23506419261906,
+            "imag_nT": -123.65438742448025,
+            "magnitude_nT": 223.5484436630065,
+            "phase_degrees": -33.58294444752442
+          },
+          "relative_complex_difference": 0.0013871252298832447,
+          "relative_magnitude_difference": -0.0013015504551170398
+        },
+        {
+          "h_m": 0.042,
+          "x_m": 0.042,
+          "frequency_Hz": 50.0,
+          "finite_disk": {
+            "real_nT": 292.1852792002924,
+            "imag_nT": -93.48190419879738,
+            "magnitude_nT": 306.7753311366251,
+            "phase_degrees": -17.741579116418595
+          },
+          "infinite_slab": {
+            "real_nT": 292.5684950132748,
+            "imag_nT": -93.95256811827457,
+            "magnitude_nT": 307.28392299362423,
+            "phase_degrees": -17.803390999316022
+          },
+          "relative_complex_difference": 0.001975183847904946,
+          "relative_magnitude_difference": -0.0016551202941056387
+        },
+        {
+          "h_m": 0.062,
+          "x_m": 0.062,
+          "frequency_Hz": 12.0,
+          "finite_disk": {
+            "real_nT": 79.56964256412458,
+            "imag_nT": -36.074672450985624,
+            "magnitude_nT": 87.36538221875097,
+            "phase_degrees": -24.388223443702007
+          },
+          "infinite_slab": {
+            "real_nT": 79.50454396653093,
+            "imag_nT": -36.15263024869174,
+            "magnitude_nT": 87.33833743107702,
+            "phase_degrees": -24.452435997681466
+          },
+          "relative_complex_difference": 0.0011628799070640436,
+          "relative_magnitude_difference": 0.00030965539841298906
+        },
+        {
+          "h_m": 0.062,
+          "x_m": 0.062,
+          "frequency_Hz": 50.0,
+          "finite_disk": {
+            "real_nT": 104.17736075320101,
+            "imag_nT": -22.759058284547052,
+            "magnitude_nT": 106.63440920970113,
+            "phase_degrees": -12.323477120237275
+          },
+          "infinite_slab": {
+            "real_nT": 104.17418116249387,
+            "imag_nT": -22.87595441410802,
+            "magnitude_nT": 106.65631397733769,
+            "phase_degrees": -12.385191350560069
+          },
+          "relative_complex_difference": 0.001096412953493973,
+          "relative_magnitude_difference": -0.0002053771297703122
+        }
+      ]
+    }
+  ],
+  "limits": "Axisymmetric disk replaces the square; pure azimuthal currents and magnetoquasistatics. Quadrature/Galerkin and large-radius convergence must be inspected, not assumed. No actual-data fit or microscopic Au inference."
+}

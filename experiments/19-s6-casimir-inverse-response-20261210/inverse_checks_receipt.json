@@ -1,0 +1,83 @@
+{
+  "status": "PASS scoped numerical and exact-rational checks; not independent validation",
+  "script_sha256": "cf2a9cdf43382996d8b0f507f3ca6baa78e4d09dc9ef56a289eea082e5e4665b",
+  "numpy_version": "2.4.2",
+  "synthetic_interpolation": {
+    "frequencies_Hz": [
+      12,
+      20,
+      50
+    ],
+    "tau_s": [
+      0.001,
+      0.0025118864315095794,
+      0.006309573444801929,
+      0.01584893192461114,
+      0.039810717055349734,
+      0.1
+    ],
+    "z_real": [
+      1.0,
+      -0.4,
+      0.2
+    ],
+    "z_imag": [
+      0.25,
+      0.7,
+      -0.1
+    ],
+    "signed_weights": [
+      -1.6546917378583947,
+      6.80826860822145,
+      -19.542487998714375,
+      57.74804696656472,
+      -147.9494284747542,
+      173.80997775647998
+    ],
+    "matrix_condition_number": 1209.3695538085208,
+    "maximum_complex_residual": 3.7858645837020914e-15,
+    "minimum_atom_eigenvalue": 0.0,
+    "diagonal_mass_each": 407.5129015425931,
+    "joint_inductance_min_eigenvalue": 2.2328259076386532e-07,
+    "schur_identity_error": 0.0,
+    "warning": "Synthetic normalized values; large completion is permitted, not specified Cu/Au geometry."
+  },
+  "exact_two_frequency_certificate": {
+    "factor_12_50": "19/31",
+    "lhs_polynomial_in_y_squared": [
+      "19/31",
+      "-22800/31",
+      "6840000/31"
+    ],
+    "sos_polynomial_in_y_squared": [
+      "19/31",
+      "-22800/31",
+      "6840000/31"
+    ],
+    "sharp_tau_s": 0.006497473343613968,
+    "sharp_value": 0.6129032258064517,
+    "synthetic_1_4_ratio_uncertainty_margin": "9/50"
+  },
+  "uniform_copper_volume_bound": {
+    "V_m3": 0.00225,
+    "sigma_S_per_m": 57700000.0,
+    "rV_m": 0.08128891052089336,
+    "tau_max_s": 0.2395621970477111
+  },
+  "planar_spatial_tail": [
+    {
+      "Q_per_m": 1000.0,
+      "log10_upper_bound_tesla_for_M_1": -38.92046011675053
+    },
+    {
+      "Q_per_m": 2000000.0,
+      "log10_upper_bound_tesla_for_M_1": -72957.32095760679
+    }
+  ],
+  "finite_disk_receipt_check": {
+    "code_hash_matches": true,
+    "all_sampled_imaginary_fields_negative": true,
+    "coarse_to_fine_maximum_relative_amplitude_change": 0.0019500119489890277
+  },
+  "limits": "No raw data fit; no numerical proof of a universal theorem, actual square or microscopic Au model."
+}

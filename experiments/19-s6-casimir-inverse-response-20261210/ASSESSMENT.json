@@ -1,0 +1,55 @@
+{
+  "claim_id": "IR01 conditional cross-port inverse diagnostic",
+  "assessed_on": "2026-12-10",
+  "significance": {
+    "potential": null,
+    "achieved": null,
+    "reason": "Parent microscopic Casimir target not achieved; generic mathematical ingredients known, originality of specialization unresolved."
+  },
+  "maturity": 3,
+  "novelty_evidence": 1,
+  "tractability": 0,
+  "leverage": 2,
+  "falsifiability": 3,
+  "confidence": "medium",
+  "basis": "Single exposed-author complete scoped derivation, exact rational identity and deterministic finite-boundary checks; primary experimental text/source inspected; not independently reviewed. Known ingredients have N0 originality. No actual shared-domain metal dataset fitted.",
+  "next_step": "Supply same-body complex mutual and both diagonal loading data/covariance; audit the bounded proof and closest matrix-interpolation prior art before an actual exclusion.",
+  "blocker": "Raw trials/covariance and diagonal budgets not supplied; no validated microscopic map from Cu cm/Hz to Au nm/optical/Matsubara domains; remaining included inference reserved for persistence.",
+  "likelihood": {
+    "band": "unknown",
+    "milestone": "Actual-material joint inverse exclusion or compatible microscopic pair",
+    "horizon": "next authorized session after missing inputs",
+    "rationale": "Load-bearing experimental/material inputs absent."
+  },
+  "cost": {
+    "inference_minutes": null,
+    "cpu_minutes": null
+  },
+  "obligations": [
+    {
+      "id": "O1",
+      "statement": "Conditional finite-dimensional matrix-measure proof and exact dual example",
+      "status": "reported"
+    },
+    {
+      "id": "O2",
+      "statement": "Finite disk baseline explains measured discrepancy",
+      "status": "refuted"
+    },
+    {
+      "id": "O3",
+      "statement": "Actual square, calibration and error-certified continuum baseline",
+      "status": "open"
+    },
+    {
+      "id": "O4",
+      "statement": "Joint microscopic Au response / actual-data incompatibility",
+      "status": "open"
+    },
+    {
+      "id": "O5",
+      "statement": "Independent reconstruction and specialization priority clearance",
+      "status": "open"
+    }
+  ]
+}
