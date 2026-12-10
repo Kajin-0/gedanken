@@ -31,6 +31,14 @@ Select operators appropriate to the problem; no compulsory exhaustive checklist.
 - Cross-disciplinary transfer: use an actual mathematical result from another discipline, verify all transported hypotheses, and derive a novel consequence rather than an analogy.
 - Adversarial negative discovery: attempt a universal obstruction or decisive counterexample to a widely assumed possibility. A well-established impossibility with broad consequences may be S6.
 
+### Optional heuristics: significance-preserving backcasting (2026-12-10)
+
+These are discovery aids, not mandatory steps, quotas, scoring criteria or additional qualification gates. Use them only when they create scientific leverage; the live root discovery-autonomy contract controls.
+
+- **Primitive interrogation:** Ask whether a quantity, state, identity, locality, time, probability, composition or other assumed primitive can be derived, replaced or shown nonidentifiable from operationally meaningful assumptions. Seek a decisive distinction rather than a change of terminology.
+- **Significance-preserving reduction:** Before substantial investment in a tractable subproblem, consider the counterfactual in which its exact theorem is fully proved. What changes about the original foundational question? Prefer reductions that preserve a consequential implication or resolve an identifiable necessary obstruction. If the answer is merely a specialized model property, seek a different reduction; preserve worthwhile lower-tier results and enabling lemmas without inheriting the parent's significance.
+- **Cross-theory invariance:** Look for the same hidden premise or structural obstruction across genuinely different theories. Seek a precise common mathematical formulation and a consequential transported result; verify hypotheses and actively seek cases where the proposed common structure fails. Analogy alone is not evidence.
+
 ## 4. Escalate scope only when evidence supports it
 Use a scope ladder: exact toy model or counterexample -> shared mechanism -> theorem over a materially broader class -> necessary/sufficient conditions or sharp obstruction -> independently consequential application(s), as appropriate. This is a research guide, not a fixed number of stages. A foundational mathematical problem may require no empirical application; a physical principle needs the relevant physical closure and discriminating consequence. A narrow solution can be landmark when it actually resolves a major foundational problem.
 
