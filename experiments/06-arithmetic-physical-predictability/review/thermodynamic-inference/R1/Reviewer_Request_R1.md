@@ -1,0 +1,14 @@
+# Adversarial review request — R1
+
+Act as a rigorous adversarial referee in stochastic thermodynamics, continuous-time Markov processes, statistical decision theory and system identification. Review the supplied standalone R1 mathematical proof packet. No repository or prior research history is needed. Do not assume the results are correct and do not initiate a new research campaign.
+
+Check the following load-bearing obligations independently:
+1. Model, entropy functional, stationary distributions, parameter bounds, and actual allowed control/reset experiment. Check whether the claimed observation-time metric permits an overlooked zero-time information channel.
+2. Conditional entrance law, time-inhomogeneous killed-chain representation, posterior hazard, Taylor selection/remainders, conditional point-process likelihood with feedback, and exposure-age tail estimate. Verify the relative bound through truncation and resets, including hard total time and common initial law. Check the confidence-dependent KL lower bound.
+3. Positive-control survival pulse construction: verify extraction of the differing monomial and replacement of ideal zero controls by admissible fixed positive controls.
+4. Orthogonal polynomial basis, entropy-specific 2m-3 word ceiling, highest-diagonal exception including h=0, transpose and mixed derivative arguments. Attempt explicit counterexamples.
+5. Saturating nonorthogonal similarity family, positivity, entropy gap certificate 3/(128n), cancellation for arbitrary ordered words and nonzero distinguishing order.
+6. Unknown slope recovery, compact coefficient-space separation, scaled-control interpolation with uniform Taylor remainder, measurable estimator, uniformity over delta-dependent parameters, lower-bound class and confidence/tolerance quantifiers.
+7. Closest literature, particularly aggregated Markov identifiability and detailed-balance testing, HMM singular minimax theory, controlled realization and entropy waiting-time inference. Attempt an explicit prior-art reduction preserving observation model, controls, dimension and estimation target. State exact source locators and actual access level. Distinguish mathematical validity, originality and significance.
+
+Return a report with PASS / MAJOR REVISION / REJECT, fatal/material/editorial objections with precise section locators and repair/falsifier, checked and unchecked obligations, source-level priority comparison, and a recommendation on the smallest coherent claim. Assess significance on a 1–10 scale with rationale, without allowing proof length or difficulty to substitute for scientific consequences. If source access is limited, say so explicitly. No claims of independent verification of code unless actually executed. Stop once the review is complete; if splitting into phases is necessary, provide one final synthesis report.

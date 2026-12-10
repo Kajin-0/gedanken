@@ -1,0 +1,3 @@
+Exact tridiagonal/Jacobi and entropy-gap norm checks: 5 dimensions PASS
+Randomized exact ordered-word cancellations: 120 PASS
+Highest-diagonal mixed-word shortcuts: 35 PASS
