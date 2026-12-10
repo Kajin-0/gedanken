@@ -33,6 +33,47 @@
       "stem": "lonigro-chruscinski2202.11056",
       "requested": "https://arxiv.org/html/2202.11056v2",
       "access_error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stem": "puccetti-rigo-wang-wang1704.02660v2",
+      "requested": "https://arxiv.org/html/1704.02660v2",
+      "retrieved_utc": "2026-12-10T20:47:13.140732+00:00",
+      "resolved": "https://arxiv.org/html/1704.02660v2",
+      "bytes": 509663,
+      "sha256": "aa37212915dfaca0483886f112b7f1babb1b89ac245bfeab415bbbb4be616024"
+    },
+    {
+      "stem": "chen1811.09053v2",
+      "requested": "https://arxiv.org/html/1811.09053v2",
+      "retrieved_utc": "2026-12-10T20:47:13.195376+00:00",
+      "resolved": "https://arxiv.org/html/1811.09053v2",
+      "bytes": 715272,
+      "sha256": "10293fb6617d0ec966077e27e93fde253a7c11e1bc8c09bf83e70c53c125b5ec"
+    },
+    {
+      "stem": "kummerer-maassen1987",
+      "requested": "https://www.math.ru.nl/~maassen/papers/EssComDil.pdf",
+      "retrieved_utc": "2026-12-10T20:47:13.244923+00:00",
+      "resolved": "https://www.math.ru.nl/~maassen/papers/EssComDil.pdf",
+      "bytes": 2383424,
+      "sha256": "1b6b95be07621f26127e5c79d7124c08225d93688a66071e0ae8168568f7caea"
+    },
+    {
+      "stem": "vom-ende2211.08351",
+      "requested": "https://arxiv.org/pdf/2211.08351",
+      "retrieved_utc": "2026-12-10T20:47:15.040982+00:00",
+      "resolved": "https://arxiv.org/pdf/2211.08351",
+      "bytes": 263935,
+      "sha256": "33602598decc1d8e9fcc5c38f363310a1c3465d38249561bf14f9bf45dbf7d53"
+    },
+    {
+      "stem": "vom-ende2211.08351v3",
+      "requested": "https://arxiv.org/html/2211.08351v3",
+      "resolved": "https://arxiv.org/html/2211.08351v3",
+      "retrieved_utc": "2026-12-10T20:54:24.970665+00:00",
+      "bytes": 509357,
+      "sha256": "b6ae4278a465c0d813872ca5561515278f62fd6d376a3f427be773dd7f19badd"
     }
-  ]
+  ],
+  "additional_access_utc": "2026-12-10T20:54:24.971015+00:00"
 }

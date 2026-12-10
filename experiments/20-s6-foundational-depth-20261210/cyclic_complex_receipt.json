@@ -1,0 +1,12 @@
+{
+  "scope": "Exact arithmetic for one CP-but-no-commuting-static instance; full sharp mixability theorem is a primary-source import.",
+  "gamma": "1",
+  "mu": "3/10",
+  "cp_slack_gamma2_minus_3mu2": "73/100",
+  "alpha": "1/100",
+  "certified_quantile_upper": "70/291",
+  "exp_0_7_positive_series_lower": "482921/240000",
+  "bound_gap_mu_minus_upper": "173/2910",
+  "external_elementary_import": "pi>3; sin(2x)=2sin(x)cos(x); standard Cauchy quantile bound",
+  "not_checked": "No numerical or finite check proves existence/nonexistence for a general noncommuting quantum bath."
+}

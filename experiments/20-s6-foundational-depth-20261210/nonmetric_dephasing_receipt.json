@@ -1,0 +1,138 @@
+{
+  "status": "PASS exact finite Schur CP certificate and conditional quantum-bath diagnostic",
+  "script_sha256": "7f9e5fc8c906fb1681d9d707d1d2d50f70c7c68cb6c9b53fabda7f020ec08fb5",
+  "numpy_version": "2.4.2",
+  "m": 8,
+  "rate_triangle_violation": {
+    "outer": 3,
+    "sum_adjacent": 2
+  },
+  "exact_CP_profiles": [
+    {
+      "weight": 0,
+      "multiplicity": 1,
+      "a": "1",
+      "b": "1",
+      "principal_minors": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "weight": 1,
+      "multiplicity": 8,
+      "a": "1/2",
+      "b": "-1/2",
+      "principal_minors": [
+        "3/4",
+        "3/4",
+        "0"
+      ]
+    },
+    {
+      "weight": 2,
+      "multiplicity": 28,
+      "a": "1/7",
+      "b": "1/7",
+      "principal_minors": [
+        "48/49",
+        "48/49",
+        "324/343"
+      ]
+    },
+    {
+      "weight": 3,
+      "multiplicity": 56,
+      "a": "-1/14",
+      "b": "1/14",
+      "principal_minors": [
+        "195/196",
+        "195/196",
+        "338/343"
+      ]
+    },
+    {
+      "weight": 4,
+      "multiplicity": 70,
+      "a": "-1/7",
+      "b": "-1/7",
+      "principal_minors": [
+        "48/49",
+        "48/49",
+        "320/343"
+      ]
+    },
+    {
+      "weight": 5,
+      "multiplicity": 56,
+      "a": "-1/14",
+      "b": "1/14",
+      "principal_minors": [
+        "195/196",
+        "195/196",
+        "338/343"
+      ]
+    },
+    {
+      "weight": 6,
+      "multiplicity": 28,
+      "a": "1/7",
+      "b": "1/7",
+      "principal_minors": [
+        "48/49",
+        "48/49",
+        "324/343"
+      ]
+    },
+    {
+      "weight": 7,
+      "multiplicity": 8,
+      "a": "1/2",
+      "b": "-1/2",
+      "principal_minors": [
+        "3/4",
+        "3/4",
+        "0"
+      ]
+    },
+    {
+      "weight": 8,
+      "multiplicity": 1,
+      "a": "1",
+      "b": "1",
+      "principal_minors": [
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "finite_bath_dimension": 748,
+  "conditional_code_orthogonality_error": 1.3322676295501878e-15,
+  "conditional_commutator_norm_squared_on_initial_bath": 2.249999999999999,
+  "analytic_value": "9/4",
+  "channel_average_diagnostics": [
+    {
+      "t": 0.001,
+      "near_error": 0.0,
+      "outer_error": 1.1102230246251565e-16
+    },
+    {
+      "t": 0.1,
+      "near_error": 1.1102230246251565e-16,
+      "outer_error": 1.1102230246251565e-16
+    },
+    {
+      "t": 1.0,
+      "near_error": 0.0,
+      "outer_error": 6.938893903907228e-18
+    },
+    {
+      "t": 3.0,
+      "near_error": 3.469446951953614e-17,
+      "outer_error": 3.848917712323541e-18
+    }
+  ],
+  "limits": "No full process-tensor or experiment; positive direct integral and Cauchy averaging are analytic. Static commuting-energy exclusion is not an exclusion of time-dependent classical noise."
+}
