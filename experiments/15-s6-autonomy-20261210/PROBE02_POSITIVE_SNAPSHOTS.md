@@ -1,6 +1,6 @@
 # Positive phase-space snapshots do not certify classical mediation
 
-Proof packet, revision R1, 2026-12-10. Provisional mathematical evidence; no independent validation or originality clearance. This packet is self-contained. It is not a theory of classical gravity.
+Proof packet, revision R2, 2026-12-10. Provisional mathematical evidence; no independent validation or originality clearance. This packet is self-contained. It is not a theory of classical gravity. R2 corrects the phrase "mean free energy" in Section 4 to mean energy of the free Hamiltonian; no mathematical claim changes.
 
 ## 1. Question and exact statement
 
@@ -145,7 +145,7 @@ For every \(v\geq1/2\), using \(\pi<22/7\), set \(u=11/700>\pi/200\). Since \(e^
 
 The exponential inequality follows by comparing its power series term by term to the geometric series. Equations (3)--(7) prove strict positivity for every finite z and every time, with a rational matrix margin at least \(1/16-22979/964600\) before the phase-space congruence. No claim of a positive lower bound uniform over z is made.
 
-The thermal mean free energy of the oscillator, counting its zero point, is \(\hbar\omega v\). Its reduced state is an equal mixture of displaced thermal states because qubit computational populations are unchanged. The added dimensionless energy is \(|d_s|^2/2\leq a^2=\pi/400\), proving the energy statement. Total controller work/cost has not been optimized or bounded by this stored-energy statement. There are finitely many pulses; no infinitesimal or infinite-time limit is needed.
+The thermal mean energy with respect to the free oscillator Hamiltonian, counting its zero point, is \(\hbar\omega v\). Its reduced state is an equal mixture of displaced thermal states because qubit computational populations are unchanged. The added dimensionless energy is \(|d_s|^2/2\leq a^2=\pi/400\), proving the energy statement. No thermodynamic free-energy bound is claimed. Total controller work/cost has not been optimized or bounded by this stored-energy statement. There are finitely many pulses; no infinitesimal or infinite-time limit is needed.
 
 ## 5. Exact final entanglement
 

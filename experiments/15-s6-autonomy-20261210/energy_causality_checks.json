@@ -1,0 +1,75 @@
+{
+  "status": "PASS: finite-size one-excitation diagnostics only",
+  "numpy": "2.4.2",
+  "script_sha256": "5674b2208f80f28a5db974923d6278a3371c896616f5e39afb96e0a5e241a9e1",
+  "units": "hbar=1, fixed energy/time reference",
+  "cases": [
+    {
+      "sites": 4,
+      "register_value": 4,
+      "onsite_power": 2,
+      "transfer_time": 3.141592653589793,
+      "transfer_probability_in_high_sector": 1.0,
+      "high_sector_input_energy": 66.73205080756888,
+      "mean_input_energy_both_messages": 1.0,
+      "receiver_signal_contrast": 0.014985302982574875,
+      "local_second_register_moment": 0.239764847721198
+    },
+    {
+      "sites": 8,
+      "register_value": 8,
+      "onsite_power": 2,
+      "transfer_time": 3.141592653589793,
+      "transfer_probability_in_high_sector": 0.9999999999999998,
+      "high_sector_input_energy": 523.9828362724097,
+      "mean_input_energy_both_messages": 1.0,
+      "receiver_signal_contrast": 0.0019084594585463042,
+      "local_second_register_moment": 0.1221414053469635
+    },
+    {
+      "sites": 16,
+      "register_value": 16,
+      "onsite_power": 2,
+      "transfer_time": 3.141592653589793,
+      "transfer_probability_in_high_sector": 1.0,
+      "high_sector_input_energy": 4145.437106309715,
+      "mean_input_energy_both_messages": 1.0,
+      "receiver_signal_contrast": 0.00024122908498066782,
+      "local_second_register_moment": 0.06175464575505096
+    },
+    {
+      "sites": 32,
+      "register_value": 32,
+      "onsite_power": 2,
+      "transfer_time": 3.141592653589793,
+      "transfer_probability_in_high_sector": 1.0,
+      "high_sector_input_energy": 32967.88819442098,
+      "mean_input_energy_both_messages": 1.0,
+      "receiver_signal_contrast": 3.0332546449524357e-05,
+      "local_second_register_moment": 0.03106052756431294
+    },
+    {
+      "sites": 64,
+      "register_value": 64,
+      "onsite_power": 2,
+      "transfer_time": 3.141592653589793,
+      "transfer_probability_in_high_sector": 1.0,
+      "high_sector_input_energy": 262946.5862202565,
+      "mean_input_energy_both_messages": 1.0,
+      "receiver_signal_contrast": 3.803053747053984e-06,
+      "local_second_register_moment": 0.015577308147933119
+    },
+    {
+      "sites": 128,
+      "register_value": 128,
+      "onsite_power": 2,
+      "transfer_time": 3.141592653589793,
+      "transfer_probability_in_high_sector": 1.0000000000000022,
+      "high_sector_input_energy": 2100366.6400386863,
+      "mean_input_energy_both_messages": 1.0,
+      "receiver_signal_contrast": 4.761073523723379e-07,
+      "local_second_register_moment": 0.007800542861268367
+    }
+  ],
+  "scope": "Engineered conserved-register XX chain, not Bose-Hubbard or relativistic matter. Analytic SU(2) rotation and energy proof carry universal quantifiers."
+}

@@ -1,0 +1,15 @@
+{
+  "revision": "R2",
+  "task": "positive-snapshot-mediating-process-adversarial-proof-and-priority",
+  "status": "prepared_only_not_dispatched",
+  "proof_file": "PROBE02_POSITIVE_SNAPSHOTS.md",
+  "proof_sha256": "991bbb69e2872d9e3557f784fa5ed7df9f9aed2ede8129bfe823b5746b2cbdd2",
+  "proof_git_blob": "14c8d944a341fe575a3faf06acdf8880acb6a8d3",
+  "prompt_file": "REVIEW_PROMPT_R2.txt",
+  "prompt_sha256": "63699d9e8f9854ca17e9394a99d7ea48c1ddad2c1a32e02d38f4573d4c1de277",
+  "reviewer": null,
+  "independent_validation": false,
+  "scope": "Finite conditional-displacement counterexample; positivity, phase, energy, intervention and closest-priority checks. No classical-gravity claim.",
+  "revision_change": "R1 to R2 corrects mean free energy terminology; equations/theorem unchanged. R1 computational receipt remains applicable.",
+  "transport": "Owner manual relay only; no Gemini allowance or worker dispatch authorized."
+}

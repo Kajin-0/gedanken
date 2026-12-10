@@ -1,0 +1,13 @@
+# Persistence and workspace audit — 2026-12-10
+
+First science checkpoint remote commit `8008e565c8d6b44f085efb5b1e0efff3f0cac3ec`, exact tree `e41758efe24801ad590f7db1bff014fbdcd4e72b`. Actual GitHub connector reads of R1 proof blob `9c1c455cfd736b6cee7ba75d949299c89b926bd7` and check receipt blob `8a98e5e9926cd8f3d975988e9d55d8a1f57db9dd` matched local content byte for byte. Git fetch and ls-remote independently returned that branch SHA, and fetched remote tree matched local tree exactly. This proves persistence, not scientific validation.
+
+Terminal Git push failed because terminal credentials were unavailable. The already-connected GitHub tool created an identical tree, commit and new campaign ref without editing main. Different transport commit authorship produced a different commit hash; the local precursor `193ffa391123bebc36fc32b8daf5423b6855e4b5` remains reachable under `audit/s6-autonomy-local-193ffa3`. After tree equality was verified, local branch was aligned with the remote using `git reset --keep`; no unique science was discarded. Final transport precursor is retained under `audit/s6-autonomy-checkpoint-local`. No forced remote update or other agents' branch edit.
+
+R2 terminology correction and Probe03 are subsequent branch-only evidence, to be remote-verified at the final exact head. The first receipt above stays pinned to R1. R2 request manifest binds current proof and prompt hashes; no review was sent or received.
+
+All changes are confined to `experiments/15-s6-autonomy-20261210/`. Root governance and frozen experiments unchanged. Source raw HTML/text retained privately in `/home/User/research/gedanken-s6-autonomy-20261210`; metadata/hashes in SOURCES.md. Existing NumPy environment used without installing or modifying dependencies. No worker, model process, paid fallback, schedule, external submission or new expenditure.
+
+241 inherited push workflows were inspected: all have path filters, none matches this campaign directory. No applicable exact-head CI exists; no workflow added or manually dispatched. Local proof diagnostics are reported as self-checks. Commits use skip-ci to avoid irrelevant inherited jobs.
+
+The isolated worktree is retained as an active resumable checkpoint, not an obsolete release worktree. No deployed path or dependency relocated. No generated builds or disposable top-level directories created. No destructive cleanup performed. Git status, ignored campaign evidence, commit reachability, unchanged main base and original-checkout status are checked at close. A final read-only remote/file verification receipt may be stored under `/home/User/artifacts/gedanken/` without creating a recursive commit claim.

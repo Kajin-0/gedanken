@@ -1,0 +1,12 @@
+Act as an adversarial referee in quantum information and hybrid quantum-classical dynamics. Review the attached standalone proof packet, "Positive phase-space snapshots do not certify classical mediation", revision R2. No repository access or project history is required. It uses an actual quantum oscillator and does NOT claim entanglement mediated by an operationally classical system or classical gravity.
+
+Bounded obligations:
+1. Derive the displaced thermal cross-Wigner identity (1), including all phases, normalization and quadrature conventions.
+2. Check congruence (3), the Hermitian row-sum bound (4), and whether rational certificate (7) really proves positivity for every phase-space point and every time in every repeated pulse. Attempt a counterexample in the tails or after accumulated spin phases.
+3. Reconstruct the pulse word (5)--(6), final partial-transpose spectrum, finite thermal-energy statement and scope of the time-dependent controls. Check whether locality is only the declared tensor-factor locality.
+4. Check intervention (8) and the precise separation between a positive state trajectory and local CP classical mediation. Identify any invalid implication, hidden assumption, or overbroad language.
+5. Compare the exact all-time operator-valued-positivity construction with the closest primary prior art: geometric bus gates (van Loock et al., quant-ph/0701057, Eqs.2,4,5); positive-state versus positive-dynamics arguments (Layton, 2604.08024 and relevant thesis); quasiprobability transformation negativity and mediator-witness literature. If known results directly subsume the residual, provide the explicit reduction and locators. State actual source-access level. Do not treat positive scalar Wigner examples as automatically identical to the operator-valued statement.
+
+Do not launch a new campaign, contact authors, submit material, or access private data. Calculations may be deterministic. Simulations do not establish the universal quantifiers. No prior favorable reviews or significance grades are supplied.
+
+Return PASS / MAJOR REVISION / REJECT for the exact mathematical claim, followed by located fatal/material/editorial defects, checked and unchecked obligations, source comparisons and any remaining original consequence. Evaluate originality separately from correctness. State your model/method and whether this was independent of the derivation. Stop when this bounded report is complete.
