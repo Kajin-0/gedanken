@@ -1,0 +1,569 @@
+{
+  "status": "PASS exact CP of all17 distinct Hamming profiles at m16; m8 fails",
+  "script_sha256": "55f7c4fba13fbeaab13ec3c1df9bbe8d554394c5e4d7ccea09aa09cdf58b1d47",
+  "generator": "Psi-Id with path transition matrix in D07; conditional noise has missing E02,E20 directions",
+  "n": 8,
+  "degrees": [
+    2,
+    6,
+    8
+  ],
+  "m": 16,
+  "exact_CP_profiles": [
+    {
+      "weight": 0,
+      "multiplicity": 1,
+      "population_matrix": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "coherence_multiplier": "1",
+      "central_Choi_principal_minors": [
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "minimum_Choi_test": "0"
+    },
+    {
+      "weight": 1,
+      "multiplicity": 16,
+      "population_matrix": [
+        [
+          "3/4",
+          "1/4",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "0",
+          "1/4",
+          "3/4"
+        ]
+      ],
+      "coherence_multiplier": "0",
+      "central_Choi_principal_minors": [
+        "3/4",
+        "1/2",
+        "3/4",
+        "3/8",
+        "9/16",
+        "3/8",
+        "9/32"
+      ],
+      "minimum_Choi_test": "0"
+    },
+    {
+      "weight": 2,
+      "multiplicity": 120,
+      "population_matrix": [
+        [
+          "3/5",
+          "1/3",
+          "1/15"
+        ],
+        [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        [
+          "1/15",
+          "1/3",
+          "3/5"
+        ]
+      ],
+      "coherence_multiplier": "-1/15",
+      "central_Choi_principal_minors": [
+        "3/5",
+        "1/3",
+        "3/5",
+        "44/225",
+        "16/45",
+        "44/225",
+        "76/675"
+      ],
+      "minimum_Choi_test": "1/15"
+    },
+    {
+      "weight": 3,
+      "multiplicity": 560,
+      "population_matrix": [
+        [
+          "211/420",
+          "29/84",
+          "16/105"
+        ],
+        [
+          "29/84",
+          "13/42",
+          "29/84"
+        ],
+        [
+          "16/105",
+          "29/84",
+          "211/420"
+        ]
+      ],
+      "coherence_multiplier": "0",
+      "central_Choi_principal_minors": [
+        "211/420",
+        "13/42",
+        "211/420",
+        "2743/17640",
+        "44521/176400",
+        "2743/17640",
+        "578773/7408800"
+      ],
+      "minimum_Choi_test": "578773/7408800"
+    },
+    {
+      "weight": 4,
+      "multiplicity": 1820,
+      "population_matrix": [
+        [
+          "589/1365",
+          "92/273",
+          "316/1365"
+        ],
+        [
+          "92/273",
+          "89/273",
+          "92/273"
+        ],
+        [
+          "316/1365",
+          "92/273",
+          "589/1365"
+        ]
+      ],
+      "coherence_multiplier": "1/65",
+      "central_Choi_principal_minors": [
+        "589/1365",
+        "89/273",
+        "589/1365",
+        "20128/143325",
+        "69296/372645",
+        "20128/143325",
+        "153682624/2543302125"
+      ],
+      "minimum_Choi_test": "153682624/2543302125"
+    },
+    {
+      "weight": 5,
+      "multiplicity": 4368,
+      "population_matrix": [
+        [
+          "137/364",
+          "361/1092",
+          "80/273"
+        ],
+        [
+          "361/1092",
+          "185/546",
+          "361/1092"
+        ],
+        [
+          "80/273",
+          "361/1092",
+          "137/364"
+        ]
+      ],
+      "coherence_multiplier": "0",
+      "central_Choi_principal_minors": [
+        "137/364",
+        "185/546",
+        "137/364",
+        "25345/198744",
+        "18769/132496",
+        "25345/198744",
+        "3472265/72342816"
+      ],
+      "minimum_Choi_test": "3472265/72342816"
+    },
+    {
+      "weight": 6,
+      "multiplicity": 8008,
+      "population_matrix": [
+        [
+          "335/1001",
+          "331/1001",
+          "335/1001"
+        ],
+        [
+          "331/1001",
+          "339/1001",
+          "331/1001"
+        ],
+        [
+          "335/1001",
+          "331/1001",
+          "335/1001"
+        ]
+      ],
+      "coherence_multiplier": "-1/143",
+      "central_Choi_principal_minors": [
+        "335/1001",
+        "339/1001",
+        "335/1001",
+        "8732/77077",
+        "112176/1002001",
+        "8732/77077",
+        "37994148/1003003001"
+      ],
+      "minimum_Choi_test": "37994148/1003003001"
+    },
+    {
+      "weight": 7,
+      "multiplicity": 11440,
+      "population_matrix": [
+        [
+          "881/2860",
+          "191/572",
+          "256/715"
+        ],
+        [
+          "191/572",
+          "95/286",
+          "191/572"
+        ],
+        [
+          "256/715",
+          "191/572",
+          "881/2860"
+        ]
+      ],
+      "coherence_multiplier": "0",
+      "central_Choi_principal_minors": [
+        "881/2860",
+        "95/286",
+        "881/2860",
+        "16739/163592",
+        "776161/8179600",
+        "16739/163592",
+        "14747059/467873120"
+      ],
+      "minimum_Choi_test": "14747059/467873120"
+    },
+    {
+      "weight": 8,
+      "multiplicity": 12870,
+      "population_matrix": [
+        [
+          "641/2145",
+          "48/143",
+          "784/2145"
+        ],
+        [
+          "48/143",
+          "47/143",
+          "48/143"
+        ],
+        [
+          "784/2145",
+          "48/143",
+          "641/2145"
+        ]
+      ],
+      "coherence_multiplier": "7/1287",
+      "central_Choi_principal_minors": [
+        "641/2145",
+        "47/143",
+        "641/2145",
+        "813184/8281845",
+        "336064/3764475",
+        "813184/8281845",
+        "1562780672/53293672575"
+      ],
+      "minimum_Choi_test": "1562780672/53293672575"
+    },
+    {
+      "weight": 9,
+      "multiplicity": 11440,
+      "population_matrix": [
+        [
+          "881/2860",
+          "191/572",
+          "256/715"
+        ],
+        [
+          "191/572",
+          "95/286",
+          "191/572"
+        ],
+        [
+          "256/715",
+          "191/572",
+          "881/2860"
+        ]
+      ],
+      "coherence_multiplier": "0",
+      "central_Choi_principal_minors": [
+        "881/2860",
+        "95/286",
+        "881/2860",
+        "16739/163592",
+        "776161/8179600",
+        "16739/163592",
+        "14747059/467873120"
+      ],
+      "minimum_Choi_test": "14747059/467873120"
+    },
+    {
+      "weight": 10,
+      "multiplicity": 8008,
+      "population_matrix": [
+        [
+          "335/1001",
+          "331/1001",
+          "335/1001"
+        ],
+        [
+          "331/1001",
+          "339/1001",
+          "331/1001"
+        ],
+        [
+          "335/1001",
+          "331/1001",
+          "335/1001"
+        ]
+      ],
+      "coherence_multiplier": "-1/143",
+      "central_Choi_principal_minors": [
+        "335/1001",
+        "339/1001",
+        "335/1001",
+        "8732/77077",
+        "112176/1002001",
+        "8732/77077",
+        "37994148/1003003001"
+      ],
+      "minimum_Choi_test": "37994148/1003003001"
+    },
+    {
+      "weight": 11,
+      "multiplicity": 4368,
+      "population_matrix": [
+        [
+          "137/364",
+          "361/1092",
+          "80/273"
+        ],
+        [
+          "361/1092",
+          "185/546",
+          "361/1092"
+        ],
+        [
+          "80/273",
+          "361/1092",
+          "137/364"
+        ]
+      ],
+      "coherence_multiplier": "0",
+      "central_Choi_principal_minors": [
+        "137/364",
+        "185/546",
+        "137/364",
+        "25345/198744",
+        "18769/132496",
+        "25345/198744",
+        "3472265/72342816"
+      ],
+      "minimum_Choi_test": "3472265/72342816"
+    },
+    {
+      "weight": 12,
+      "multiplicity": 1820,
+      "population_matrix": [
+        [
+          "589/1365",
+          "92/273",
+          "316/1365"
+        ],
+        [
+          "92/273",
+          "89/273",
+          "92/273"
+        ],
+        [
+          "316/1365",
+          "92/273",
+          "589/1365"
+        ]
+      ],
+      "coherence_multiplier": "1/65",
+      "central_Choi_principal_minors": [
+        "589/1365",
+        "89/273",
+        "589/1365",
+        "20128/143325",
+        "69296/372645",
+        "20128/143325",
+        "153682624/2543302125"
+      ],
+      "minimum_Choi_test": "153682624/2543302125"
+    },
+    {
+      "weight": 13,
+      "multiplicity": 560,
+      "population_matrix": [
+        [
+          "211/420",
+          "29/84",
+          "16/105"
+        ],
+        [
+          "29/84",
+          "13/42",
+          "29/84"
+        ],
+        [
+          "16/105",
+          "29/84",
+          "211/420"
+        ]
+      ],
+      "coherence_multiplier": "0",
+      "central_Choi_principal_minors": [
+        "211/420",
+        "13/42",
+        "211/420",
+        "2743/17640",
+        "44521/176400",
+        "2743/17640",
+        "578773/7408800"
+      ],
+      "minimum_Choi_test": "578773/7408800"
+    },
+    {
+      "weight": 14,
+      "multiplicity": 120,
+      "population_matrix": [
+        [
+          "3/5",
+          "1/3",
+          "1/15"
+        ],
+        [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        [
+          "1/15",
+          "1/3",
+          "3/5"
+        ]
+      ],
+      "coherence_multiplier": "-1/15",
+      "central_Choi_principal_minors": [
+        "3/5",
+        "1/3",
+        "3/5",
+        "44/225",
+        "16/45",
+        "44/225",
+        "76/675"
+      ],
+      "minimum_Choi_test": "1/15"
+    },
+    {
+      "weight": 15,
+      "multiplicity": 16,
+      "population_matrix": [
+        [
+          "3/4",
+          "1/4",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "0",
+          "1/4",
+          "3/4"
+        ]
+      ],
+      "coherence_multiplier": "0",
+      "central_Choi_principal_minors": [
+        "3/4",
+        "1/2",
+        "3/4",
+        "3/8",
+        "9/16",
+        "3/8",
+        "9/32"
+      ],
+      "minimum_Choi_test": "0"
+    },
+    {
+      "weight": 16,
+      "multiplicity": 1,
+      "population_matrix": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "coherence_multiplier": "1",
+      "central_Choi_principal_minors": [
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "minimum_Choi_test": "0"
+    }
+  ],
+  "failed_m8_weights": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "group_size": 65536,
+  "not_allocated": "Full finite Stinespring code; no numerical test replaces the universal analytic proof."
+}

@@ -1,0 +1,162 @@
+{
+  "status": "PASS exact finite positive-H model, involutions and rational robust witness",
+  "script_sha256": "71f6b915ec532e8a4fa028b421750b59c5c24afe4ae5715201b687d5584b68da",
+  "field": "Q(sqrt3), entries represented by rational coefficient pairs",
+  "system_dimension": 3,
+  "bath_dimension": 3,
+  "scaled_conditional_H_equals_H_over_kappa": [
+    [
+      [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      [
+        [
+          "-1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "-1/2",
+          "0"
+        ],
+        [
+          "0",
+          "-1/2"
+        ]
+      ],
+      [
+        [
+          "-1/2",
+          "0"
+        ],
+        [
+          "1/4",
+          "0"
+        ],
+        [
+          "0",
+          "1/4"
+        ]
+      ],
+      [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "3/4",
+          "0"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1/2",
+          "0"
+        ],
+        [
+          "0",
+          "-1/2"
+        ]
+      ],
+      [
+        [
+          "1/2",
+          "0"
+        ],
+        [
+          "1/4",
+          "0"
+        ],
+        [
+          "0",
+          "-1/4"
+        ]
+      ],
+      [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "-1/4"
+        ],
+        [
+          "3/4",
+          "0"
+        ]
+      ]
+    ]
+  ],
+  "scaled_H_satisfies_A2_equals_2A": true,
+  "scaled_initial_energy": 1,
+  "scaled_conditional_commutator_Frobenius_norm2": "63/8",
+  "target_tau_real_coherences": [
+    "1/2",
+    "1/2",
+    "-1/2"
+  ],
+  "target_2tau_real_coherences": [
+    1,
+    1,
+    1
+  ],
+  "classical_sign_bound": 1,
+  "target_S": "3/2",
+  "epsilon": "1/16",
+  "population_leakage_eta": "1/2048",
+  "static_consistency_RHS": "15/32",
+  "robust_gap": "1/32",
+  "analytic_imports": "H=kappa(I-R), R^2=I imply U_tau=R,U_2tau=I. Sine identity and Cauchy--Schwarz give the universal inequality; no simulation proves it.",
+  "limits": "No laboratory data, independent review, full classicality theorem or novelty clearance."
+}

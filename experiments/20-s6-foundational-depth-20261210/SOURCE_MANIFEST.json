@@ -73,6 +73,48 @@
       "retrieved_utc": "2026-12-10T20:54:24.970665+00:00",
       "bytes": 509357,
       "sha256": "b6ae4278a465c0d813872ca5561515278f62fd6d376a3f427be773dd7f19badd"
+    },
+    {
+      "stem": "chen1811.09053v4",
+      "requested": "https://arxiv.org/html/1811.09053v4",
+      "retrieved_utc": "2026-12-10T21:12:15.650950+00:00",
+      "resolved": "https://arxiv.org/html/1811.09053v4",
+      "bytes": 702120,
+      "sha256": "750e27db1c9c274e97b0bc49db0abca73c6a12036dbd1bb09119eaf305087536"
+    },
+    {
+      "stem": "chen2019-publisher",
+      "requested": "https://www.nature.com/articles/s41467-019-11502-4",
+      "retrieved_utc": "2026-12-10T21:12:15.704029+00:00",
+      "resolved": "https://www.nature.com/articles/s41467-019-11502-4",
+      "bytes": 475733,
+      "sha256": "026b438441c0403b139347f6a7c0cc185707878988b8a51d659b98e22ebf4b13",
+      "resolved_query_omitted": true
+    },
+    {
+      "stem": "chen2021-publisher",
+      "requested": "https://www.nature.com/articles/s41598-021-89400-3",
+      "retrieved_utc": "2026-12-10T21:12:17.148062+00:00",
+      "resolved": "https://www.nature.com/articles/s41598-021-89400-3",
+      "bytes": 624098,
+      "sha256": "325d185a55a60fc1098040c2f25630afdfa83efd980788dca64e262162920906",
+      "resolved_query_omitted": true
+    },
+    {
+      "stem": "chen1703.09428v4",
+      "requested": "https://arxiv.org/html/1703.09428v4",
+      "retrieved_utc": "2026-12-10T21:27:09.144356+00:00",
+      "resolved": "https://arxiv.org/html/1703.09428v4",
+      "bytes": 388978,
+      "sha256": "537322fc39a51518573fc2d8aaf428970981c3c4e573bc238444feddbb44b001"
+    },
+    {
+      "stem": "budroni-emary1309.3678",
+      "requested": "https://arxiv.org/pdf/1309.3678",
+      "retrieved_utc": "2026-12-10T21:27:09.733406+00:00",
+      "resolved": "https://arxiv.org/pdf/1309.3678",
+      "bytes": 414252,
+      "sha256": "4b38bc1b0ff95327413f48c67c497fbb28e1038f35934b46c563bba3a983bade"
     }
   ],
   "additional_access_utc": "2026-12-10T20:54:24.971015+00:00"
