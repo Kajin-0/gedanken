@@ -1,0 +1,47 @@
+{
+  "task_key": "PI02-R1-energy-area-finite-accuracy",
+  "revision": "R1",
+  "prepared_utc": "2026-12-10T15:44:57.744430+00:00",
+  "status": "prepared_only_not_dispatched",
+  "artifacts": [
+    {
+      "path": "PI02_AUTONOMOUS_MARKOV_ENERGY.md",
+      "sha256": "1962733d4d33dd5e68752ece376193bddd31ba636141b14b6f872028ff6699b7",
+      "bytes": 11871
+    },
+    {
+      "path": "REVIEW_PROMPT_PI02_R1.txt",
+      "sha256": "c54e8e4755d2f0bde9815c2c2748bdef42470c050fbb2cd470c602bc93e46a26",
+      "bytes": 2912
+    }
+  ],
+  "main_pin": "d1c5df6b0e459de9986e262daff93ed250a04170",
+  "review_mode": "standalone adversarial correctness and closest-quantitative-priority review",
+  "dependencies": [
+    "spectral theorem and Tonelli",
+    "integral(1-cos(xt))/t^2=pi x/2",
+    "Nakabayashi2606.19510v1 SecII.1 Eqs25--41 and AppendixA as explicit prior",
+    "Burgarth/Facchi1705.01878v2 Eqs9--20 as explicit prior",
+    "event probability trace-distance bound and elementary dephasing diamond norm"
+  ],
+  "obligations": [
+    "mixed-state form domains and infinite-time integration",
+    "uniform channel error to logarithmic energy lower bound",
+    "every dissipative GKLS pure-state initial loss",
+    "positive truncated Cauchy upper construction and minimax quantifiers",
+    "dead time, autonomous controller and classical countermodel boundaries",
+    "closest known quantitative reduction or priority collision"
+  ],
+  "known_gaps": [
+    "independent correctness audit absent",
+    "quantitative priority not broadly audited",
+    "no arbitrary-GKLS energy-optimal upper construction",
+    "no physical hardware or experimental closure"
+  ],
+  "author_model": "GPT-6.1-Sol xhigh verified turn_context",
+  "author_exposure": "full authored derivation, sources and finite checks; no fresh-context independence claimed",
+  "reviewer": null,
+  "external_report": null,
+  "dispatch_restriction": "manual owner relay only; Gemini has no allowance; no spending/workers/submission",
+  "stop_condition": "One bounded referee report, no discovery campaign"
+}

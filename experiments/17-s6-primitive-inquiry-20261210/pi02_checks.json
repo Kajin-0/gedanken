@@ -1,0 +1,132 @@
+{
+  "status": "PASS: finite spectral and quadrature diagnostics",
+  "script_sha256": "449c760357185ce2a3d79e58be019871e7d3abb90f256958f8c32b1b584dd08d",
+  "numpy": "2.4.2",
+  "units": "hbar=1; gamma=1; natural logarithms",
+  "finite_spectral_area_checks": [
+    {
+      "dimension": 2,
+      "exact_spectral_area": 0.3490658503988659,
+      "pi_mean_energy": 1.0471975511965976
+    },
+    {
+      "dimension": 3,
+      "exact_spectral_area": 0.930842267730309,
+      "pi_mean_energy": 2.443460952792061
+    },
+    {
+      "dimension": 4,
+      "exact_spectral_area": 1.507964473723101,
+      "pi_mean_energy": 3.9269908169872414
+    },
+    {
+      "dimension": 5,
+      "exact_spectral_area": 2.072054887967668,
+      "pi_mean_energy": 5.445427266222309
+    },
+    {
+      "dimension": 6,
+      "exact_spectral_area": 2.626304969667658,
+      "pi_mean_energy": 6.981317007977318
+    },
+    {
+      "dimension": 7,
+      "exact_spectral_area": 3.1736497214835664,
+      "pi_mean_energy": 8.527180059743724
+    },
+    {
+      "dimension": 8,
+      "exact_spectral_area": 3.7160968657045927,
+      "pi_mean_energy": 10.079276430267253
+    },
+    {
+      "dimension": 9,
+      "exact_spectral_area": 4.25498343271388,
+      "pi_mean_energy": 11.635528346628863
+    },
+    {
+      "dimension": 10,
+      "exact_spectral_area": 4.791214396056579,
+      "pi_mean_energy": 13.194689145077131
+    },
+    {
+      "dimension": 11,
+      "exact_spectral_area": 5.32541784988683,
+      "pi_mean_energy": 14.755965494133878
+    },
+    {
+      "dimension": 12,
+      "exact_spectral_area": 5.858041002206607,
+      "pi_mean_energy": 16.318828506146982
+    }
+  ],
+  "truncated_dephasing_checks": [
+    {
+      "Lambda_over_gamma": 4.0,
+      "normalized_mass": 0.8440417392452615,
+      "uniform_analytic_diamond_bound": 0.311916521509477,
+      "grid_channel_error": 0.18255853481777629,
+      "quadrature_order_comparison_residual": 6.8833827526759706e-15,
+      "mean_energy_formula": 0.5342388741860992,
+      "mean_energy_quadrature": 0.5342388741861024,
+      "universal_log_lower_bound_at_T1": 0.02009981600009301
+    },
+    {
+      "Lambda_over_gamma": 16.0,
+      "normalized_mass": 0.9602629513889184,
+      "uniform_analytic_diamond_bound": 0.07947409722216325,
+      "grid_channel_error": 0.051177435266399396,
+      "quadrature_order_comparison_residual": 6.994405055138486e-15,
+      "mean_energy_formula": 0.9197094267009831,
+      "mean_energy_quadrature": 0.9197094267010024,
+      "universal_log_lower_bound_at_T1": 0.12066327145478359
+    },
+    {
+      "Lambda_over_gamma": 64.0,
+      "normalized_mass": 0.9900536254420992,
+      "uniform_analytic_diamond_bound": 0.019892749115801633,
+      "grid_channel_error": 0.01324720757188047,
+      "quadrature_order_comparison_residual": 2.170486013142181e-14,
+      "mean_energy_formula": 1.3371522696759168,
+      "mean_energy_quadrature": 1.3371522696760003,
+      "universal_log_lower_bound_at_T1": 0.25052631562240607
+    }
+  ],
+  "analytic_scaling_evaluations": [
+    {
+      "epsilon": 0.01,
+      "cutoff_over_gamma": 127.32395447351627,
+      "analytic_diamond_upper": 0.009999794390851394,
+      "mean_energy_over_gamma": 1.5505258453883037,
+      "energy_over_log_inverse_epsilon": 0.3366924093502574
+    },
+    {
+      "epsilon": 0.0001,
+      "cutoff_over_gamma": 12732.395447351628,
+      "analytic_diamond_upper": 9.999999979438324e-05,
+      "mean_energy_over_gamma": 3.0087851963883656,
+      "energy_over_log_inverse_epsilon": 0.32667470200591475
+    },
+    {
+      "epsilon": 1e-08,
+      "cutoff_over_gamma": 127323954.47351627,
+      "analytic_diamond_upper": 1e-08,
+      "mean_energy_over_gamma": 5.940377181366705,
+      "energy_over_log_inverse_epsilon": 0.322484128786444
+    },
+    {
+      "epsilon": 1e-12,
+      "cutoff_over_gamma": 1273239544735.1628,
+      "analytic_diamond_upper": 1e-12,
+      "mean_energy_over_gamma": 8.872119547186966,
+      "energy_over_log_inverse_epsilon": 0.32109271351077306
+    }
+  ],
+  "classical_countermodel": {
+    "mean_energy": 1.1666666666666667,
+    "leakage_slope": 3,
+    "interval": "0<t<1/4",
+    "derivation": "analytic"
+  },
+  "limits": "Quadrature is floating, not an interval certificate. Uniform time/reference and arbitrary bath claims are analytic. No independent validation, lab experiment, optimized constant, finite-bath or arbitrary-GKLS upper construction."
+}

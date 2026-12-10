@@ -1,0 +1,58 @@
+[
+  {
+    "stem": "hw-2603.19208v1",
+    "requested": "https://arxiv.org/html/2603.19208v1",
+    "resolved": "https://arxiv.org/html/2603.19208v1",
+    "bytes": 1359558,
+    "sha256": "3948510f64118ce52494503238354b7792dbf1ec151e1622b2420a7eca118256"
+  },
+  {
+    "stem": "real-2101.10873",
+    "requested": "https://arxiv.org/html/2101.10873",
+    "resolved": "https://arxiv.org/html/2101.10873",
+    "bytes": 628611,
+    "sha256": "27a7e295a0e23868287cbc6e2083a181770f71341ed0944a51e867cb20953017"
+  },
+  {
+    "stem": "tsp-1502.05630",
+    "requested": "https://arxiv.org/html/1502.05630",
+    "resolved": "https://arxiv.org/html/1502.05630",
+    "bytes": 851409,
+    "sha256": "934abcd8665ed04bc32dc9d3f48840a7112cb02668e7423539ffe5456b34d1e5"
+  },
+  {
+    "stem": "partial-2502.20102",
+    "requested": "https://arxiv.org/html/2502.20102",
+    "resolved": "https://arxiv.org/html/2502.20102",
+    "bytes": 533820,
+    "sha256": "993efa56884727e1ae4277b380e13f5ab876f31e4add5c81698ca8aab7bb1c73"
+  },
+  {
+    "stem": "composition-1806.10374",
+    "requested": "https://arxiv.org/html/1806.10374",
+    "resolved": "https://arxiv.org/html/1806.10374",
+    "bytes": 307636,
+    "sha256": "b8a5c0831281724f391e6d7c0e63730f0316e92124976712588c6284aa2cb9a6"
+  },
+  {
+    "stem": "nakabayashi-2606.19510v1",
+    "requested": "https://arxiv.org/html/2606.19510v1",
+    "resolved": "https://arxiv.org/html/2606.19510v1",
+    "bytes": 327804,
+    "sha256": "23ab40fc25b3f75eeed7a0c2516b13db8f08141d767fcbc409fdb783495f66c7"
+  },
+  {
+    "stem": "burgarth-1705.01878v2",
+    "requested": "https://arxiv.org/html/1705.01878v2",
+    "resolved": "https://arxiv.org/html/1705.01878v2",
+    "bytes": 135601,
+    "sha256": "4ad4dde1933387be8d1c6fd8b1af8d5d2c6e32898747affeaf5793032d024f94"
+  },
+  {
+    "stem": "cfs-quant-ph-0104088",
+    "requested": "https://arxiv.org/html/quant-ph/0104088",
+    "resolved": "https://arxiv.org/html/quant-ph/0104088",
+    "bytes": 400805,
+    "sha256": "9ffd085329c3d07d0abc01271c5da6b5ecbcf52c4dc200984a99815c61de41ec"
+  }
+]

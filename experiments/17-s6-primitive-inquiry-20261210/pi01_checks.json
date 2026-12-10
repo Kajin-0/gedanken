@@ -1,0 +1,127 @@
+{
+  "status": "PASS: finite deterministic diagnostics only",
+  "script_sha256": "cc7c4e43e9818cab1e77229922f49de6d76cb5fcca1b1186a5ba296b7fa3c005",
+  "numpy": "2.4.2",
+  "units": "dimensionless; entropy base2; full HS and trace norms",
+  "arbitrary_real_state_examples": [
+    {
+      "da": 2,
+      "db": 2,
+      "activated_swap_covariance": 0.012345679012345623
+    },
+    {
+      "da": 2,
+      "db": 3,
+      "activated_swap_covariance": 0.0017361111111110772
+    },
+    {
+      "da": 2,
+      "db": 4,
+      "activated_swap_covariance": 0.0006666666666666765
+    },
+    {
+      "da": 3,
+      "db": 2,
+      "activated_swap_covariance": 0.002057613168724215
+    },
+    {
+      "da": 3,
+      "db": 3,
+      "activated_swap_covariance": 0.0003306878306877925
+    },
+    {
+      "da": 3,
+      "db": 4,
+      "activated_swap_covariance": 0.00010833333333318262
+    },
+    {
+      "da": 4,
+      "db": 2,
+      "activated_swap_covariance": 0.0006666666666667043
+    },
+    {
+      "da": 4,
+      "db": 3,
+      "activated_swap_covariance": 0.00014403292181072724
+    },
+    {
+      "da": 4,
+      "db": 4,
+      "activated_swap_covariance": 4.1326530612242895e-05
+    }
+  ],
+  "maximum_swap_identity_residual": 1.5069054944832905e-16,
+  "rebit_family": [
+    {
+      "t": -1.0,
+      "covariance": 0.25
+    },
+    {
+      "t": -0.75,
+      "covariance": 0.140625
+    },
+    {
+      "t": -0.5,
+      "covariance": 0.0625
+    },
+    {
+      "t": -0.25,
+      "covariance": 0.015625
+    },
+    {
+      "t": 0.0,
+      "covariance": 0.0
+    },
+    {
+      "t": 0.25,
+      "covariance": 0.015625
+    },
+    {
+      "t": 0.5,
+      "covariance": 0.0625
+    },
+    {
+      "t": 0.75,
+      "covariance": 0.140625
+    },
+    {
+      "t": 1.0,
+      "covariance": 0.25
+    }
+  ],
+  "correlated_repeat_countermodels": [
+    {
+      "repetitions": 1,
+      "local_entropy_bits": 1.0,
+      "local_temporal_total_correlation_bits": 0.0,
+      "one_pair_marginals_match_omega": true,
+      "source_partition_visible_projection_factors": true,
+      "local_code_sign_patterns_checked": 1
+    },
+    {
+      "repetitions": 2,
+      "local_entropy_bits": 1.0,
+      "local_temporal_total_correlation_bits": 1.0,
+      "one_pair_marginals_match_omega": true,
+      "source_partition_visible_projection_factors": true,
+      "local_code_sign_patterns_checked": 2
+    },
+    {
+      "repetitions": 3,
+      "local_entropy_bits": 0.9999999999999999,
+      "local_temporal_total_correlation_bits": 2.0,
+      "one_pair_marginals_match_omega": true,
+      "source_partition_visible_projection_factors": true,
+      "local_code_sign_patterns_checked": 4
+    },
+    {
+      "repetitions": 4,
+      "local_entropy_bits": 1.0,
+      "local_temporal_total_correlation_bits": 3.0,
+      "one_pair_marginals_match_omega": true,
+      "source_partition_visible_projection_factors": true,
+      "local_code_sign_patterns_checked": 8
+    }
+  ],
+  "limits": "No theorem prover, independent reviewer, device-independent iid certificate, universal simulator bound or empirical experiment. Finite checks do not prove arbitrary dimension or repetition number."
+}
