@@ -1,0 +1,7 @@
+QWZ slice: (z + 2)*(2*z + 1)/z
+trivial nonsquare slice: (z + 2)*(2*z + 1)/z
+square model residual: 0
+CAR 2 words 16 Gram max error 2.220e-16 variance tests 80 min ratio 25.742
+CAR 3 words 64 Gram max error 4.441e-16 variance tests 80 min ratio 43.088
+CAR 4 words 256 Gram max error 6.661e-16 variance tests 80 min ratio 59.036
+square branch frame min 1.0 covariance error 3.3306690738754696e-16
