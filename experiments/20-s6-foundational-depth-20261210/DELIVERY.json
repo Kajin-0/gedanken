@@ -1,0 +1,49 @@
+{
+  "recorded_utc": "2026-12-10T21:49:13.217464+00:00",
+  "science_revision": "f693f50c6d91702091560f107906bee199be5ffa",
+  "branch": "research/s6-foundational-depth-20261210",
+  "actual_live_main": "97b3e03ce9bd0d0dace55fa2d04067d43df126be",
+  "science_remote_verification": {
+    "verified_utc": "2026-12-10T21:48:33.443720+00:00",
+    "actual_remote_head": "f693f50c6d91702091560f107906bee199be5ffa",
+    "fresh_remote_byte_verified_files": 44,
+    "receipt_path": "/home/User/artifacts/gedanken/s6-foundational-depth-20261210/CHECKPOINT_f693f50_REMOTE.json",
+    "receipt_sha256": "70a6696ce895b5d0620be095d789d69f4923742df68ff651db684aa158d0be4f"
+  },
+  "packets": [
+    {
+      "task_key": "sixth-stability-r1",
+      "neutral_revision": "SL-R1",
+      "packet": "STABILITY_PROOF_R1.md",
+      "packet_sha256": "883879c355b87f7b84815ca214aba5d06629d9a67c4da6242b3801bb8af77ec1",
+      "prompt": "STABILITY_REVIEW_PROMPT_R1.txt",
+      "prompt_sha256": "a5b3f85cfd078d14bca406837790658cfd9d3143cb86bb13f55e385cb18c5281",
+      "status": "prepared_only_not_dispatched",
+      "mode": "manual_owner_relay_bounded_proof_review",
+      "reviewer": null,
+      "report": null
+    },
+    {
+      "task_key": "sixth-inverse-r1",
+      "neutral_revision": "ID-R1",
+      "packet": "INVERSE_PROOF_R1.md",
+      "packet_sha256": "4932e8052d2bf1a59db899a0060f555d710fef3dff17bcdfce35558a4f65907e",
+      "prompt": "INVERSE_REVIEW_PROMPT_R1.txt",
+      "prompt_sha256": "2714a1fedab7126088540bbf31bab665d7efe5781aa618441aad332b581de865",
+      "status": "prepared_only_not_dispatched",
+      "mode": "manual_owner_relay_bounded_proof_review",
+      "reviewer": null,
+      "report": null
+    }
+  ],
+  "source_byte_verification": {
+    "successful_hashes": 15,
+    "recorded_access_errors": 1
+  },
+  "prior_campaigns_preserved": 5,
+  "scientific_status": "Scoped provisional derivations; same-exposed-agent audit and deterministic checks; no independent validation, empirical result or S5/S6 claim.",
+  "disposition": "Scientific/review checkpoint; general parent remains open. Resource exhaustion not claimed.",
+  "transport": "Native Git explicit branch refs only; no gh/connector mutation or force push. Inherited main upstream was removed after Git rejected assigning a target outside the narrow fetch mapping; campaign has no implicit upstream.",
+  "cleanup": "All created mktemp remote-verification stores removed with exact paths recorded in receipts; active worktrees and unique source evidence retained.",
+  "metadata_only_commit": "This delivery record is added after the immutable science/proof-packet revision. Final remote delivery verification is retained externally after pushing this record."
+}
