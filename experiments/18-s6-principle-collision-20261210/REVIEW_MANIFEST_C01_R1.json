@@ -1,0 +1,48 @@
+{
+  "task_key": "C01-R1-causal-passive-zero-mode",
+  "revision": "R1",
+  "prepared_utc": "2026-12-10T16:46:54.730313+00:00",
+  "dispatch_status": "prepared_only_not_dispatched",
+  "artifacts": [
+    {
+      "path": "C01_CAUSALITY_PASSIVITY_AND_ZERO_MODE.md",
+      "sha256": "eb2db7daa66fc2f0464fef7b0c02dba772e181a010d6742f6ec351075bf3411e",
+      "bytes": 22763
+    },
+    {
+      "path": "REVIEW_PROMPT_C01_R1.txt",
+      "sha256": "3d42f52cb31812b1f4d3ccb4e79da30a656e4548cf3d38d877daefd2acd3240d",
+      "bytes": 3803
+    }
+  ],
+  "main_pin": "d1c5df6b0e459de9986e262daff93ed250a04170",
+  "mode": "standalone adversarial proof, physical applicability and closest-priority review",
+  "dependencies": [
+    "source equations and domain statements pinned in SOURCES/SOURCE_MANIFEST",
+    "positive-real/spectral representation with explicit finite mass assumptions",
+    "Lifshitz TE sector in the q-parallel geometry",
+    "minimal-coupling Kubo contact terms and oscillator displacement formula",
+    "gapped two-level unitary response/ground-energy passivity"
+  ],
+  "obligations": [
+    "exact cyclic witness versus component/full-material passivity",
+    "finite spectral budget and signed-zero-atom extension",
+    "geometry/temperature/zero-mode pressure quantifiers",
+    "passive completion and inverse-problem limits",
+    "microscopic atom Fourier normalization and magnetic/transport distinction",
+    "paramagnetic work and completed-port positive-real criterion",
+    "closest proof-level priority and physically consequential residual"
+  ],
+  "known_gaps": [
+    "no independent validation",
+    "no actual-metal full-k/surface kernel or empirical fit",
+    "no complete total-entropy derivation",
+    "no broad adversarial originality audit"
+  ],
+  "author_model": "GPT-6.1-Sol xhigh, actual turn_context",
+  "author_exposure": "full authored proof, sources and deterministic calculations; no independence claimed",
+  "reviewer": null,
+  "report": null,
+  "dispatch_policy": "owner manual relay only; no Gemini allowance, new spend, workers or submission",
+  "stop_condition": "one bounded report with exact defects, checked/unchecked obligations and closest-source access; no campaign expansion"
+}

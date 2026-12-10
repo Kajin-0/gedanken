@@ -1,0 +1,37 @@
+# Principle-collision backcasts
+
+2026-12-10, initial selection after live recovery. This is an optional campaign-specific discovery method, not a governance change. A known resolution or a false domain conjunction is not a discovery. Parent significance is not assigned to a scoped calculation.
+
+## Selected: causal nonlocal response versus passive equilibrium thermodynamics
+
+The apparent tension: phenomenological nonlocal metal responses can be temporally causal, approximately Drude-like on propagating light, and yield a Nernst-compatible Casimir entropy, while the same formulas can have negative dissipative conductivity in part of the wave-vector domain needed by the low-temperature extrapolation. Temporal analyticity and fitted imaginary-axis forces are independently useful constraints; passivity/FDT is an independent equilibrium requirement. They can be tested on exactly the same constitutive channel without mixing temperature or wave-vector limits.
+
+Decisive positive resolution: a fully passive, sum-rule-consistent response with justified surface/magnetic physics yields the purported thermodynamic/experimental consequence. Decisive negative resolution: that extrapolation cannot belong to a passive finite-spectral-weight material; identify its validity boundary and an operational work/response discriminator, then test whether other passive completions retain or lose the desired consequence.
+
+Consequence if the strong target were solved: distinguish genuine new evanescent electron physics from an inadmissible equilibrium response, and determine what independent measurement could close a foundational Casimir discrepancy. Exact immediate target: audit the printed transverse response using a cyclic-work witness, positive spectral weights and a quantitative bound on the Matsubara sector inside its passive domain. The usual sign calculation alone would only reproduce a known limitation and is insufficient.
+
+Closest sources screened before derivation: 2010.00998/EPJC80:900 Eq.(14) and Sec.6 Eq.(26) give the response and its imaginary part; 2104.06351 Eq.(6), constant v and perfect-crystal gamma=bT^2 specify the low-temperature regime; Universe8:574(2022), after Eq.(23), explicitly states that Im epsilon is positive only for k<gamma/v and that the model is not generally applicable. That sign restriction is **prior art**, not our discovery. Do not allege the authors overlooked it. The actual question is what can and cannot be inferred across this validity boundary. A finite interband background and total oscillator strength must be accounted for before making claims about full Au.
+
+Representation change: replace a permittivity fit by a positive current spectral measure. Its atom at zero frequency, regular dissipative mass and finite total mass directly expose the hidden resource. If the printed ansatz fails, do not declare the Casimir question dead: construct passive alternatives with the same q=0 response and quantify which missing magnetic/finite-q datum distinguishes them. Do not confuse a passive completion with an actual microscopic metal model.
+
+Significance-preserving test: a successful algebra audit alone is not S5/S6. A complete material/surface mechanism or a genuinely new experiment-enabling compatibility bound would be independently consequential. Preserve a rigorous bounded discriminator if obtained, but continue only with a new physical hypothesis rather than optimizing constants or rebranding known negative loss.
+
+## Screened alternatives and why they were not technical probes
+
+Nonreciprocal equilibrium heat circulation versus the second law: divergence-free magnetization-like currents and source/transport distinctions are established resolutions (primary2504.21556 abstract and thermal-Hall/persistent-current2019 primary abstracts inspected). A nonzero Poynting circulation is not net heat extraction; no contradiction claimed. A different unresolved operational-current question would need a concrete measurement invariant, not repetition of the equilibrium argument.
+
+Passive negative-capacitance voltage amplification versus thermal noise: FDT and stability are known competing constraints; indexed Berkeley thesis chapter “It's Too Noisy” already treats the basic issue. A Gaussian gain/noise cancellation would not settle the nonlinear operating FET problem. No calculation or general no-go is claimed. Reopen only with a physically closed nonequilibrium switching task and a discriminator beyond that known tradeoff.
+
+Continuum photonic bulk-edge correspondence versus thermodynamic field singularities: spatial nonlocality is an established resolution in the closest2026 primary paper (PRB113:035103 and DOI10.1103/lrh6-7np9, indexed abstracts/formulas only). No topology/noise derivation executed. A new question would need independence from that regularization mechanism and from active DTP; not an easy cutoff variant.
+
+All active portfolio overlaps and previous three campaigns are excluded as pinned in RECOVERY. Their failure of particular formulations is not evidence that their parent questions are impossible; no ongoing campaign is taken over.
+
+## Material reassessment after derivation and countermodels — 2026-12-10
+
+The obvious sign argument was known and did not qualify as a new principle collision. It led to a complete cyclic-work witness, a bounded spectral repair distance and a low-T passive-domain pressure estimate. Changing to positive spectral weights preserved a real inverse problem instead of declaring nonlocal Casimir physics impossible: explicit passive completions match q=0 response but differ in static magnetic screening.
+
+A further primitive-level inversion falsified the overly broad reading of a zero-frequency atom as conducting transport. A gapped harmonic charge gives an exact positive finite-q zero atom from orbital magnetic response; direct minimal-coupling diagonalization checked its closed formula. A gapped paramagnetic dipole then exposed a second hidden premise: cyclic material work differs from strong passivity of the separated material admittance. Its negative zero atom is admissible once full field energy is included; its finite-frequency spectral weight remains positive. The correct larger object is the completed field-plus-matter port, whose finite-measure scalar constraints give -K_field<=D0<=D_tot. The original negative finite-frequency residue still fails a cyclic test and is not rescued by this lift.
+
+These are precise, physically scoped discriminators and countermodels, largely built from known spectral/network and current-response principles. They do not resolve the experimental Casimir discrepancy or establish an original S5/S6 law. The remaining parent obstacle is a microscopic, boundary-consistent finite-q current response for actual metals and an independently discriminating magnetic/near-field measurement, including all background terms. No new such material mechanism was derived. Preserve the coherent core for bounded correctness/priority challenge; do not optimize oscillator examples or mistake a passive effective completion for Au. Reopen on a substantive reviewer defect, an actual microscopic kernel/source collision, or a new response observable that closes that physical gap.
+
+Checkpoint timestamp: 2026-12-10T16:46:54.730682+00:00. R1 packet/prompt hashes bound; deterministic final receipt passes. No S5/S6 claim or external dispatch.

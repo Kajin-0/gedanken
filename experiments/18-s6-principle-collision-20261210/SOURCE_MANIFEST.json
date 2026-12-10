@@ -1,0 +1,30 @@
+[
+  {
+    "stem": "response-2010.00998",
+    "requested": "https://arxiv.org/html/2010.00998",
+    "resolved": "https://arxiv.org/html/2010.00998",
+    "bytes": 341536,
+    "sha256": "9e95d35faf8b5b342547fdc0b887941af398f1171616d4b27d2c209f56efd914"
+  },
+  {
+    "stem": "entropy-2104.06351",
+    "requested": "https://arxiv.org/html/2104.06351",
+    "resolved": "https://arxiv.org/html/2104.06351",
+    "bytes": 431084,
+    "sha256": "8cdc7786de6b83fed22ce5364941497e0644efce04e94756c1c5328060225bbc"
+  },
+  {
+    "stem": "passive-1703.05178",
+    "requested": "https://arxiv.org/html/1703.05178",
+    "resolved": "https://arxiv.org/html/1703.05178",
+    "bytes": 1560409,
+    "sha256": "19dd062b10ed95ed854283b0013796bc8a88787fe971c30af1dc15f6885d3a93"
+  },
+  {
+    "stem": "experiment-2022",
+    "requested": "https://www.mdpi.com/2218-1997/8/11/574",
+    "resolved": "https://www.mdpi.com/2218-1997/8/11/574",
+    "bytes": 1230259,
+    "sha256": "23094a03a90a084f4f4aa025233af9e38e4bd58413833e8ebbccc898b5e7ad56"
+  }
+]

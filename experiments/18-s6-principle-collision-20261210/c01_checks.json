@@ -1,0 +1,267 @@
+{
+  "status": "PASS: deterministic finite constitutive, TE and microscopic diagnostics",
+  "script_sha256": "6c1bb0836a0ca84158a94832c412b37c4706c23558c6030d1e3ce2ecf1867a0b",
+  "numpy": "2.4.2",
+  "units": "diagnostics D=epsilon0=gamma_baseline=omega_p=c=d=kB=hbar=1; pressure T=.1 where stated",
+  "partial_fraction_max_residual": 3.552713678800501e-15,
+  "signed_spectral_reconstruction_max_residual": 1.7053025658242404e-13,
+  "square_pulse_checks": [
+    {
+      "b_over_gamma": 0.0,
+      "gamma_tau": 0.05,
+      "work_over_D_E0_squared": 8.027996689646865e-05
+    },
+    {
+      "b_over_gamma": 0.0,
+      "gamma_tau": 0.5,
+      "work_over_D_E0_squared": 0.05824319767909136
+    },
+    {
+      "b_over_gamma": 0.0,
+      "gamma_tau": 2.0,
+      "work_over_D_E0_squared": 1.5230254940577168
+    },
+    {
+      "b_over_gamma": 0.2,
+      "gamma_tau": 0.05,
+      "work_over_D_E0_squared": 6.422397351717483e-05
+    },
+    {
+      "b_over_gamma": 0.2,
+      "gamma_tau": 0.5,
+      "work_over_D_E0_squared": 0.046594558143273096
+    },
+    {
+      "b_over_gamma": 0.2,
+      "gamma_tau": 2.0,
+      "work_over_D_E0_squared": 1.2184203952461736
+    },
+    {
+      "b_over_gamma": 1.0,
+      "gamma_tau": 0.05,
+      "work_over_D_E0_squared": 0.0
+    },
+    {
+      "b_over_gamma": 1.0,
+      "gamma_tau": 0.5,
+      "work_over_D_E0_squared": 0.0
+    },
+    {
+      "b_over_gamma": 1.0,
+      "gamma_tau": 2.0,
+      "work_over_D_E0_squared": 0.0
+    },
+    {
+      "b_over_gamma": 1.5,
+      "gamma_tau": 0.05,
+      "work_over_D_E0_squared": -4.0139983448234324e-05
+    },
+    {
+      "b_over_gamma": 1.5,
+      "gamma_tau": 0.5,
+      "work_over_D_E0_squared": -0.02912159883954568
+    },
+    {
+      "b_over_gamma": 1.5,
+      "gamma_tau": 2.0,
+      "work_over_D_E0_squared": -0.7615127470288582
+    },
+    {
+      "b_over_gamma": 3.0,
+      "gamma_tau": 0.05,
+      "work_over_D_E0_squared": -0.0001605599337929373
+    },
+    {
+      "b_over_gamma": 3.0,
+      "gamma_tau": 0.5,
+      "work_over_D_E0_squared": -0.11648639535818273
+    },
+    {
+      "b_over_gamma": 3.0,
+      "gamma_tau": 2.0,
+      "work_over_D_E0_squared": -3.0460509881154336
+    }
+  ],
+  "smooth_shape_zero_area_step_diagnostics": 5,
+  "passive_domain_fraction_checks": [
+    {
+      "d_qc": 0.001,
+      "ideal_reflection_passive_domain_fraction": 8.313529063168763e-07,
+      "analytic_quadratic_bound": 8.319073725807075e-07
+    },
+    {
+      "d_qc": 0.01,
+      "ideal_reflection_passive_domain_fraction": 8.263751884914236e-05,
+      "analytic_quadratic_bound": 8.319073725807075e-05
+    },
+    {
+      "d_qc": 0.1,
+      "ideal_reflection_passive_domain_fraction": 0.007778327775750891,
+      "analytic_quadratic_bound": 0.008319073725807077
+    },
+    {
+      "d_qc": 1.0,
+      "ideal_reflection_passive_domain_fraction": 0.41019908682731177,
+      "analytic_quadratic_bound": 0.8319073725807075
+    },
+    {
+      "d_qc": 10.0,
+      "ideal_reflection_passive_domain_fraction": 0.9999996210537493,
+      "analytic_quadratic_bound": 83.19073725807075
+    }
+  ],
+  "relative_optical_difference_max_residual": 1.7763568394002505e-15,
+  "passive_completion_TE_examples": [
+    {
+      "kappa": 0.1,
+      "static_small_q_reflection": -0.8190024875775007,
+      "limiting_TE_zero_pressure": -0.00018852874984285142,
+      "last_decade_nonzero_remainder_ratio": 0.10014703563842843,
+      "last_remainder_relative_to_zero_term": 0.00015322671572507465,
+      "convergence": [
+        {
+          "gamma": 1.0,
+          "nonzero_TE_pressure_difference": -0.00010495837617906548,
+          "total_TE_pressure_difference": -0.0002934871260219169
+        },
+        {
+          "gamma": 0.1,
+          "nonzero_TE_pressure_difference": -2.480080255756685e-05,
+          "total_TE_pressure_difference": -0.00021332955240041827
+        },
+        {
+          "gamma": 0.01,
+          "nonzero_TE_pressure_difference": -2.8427439917491735e-06,
+          "total_TE_pressure_difference": -0.0001913714938346006
+        },
+        {
+          "gamma": 0.001,
+          "nonzero_TE_pressure_difference": -2.8845228392451326e-07,
+          "total_TE_pressure_difference": -0.00018881720212677593
+        },
+        {
+          "gamma": 0.0001,
+          "nonzero_TE_pressure_difference": -2.8887641158174306e-08,
+          "total_TE_pressure_difference": -0.0001885576374840096
+        }
+      ]
+    },
+    {
+      "kappa": 1.0,
+      "static_small_q_reflection": -0.17157287525380868,
+      "limiting_TE_zero_pressure": -3.2982462776711385e-05,
+      "last_decade_nonzero_remainder_ratio": 0.10016362050649134,
+      "last_remainder_relative_to_zero_term": 0.0003226470643154276,
+      "convergence": [
+        {
+          "gamma": 1.0,
+          "nonzero_TE_pressure_difference": -3.385935830859873e-05,
+          "total_TE_pressure_difference": -6.684182108531011e-05
+        },
+        {
+          "gamma": 0.1,
+          "nonzero_TE_pressure_difference": -8.976080276463106e-06,
+          "total_TE_pressure_difference": -4.195854305317449e-05
+        },
+        {
+          "gamma": 0.01,
+          "nonzero_TE_pressure_difference": -1.0453175731761448e-06,
+          "total_TE_pressure_difference": -3.402778034988753e-05
+        },
+        {
+          "gamma": 0.001,
+          "nonzero_TE_pressure_difference": -1.0624311236941695e-07,
+          "total_TE_pressure_difference": -3.30887058890808e-05
+        },
+        {
+          "gamma": 0.0001,
+          "nonzero_TE_pressure_difference": -1.0641694788798796e-08,
+          "total_TE_pressure_difference": -3.2993104471500184e-05
+        }
+      ]
+    },
+    {
+      "kappa": 10.0,
+      "static_small_q_reflection": -0.002487577582194555,
+      "limiting_TE_zero_pressure": -2.3291768217196258e-08,
+      "last_decade_nonzero_remainder_ratio": 0.10018996920427278,
+      "last_remainder_relative_to_zero_term": 0.0111345977378045,
+      "convergence": [
+        {
+          "gamma": 1.0,
+          "nonzero_TE_pressure_difference": -6.562145604232633e-07,
+          "total_TE_pressure_difference": -6.795063286404595e-07
+        },
+        {
+          "gamma": 0.1,
+          "nonzero_TE_pressure_difference": -2.1267277728606116e-07,
+          "total_TE_pressure_difference": -2.3596454550325743e-07
+        },
+        {
+          "gamma": 0.01,
+          "nonzero_TE_pressure_difference": -2.54016644037102e-08,
+          "total_TE_pressure_difference": -4.8693432620906454e-08
+        },
+        {
+          "gamma": 0.001,
+          "nonzero_TE_pressure_difference": -2.5885272923070225e-09,
+          "total_TE_pressure_difference": -2.588029550950328e-08
+        },
+        {
+          "gamma": 0.0001,
+          "nonzero_TE_pressure_difference": -2.593444697006602e-10,
+          "total_TE_pressure_difference": -2.3551112686896918e-08
+        }
+      ]
+    }
+  ],
+  "gapped_atom_minimal_coupling_checks": [
+    {
+      "u": 0.01,
+      "zero_atom_fraction_formula": 0.004983374916805339,
+      "summed_positive_excitation_mass": 0.9950166250831948,
+      "direct_cos_plus_sin_ground_energy_curvature": 0.004983375045952698,
+      "absolute_curvature_residual": 1.291473594733361e-10
+    },
+    {
+      "u": 0.1,
+      "zero_atom_fraction_formula": 0.04837418035959573,
+      "summed_positive_excitation_mass": 0.9516258196404043,
+      "direct_cos_plus_sin_ground_energy_curvature": 0.048374179772991965,
+      "absolute_curvature_residual": 5.866037655621881e-10
+    },
+    {
+      "u": 1.0,
+      "zero_atom_fraction_formula": 0.36787944117144233,
+      "summed_positive_excitation_mass": 0.6321205588285577,
+      "direct_cos_plus_sin_ground_energy_curvature": 0.3678794264772023,
+      "absolute_curvature_residual": 1.4694240046964069e-08
+    }
+  ],
+  "gapped_atom_basis_dimension": 256,
+  "gapped_paramagnet_cyclic_work_checks": [
+    {
+      "cyclic_A_duration": 0.5,
+      "final_material_work": 0.00988556077767927,
+      "norm_residual": 3.9968028886505635e-15
+    },
+    {
+      "cyclic_A_duration": 2.0,
+      "final_material_work": 0.13281407464739275,
+      "norm_residual": 5.329070518200751e-15
+    },
+    {
+      "cyclic_A_duration": 10.0,
+      "final_material_work": 0.0013060266048784408,
+      "norm_residual": 2.220446049250313e-16
+    }
+  ],
+  "paramagnet_zero_atom": -0.5,
+  "complete_field_plus_matter_zero_atom": 0.5,
+  "quadrature": {
+    "Gauss_Legendre_order": 256,
+    "q_cutoff": 20,
+    "nonzero_Matsubara_terms": 30
+  },
+  "limits": "No interval certificates, actual-metal/temperature fit, full-k surface model, measured force, entropy differentiation, or independent review. Finite quadrature supports but does not prove uniform/domain theorems. Smooth-pulse admissibility and exact bounds are analytic."
+}
