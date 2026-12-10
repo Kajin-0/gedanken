@@ -1,0 +1,50 @@
+{
+  "status": "PASS: deterministic diagnostics; analytic proof remains separate",
+  "python": "3.13.7",
+  "numpy": "2.4.2",
+  "script_sha256": "d77674148b91b02a68fd301d649df2a32f4eaf9463d5bfdb50410057715ecf19",
+  "units": "[q,p]=i; free oscillator energies in hbar*omega",
+  "parameters": {
+    "r": 0.5,
+    "thermal_variance": 0.5,
+    "loops": 100,
+    "pulses": 400,
+    "amplitude": 0.0886226925452758
+  },
+  "rational_perturbation_bound": "22979/964600",
+  "rational_positivity_margin": "74617/1929200",
+  "sampled_B_minimum_eigenvalue": 0.06152604398753905,
+  "edge_samples_per_edge": 501,
+  "partial_transpose_eigenvalues": [
+    -0.062499999999999944,
+    0.31249999999999994,
+    0.31250000000000017,
+    0.43750000000000006
+  ],
+  "coordinate_kernel_checks": 240,
+  "coordinate_kernel_quadrature_max_error": 8.33073745070314e-17,
+  "fock_diagnostics": [
+    {
+      "cutoff": 12,
+      "vacuum_return_vector_error": 3.2246158751706204e-13,
+      "qubit_output_operator_error": 3.389102657739248e-13,
+      "minimum_partial_transpose_eigenvalue": -0.0625000000000376
+    },
+    {
+      "cutoff": 20,
+      "vacuum_return_vector_error": 1.522276001858546e-13,
+      "qubit_output_operator_error": 1.2669087870715342e-14,
+      "minimum_partial_transpose_eigenvalue": -0.06249999999999862
+    },
+    {
+      "cutoff": 32,
+      "vacuum_return_vector_error": 1.3010025760315979e-13,
+      "qubit_output_operator_error": 3.004050004069028e-14,
+      "minimum_partial_transpose_eigenvalue": -0.06249999999999667
+    }
+  ],
+  "post_intervention_A_Wigner_minimum_eigenvalue_at_origin": -0.0012451040873327668,
+  "max_oscillator_energy": 0.5078539816339744,
+  "random_seed": 20261210,
+  "limitations": "No formal proof assistant, independent reviewer, continuum physical device, or CI for this campaign. Grids and Fock truncations do not prove universal claims."
+}
