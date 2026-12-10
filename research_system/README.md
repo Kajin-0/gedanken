@@ -1,4 +1,4 @@
-# Gedanken research operating system — v4.1
+# Gedanken research operating system — v4.2
 2026-12-07. Default: one agent, zero additional spend, Git + Markdown + JSON. No daemon, paid API, orchestration service or mandatory second model. Existing scientific files and publication freezes are preserved. The initial index is intentionally small; expand only as research requires.
 
 ## Autonomous entrypoint
@@ -41,8 +41,8 @@ The mandatory frontier-inference policy in AUTONOMY.md applies portfolio-wide. O
 ## Constitution
 Truth over ambition, ambition over completion, discovery over publication volume. Seek fundamental, falsifiable, mathematically rigorous insights and explain their physical meaning. No hypothesis is entitled to survive. Preserve negative results, failed routes, assumptions, citations, evidence and limitations. No artificial disciplinary boundaries: take detours, spin off, reverse course or combine campaigns when prospectively more significant. Do not inflate novelty, mistake an analogy for a theorem, or treat agent agreement as proof. Do not disclose internal identities, checkpoint labels, private links or repository identifiers in external papers. No spending, external actions or publication beyond owner authorization. No human-referee requirement as a completion gate; distinguish internal review from independent external replication.
 
-## First 5 minutes of a fresh context
-1. Read this file from live main and PORTFOLIO.json. Resolve requested campaign by stable ID, not experiment number (two existing branches use 04). If unspecified, compare frontiers and choose a bounded task rather than assume the most recent branch is the user's intent.
+## Fresh-context routing (advisory; live AGENTS.md controls)
+1. Read live AGENTS.md and START_HERE.md; consult PORTFOLIO.json when resolving a campaign. Resolve requested campaign by stable ID, not experiment number (two existing branches use 04). If unspecified, compare frontiers and choose a bounded task rather than assume the most recent branch is the user's intent.
 2. Fetch the selected branch head; compare it with the portfolio's observed commit. Read the campaign's own AGENTS.md if present, then the portfolio `entrypoint` on the live branch (a concise HANDOFF when available, otherwise the existing canonical state), followed by only the necessary state/log/claim ledger. The `state` path remains the historical canonical record; never rewrite frozen work to standardize filenames. Root legacy CONTEXT_HANDOFF.md is Experiment 03 history, not the portfolio pointer. On older research branches fetch this protocol separately from main; do not merge unrelated science just to recover governance.
 3. Read full proofs, code, sources and actual execution receipts only for the active task. State the exact question, assumptions, last validated result, unresolved defects, next action and stop criterion. Check branch/head before writes; on drift inspect differences and preserve concurrent work.
 4. If recovery is incomplete, explicitly mark missing evidence. Never reconstruct a proof or test result from memory as though verified. Distinguish live branch state from pinned historical evidence.
@@ -77,7 +77,7 @@ A manuscript is downstream of verified significance, not the work target. Start 
 - HANDOFF_TEMPLATE.md: lightweight recovery packet; adopt incrementally.
 - validate.py: offline structural check; does not prove science or verify remote URLs.
 Run from repo root: python research_system/validate.py
-New agents should read this protocol and the active campaign's local rules. Preserve stricter scientific requirements and all explicit freezes. Apply this protocol prospectively; do not mass rewrite old campaigns or revalidate everything solely to populate the registry.
+New agents should follow live AGENTS.md and START_HERE.md, consult this protocol on demand, and read applicable campaign-local rules. Preserve stricter scientific requirements and all explicit freezes. Apply this protocol prospectively; do not mass rewrite old campaigns or revalidate everything solely to populate the registry.
 
 ## Recovery overhead (2026-12-07 benchmark)
 Measured connector-side wall time, not agent inference or total task latency: initial B3 retrieval of 2 branch heads and 7 files took 2.181 s and returned 43,247 JS string characters (not tokens). Post-update portfolio-wide lookup of 4 unique branch heads and 6 verified entry files took 1.057 s. Active broadband HANDOFF is 3,406 characters versus historical CURRENT_STATE 65,627 characters before the new pointer (94.8% reduction in entry-text size); proofs remain intact and are loaded as needed. Melting already has a 3,723-character HANDOFF. Other campaigns retain existing entrypoints rather than manufacture new summaries. These are single-batch measurements, not general latency claims. Refresh observations after meaningful work; do not run administrative benchmarks as a substitute for science.

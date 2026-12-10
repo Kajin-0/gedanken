@@ -38,7 +38,7 @@ def main():
     print("Live governance:", main_sha)
     governance_path = "research_system/AUTONOMY.md" if args.full_governance else "research_system/START_HERE.md"
     print(read_at(main_sha, governance_path))
-    print("Also read pinned AGENTS.md, research_system/DIRECTOR.md, research_system/README.md and research_system/QUALIFICATION.md (v4.1); read applicable full rules, including AUTONOMY.md and campaign constraints, before acting; assigned role and qualification gates remain binding.")
+    print("Read pinned AGENTS.md; use START_HERE.md (v4.2) for task-specific retrieval. Load applicable controlling sections, campaign constraints and evidence before relying on claims or acting where scope is uncertain. Load research_system/DIRECTOR.md for director work, research_system/QUALIFICATION.md for qualification, and research_system/REVIEW_HANDOFF.md for review decisions; optional discovery methods are on demand.")
     campaigns = portfolio["campaigns"]
     if args.campaign:
         campaigns = [c for c in campaigns if c["id"] == args.campaign]
