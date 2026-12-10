@@ -1,0 +1,51 @@
+{
+  "status": "PASS finite cyclic construction and Choi threshold checks; not independent validation",
+  "script_sha256": "ed9e2ff02b26c981bcbf8d357d825fbebeb96b4d868f0f7eb94fbc8ff7336dad",
+  "numpy_version": "2.4.2",
+  "reports": [
+    {
+      "target_eigenvalues": [
+        0.25,
+        0.75
+      ],
+      "Tr_sigma_inverse": 5.333333333333333,
+      "N": 6,
+      "Kraus_rank_Psi": 4,
+      "finite_bath_dimension": 21,
+      "isometry_orthogonality_error": 2.232355404283278e-16,
+      "replacement_error_all_matrix_units": 6.661345702358482e-16,
+      "N_minus_1_CP_min_eigenvalue": -0.10078105935821219,
+      "N_CP_min_eigenvalue": 0.19722436226800533
+    },
+    {
+      "target_eigenvalues": [
+        0.41421356237309515,
+        0.5857864376269049
+      ],
+      "Tr_sigma_inverse": 4.121320343559642,
+      "N": 5,
+      "Kraus_rank_Psi": 4,
+      "finite_bath_dimension": 17,
+      "isometry_orthogonality_error": 0.0,
+      "replacement_error_all_matrix_units": 1.1102569054260746e-16,
+      "N_minus_1_CP_min_eigenvalue": -0.057236494873042776,
+      "N_CP_min_eigenvalue": 0.4118902527695696
+    },
+    {
+      "target_eigenvalues": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "Tr_sigma_inverse": 9.0,
+      "N": 9,
+      "Kraus_rank_Psi": 8,
+      "finite_bath_dimension": 65,
+      "isometry_orthogonality_error": 2.220446049250313e-16,
+      "replacement_error_all_matrix_units": 2.392797983551008e-16,
+      "N_minus_1_CP_min_eigenvalue": -0.33333333333333415,
+      "N_CP_min_eigenvalue": -1.1102230246251565e-16
+    }
+  ],
+  "limits": "Infinite-dimensional self-adjointness and exact Cauchy integral are analytic. No actual experiment or stable-law classification established."
+}

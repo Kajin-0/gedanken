@@ -1,0 +1,83 @@
+{
+  "recovered_utc": "2026-12-10T19:58:11.841207+00:00",
+  "base_main": "9ea91cfbe03b4dc862f50aa31da85ebd690bf5da",
+  "latest_main": "97b3e03ce9bd0d0dace55fa2d04067d43df126be",
+  "successor_inspected": "Owner guidance: protect emergent significance; discovery heuristics only, scientific/authorization/integrity gates unchanged. Own changes remain experiment20 only.",
+  "live_research_heads": [
+    "origin/research/04-arithmetic-spectral-engineering 367f7d79fe9831aa7a831fcdc5bfca7991ff692a",
+    "origin/research/arithmetic-physical-predictability fd8011b6dbc7f07574f9953ee6d2b3bb2cab6b1c",
+    "origin/research/cavity-bulk-equilibrium 6ed914d768081b439fd39cfbed60ebee6903eb40",
+    "origin/research/dissipative-topological-purity a125231290bce5f565f6077b1be31c88b7b257de",
+    "origin/research/excitonic-quantum-geometry 97ada9cb701a22d1f2b52fb9a4e28294f8a1d23c",
+    "origin/research/finite-reference-detection fa20e5b054d5c294c47cbc4cd121aa7b92e1816b",
+    "origin/research/infrastructure-v1 c289285fc55c40df3ea5a598748a109847c995fc",
+    "origin/research/intrinsic-quantity-structure dee97f55db539169d4513b6a0af6e0626a773b28",
+    "origin/research/melting-identifiability 3ea6c6ae083396fbb2308c2660addbe8f50780b2",
+    "origin/research/quantum-thermalization 24e96a327482b387f7640607a67839072c462ae0",
+    "origin/research/rank-boundary-realizability 01d736389c612a4d94d72267aacaeda7ba9ed136",
+    "origin/research/relativistic-photodetection 7fe617111fd583fa6d4332085c41639939a9c857",
+    "origin/research/retarded-collective-photonic-interface 4d40317df71bea813d52a0e77e5046d46338b928",
+    "origin/research/s6-autonomy-20261210 f71344a0e0dc8c987b9950567e45ecee1cd131bd",
+    "origin/research/s6-casimir-inverse-response-20261210 da0eed999ad47933a56a66e87c69e17989d079b9",
+    "origin/research/s6-foundational-backcasting-20261210 3b5109a26df87f7db0db3e601e78af6b8b897f84",
+    "origin/research/s6-primitive-inquiry-20261210 8fea053cda0057d9a103e974e9dc3d818be96195",
+    "origin/research/s6-principle-collision-20261210 abf816ef0531f1851182f0381761fbd34d37cfe2",
+    "origin/research/tddft-memory-complexity edf1f7b58592895ca850e6b05216ca2cddd5bab3"
+  ],
+  "prior_campaigns": [
+    {
+      "branch": "s6-autonomy-20261210",
+      "head": "f71344a0e0dc8c987b9950567e45ecee1cd131bd",
+      "clean": true,
+      "review_files": {
+        "experiments/15-s6-autonomy-20261210/REVIEW_PROMPT_R2.txt": "63699d9e8f9854ca17e9394a99d7ea48c1ddad2c1a32e02d38f4573d4c1de277",
+        "experiments/15-s6-autonomy-20261210/REVIEW_PROMPT_R1.txt": "cca7d1bb73a724a16a66d3002dacf6a16c7736576afa5a5f55209a2dec0a0646",
+        "experiments/15-s6-autonomy-20261210/REVIEW_REQUEST_R2.json": "e1421cec1b1ebb49f00cac3559665316cbb375f06690fb53f1130e62109c6982"
+      }
+    },
+    {
+      "branch": "s6-foundational-backcasting-20261210",
+      "head": "3b5109a26df87f7db0db3e601e78af6b8b897f84",
+      "clean": true,
+      "review_files": {
+        "experiments/16-s6-foundational-backcasting-20261210/FC01_REVIEW_PROMPT_R1.txt": "dd504f582a7dd1bef295699e32a99eb36bc2398b7397583ef43b67467a0b1438",
+        "experiments/16-s6-foundational-backcasting-20261210/REVIEW_MANIFEST_R1.json": "647b6525f6176a23e9aeaabf74060473f32417265a6fa174238b77439f5c4a7d"
+      }
+    },
+    {
+      "branch": "s6-primitive-inquiry-20261210",
+      "head": "8fea053cda0057d9a103e974e9dc3d818be96195",
+      "clean": true,
+      "review_files": {
+        "experiments/17-s6-primitive-inquiry-20261210/REVIEW_MANIFEST_PI02_R1.json": "aea277587d7874cf003fd2147e809dac9d9b2656ba619e5d2b74f68fd7300f17",
+        "experiments/17-s6-primitive-inquiry-20261210/REVIEW_PROMPT_PI02_R1.txt": "c54e8e4755d2f0bde9815c2c2748bdef42470c050fbb2cd470c602bc93e46a26"
+      }
+    },
+    {
+      "branch": "s6-principle-collision-20261210",
+      "head": "abf816ef0531f1851182f0381761fbd34d37cfe2",
+      "clean": true,
+      "review_files": {
+        "experiments/18-s6-principle-collision-20261210/REVIEW_PROMPT_C01_R1.txt": "3d42f52cb31812b1f4d3ccb4e79da30a656e4548cf3d38d877daefd2acd3240d",
+        "experiments/18-s6-principle-collision-20261210/REVIEW_MANIFEST_C01_R1.json": "0712a6178f0cf1f7b38c23df0be3c248182529117c8ebab5017b0f6a2efe91b2"
+      }
+    },
+    {
+      "branch": "s6-casimir-inverse-response-20261210",
+      "head": "da0eed999ad47933a56a66e87c69e17989d079b9",
+      "clean": true,
+      "review_files": {
+        "experiments/19-s6-casimir-inverse-response-20261210/REVIEW_PROMPT_IR01_R1.txt": "568777476028c4faf0b9bf12d208e227e681377f3cc2fe549ded511ddd152c3b",
+        "experiments/19-s6-casimir-inverse-response-20261210/REVIEW_MANIFEST_IR01_R1.json": "0e5aef489e71828520edfcf9dde1ea66918578161d8bc8ecb256d16e8cb0f88c"
+      }
+    }
+  ],
+  "session_allowance_snapshot": {
+    "observed_utc": "2026-12-10T19:30:17.977Z",
+    "primary_used_percent": 4,
+    "weekly_used_percent": 16,
+    "credits_balance": "0",
+    "source": "actual local session rate_limits event; not an authorization for spending"
+  },
+  "no_workers_or_external_dispatch": true
+}

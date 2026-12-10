@@ -1,0 +1,191 @@
+{
+  "status": "PASS scoped algebra and limiting diagnostics; not universal proof or independent audit",
+  "script_sha256": "d7b88da70fe0ee9b259f8c17aa56ed625e49d1843bb79b7127c0b32bb32b6856",
+  "numpy_version": "2.4.2",
+  "cases": [
+    {
+      "name": "qutrit_single_Hermitian_3_eigenvalues",
+      "Q_noise_span_residual_HS": 0.816496580927726,
+      "witness": [
+        [
+          0.3333333333333336,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.6666666666666665,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.33333333333333337
+        ]
+      ],
+      "witness_Tr_XQ": 0.666666666666667,
+      "Tr_XG_real": -0.3333333333333335,
+      "choi_formula_error": 0.0,
+      "noise_null_error": 4.440892098500626e-16,
+      "witness_first_order_Choi_quadratic": -2.991434260795561e-16
+    },
+    {
+      "name": "biased_GAD_a3_b1",
+      "Q_noise_span_residual_HS": 1.4142135623730947,
+      "witness": [
+        [
+          -0.9999999999999993,
+          0.0
+        ],
+        [
+          0.0,
+          1.0000000000000002
+        ]
+      ],
+      "witness_Tr_XQ": 2.000000000000001,
+      "Tr_XG_real": -1.0000000000000004,
+      "choi_formula_error": 0.0,
+      "noise_null_error": 8.881784197001252e-16,
+      "witness_first_order_Choi_quadratic": -1.776356839400251e-15
+    },
+    {
+      "name": "balanced_GAD",
+      "Q_noise_span_residual_HS": 3.1401849173675503e-16,
+      "witness": [
+        [
+          2.220446049250313e-16,
+          0.0
+        ],
+        [
+          0.0,
+          2.220446049250313e-16
+        ]
+      ],
+      "witness_Tr_XQ": 4.440892098500626e-16,
+      "Tr_XG_real": -2.220446049250313e-16,
+      "choi_formula_error": 0.0,
+      "noise_null_error": 4.440892098500626e-16,
+      "witness_first_order_Choi_quadratic": -1.9721522630525295e-31
+    },
+    {
+      "name": "biased_GAD_plus_weak_Z_noise",
+      "Q_noise_span_residual_HS": 1.790180836524724e-15,
+      "witness": [
+        [
+          -1.5543122344752192e-15,
+          0.0
+        ],
+        [
+          0.0,
+          -8.881784197001252e-16
+        ]
+      ],
+      "witness_Tr_XQ": -4.218849936066248e-15,
+      "Tr_XG_real": 2.109424968033124e-15,
+      "choi_formula_error": 4.577566798522237e-16,
+      "noise_null_error": 2.4424906541753444e-15,
+      "witness_first_order_Choi_quadratic": -1.0304501096475802e-29
+    },
+    {
+      "name": "qubit_dephasing",
+      "Q_noise_span_residual_HS": 3.1401849173675503e-16,
+      "witness": [
+        [
+          2.220446049250313e-16,
+          0.0
+        ],
+        [
+          0.0,
+          2.220446049250313e-16
+        ]
+      ],
+      "witness_Tr_XQ": 4.440892098500626e-16,
+      "Tr_XG_real": -2.220446049250313e-16,
+      "choi_formula_error": 0.0,
+      "noise_null_error": 4.440892098500626e-16,
+      "witness_first_order_Choi_quadratic": -1.9721522630525295e-31
+    },
+    {
+      "name": "unital_Pauli_three_rates",
+      "Q_noise_span_residual_HS": 7.021666937153402e-16,
+      "witness": [
+        [
+          6.661338147750939e-16,
+          0.0
+        ],
+        [
+          0.0,
+          2.220446049250313e-16
+        ]
+      ],
+      "witness_Tr_XQ": 9.769962616701378e-16,
+      "Tr_XG_real": -4.884981308350689e-16,
+      "choi_formula_error": 3.1401849173675503e-16,
+      "noise_null_error": 8.881784197001252e-16,
+      "witness_first_order_Choi_quadratic": -7.29696337329436e-31
+    },
+    {
+      "name": "nonunital_faithful_reset",
+      "Q_noise_span_residual_HS": 1.1102230246251565e-16,
+      "witness": [
+        [
+          1.1102230246251565e-16,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "witness_Tr_XQ": 1.1102230246251564e-16,
+      "Tr_XG_real": -5.551115123125782e-17,
+      "choi_formula_error": 1.1102230246251565e-16,
+      "noise_null_error": 1.1102230246251565e-16,
+      "witness_first_order_Choi_quadratic": -9.244463733058731e-33
+    }
+  ],
+  "small_time_diagnostics": [
+    {
+      "t": 0.01,
+      "qutrit_X_J_X_over_t2": 2.9751307205209963,
+      "GAD_X_J_X_over_t2": 0.2487536380342687,
+      "GAD_identity_CP_weight": 0.7462640235249927,
+      "closed_identity_weight": 0.7462640235252249
+    },
+    {
+      "t": 0.001,
+      "qutrit_X_J_X_over_t2": 2.997501311968742,
+      "GAD_X_J_X_over_t2": 0.24987503645052214,
+      "GAD_identity_CP_weight": 0.7496251405651853,
+      "closed_identity_weight": 0.7496251405859463
+    },
+    {
+      "t": 0.0001,
+      "qutrit_X_J_X_over_t2": 2.999750013123713,
+      "GAD_X_J_X_over_t2": 0.2499875003645755,
+      "GAD_identity_CP_weight": 0.7499625123873107,
+      "closed_identity_weight": 0.7499625014062109
+    },
+    {
+      "t": 1e-05,
+      "qutrit_X_J_X_over_t2": 2.9999750001340715,
+      "GAD_X_J_X_over_t2": 0.24999875000364588,
+      "GAD_identity_CP_weight": 0.7499954513171658,
+      "closed_identity_weight": 0.7499962500140624
+    }
+  ],
+  "exact_witnesses": {
+    "qutrit_X": [
+      1,
+      -2,
+      1
+    ],
+    "qutrit_Tr_XQ": 2,
+    "biased_GAD_X": [
+      1,
+      -1
+    ],
+    "biased_GAD_Tr_XQ_for_a3_b1": -2
+  },
+  "limits": "Finite matrix checks cannot establish the half-line Fourier lemma or rule out every microscopic model. Exact-law boundary obstruction, not a finite-noise certificate."
+}

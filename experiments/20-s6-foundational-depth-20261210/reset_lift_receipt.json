@@ -1,0 +1,75 @@
+{
+  "status": "PASS finite lift algebra only, not full classification or independent validation",
+  "script_sha256": "e83cfeed3b9d09cb619ef3db3ac0fdd245f7cae09a13dc5b9668ff576df7209f",
+  "numpy_version": "2.4.2",
+  "reports": [
+    {
+      "counts": [
+        1,
+        3
+      ],
+      "system_dimension": 2,
+      "finite_bath_dimension": 7,
+      "active_dimension": 8,
+      "orthogonality_error": 2.132917362658079e-16,
+      "same_marginal_error": 0.0,
+      "replacement_on_all_matrix_units_error": 0.0,
+      "semigroup_on_all_matrix_units_error": 2.220446049250313e-16
+    },
+    {
+      "counts": [
+        1,
+        2
+      ],
+      "system_dimension": 2,
+      "finite_bath_dimension": 5,
+      "active_dimension": 6,
+      "orthogonality_error": 6.249813111550127e-16,
+      "same_marginal_error": 2.227078678753588e-16,
+      "replacement_on_all_matrix_units_error": 4.441099672886014e-16,
+      "semigroup_on_all_matrix_units_error": 4.441099654039158e-16
+    },
+    {
+      "counts": [
+        2,
+        3
+      ],
+      "system_dimension": 2,
+      "finite_bath_dimension": 9,
+      "active_dimension": 10,
+      "orthogonality_error": 3.4163018746861414e-16,
+      "same_marginal_error": 1.1105414274154903e-16,
+      "replacement_on_all_matrix_units_error": 1.1112268784084035e-16,
+      "semigroup_on_all_matrix_units_error": 2.220948100708501e-16
+    },
+    {
+      "counts": [
+        1,
+        1,
+        2
+      ],
+      "system_dimension": 3,
+      "finite_bath_dimension": 10,
+      "active_dimension": 12,
+      "orthogonality_error": 2.132917362658079e-16,
+      "same_marginal_error": 0.0,
+      "replacement_on_all_matrix_units_error": 0.0,
+      "semigroup_on_all_matrix_units_error": 1.1102230246251565e-16
+    },
+    {
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "system_dimension": 3,
+      "finite_bath_dimension": 16,
+      "active_dimension": 18,
+      "orthogonality_error": 1.4737022669185039e-15,
+      "same_marginal_error": 2.220778622058044e-16,
+      "replacement_on_all_matrix_units_error": 3.3307421846712073e-16,
+      "semigroup_on_all_matrix_units_error": 3.33074217803298e-16
+    }
+  ],
+  "limits": "Cauchy Fourier identity, positive direct-integral self-adjointness and infinite mean energy require analytic proof. No stochastic sampling or experiment."
+}

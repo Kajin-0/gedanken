@@ -1,0 +1,38 @@
+{
+  "retrieved_utc": "2026-12-10T19:54:59.225817+00:00",
+  "sources": [
+    {
+      "stem": "burgarth-facchi1705.01878v2",
+      "requested": "https://arxiv.org/html/1705.01878v2",
+      "resolved": "https://arxiv.org/html/1705.01878v2",
+      "sha256": "4ad4dde1933387be8d1c6fd8b1af8d5d2c6e32898747affeaf5793032d024f94",
+      "bytes": 135601
+    },
+    {
+      "stem": "facchi-lonigro2309.03625v1",
+      "requested": "https://arxiv.org/html/2309.03625v1",
+      "resolved": "https://arxiv.org/html/2309.03625v1",
+      "sha256": "0a9b7c52998e32185b786f9d1d3e47b503cc7666a5b9f92cd4d749d1ea331a9c",
+      "bytes": 283397
+    },
+    {
+      "stem": "nakabayashi2606.19510v1",
+      "requested": "https://arxiv.org/html/2606.19510v1",
+      "resolved": "https://arxiv.org/html/2606.19510v1",
+      "sha256": "23ab40fc25b3f75eeed7a0c2516b13db8f08141d767fcbc409fdb783495f66c7",
+      "bytes": 327804
+    },
+    {
+      "stem": "fagnola-gough-nurdin-viola1811.11784v2",
+      "requested": "https://arxiv.org/html/1811.11784v2",
+      "resolved": "https://arxiv.org/html/1811.11784v2",
+      "sha256": "0f67466894bcd2de3ef134471114e20442fecf2cdb6d8c451abf036d9408dc12",
+      "bytes": 613531
+    },
+    {
+      "stem": "lonigro-chruscinski2202.11056",
+      "requested": "https://arxiv.org/html/2202.11056v2",
+      "access_error": "HTTP Error 404: Not Found"
+    }
+  ]
+}
