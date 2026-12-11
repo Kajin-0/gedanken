@@ -1,0 +1,288 @@
+{
+  "status": "PASS exact-shell Hamiltonian phases, physical edges, exhaustive wire return and energy identities",
+  "script_sha256": "f69e7d617483055fb8e8e606c38b970d39aef33f4f15aa91c120fe81fb543257",
+  "numpy": "2.4.2",
+  "shells": [
+    {
+      "radix": 2,
+      "M": 0,
+      "dimension": 1,
+      "exact_shell_swap_error": 0.0,
+      "physical_edge_error": 0.0,
+      "lowest_eigenvalue": 0.0,
+      "highest_eigenvalue": 0.0
+    },
+    {
+      "radix": 2,
+      "M": 1,
+      "dimension": 2,
+      "exact_shell_swap_error": 6.881194743223774e-16,
+      "physical_edge_error": 0.0,
+      "lowest_eigenvalue": 6.283185307179587,
+      "highest_eigenvalue": 9.42477796076938
+    },
+    {
+      "radix": 2,
+      "M": 2,
+      "dimension": 3,
+      "exact_shell_swap_error": 2.2768295629181267e-15,
+      "physical_edge_error": 0.0,
+      "lowest_eigenvalue": 12.56637061435917,
+      "highest_eigenvalue": 18.84955592153876
+    },
+    {
+      "radix": 2,
+      "M": 3,
+      "dimension": 4,
+      "exact_shell_swap_error": 4.5554207086628224e-15,
+      "physical_edge_error": 4.440892098500626e-16,
+      "lowest_eigenvalue": 18.84955592153876,
+      "highest_eigenvalue": 28.27433388230814
+    },
+    {
+      "radix": 2,
+      "M": 7,
+      "dimension": 8,
+      "exact_shell_swap_error": 1.7422225132779768e-14,
+      "physical_edge_error": 8.881784197001252e-16,
+      "lowest_eigenvalue": 43.98229715025709,
+      "highest_eigenvalue": 65.97344572538566
+    },
+    {
+      "radix": 2,
+      "M": 16,
+      "dimension": 17,
+      "exact_shell_swap_error": 8.63957492824112e-14,
+      "physical_edge_error": 1.7763568394002505e-15,
+      "lowest_eigenvalue": 100.53096491487341,
+      "highest_eigenvalue": 150.7964473723101
+    },
+    {
+      "radix": 2,
+      "M": 31,
+      "dimension": 32,
+      "exact_shell_swap_error": 1.0192883144814415e-13,
+      "physical_edge_error": 3.552713678800501e-15,
+      "lowest_eigenvalue": 194.77874452256714,
+      "highest_eigenvalue": 292.16811678385073
+    },
+    {
+      "radix": 2,
+      "M": 64,
+      "dimension": 65,
+      "exact_shell_swap_error": 1.4979968914705463e-13,
+      "physical_edge_error": 1.4210854715202004e-14,
+      "lowest_eigenvalue": 402.12385965949346,
+      "highest_eigenvalue": 603.1857894892403
+    },
+    {
+      "radix": 2,
+      "M": 127,
+      "dimension": 128,
+      "exact_shell_swap_error": 6.164436950760649e-13,
+      "physical_edge_error": 1.4210854715202004e-14,
+      "lowest_eigenvalue": 797.9645340118072,
+      "highest_eigenvalue": 1196.9468010177109
+    },
+    {
+      "radix": 3,
+      "M": 0,
+      "dimension": 1,
+      "exact_shell_swap_error": 0.0,
+      "physical_edge_error": 0.0,
+      "lowest_eigenvalue": 0.0,
+      "highest_eigenvalue": 0.0
+    },
+    {
+      "radix": 3,
+      "M": 1,
+      "dimension": 2,
+      "exact_shell_swap_error": 6.881194743223774e-16,
+      "physical_edge_error": 0.0,
+      "lowest_eigenvalue": 6.283185307179587,
+      "highest_eigenvalue": 9.42477796076938
+    },
+    {
+      "radix": 3,
+      "M": 2,
+      "dimension": 3,
+      "exact_shell_swap_error": 2.2768295629181267e-15,
+      "physical_edge_error": 0.0,
+      "lowest_eigenvalue": 12.56637061435917,
+      "highest_eigenvalue": 18.84955592153876
+    },
+    {
+      "radix": 3,
+      "M": 3,
+      "dimension": 4,
+      "exact_shell_swap_error": 4.5554207086628224e-15,
+      "physical_edge_error": 4.440892098500626e-16,
+      "lowest_eigenvalue": 18.84955592153876,
+      "highest_eigenvalue": 28.27433388230814
+    },
+    {
+      "radix": 3,
+      "M": 7,
+      "dimension": 8,
+      "exact_shell_swap_error": 1.7422225132779768e-14,
+      "physical_edge_error": 8.881784197001252e-16,
+      "lowest_eigenvalue": 43.98229715025709,
+      "highest_eigenvalue": 65.97344572538566
+    },
+    {
+      "radix": 3,
+      "M": 16,
+      "dimension": 17,
+      "exact_shell_swap_error": 8.63957492824112e-14,
+      "physical_edge_error": 1.7763568394002505e-15,
+      "lowest_eigenvalue": 100.53096491487341,
+      "highest_eigenvalue": 150.7964473723101
+    },
+    {
+      "radix": 3,
+      "M": 31,
+      "dimension": 32,
+      "exact_shell_swap_error": 1.0192883144814415e-13,
+      "physical_edge_error": 3.552713678800501e-15,
+      "lowest_eigenvalue": 194.77874452256714,
+      "highest_eigenvalue": 292.16811678385073
+    },
+    {
+      "radix": 3,
+      "M": 64,
+      "dimension": 65,
+      "exact_shell_swap_error": 1.4979968914705463e-13,
+      "physical_edge_error": 7.105427357601002e-15,
+      "lowest_eigenvalue": 402.12385965949346,
+      "highest_eigenvalue": 603.1857894892403
+    },
+    {
+      "radix": 3,
+      "M": 127,
+      "dimension": 128,
+      "exact_shell_swap_error": 6.164436950760649e-13,
+      "physical_edge_error": 1.4210854715202004e-14,
+      "lowest_eigenvalue": 797.9645340118072,
+      "highest_eigenvalue": 1196.9468010177109
+    },
+    {
+      "radix": 5,
+      "M": 0,
+      "dimension": 1,
+      "exact_shell_swap_error": 0.0,
+      "physical_edge_error": 0.0,
+      "lowest_eigenvalue": 0.0,
+      "highest_eigenvalue": 0.0
+    },
+    {
+      "radix": 5,
+      "M": 1,
+      "dimension": 2,
+      "exact_shell_swap_error": 6.881194743223774e-16,
+      "physical_edge_error": 0.0,
+      "lowest_eigenvalue": 6.283185307179587,
+      "highest_eigenvalue": 9.42477796076938
+    },
+    {
+      "radix": 5,
+      "M": 2,
+      "dimension": 3,
+      "exact_shell_swap_error": 2.2768295629181267e-15,
+      "physical_edge_error": 0.0,
+      "lowest_eigenvalue": 12.56637061435917,
+      "highest_eigenvalue": 18.84955592153876
+    },
+    {
+      "radix": 5,
+      "M": 3,
+      "dimension": 4,
+      "exact_shell_swap_error": 4.5554207086628224e-15,
+      "physical_edge_error": 4.440892098500626e-16,
+      "lowest_eigenvalue": 18.84955592153876,
+      "highest_eigenvalue": 28.27433388230814
+    },
+    {
+      "radix": 5,
+      "M": 7,
+      "dimension": 8,
+      "exact_shell_swap_error": 1.7422225132779768e-14,
+      "physical_edge_error": 0.0,
+      "lowest_eigenvalue": 43.98229715025709,
+      "highest_eigenvalue": 65.97344572538566
+    },
+    {
+      "radix": 5,
+      "M": 16,
+      "dimension": 17,
+      "exact_shell_swap_error": 8.63957492824112e-14,
+      "physical_edge_error": 1.7763568394002505e-15,
+      "lowest_eigenvalue": 100.53096491487341,
+      "highest_eigenvalue": 150.7964473723101
+    },
+    {
+      "radix": 5,
+      "M": 31,
+      "dimension": 32,
+      "exact_shell_swap_error": 1.0192883144814415e-13,
+      "physical_edge_error": 3.552713678800501e-15,
+      "lowest_eigenvalue": 194.77874452256714,
+      "highest_eigenvalue": 292.16811678385073
+    },
+    {
+      "radix": 5,
+      "M": 64,
+      "dimension": 65,
+      "exact_shell_swap_error": 1.4979968914705463e-13,
+      "physical_edge_error": 7.105427357601002e-15,
+      "lowest_eigenvalue": 402.12385965949346,
+      "highest_eigenvalue": 603.1857894892403
+    },
+    {
+      "radix": 5,
+      "M": 127,
+      "dimension": 128,
+      "exact_shell_swap_error": 6.164436950760649e-13,
+      "physical_edge_error": 2.1316282072803006e-14,
+      "lowest_eigenvalue": 797.9645340118072,
+      "highest_eigenvalue": 1196.9468010177109
+    }
+  ],
+  "wire_tests": [
+    {
+      "radix": 2,
+      "periodic_test_sites": 3,
+      "input_number_values": [
+        0,
+        1,
+        2
+      ],
+      "exhaustive_basis_inputs": 5832,
+      "all_data_shift_auxiliary_identity": true,
+      "intermediate_numbers_not_truncated": true
+    },
+    {
+      "radix": 3,
+      "periodic_test_sites": 3,
+      "input_number_values": [
+        0,
+        1
+      ],
+      "exhaustive_basis_inputs": 1728,
+      "all_data_shift_auxiliary_identity": true,
+      "intermediate_numbers_not_truncated": true
+    },
+    {
+      "radix": 2,
+      "periodic_test_sites": 4,
+      "input_number_values": [
+        0,
+        1
+      ],
+      "exhaustive_basis_inputs": 4096,
+      "all_data_shift_auxiliary_identity": true,
+      "intermediate_numbers_not_truncated": true
+    }
+  ],
+  "energy_basis_checks": 16000,
+  "scope": "Shells are exact invariant sectors, not compressed oscillator evolutions. Basis wire tests have no intermediate cutoff and no phases after verified local swap cancellation. No numerical microscopic implementation, novelty or infinite all-state theorem is claimed."
+}

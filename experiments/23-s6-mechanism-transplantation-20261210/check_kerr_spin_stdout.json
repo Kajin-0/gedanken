@@ -1,0 +1,605 @@
+{
+  "status": "PASS finite representation/addition/moment identities and stated diagnostics",
+  "script_sha256": "d09bcf76864e152ecb6f48d392e7f5e70bb015942fe190e93e8656d31ffe2f00",
+  "numpy": "2.4.2",
+  "maximum_spin_kernel_identity_error": 1.7357814924358004e-15,
+  "maximum_addition_identity_error": 1.5940639170214e-15,
+  "rows": [
+    {
+      "ell": 20,
+      "spin_norm_error": 0.0,
+      "magnetic_second_moment": 0.05940296608447095,
+      "exact_second_moment": 0.05940296608447099,
+      "arcsine_second_moment_limit": 0.056574253413781896,
+      "narrow_state_l1": 0.8427949934382274,
+      "narrow_state_Jz_norm": 0.15577898376016006,
+      "chirps": [
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.20468594421276673,
+            "imag": 0.08446605861001485
+          }
+        },
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.15168375646239254,
+            "imag": 0.06284216796221942
+          }
+        },
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.07556503841476145,
+            "imag": 0.0325715504007305
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.024698013694609736,
+            "imag": 0.008241721167131635
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.014975331980450755,
+            "imag": -0.0009673159140335488
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.002291709179611902,
+            "imag": -0.007590122730253806
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.2953730186563866,
+            "imag": 0.10480966900499794
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.222764433232808,
+            "imag": 0.07519573677455503
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.11780701777074118,
+            "imag": 0.034145646642508735
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.19622187531678537,
+            "imag": 4.576703094576671e-16
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.1456135402150135,
+            "imag": 0.00279243728482143
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.07356324399353868,
+            "imag": 0.004583874189035998
+          }
+        }
+      ]
+    },
+    {
+      "ell": 40,
+      "spin_norm_error": 2.220446049250313e-16,
+      "magnetic_second_moment": 0.05798860974912648,
+      "exact_second_moment": 0.05798860974912644,
+      "arcsine_second_moment_limit": 0.056574253413781896,
+      "narrow_state_l1": 0.8391743329185625,
+      "narrow_state_Jz_norm": 0.15379202104055703,
+      "chirps": [
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.2773639325113241,
+            "imag": 0.09733133916701196
+          }
+        },
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.20601298448534414,
+            "imag": 0.07251604621626694
+          }
+        },
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.10501737372332792,
+            "imag": 0.03809090611042913
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.09042719274008504,
+            "imag": -0.026615247958949394
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.05794150759296507,
+            "imag": -0.021554659794457608
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.018864628882528996,
+            "imag": -0.01276626804588225
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.03323757144448039,
+            "imag": -0.011716238660073479
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.02197232996722232,
+            "imag": -0.01668398392394415
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.008352137140452954,
+            "imag": -0.01773169309479748
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.15756790239206428,
+            "imag": 2.0122792321330962e-16
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.11722411590576678,
+            "imag": -0.004699825810249986
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.06071545455725433,
+            "imag": -0.007925119293565302
+          }
+        }
+      ]
+    },
+    {
+      "ell": 80,
+      "spin_norm_error": 2.220446049250313e-16,
+      "magnetic_second_moment": 0.05728143158145422,
+      "exact_second_moment": 0.05728143158145417,
+      "arcsine_second_moment_limit": 0.056574253413781896,
+      "narrow_state_l1": 0.8373418881461545,
+      "narrow_state_Jz_norm": 0.15279176071219458,
+      "chirps": [
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.1747645197767264,
+            "imag": -0.05859836368506508
+          }
+        },
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.1298672627108874,
+            "imag": -0.04346382867351291
+          }
+        },
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.06650658151199679,
+            "imag": -0.02185056734664359
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.11587214274094396,
+            "imag": -0.0972860853432957
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.08664929994296859,
+            "imag": -0.06805147764821413
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.04543809320443372,
+            "imag": -0.029911360200324102
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.02875683926061043,
+            "imag": 0.05109272055011284
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.021669419000739515,
+            "imag": 0.04537244738206418
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.011702001415012864,
+            "imag": 0.03155326416486682
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.06964417718797931,
+            "imag": -1.915134717478395e-15
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.05173864411493127,
+            "imag": 0.009261115154862665
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.02642782371771716,
+            "imag": 0.01544561294845586
+          }
+        }
+      ]
+    },
+    {
+      "ell": 160,
+      "spin_norm_error": 0.0,
+      "magnetic_second_moment": 0.05692784249761809,
+      "exact_second_moment": 0.05692784249761803,
+      "arcsine_second_moment_limit": 0.056574253413781896,
+      "narrow_state_l1": 0.8364200523797783,
+      "narrow_state_Jz_norm": 0.15228988604495192,
+      "chirps": [
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.017690054955733503,
+            "imag": 0.018628374309245202
+          }
+        },
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.013268705302482765,
+            "imag": 0.013666294812155016
+          }
+        },
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.007417920011954142,
+            "imag": 0.006103872604631051
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.011974591484315358,
+            "imag": 0.05158036414460437
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.012343307567110016,
+            "imag": 0.03880165323602218
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.009999642129615738,
+            "imag": 0.020178769866849782
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.0017061145294154437,
+            "imag": -0.07358698718363114
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.00155257493601069,
+            "imag": -0.047785747349648945
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.003987432250839584,
+            "imag": -0.016353307570826627
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.073408338413181,
+            "imag": -1.4797191250082165e-15
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.05442417684450684,
+            "imag": 3.1637350392775716e-05
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.027237134240974355,
+            "imag": 5.4617541610163696e-05
+          }
+        }
+      ]
+    },
+    {
+      "ell": 320,
+      "spin_norm_error": 3.3306690738754696e-16,
+      "magnetic_second_moment": 0.05675104795570009,
+      "exact_second_moment": 0.05675104795569996,
+      "arcsine_second_moment_limit": 0.056574253413781896,
+      "narrow_state_l1": 0.8359577199260665,
+      "narrow_state_Jz_norm": 0.15203850620333104,
+      "chirps": [
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.05863633135290027,
+            "imag": 0.039077700698053934
+          }
+        },
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.043464115128908715,
+            "imag": 0.029052553112637283
+          }
+        },
+        {
+          "p": 1,
+          "q": 1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.02170962825528635,
+            "imag": 0.014948419243815673
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.047680043763510906,
+            "imag": -0.014113637138318796
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.03820029172975838,
+            "imag": -0.01127008501147807
+          }
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": -0.022823601659085348,
+            "imag": -0.006254304698455688
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.011787583275624479,
+            "imag": -0.0044594377917055224
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.01173561197327586,
+            "imag": -0.0035062730640114674
+          }
+        },
+        {
+          "p": 2,
+          "q": -1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.009503160595817465,
+            "imag": -0.0017764131755048304
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 0.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.007675340796823618,
+            "imag": -9.332812300755222e-16
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 0.3,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.005699709062434175,
+            "imag": 0.0029355897009723797
+          }
+        },
+        {
+          "p": 1,
+          "q": -1,
+          "beta_ell": 1.0,
+          "degree_coefficient_without_scalar_kernel_factors": {
+            "real": 0.002899278571006571,
+            "imag": 0.004902574360308204
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Exact finite spin matrices compared to independent Bargmann recurrence. Large-spin chirps are diagnostics, no certified convergence rate, complex saddle theorem, all-word trace or transport proof."
+}

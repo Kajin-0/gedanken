@@ -1,0 +1,96 @@
+{
+  "FETCH_RECEIPT_I.json": [
+    {
+      "file": "nist-legendre-uniform.html",
+      "url": "https://dlmf.nist.gov/14.15",
+      "utc": "2026-12-11T14:37:26.097950+00:00",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "file": "khusnutdinov-0302054v1.html",
+      "url": "https://arxiv.org/html/math-ph/0302054v1",
+      "utc": "2026-12-11T14:37:26.098560+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://arxiv.org/html/math-ph/0302054v1",
+      "bytes": 311617,
+      "sha256": "35067b7c948431e15aa685c6ff4283b788ac662b7b3d1c7858da08ed43add369",
+      "status": "retrieved"
+    },
+    {
+      "file": "aps-54-1682.pdf",
+      "url": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevA.54.1682/fulltext",
+      "utc": "2026-12-11T14:37:26.099270+00:00",
+      "status": "failed",
+      "error": "HTTP Error 401: Unauthorized"
+    }
+  ],
+  "FETCH_RECEIPT_J.json": [
+    {
+      "file": "generalized-bose-1109.3703v1.html",
+      "url": "https://arxiv.org/html/1109.3703v1",
+      "utc": "2026-12-11T14:47:35.637709+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://arxiv.org/html/1109.3703v1",
+      "status": "retrieved",
+      "bytes": 567286,
+      "sha256": "202f37fe5f1941908eb8c65685c7ff479f3276d4d55f8792633abed397789d2f"
+    },
+    {
+      "file": "jones-sopenko-thorngren-2608.26456v1.html",
+      "url": "https://arxiv.org/html/2608.26456v1",
+      "utc": "2026-12-11T14:47:35.638305+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://arxiv.org/html/2608.26456v1",
+      "status": "retrieved",
+      "bytes": 1967147,
+      "sha256": "c379f56def9d57d6fc9ed290fbd32d5440b2f2c8b1e4568b9acd1428b8b0e031"
+    },
+    {
+      "file": "buck-sukumar-oxford-record.html",
+      "url": "https://ora.ox.ac.uk/objects/uuid:360f7d1a-4d48-4789-aa0f-8ff41f20ddf7",
+      "utc": "2026-12-11T14:47:35.638866+00:00",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "FETCH_RECEIPT_J_VALIDITY.json": {
+    "file": "santos-sanchez-1607.03216v1.html",
+    "url": "https://arxiv.org/html/1607.03216v1",
+    "utc": "2026-12-11T14:48:14.432000+00:00",
+    "bytes": 468900,
+    "sha256": "aa7ea964abc36af3e1c2ae8a9987b46fb5ed2db35da3787885d5e2b24fe0de00",
+    "content_type": "text/html; charset=utf-8",
+    "status": "retrieved",
+    "actual_access_scope": "Section2 Hamiltonian and RWA intensity-dependent validity qualifications; no all-occupation microscopic proof imported"
+  },
+  "FETCH_RECEIPT_J_PRIMARY_PROOFS.json": [
+    {
+      "file": "generalized-bose-1109.3703v2.html",
+      "url": "https://arxiv.org/html/1109.3703v2",
+      "utc": "2026-12-11T14:49:49.459900+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://arxiv.org/html/1109.3703v2",
+      "status": "retrieved",
+      "bytes": 569116,
+      "sha256": "05b8354ff789e1a05208b0e442d1c55a9eecaca100790ad3bb61ee6da79c09ad"
+    },
+    {
+      "file": "christandl-0309131v2.html",
+      "url": "https://arxiv.org/html/quant-ph/0309131v2",
+      "utc": "2026-12-11T14:49:49.460502+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://arxiv.org/html/quant-ph/0309131v2",
+      "status": "retrieved",
+      "bytes": 143337,
+      "sha256": "5b491a15745b84f87361227143953d89d64b32b6563c92d8b37b577112c937ed"
+    }
+  ],
+  "additional_actual_web_access": {
+    "DLMF": "14.15(iv), Boyd-Dunster1986 bibliographic line, real-order/degree domains read; native14.15 fetch403, no full Boyd primary proof imported",
+    "Gou_Knight_1996": "PhysRevA54,1682, DOI10.1103/PhysRevA.54.1682, primary abstract plus indexed passage accessed; native401 and full-body authorization required",
+    "Brandt_Greenberg_1969": "DOI10.1063/1.1664953 independently verified via public Crossref query, authors/title/year. Original DOI web open failed. Modern primary1109.3703v2 Section2 definitions/proof read; original full proof not accessed",
+    "Buck_Sukumar_1981": "Oxford primary record accessed through web, native403; DOI10.1016/0375-9601(81)90042-6. No original microscopic all-occupation theorem imported",
+    "Jones_Sopenko_Thorngren_2026": "v1 verified current, primary Proposition4.17 and Remark4.18 actual explicit infinite-H shift circuit and remarks1.3/1.4 read; abstract shift trivialization is PRIOR ART, not J novelty"
+  }
+}

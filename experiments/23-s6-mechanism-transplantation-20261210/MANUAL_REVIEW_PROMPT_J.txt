@@ -1,0 +1,17 @@
+MANUAL OWNER RELAY ONLY. No external dispatch is authorized.
+
+Adversarially review the attached standalone exact construction. Verify this exact revision:
+PROOF_PACKET_J.md SHA256 f61b6a4b915e1ea4c5586a07dd9b52eb3545e05988499b80eda298220d666d80
+
+Return PASS/FAIL/UNCERTAIN per obligation, an exact equation/section, a concrete countermodel or minimum repair, and affected consequences. Do not infer S6, priority clearance, microscopic hardware feasibility, or pure Kerr/polynomial controllability.
+
+1. Check the encoded oscillator ladder including all orderings, closures, b*b=2N+P1 and its full-Hilbert-space interpretation. No prepared qubit/oscillator may be assumed.
+2. Independently exponentiate the invariant M-shell spin matrix and check the occupation-dependent phase cancellation in the positive COERCIVE Hamiltonian with the 2pi M term. Check the vacuum, odd shells and both data values.
+3. Check essential self-adjointness, exact domain D(N_A+N_B), compact resolvent and finite Gibbs sums. Do not use the unshifted positive Hamiltonian's zero modes to infer coercivity.
+4. Verify physical finite occupation bandwidth, on-site/nearest-neighbor support, conservation of weighted M and uniform finite-mean energy bound for all times and arbitrary reference entanglement. Distinguish unbounded generator norm from finite-range locality.
+5. Track the six-layer spatial circuit as an operator wire identity, including auxiliary OFF-DIAGONAL matrix units and arbitrary inputs. Confirm nontrivial finite-data shift with identity on BOTH full physical auxiliaries; no fresh flag, third oscillator, reset or output channel.
+6. Verify the polynomial-factorization obstruction ONLY for b*b=dN+diag(0,...,d-1); attack the leading-symbol and coefficient comparison. It is NOT a no-go for all polynomial routers.
+7. Verify the Cuntz isometry slice extraction from actual gate entries and ordinary SWAP, and the normalized-trace contradiction.
+8. Check calibration norm-discontinuity and energy-constrained bound, including the distinction between a unitary norm error and a state/channel error.
+
+The control premise is exact f(N)=sqrt(2N+1), a nonpolynomial ideal response. Existing nonlinear-JC effective models do NOT establish it microscopically at arbitrarily high occupation. Abstract infinite-dimensional shift trivialization, generalized Bose operators, beam splitters and perfect-transfer chains are KNOWN. Compare any direct prior-art collision precisely; do not promote a known abstract construction as new. The proposed residual is its explicit stable finite-band realization and exact resource boundary. Actual finite checks are supportive, not independent proof validation. No submission, author contact, spending or automatic continuation.

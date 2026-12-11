@@ -1,0 +1,8 @@
+MANUAL OWNER RELAY ONLY. No dispatch.
+
+Review the exact proposed two-Kerr theorem, with packet G attached for its explicit thermal Gaussian/Siegel input.
+PROOF_PACKET_G.md: 04705cb66ddaba877a0cf269464c4e97af7e6a97e957ce079deecde1f5956ffb
+PROOF_PACKET_I.md: b3f455477733abd8c58b293b352dd90714497b7bc65acbb8b5184b409deca860
+
+
+Independently test: normalized homogeneous-polynomial/Schwinger representation; reflection j->-j in the trace; analytic SL(2,C) local form and beta*ell uniform bounds; moment/commutator cutoff control at turning points; the exact coefficient contour, two nondegenerate saddles and exponential/Stirling cancellation; uniform small COMPLEX perturbation as beta*ell stays bounded; short-block Weyl cancellation uniformly in its moving linear phase; the H0-rotation/narrow-state exception; and absolute thermal tails. A formal WKB expression without this uniformity is insufficient. Return exact defects/counterexamples and downstream scope. Do not extrapolate to three Kerr occurrences, displacements, multimode slices, a full trace, freeness or routing. No priority clearance or independent status is assumed.
