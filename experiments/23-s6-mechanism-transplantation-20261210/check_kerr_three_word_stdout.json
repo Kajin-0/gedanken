@@ -1,0 +1,550 @@
+{
+  "status": "completed exploratory diagnostics; no theorem pass inferred",
+  "script_sha256": "10ef8cbefa780fe9aab78f54636d4b6072ea848e42cba33a871a21333ba3a1b3",
+  "numpy": "2.4.2",
+  "word": "F G1 F G2 F^-2 G3",
+  "gaussians": "G1=R_.19 S_.22 R_-.10; G2=R_-.13 S_-.17; G3=S_.28 R_.23",
+  "rows": [
+    {
+      "size": 512,
+      "beta": 0.16,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 2.6460377906876222e-36,
+      "three_word_trace": {
+        "real": 0.4685066420563821,
+        "imag": 0.15077811729053225
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.4886984854056999,
+        "imag": 0.16091048829887433
+      },
+      "cyclic_defect": 0.02259149132071807
+    },
+    {
+      "size": 512,
+      "beta": 0.08,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 1.626664621453243e-18,
+      "three_word_trace": {
+        "real": 0.3011636576869508,
+        "imag": 0.10947767147703108
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.3164802212691057,
+        "imag": 0.117732644624295
+      },
+      "cyclic_defect": 0.01739947417677447
+    },
+    {
+      "size": 512,
+      "beta": 0.04,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 1.2754076295260442e-09,
+      "three_word_trace": {
+        "real": 0.18168764669688528,
+        "imag": 0.06521102019628183
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.1875897206202371,
+        "imag": 0.06836182177976396
+      },
+      "cyclic_defect": 0.006690442976005628
+    },
+    {
+      "size": 512,
+      "beta": 0.02,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 3.571284964163521e-05,
+      "three_word_trace": {
+        "real": 0.10492204877060338,
+        "imag": 0.03518247441399658
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.10522333406928217,
+        "imag": 0.03548919033524392
+      },
+      "cyclic_defect": 0.00042993893467162524
+    },
+    {
+      "size": 512,
+      "beta": 0.16,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 2.6460377906876222e-36,
+      "three_word_trace": {
+        "real": 0.39728844801597085,
+        "imag": 0.11415534794692425
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.4387496206720626,
+        "imag": 0.10218539949881801
+      },
+      "cyclic_defect": 0.04315447258244004
+    },
+    {
+      "size": 512,
+      "beta": 0.08,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 1.626664621453243e-18,
+      "three_word_trace": {
+        "real": 0.2367437188084833,
+        "imag": 0.04579525281668385
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.2555910000189152,
+        "imag": 0.0491911631485179
+      },
+      "cyclic_defect": 0.019150775859138377
+    },
+    {
+      "size": 512,
+      "beta": 0.04,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 1.2754076295260442e-09,
+      "three_word_trace": {
+        "real": 0.1376153930213411,
+        "imag": 0.008188987600727511
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.1456025764671114,
+        "imag": 0.014749158230805673
+      },
+      "cyclic_defect": 0.010335905286530401
+    },
+    {
+      "size": 512,
+      "beta": 0.02,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 3.571284964163521e-05,
+      "three_word_trace": {
+        "real": 0.07973351729360155,
+        "imag": -0.005379182010096338
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.08344538090475298,
+        "imag": -0.001097589354245511
+      },
+      "cyclic_defect": 0.00566656572700131
+    },
+    {
+      "size": 512,
+      "beta": 0.16,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 2.6460377906876222e-36,
+      "three_word_trace": {
+        "real": 0.39060885418839353,
+        "imag": 0.10659035269234828
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.40740221678702815,
+        "imag": 0.11083966745482995
+      },
+      "cyclic_defect": 0.017322635576605103
+    },
+    {
+      "size": 512,
+      "beta": 0.08,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 1.626664621453243e-18,
+      "three_word_trace": {
+        "real": 0.24212780641674472,
+        "imag": 0.07617238670671934
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.25394591546062006,
+        "imag": 0.0729557100544177
+      },
+      "cyclic_defect": 0.012248049234812482
+    },
+    {
+      "size": 512,
+      "beta": 0.04,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 1.2754076295260442e-09,
+      "three_word_trace": {
+        "real": 0.145677605646505,
+        "imag": 0.04889079350580604
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.1483126568383072,
+        "imag": 0.045234263794636104
+      },
+      "cyclic_defect": 0.00450707269877984
+    },
+    {
+      "size": 512,
+      "beta": 0.02,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 3.571284964163521e-05,
+      "three_word_trace": {
+        "real": 0.08522595707925976,
+        "imag": 0.030434554561346118
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.08354545576620537,
+        "imag": 0.02957477160464638
+      },
+      "cyclic_defect": 0.0018876735405808035
+    },
+    {
+      "size": 1024,
+      "beta": 0.16,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 7.001515989747033e-72,
+      "three_word_trace": {
+        "real": 0.46850664205638237,
+        "imag": 0.15077811729053403
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.48869848540570077,
+        "imag": 0.16091048829887572
+      },
+      "cyclic_defect": 0.022591491320718443
+    },
+    {
+      "size": 1024,
+      "beta": 0.08,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 2.6460377906876222e-36,
+      "three_word_trace": {
+        "real": 0.3011636576868253,
+        "imag": 0.10947767147516037
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.3164802212706749,
+        "imag": 0.11773264462314466
+      },
+      "cyclic_defect": 0.017399474178608067
+    },
+    {
+      "size": 1024,
+      "beta": 0.04,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 1.626664621453243e-18,
+      "three_word_trace": {
+        "real": 0.1816876407035996,
+        "imag": 0.0652109513483311
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.18758977964113877,
+        "imag": 0.06836180429144914
+      },
+      "cyclic_defect": 0.00669052451659595
+    },
+    {
+      "size": 1024,
+      "beta": 0.02,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 1.2754076295260442e-09,
+      "three_word_trace": {
+        "real": 0.10491686652097978,
+        "imag": 0.035170550793698414
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.10523355659554956,
+        "imag": 0.03548680855504491
+      },
+      "cyclic_defect": 0.00044756181130979584
+    },
+    {
+      "size": 1024,
+      "beta": 0.16,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 7.001515989747033e-72,
+      "three_word_trace": {
+        "real": 0.3972884480159687,
+        "imag": 0.11415534794692489
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.4387496206720609,
+        "imag": 0.1021853994988186
+      },
+      "cyclic_defect": 0.04315447258244054
+    },
+    {
+      "size": 1024,
+      "beta": 0.08,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 2.6460377906876222e-36,
+      "three_word_trace": {
+        "real": 0.2367437188100921,
+        "imag": 0.04579525281991122
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.25559100002064405,
+        "imag": 0.04919116315000022
+      },
+      "cyclic_defect": 0.019150775858947075
+    },
+    {
+      "size": 1024,
+      "beta": 0.04,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 1.626664621453243e-18,
+      "three_word_trace": {
+        "real": 0.13761548874631302,
+        "imag": 0.008189061802750797
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.14560261655311435,
+        "imag": 0.014749233919527597
+      },
+      "cyclic_defect": 0.01033586323457866
+    },
+    {
+      "size": 1024,
+      "beta": 0.02,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 1.2754076295260442e-09,
+      "three_word_trace": {
+        "real": 0.07975496806550869,
+        "imag": -0.005372226183074176
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.08345230097063301,
+        "imag": -0.0010855245859513335
+      },
+      "cyclic_defect": 0.005660925824817932
+    },
+    {
+      "size": 1024,
+      "beta": 0.16,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 7.001515989747033e-72,
+      "three_word_trace": {
+        "real": 0.39060885418839325,
+        "imag": 0.10659035269234933
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.4074022167870286,
+        "imag": 0.1108396674548307
+      },
+      "cyclic_defect": 0.017322635576605728
+    },
+    {
+      "size": 1024,
+      "beta": 0.08,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 2.6460377906876222e-36,
+      "three_word_trace": {
+        "real": 0.24212780641888385,
+        "imag": 0.07617238670639036
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.2539459154595366,
+        "imag": 0.07295571005285797
+      },
+      "cyclic_defect": 0.01224804923202624
+    },
+    {
+      "size": 1024,
+      "beta": 0.04,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 1.626664621453243e-18,
+      "three_word_trace": {
+        "real": 0.14567766952514868,
+        "imag": 0.04889083060277667
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.14831259746507336,
+        "imag": 0.04523420229644051
+      },
+      "cyclic_defect": 0.004507080631550155
+    },
+    {
+      "size": 1024,
+      "beta": 0.02,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 1.2754076295260442e-09,
+      "three_word_trace": {
+        "real": 0.08523344651209266,
+        "imag": 0.030448046741687513
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.08353880555887214,
+        "imag": 0.029564836403646724
+      },
+      "cyclic_defect": 0.0019109862536277706
+    },
+    {
+      "size": 1536,
+      "beta": 0.16,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 1.852627590097456e-107,
+      "three_word_trace": {
+        "real": 0.46850664205638204,
+        "imag": 0.15077811729053384
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.4886984854057004,
+        "imag": 0.16091048829887505
+      },
+      "cyclic_defect": 0.02259149132071818
+    },
+    {
+      "size": 1536,
+      "beta": 0.08,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 4.304216061139887e-54,
+      "three_word_trace": {
+        "real": 0.30116365768682496,
+        "imag": 0.10947767147515974
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.3164802212706745,
+        "imag": 0.11773264462314383
+      },
+      "cyclic_defect": 0.01739947417860792
+    },
+    {
+      "size": 1536,
+      "beta": 0.04,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 2.0746604688815677e-27,
+      "three_word_trace": {
+        "real": 0.1816876407040643,
+        "imag": 0.06521095134965274
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.1875897796415745,
+        "imag": 0.06836180429002345
+      },
+      "cyclic_defect": 0.006690524515276577
+    },
+    {
+      "size": 1536,
+      "beta": 0.02,
+      "theta_label": "sqrt2",
+      "pure_thermal_mass_omitted": 4.5548440905058074e-14,
+      "three_word_trace": {
+        "real": 0.1049168857204789,
+        "imag": 0.03517058535660513
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.10523357629802352,
+        "imag": 0.03548675556486825
+      },
+      "cyclic_defect": 0.0004475003044677042
+    },
+    {
+      "size": 1536,
+      "beta": 0.16,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 1.852627590097456e-107,
+      "three_word_trace": {
+        "real": 0.3972884480159705,
+        "imag": 0.11415534794692422
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.43874962067206214,
+        "imag": 0.102185399498819
+      },
+      "cyclic_defect": 0.04315447258243965
+    },
+    {
+      "size": 1536,
+      "beta": 0.08,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 4.304216061139887e-54,
+      "three_word_trace": {
+        "real": 0.23674371881009348,
+        "imag": 0.04579525281991055
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.25559100002064494,
+        "imag": 0.04919116315000009
+      },
+      "cyclic_defect": 0.01915077585894668
+    },
+    {
+      "size": 1536,
+      "beta": 0.04,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 2.0746604688815677e-27,
+      "three_word_trace": {
+        "real": 0.1376154887482145,
+        "imag": 0.008189061802105536
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.14560261655329926,
+        "imag": 0.014749233918633703
+      },
+      "cyclic_defect": 0.010335863233094357
+    },
+    {
+      "size": 1536,
+      "beta": 0.02,
+      "theta_label": "golden",
+      "pure_thermal_mass_omitted": 4.5548440905058074e-14,
+      "three_word_trace": {
+        "real": 0.0797550331588653,
+        "imag": -0.005372243533698297
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.08345229354531664,
+        "imag": -0.0010855871511014255
+      },
+      "cyclic_defect": 0.0056608442221704695
+    },
+    {
+      "size": 1536,
+      "beta": 0.16,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 1.852627590097456e-107,
+      "three_word_trace": {
+        "real": 0.3906088541883933,
+        "imag": 0.10659035269234998
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.4074022167870279,
+        "imag": 0.11083966745483194
+      },
+      "cyclic_defect": 0.017322635576605173
+    },
+    {
+      "size": 1536,
+      "beta": 0.08,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 4.304216061139887e-54,
+      "three_word_trace": {
+        "real": 0.24212780641888335,
+        "imag": 0.07617238670639087
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.2539459154595357,
+        "imag": 0.0729557100528587
+      },
+      "cyclic_defect": 0.012248049232025812
+    },
+    {
+      "size": 1536,
+      "beta": 0.04,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 2.0746604688815677e-27,
+      "three_word_trace": {
+        "real": 0.14567766952355693,
+        "imag": 0.048890830602328975
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.14831259746444825,
+        "imag": 0.04523420229634971
+      },
+      "cyclic_defect": 0.004507080631825722
+    },
+    {
+      "size": 1536,
+      "beta": 0.02,
+      "theta_label": "irr_near_1_over_7",
+      "pure_thermal_mass_omitted": 4.5548440905058074e-14,
+      "three_word_trace": {
+        "real": 0.08523338667806775,
+        "imag": 0.030448045380544922
+      },
+      "gaussian_cyclic_trace": {
+        "real": 0.08353878566938744,
+        "imag": 0.02956484547528229
+      },
+      "cyclic_defect": 0.001910946009513678
+    }
+  ],
+  "scope": "Finite cutoffs of the unbounded squeeze generator, with possible boundary errors. Small defects do not establish a full trace or positivity on a closed all-word/slice algebra. No universality in irrational theta."
+}

@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-11T15:13:51.282782+00:00",
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/1506.00675v1",
+      "retained_path": "/home/User/research/gedanken-s6-mechanism-transplantation-20261210/resume-20261211/potoczek-quantum-hilbert-hotel-1506.00675v1.html",
+      "bytes": 112918,
+      "sha256": "e31c0ccb071c6b876bb8ad528fa2a0407bdbe1e1348c91ca4d6566d000ea1916",
+      "actual_access": "Full primary equations1-12 and protocol/experimental-limit passages; supplement not accessed",
+      "source_theorem_imported": false
+    },
+    {
+      "url": "https://arxiv.org/html/quant-ph/0510012v1",
+      "retained_path": "/home/User/research/gedanken-s6-mechanism-transplantation-20261210/resume-20261211/li-khaneja-0510012v1.html",
+      "bytes": 288416,
+      "sha256": "63290ee75230fca9a434c7aeb97184fa37dfdd5c4c27415c8426d74ef9f860e5",
+      "actual_access": "SectionII Example1 actual commutator/polynomial approximate-control argument",
+      "source_theorem_imported": false
+    },
+    {
+      "url": "https://arxiv.org/html/0903.2720v1",
+      "retained_path": "/home/User/research/gedanken-s6-mechanism-transplantation-20261210/resume-20261211/beauchard-coron-rouchon-0903.2720v1.html",
+      "bytes": 1040293,
+      "sha256": "1ab63f4b9cd1b7f0dfad1ecd9c28ad8023c956ad11d76e15b0ebc2a58a097daf",
+      "actual_access": "Introduction, Theorem5 and Cauchy-Riemann/analytic extension proof in Section3.2",
+      "source_theorem_imported": false
+    }
+  ],
+  "raw_bodies_uploaded_to_git": false
+}

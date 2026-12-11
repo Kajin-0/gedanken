@@ -1,0 +1,9 @@
+PREPARED ONLY: no dispatch authorized or performed.
+
+Use with immutable PROOF_PACKET_J.md SHA256 f61b6a4b915e1ea4c5586a07dd9b52eb3545e05988499b80eda298220d666d80 and its existing MANUAL_REVIEW_PROMPT_J.txt. Earlier review records/packets are unchanged. This supplement is not an independent review.
+
+Additional priority comparison: read the actual Potoček et al. Quantum Hilbert Hotel, arXiv1506.00675v1, PRL115,160505(2015), especially equations1-12, the changing-well isometry protocol and selected optical-mode demonstration. Coherent number multiplication, abstract Hilbert-space compression and multiplexing are already prior art. Is J's exact finite-band, positive/coercive fixed-Fock Hamiltonian and pointwise FULL auxiliary return a consequential residual contribution, or a known/straightforward combination? Identify exact overlap rather than assuming novelty from a different notation.
+
+The locally retained source HTML SHA256 is e31c0ccb071c6b876bb8ad528fa2a0407bdbe1e1348c91ca4d6566d000ea1916. Source URL https://arxiv.org/html/1506.00675v1 . Original supplementary material was NOT recovered. No source absence counts as clearance.
+
+K adds explicit domain/finite-energy counterexamples to a coordinate-folding shortcut and a smooth-envelope observation; neither changes J's nonpolynomial ideal-control premise. L is a separate scoped failed polynomial spectral-engineering route, not an assumption needed for J and not a universal polynomial no-go. The pure Kerr/Gaussian and generic finite polynomial full-return questions remain open. Do not infer their resolution from this review request. Return exact-revision objections, countermodels, source provenance and validation limits; no S6/manuscript/submission recommendation requested.

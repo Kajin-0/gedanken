@@ -1,0 +1,15 @@
+# Primary-source supplement after immutable I/J
+
+2026-12-11 UTC. Source bodies retained locally under /home/User/research/gedanken-s6-mechanism-transplantation-20261210/resume-20261211; URL/bytes/hash evidence in SOURCE_MANIFEST_KL.json. No private material sent, no authors/reviewers contacted, no dependencies installed.
+
+## Closest additional predecessor to J
+
+Potoček et al., The Quantum Hilbert Hotel, arXiv1506.00675v1 (1June2015), PRL115,160505, DOI10.1103/PhysRevLett.115.160505. Current landing has ONLY v1; failed attempted v2 URL was not treated as a source. Actual primary HTML and PDF were read for equations1-12, the square-well protocol and optical geometry/limitations. The map multiplying level labels is explicitly a PROPER ISOMETRY. The theoretical sequence expands the well, uses a fractional revival and barrier/phase operations, then adiabatically contracts it. The authors explicitly state instantaneous/adiabatic ideals and finite-excitation validity limitations. The optical demonstration uses OAM sorting, fan-out, phase correction and wrapping; selected finite-mode measurements exhibit leakage. This is direct prior art for coherent number multiplication and proposed multiplexing. It neither supplies nor refutes J's particular fixed-Fock tensor-factor Hamiltonian with full auxiliary return. J originality remains unresolved, and a novelty claim based on number doubling alone would be untenable. Original supplement not recovered; do not invent its details. Primary: https://arxiv.org/html/1506.00675v1 .
+
+## Solved analogue and its precise transport boundary for L
+
+Li and Khaneja, Noncommuting vector fields, polynomial approximations and control of inhomogeneous quantum ensembles, quant-ph/0510012v1,3Oct2005. Primary SectionII Example1's commutator/Lie-bracket construction and polynomial approximation conditions were actually read. The compensation is approximate over a parameter interval bounded away from zero; neither a finite exact word nor our discrete number ensemble is thereby solved. The HTML renderer displays an anomalous later internal date; bibliographic version/date here follow the actual arXiv header, not that rendering. No theorem from it is imported. https://arxiv.org/html/quant-ph/0510012v1 .
+
+Beauchard, Coron and Rouchon, Controllability issues for continuous-spectrum systems and ensemble controllability of Bloch Equations,0903.2720v1,16Mar2009. Primary introduction and exact/approximate distinctions, Theorem5/analytic proof passage were read. A continuous Larmor ensemble with bounded L² controls has analytic-reachability constraints; approximate/asymptotic claims have different hypotheses. Their theorem cannot be applied to our discrete sample merely by analogy. L proves its own finite polynomial-phase/analytic-coefficient uniqueness lemma to do the necessary transfer. Originality of this restricted application is not cleared. https://arxiv.org/html/0903.2720v1 .
+
+No literature proof is used to bless the unproved all-word Kerr trace. Sohrab/Cordes full primary collision remains unresolved as previously recorded. No numerical fit or source-access failure is novelty clearance.

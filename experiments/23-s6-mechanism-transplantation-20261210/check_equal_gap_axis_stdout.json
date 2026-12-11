@@ -1,0 +1,59 @@
+{
+  "status": "PASS_finite_identities_only",
+  "numpy": "2.4.2",
+  "max_relative_squared_spectrum_error": 2.220446049250313e-16,
+  "max_physical_vs_analytic_word_error": 1.2415153052185837e-14,
+  "max_artificial_endpoint_offdiagonal": 0.0,
+  "max_artificial_endpoint_unitarity_error": 4.44672871007109e-16,
+  "diagnostics": [
+    {
+      "n": 0,
+      "physical_word_diagonal_norm": 1.3413884334113741,
+      "artificial_endpoint_diagonal_moduli": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "n": 1,
+      "physical_word_diagonal_norm": 0.7693033091413052,
+      "artificial_endpoint_diagonal_moduli": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "n": 7,
+      "physical_word_diagonal_norm": 0.5238698900193914,
+      "artificial_endpoint_diagonal_moduli": [
+        1.0000000000000002,
+        0.9999999999999999
+      ]
+    },
+    {
+      "n": 31,
+      "physical_word_diagonal_norm": 1.1738820361329483,
+      "artificial_endpoint_diagonal_moduli": [
+        1.0,
+        0.9999999999999998
+      ]
+    },
+    {
+      "n": 127,
+      "physical_word_diagonal_norm": 1.146961658437766,
+      "artificial_endpoint_diagonal_moduli": [
+        1.0,
+        0.9999999999999999
+      ]
+    },
+    {
+      "n": 1023,
+      "physical_word_diagonal_norm": 1.140656089429454,
+      "artificial_endpoint_diagonal_moduli": [
+        1.0,
+        1.0000000000000002
+      ]
+    }
+  ],
+  "limits": "No finite test proves analytic uniqueness or infinite exact-control impossibility."
+}
