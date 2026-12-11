@@ -1,0 +1,58 @@
+{
+  "utc": "2026-12-11T02:39:21.350956+00:00",
+  "checks": [
+    {
+      "code": "check_spectral_matching.py",
+      "code_sha256": "3f0c2b641cd7dc5f78d4340ed5016b14be685075abb11bb41f87237c1384fbaa",
+      "receipt": "spectral_matching_receipt.json",
+      "receipt_sha256": "f5142bc34209d0bd37e6f9d67c7dafae3835e3b4e009ac8ba1b3d01da08eb614",
+      "actual_status": "PASS; finite checks do not prove universal claims",
+      "scope": "finite deterministic evidence, not independent or infinite-dimensional validation"
+    },
+    {
+      "code": "check_thermal_flow.py",
+      "code_sha256": "f2fe1b0901d3c7bf3a33fcde4d07a5ab1f2c435b78e582dd7edc480230318854",
+      "receipt": "thermal_flow_receipt.json",
+      "receipt_sha256": "af7a416552c3ad574c9d9c43535352a4209e39a5910f7ff49087671b306913fb",
+      "actual_status": "PASS; finite and analytic diagnostics, no universal formal verification",
+      "scope": "finite deterministic evidence, not independent or infinite-dimensional validation"
+    },
+    {
+      "code": "check_extended_mechanisms.py",
+      "code_sha256": "0eb908dac6897e9d4f0d688d90eeea42dd9303bfb5a5af7e91e96b7a985beb0b",
+      "receipt": "extended_mechanisms_receipt.json",
+      "receipt_sha256": "434fd0d1adaeffa1ece547ff14badb5b87d5f570fe0130dbcb9d9631002adcc4",
+      "actual_status": "PASS",
+      "scope": "finite deterministic evidence, not independent or infinite-dimensional validation"
+    },
+    {
+      "code": "check_catalytic_routing.py",
+      "code_sha256": "ffce3afb173af76461332e7b7717d644fbe3cf5e5e95c768171925e11ae8f6dd",
+      "receipt": "catalytic_routing_receipt.json",
+      "receipt_sha256": "fa88639afb9d9a37b947b22cc849d250deae809e2b4be349f5438f6ee7fd6529",
+      "actual_status": "PASS",
+      "scope": "finite deterministic evidence, not independent or infinite-dimensional validation"
+    },
+    {
+      "code": "check_budget_spectra.py",
+      "code_sha256": "bd9734ce91c9d054edcf085854d95ca1ab812b47bf7466da3669bfd7861c9414",
+      "receipt": "budget_spectra_receipt.json",
+      "receipt_sha256": "ad4781cc6fd0743bc9ffa5c86c8b14f832187d694f9cf0678e1e138c0019e8a7",
+      "actual_status": "PASS",
+      "scope": "finite deterministic evidence, not independent or infinite-dimensional validation"
+    },
+    {
+      "code": "check_energy_continuity.py",
+      "code_sha256": "c38bcac4033eb2a9721c513c34ba213d43dff3e6f20dd5dc769e8bdbd4d80062",
+      "receipt": "energy_continuity_receipt.json",
+      "receipt_sha256": "67128f814549443727cba35764402c1fc9b2834665cb6f48cc709764c9b02ff5",
+      "actual_status": "PASS",
+      "scope": "finite deterministic evidence, not independent or infinite-dimensional validation"
+    }
+  ],
+  "public_source_acquisitions_hashed": 15,
+  "packet_E_sha256": "10ff3d53d4df41c1d3e3ab4ac452163503ef6d8802ff38953044226f6a6f6e61",
+  "independent_validation": false,
+  "formal_verification": false,
+  "ci_validation_claimed": false
+}

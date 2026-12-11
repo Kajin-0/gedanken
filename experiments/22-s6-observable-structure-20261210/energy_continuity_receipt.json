@@ -1,0 +1,241 @@
+{
+  "code_sha256": "c38bcac4033eb2a9721c513c34ba213d43dff3e6f20dd5dc769e8bdbd4d80062",
+  "numpy": "2.4.2",
+  "orbit_discontinuity": [
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 2,
+      "time": 2.1796045000456306,
+      "transition_energy": 1.441359041754604
+    },
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 4,
+      "time": 0.9341162143052703,
+      "transition_energy": 3.3631710974274096
+    },
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 8,
+      "time": 0.4359209000091261,
+      "transition_energy": 7.206795208773021
+    },
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 16,
+      "time": 0.21092946774635132,
+      "transition_energy": 14.894043431464244
+    },
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 32,
+      "time": 0.10379069047836335,
+      "transition_energy": 30.26853987684669
+    },
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 64,
+      "time": 0.05148672047351883,
+      "transition_energy": 61.01753276761158
+    },
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 128,
+      "time": 0.025642405882889772,
+      "transition_energy": 122.51551854914135
+    },
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 256,
+      "time": 0.01279611252472973,
+      "transition_energy": 245.5114901122009
+    },
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 512,
+      "time": 0.006391802052919737,
+      "transition_energy": 491.50343323832004
+    },
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 1024,
+      "time": 0.0031943397655773776,
+      "transition_energy": 983.4873194905582
+    },
+    {
+      "exact_analytic_norm_witness": 2,
+      "floating_witness": 2.0,
+      "rank_log2": 4096,
+      "time": 0.0007982924551503957,
+      "transition_energy": 3935.3906370039876
+    }
+  ],
+  "polar": [
+    {
+      "actual_polar_commutator": 3.5379829221053267,
+      "analytic_upper_bound": 11.215647401001025,
+      "dimension": 3,
+      "intertwiner_identity_residual": 3.5973589180159793e-16
+    },
+    {
+      "actual_polar_commutator": 2.8715959441880994,
+      "analytic_upper_bound": 7.781699401267241,
+      "dimension": 3,
+      "intertwiner_identity_residual": 1.67106185701263e-16
+    },
+    {
+      "actual_polar_commutator": 2.0458220628998607,
+      "analytic_upper_bound": 7.439903145050581,
+      "dimension": 3,
+      "intertwiner_identity_residual": 1.846582963521578e-16
+    },
+    {
+      "actual_polar_commutator": 3.7212797858197817,
+      "analytic_upper_bound": 10.883856284204942,
+      "dimension": 3,
+      "intertwiner_identity_residual": 3.0477708815891676e-16
+    },
+    {
+      "actual_polar_commutator": 2.637128097534993,
+      "analytic_upper_bound": 8.687107140820626,
+      "dimension": 3,
+      "intertwiner_identity_residual": 2.1021321686806284e-16
+    },
+    {
+      "actual_polar_commutator": 3.169196173817863,
+      "analytic_upper_bound": 9.274904927786139,
+      "dimension": 3,
+      "intertwiner_identity_residual": 8.962947522456341e-16
+    },
+    {
+      "actual_polar_commutator": 3.3472046954555377,
+      "analytic_upper_bound": 9.425529276922575,
+      "dimension": 3,
+      "intertwiner_identity_residual": 4.1936808160732036e-16
+    },
+    {
+      "actual_polar_commutator": 3.1053392259900865,
+      "analytic_upper_bound": 11.06042777398161,
+      "dimension": 3,
+      "intertwiner_identity_residual": 3.386842270250053e-16
+    },
+    {
+      "actual_polar_commutator": 13.353037011080845,
+      "analytic_upper_bound": 49.003348237282296,
+      "dimension": 5,
+      "intertwiner_identity_residual": 1.5519012681739976e-15
+    },
+    {
+      "actual_polar_commutator": 14.48014264590244,
+      "analytic_upper_bound": 37.42821840920524,
+      "dimension": 5,
+      "intertwiner_identity_residual": 1.1950876598663515e-15
+    },
+    {
+      "actual_polar_commutator": 14.09278572509639,
+      "analytic_upper_bound": 39.81772022893358,
+      "dimension": 5,
+      "intertwiner_identity_residual": 1.2441258738349855e-15
+    },
+    {
+      "actual_polar_commutator": 10.599951425395815,
+      "analytic_upper_bound": 29.564764614856383,
+      "dimension": 5,
+      "intertwiner_identity_residual": 1.0726927498251927e-15
+    },
+    {
+      "actual_polar_commutator": 13.020099364682864,
+      "analytic_upper_bound": 43.03789792665887,
+      "dimension": 5,
+      "intertwiner_identity_residual": 1.0756836644024687e-15
+    },
+    {
+      "actual_polar_commutator": 13.685841762169018,
+      "analytic_upper_bound": 42.654769502209646,
+      "dimension": 5,
+      "intertwiner_identity_residual": 8.808284157022421e-16
+    },
+    {
+      "actual_polar_commutator": 12.912148146895401,
+      "analytic_upper_bound": 37.790639792445646,
+      "dimension": 5,
+      "intertwiner_identity_residual": 1.1158565237943511e-15
+    },
+    {
+      "actual_polar_commutator": 14.001311117032628,
+      "analytic_upper_bound": 44.62607978809358,
+      "dimension": 5,
+      "intertwiner_identity_residual": 1.1105070325166524e-15
+    },
+    {
+      "actual_polar_commutator": 60.834747652922196,
+      "analytic_upper_bound": 193.22418626025376,
+      "dimension": 9,
+      "intertwiner_identity_residual": 4.9232529497083415e-15
+    },
+    {
+      "actual_polar_commutator": 55.626331014228406,
+      "analytic_upper_bound": 173.50441888220007,
+      "dimension": 9,
+      "intertwiner_identity_residual": 3.5039412480143737e-15
+    },
+    {
+      "actual_polar_commutator": 55.78932491972737,
+      "analytic_upper_bound": 187.9643093586143,
+      "dimension": 9,
+      "intertwiner_identity_residual": 4.393510014362566e-15
+    },
+    {
+      "actual_polar_commutator": 60.01723314042722,
+      "analytic_upper_bound": 220.909468263387,
+      "dimension": 9,
+      "intertwiner_identity_residual": 4.60098818863406e-15
+    },
+    {
+      "actual_polar_commutator": 54.98795917980928,
+      "analytic_upper_bound": 194.95248126809554,
+      "dimension": 9,
+      "intertwiner_identity_residual": 4.394260183629313e-15
+    },
+    {
+      "actual_polar_commutator": 55.2240723484118,
+      "analytic_upper_bound": 203.12615782830153,
+      "dimension": 9,
+      "intertwiner_identity_residual": 4.348163525071152e-15
+    },
+    {
+      "actual_polar_commutator": 55.479609926712996,
+      "analytic_upper_bound": 202.9193762042899,
+      "dimension": 9,
+      "intertwiner_identity_residual": 4.243404507192367e-15
+    },
+    {
+      "actual_polar_commutator": 55.153248890693725,
+      "analytic_upper_bound": 179.05177237188332,
+      "dimension": 9,
+      "intertwiner_identity_residual": 4.465871377153001e-15
+    }
+  ],
+  "python": "3.13.7",
+  "scope": "Finite algebra checks; not independent validation of infinite-dimensional or finite-time theorems.",
+  "slice": {
+    "matrix_elements": 16,
+    "max_energy_slice_identity_residual": 2.782606301573738e-15
+  },
+  "status": "PASS",
+  "thermal_commutator": {
+    "cases": 36,
+    "max_violation": 0.0,
+    "minimum_slack": 0.0025844367226479543
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "observed_event_utc": "2026-12-11T02:39:21.388Z",
+  "rate_limits": {
+    "limit_id": "codex",
+    "limit_name": null,
+    "primary": {
+      "used_percent": 76.0,
+      "window_minutes": 300,
+      "resets_at": 1796967176
+    },
+    "secondary": {
+      "used_percent": 42.0,
+      "window_minutes": 10080,
+      "resets_at": 1797515937
+    },
+    "credits": {
+      "has_credits": false,
+      "unlimited": false,
+      "balance": "0"
+    },
+    "individual_limit": null,
+    "spend_control_reached": null,
+    "plan_type": "plus",
+    "rate_limit_reached_type": null
+  },
+  "recorded_utc": "2026-12-11T02:40:07.784049+00:00",
+  "owner_authorization": "existing included GPT-6.1-Sol xhigh allowance; no model switch or extra worker",
+  "new_expenditure": false,
+  "review_dispatch": "none; manual packet prepared only",
+  "stopping_reason": "scientific core convergence plus independent correctness/priority gate and remaining physical-control premise gap; not reported as quota exhaustion"
+}

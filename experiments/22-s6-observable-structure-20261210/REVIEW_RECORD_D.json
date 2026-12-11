@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-11T02:27:49.997590+00:00",
+  "candidate_id": "eighth-energy-profile-and-control-structure",
+  "task_key": "E8-core-D-hostile",
+  "review_mode": "bounded adversarial standalone proof review",
+  "packet": "PROOF_PACKET_D.md",
+  "packet_sha256": "98ef368b62f675aead87bc0536e33cf71bfaf50e5b96de72ca87753bc0839b44",
+  "prompt": "MANUAL_REVIEW_PROMPT_D.txt",
+  "prompt_sha256": "b9152d3112bcc7bce0f49539add997274370d8048013bedabd94e3057f915dbf",
+  "audit": "INTERNAL_AUDIT_D.md",
+  "audit_sha256": "72ce7661c0902dfd3f2253df26171a6530d4db7d95c05a93ff9a9ae640e74433",
+  "dispatch_state": "prepared_only_not_dispatched",
+  "reviewer_identity": null,
+  "author_audit_exposure": "same existing session, full prior proof exposure; not independent",
+  "main_pin": "6bd31805b6caf66ddc50629edbadbdbf1fef6cb2",
+  "previous_remote_science": "9defe1a73a3025b6c608a83eb3c5ae7ead5220a6",
+  "authorization": "owner manual relay only; Gemini no allowance; no new workers/models/spending/scheduling/submission/disclosure",
+  "independent_validation": false,
+  "achieved_significance": null,
+  "candidate_novelty_evidence_at_most": 2,
+  "known_trace_lemma_novelty": 0
+}

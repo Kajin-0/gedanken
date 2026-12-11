@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-11T02:40:07.784049+00:00",
+  "main": "6bd31805b6caf66ddc50629edbadbdbf1fef6cb2",
+  "prior_campaigns": 7,
+  "prior_evidence_files_rehashed": 122,
+  "all_prior_objects_reachable": true,
+  "remote_head_changes_from_recovery": {
+    "refs/heads/research/s6-observable-structure-20261210": {
+      "before": null,
+      "now": "9defe1a73a3025b6c608a83eb3c5ae7ead5220a6"
+    }
+  },
+  "original_checkout_head": "b141d37a20b207c5b36cfe56e10886f3f108ac35",
+  "original_checkout_clean": true,
+  "authored_paths_all_in_campaign": true,
+  "ignored_campaign_evidence": [],
+  "cleanup": "No active/other worktree removed. Only disposable fresh verification clones removed after verification, as recorded in external persistence receipts. Active campaign worktree retained for manual review and resumption."
+}

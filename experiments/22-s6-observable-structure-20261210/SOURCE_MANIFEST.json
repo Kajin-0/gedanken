@@ -88,5 +88,50 @@
     "bytes": 1236279,
     "sha256": "42fc3029fa582f14a01f858463f481d5cacf21ed785791d32c72dd9df97f66cd",
     "mime": "application/pdf"
+  },
+  {
+    "utc": "2026-12-11T02:20:30.855649+00:00",
+    "requested_url": "https://arxiv.org/pdf/1811.06923v1",
+    "resolved_url": "https://arxiv.org/pdf/1811.06923v1",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/gru1811.06923v1.pdf",
+    "bytes": 692431,
+    "sha256": "10e45bdead74d708b20a0a7ebf551ff26c35f3a5be67fa99f03afcc1b8e16f77",
+    "mime": "application/pdf"
+  },
+  {
+    "utc": "2026-12-11T02:20:30.896135+00:00",
+    "requested_url": "https://arxiv.org/pdf/1903.02463v2",
+    "resolved_url": "https://arxiv.org/pdf/1903.02463v2",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/gmr1903.02463v2.pdf",
+    "bytes": 569514,
+    "sha256": "8c585a49d4f4a92499a814b7fccf83668da9ae7ee827c7115a2d1b57e30e391f",
+    "mime": "application/pdf"
+  },
+  {
+    "utc": "2026-12-11T02:20:30.958832+00:00",
+    "requested_url": "https://arxiv.org/pdf/1804.02004v1",
+    "resolved_url": "https://arxiv.org/pdf/1804.02004v1",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/duschatko1804.02004v1.pdf",
+    "bytes": 1377538,
+    "sha256": "07a6440ec96977d85f2d6925d81c985d99035b97d8116ec376689bc077618cf0",
+    "mime": "application/pdf"
+  },
+  {
+    "utc": "2026-12-11T02:33:54.654025+00:00",
+    "requested_url": "https://arxiv.org/pdf/1706.04875v2",
+    "resolved_url": "https://arxiv.org/pdf/1706.04875v2",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/ara1706.04875v2.pdf",
+    "bytes": 394759,
+    "sha256": "9a4e7f0328217a069d5eb3f55caea83a1de46b8684e91be0ec920b4915367f12",
+    "mime": "application/pdf"
+  },
+  {
+    "utc": "2026-12-11T02:36:20.956519+00:00",
+    "requested_url": "https://arxiv.org/pdf/1904.13133v2",
+    "resolved_url": "https://arxiv.org/pdf/1904.13133v2",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/alm1904.13133v2.pdf",
+    "bytes": 449456,
+    "sha256": "314f2b43519107359876103ef138c6b25a1080f1430ee7e1b3d3d38edc3c1bca",
+    "mime": "application/pdf"
   }
 ]
