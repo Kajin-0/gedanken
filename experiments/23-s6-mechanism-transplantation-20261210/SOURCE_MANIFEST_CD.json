@@ -1,0 +1,50 @@
+[
+  {
+    "file": "jury-20060809.pdf",
+    "requested_url": "https://people.clas.ufl.edu/mjury/files/compext_new.pdf",
+    "final_url": "https://people.clas.ufl.edu/mjury/files/compext_new.pdf",
+    "content_type": "application/pdf",
+    "bytes": 272195,
+    "sha256": "406e54da51b11858395b9a61be8f882203d2f9f0a287264f4dda61ffbaae2eae",
+    "retrieved_utc": "2026-12-11T13:18:45.378016+00:00"
+  },
+  {
+    "file": "emerson-meyer-0505050v1.pdf",
+    "requested_url": "https://arxiv.org/pdf/math/0505050",
+    "final_url": "https://arxiv.org/pdf/math/0505050",
+    "content_type": "application/pdf",
+    "bytes": 504754,
+    "sha256": "0243fcf52fc5f5fa9374cd412e4556c8ede5a4d824206e798df2d6090d551a0f",
+    "retrieved_utc": "2026-12-11T13:18:45.044188+00:00"
+  },
+  {
+    "file": "choreno-1803.03206v1.pdf",
+    "requested_url": "https://arxiv.org/pdf/1803.03206",
+    "final_url": "https://arxiv.org/pdf/1803.03206",
+    "content_type": "application/pdf",
+    "bytes": 158829,
+    "sha256": "77fc43fe174ee03b416df4e5283f7cc6587e1c632dd9f66b16d1b653e0913f86",
+    "retrieved_utc": "2026-12-11T13:18:45.017634+00:00"
+  },
+  {
+    "file": "sohrab-1981-preview.html",
+    "requested_url": "https://link.springer.com/article/10.1007/BF01168709",
+    "final_url": "https://link.springer.com/article/10.1007/BF01168709?error=cookies_not_supported&code=7308ad50-ef16-4fed-9add-513cce99710f",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 263605,
+    "sha256": "0dfbe37dc293ef3e2298e26ee7ccceb6ef0ccbb51795acd02de959a27aa461e3",
+    "retrieved_utc": "2026-12-11T13:18:46.401047+00:00"
+  },
+  {
+    "file": "tanas-phase-1996.pdf",
+    "requested_url": "https://zon8.physd.amu.edu.pl/~tanas/spis_pub/pdf/96-quantopt-445.pdf",
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "file": "gipson-1407.4713v2.html",
+    "requested_url": "https://arxiv.org/html/1407.4713v2",
+    "bytes": 339240,
+    "sha256": "460cfb93b100f9a1b846ee498ea8e6c9a56a8926dc91dc17f19ad925752eb483",
+    "retrieved_utc": "2026-12-11T13:19:28.611337+00:00"
+  }
+]

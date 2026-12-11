@@ -1,0 +1,911 @@
+{
+  "status": "PASS finite diagnostics",
+  "script_sha256": "555ddcd1f1e9a6eb3813a9eaa8b3131e2b50f23807177ad5788086c78259e56e",
+  "numpy": "2.4.2",
+  "scope": "finite squeeze truncations; cutoff differences are diagnostics, not rigorous error bars",
+  "jc_minimum_phase_shift_weight": 0.9639025328498774,
+  "jc_weight_error_at_100000": 7.71038788371925e-12,
+  "squeeze_r": 0.35,
+  "rows": [
+    {
+      "cutoff": 256,
+      "beta": 0.12,
+      "thermal_mass_omitted": 4.5548440905058074e-14,
+      "phase_shift_squeezed_trace": {
+        "real": 0.3341692159345464,
+        "imag": 1.0354423914886484e-16
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": -0.14406993932016626,
+            "imag": -0.0678106232779225
+          },
+          "mixed_trace": {
+            "real": 0.30466270085568664,
+            "imag": -0.025366530803774868
+          },
+          "cyclic_trace": {
+            "real": 0.3046627008556865,
+            "imag": 0.025366530803774635
+          },
+          "cyclic_defect": 0.05073306160754951
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": -0.0721604761343863,
+            "imag": -0.003939103653238185
+          },
+          "mixed_trace": {
+            "real": 0.2530438809595312,
+            "imag": -0.007870973313349093
+          },
+          "cyclic_trace": {
+            "real": 0.25304388095953095,
+            "imag": 0.007870973313349294
+          },
+          "cyclic_defect": 0.015741946626698387
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.0716972248370172,
+            "imag": 0.353792243081886
+          },
+          "mixed_trace": {
+            "real": 0.3555135628511189,
+            "imag": 0.00023356739392379697
+          },
+          "cyclic_trace": {
+            "real": 0.35551356285111874,
+            "imag": -0.00023356739392357956
+          },
+          "cyclic_defect": 0.00046713478784737655
+        }
+      ]
+    },
+    {
+      "cutoff": 256,
+      "beta": 0.08,
+      "thermal_mass_omitted": 1.2754076295260442e-09,
+      "phase_shift_squeezed_trace": {
+        "real": 0.3352471193754101,
+        "imag": 7.21507190370013e-17
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": -0.10315015270354046,
+            "imag": -0.050419342640299375
+          },
+          "mixed_trace": {
+            "real": 0.22184160865281924,
+            "imag": -0.01770060403544795
+          },
+          "cyclic_trace": {
+            "real": 0.2218416086528192,
+            "imag": 0.017700604035447768
+          },
+          "cyclic_defect": 0.035401208070895716
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": -0.01604668429568118,
+            "imag": 0.029571717007348043
+          },
+          "mixed_trace": {
+            "real": 0.18078131491513025,
+            "imag": -0.0017160448100662362
+          },
+          "cyclic_trace": {
+            "real": 0.18078131491513014,
+            "imag": 0.0017160448100664945
+          },
+          "cyclic_defect": 0.003432089620132731
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.045361141554388015,
+            "imag": 0.36215366305712005
+          },
+          "mixed_trace": {
+            "real": 0.2887064594831304,
+            "imag": 0.0002996969234406802
+          },
+          "cyclic_trace": {
+            "real": 0.28870645948313034,
+            "imag": -0.0002996969234405184
+          },
+          "cyclic_defect": 0.0005993938468811986
+        }
+      ]
+    },
+    {
+      "cutoff": 256,
+      "beta": 0.05,
+      "thermal_mass_omitted": 2.7607725720371986e-06,
+      "phase_shift_squeezed_trace": {
+        "real": 0.3351104109377696,
+        "imag": 2.940163140037264e-17
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": -0.04463717082621409,
+            "imag": -0.03501863664149239
+          },
+          "mixed_trace": {
+            "real": 0.15355647650118698,
+            "imag": -0.009725148357114476
+          },
+          "cyclic_trace": {
+            "real": 0.153556476501187,
+            "imag": 0.009725148357114358
+          },
+          "cyclic_defect": 0.019450296714228835
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": 0.03987974239143674,
+            "imag": 0.048215138716792234
+          },
+          "mixed_trace": {
+            "real": 0.12457319016269175,
+            "imag": 0.0016632769008344277
+          },
+          "cyclic_trace": {
+            "real": 0.12457319016269162,
+            "imag": -0.0016632769008341286
+          },
+          "cyclic_defect": 0.0033265538016685565
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.027117518747259258,
+            "imag": 0.36823655250566156
+          },
+          "mixed_trace": {
+            "real": 0.23517023585648925,
+            "imag": 0.00021073576931823087
+          },
+          "cyclic_trace": {
+            "real": 0.23517023585648925,
+            "imag": -0.00021073576931808692
+          },
+          "cyclic_defect": 0.0004214715386363178
+        }
+      ]
+    },
+    {
+      "cutoff": 256,
+      "beta": 0.03,
+      "thermal_mass_omitted": 0.0004619748987816513,
+      "phase_shift_squeezed_trace": {
+        "real": 0.32468921483593405,
+        "imag": -1.74063821604242e-17
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": 0.006484254895279783,
+            "imag": -0.011406759781854917
+          },
+          "mixed_trace": {
+            "real": 0.10454081137215165,
+            "imag": -0.004686411702904894
+          },
+          "cyclic_trace": {
+            "real": 0.10454081137215164,
+            "imag": 0.00468641170290483
+          },
+          "cyclic_defect": 0.009372823405809725
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": 0.07326658881153914,
+            "imag": 0.047641867936282195
+          },
+          "mixed_trace": {
+            "real": 0.08346961561309357,
+            "imag": 0.0013354788758596517
+          },
+          "cyclic_trace": {
+            "real": 0.08346961561309352,
+            "imag": -0.0013354788758594186
+          },
+          "cyclic_defect": 0.0026709577517190705
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.01570993968727674,
+            "imag": 0.37201861388344126
+          },
+          "mixed_trace": {
+            "real": 0.19828489347692957,
+            "imag": 0.0003457204539475317
+          },
+          "cyclic_trace": {
+            "real": 0.1982848934769295,
+            "imag": -0.00034572045394744126
+          },
+          "cyclic_defect": 0.0006914409078949729
+        }
+      ]
+    },
+    {
+      "cutoff": 256,
+      "beta": 0.02,
+      "thermal_mass_omitted": 0.005976022895005943,
+      "phase_shift_squeezed_trace": {
+        "real": 0.29258276231876923,
+        "imag": -4.780994282949923e-17
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": 0.031024764076342165,
+            "imag": 0.008674526715646565
+          },
+          "mixed_trace": {
+            "real": 0.07788779542082369,
+            "imag": -0.002379124114396304
+          },
+          "cyclic_trace": {
+            "real": 0.0778877954208237,
+            "imag": 0.0023791241143962727
+          },
+          "cyclic_defect": 0.0047582482287925765
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": 0.07889792541609927,
+            "imag": 0.03729910092486201
+          },
+          "mixed_trace": {
+            "real": 0.05972932216925155,
+            "imag": 0.0002767047855501358
+          },
+          "cyclic_trace": {
+            "real": 0.05972932216925154,
+            "imag": -0.00027670478554996103
+          },
+          "cyclic_defect": 0.0005534095711000968
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.010204306646560359,
+            "imag": 0.37187963189800755
+          },
+          "mixed_trace": {
+            "real": 0.17889196651721026,
+            "imag": 0.0006513019554231704
+          },
+          "cyclic_trace": {
+            "real": 0.1788919665172102,
+            "imag": -0.0006513019554230785
+          },
+          "cyclic_defect": 0.001302603910846249
+        }
+      ]
+    },
+    {
+      "cutoff": 512,
+      "beta": 0.12,
+      "thermal_mass_omitted": 2.0746604688815677e-27,
+      "phase_shift_squeezed_trace": {
+        "real": 0.33416928781504823,
+        "imag": 1.6913402089110627e-16
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": -0.14406993932015794,
+            "imag": -0.06781062327793064
+          },
+          "mixed_trace": {
+            "real": 0.3046626952826789,
+            "imag": -0.025366542083747317
+          },
+          "cyclic_trace": {
+            "real": 0.3046626952826789,
+            "imag": 0.025366542083746925
+          },
+          "cyclic_defect": 0.05073308416749424
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": -0.07216047613439794,
+            "imag": -0.00393910365323822
+          },
+          "mixed_trace": {
+            "real": 0.2530438819577943,
+            "imag": -0.007870983418728725
+          },
+          "cyclic_trace": {
+            "real": 0.2530438819577945,
+            "imag": 0.007870983418727651
+          },
+          "cyclic_defect": 0.015741966837456378
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.07169722483701664,
+            "imag": 0.3537922430819035
+          },
+          "mixed_trace": {
+            "real": 0.3555135676259031,
+            "imag": 0.0002335617782299386
+          },
+          "cyclic_trace": {
+            "real": 0.355513567625903,
+            "imag": -0.00023356177823010988
+          },
+          "cyclic_defect": 0.00046712355646004846
+        }
+      ]
+    },
+    {
+      "cutoff": 512,
+      "beta": 0.08,
+      "thermal_mass_omitted": 1.626664621453243e-18,
+      "phase_shift_squeezed_trace": {
+        "real": 0.335261098671552,
+        "imag": 1.2238677959623652e-16
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": -0.10315015245528562,
+            "imag": -0.05041934278943161
+          },
+          "mixed_trace": {
+            "real": 0.22184091342058246,
+            "imag": -0.0177022626303018
+          },
+          "cyclic_trace": {
+            "real": 0.22184091342058251,
+            "imag": 0.017702262630301443
+          },
+          "cyclic_defect": 0.03540452526060324
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": -0.016046684571102157,
+            "imag": 0.02957171696776191
+          },
+          "mixed_trace": {
+            "real": 0.18078145484914726,
+            "imag": -0.0017172062687514805
+          },
+          "cyclic_trace": {
+            "real": 0.18078145484914732,
+            "imag": 0.0017172062687505426
+          },
+          "cyclic_defect": 0.0034344125375020233
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.045361141545532856,
+            "imag": 0.36215366354207235
+          },
+          "mixed_trace": {
+            "real": 0.2887070825688508,
+            "imag": 0.0002989085536786319
+          },
+          "cyclic_trace": {
+            "real": 0.28870708256885064,
+            "imag": -0.0002989085536786954
+          },
+          "cyclic_defect": 0.0005978171073573273
+        }
+      ]
+    },
+    {
+      "cutoff": 512,
+      "beta": 0.05,
+      "thermal_mass_omitted": 7.62186519451289e-12,
+      "phase_shift_squeezed_trace": {
+        "real": 0.3358798916292997,
+        "imag": 8.555711651822519e-17
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": -0.04463663605951321,
+            "imag": -0.03501881813627521
+          },
+          "mixed_trace": {
+            "real": 0.15353489365962109,
+            "imag": -0.009787643741503056
+          },
+          "cyclic_trace": {
+            "real": 0.15353489365962114,
+            "imag": 0.009787643741502755
+          },
+          "cyclic_defect": 0.019575287483005813
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": 0.03987928463443191,
+            "imag": 0.048214980938060994
+          },
+          "mixed_trace": {
+            "real": 0.12457377901169454,
+            "imag": 0.0016265876251915273
+          },
+          "cyclic_trace": {
+            "real": 0.12457377901169467,
+            "imag": -0.0016265876251922238
+          },
+          "cyclic_defect": 0.003253175250383751
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.027117506765334316,
+            "imag": 0.3682375984167009
+          },
+          "mixed_trace": {
+            "real": 0.23518898387615617,
+            "imag": 0.00018204735094272119
+          },
+          "cyclic_trace": {
+            "real": 0.2351889838761561,
+            "imag": -0.00018204735094268516
+          },
+          "cyclic_defect": 0.0003640947018854064
+        }
+      ]
+    },
+    {
+      "cutoff": 512,
+      "beta": 0.03,
+      "thermal_mass_omitted": 2.1342080710431698e-07,
+      "phase_shift_squeezed_trace": {
+        "real": 0.33597085074785193,
+        "imag": 5.438550112631505e-17
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": 0.006565893540554004,
+            "imag": -0.011423557096451445
+          },
+          "mixed_trace": {
+            "real": 0.1043604570629364,
+            "imag": -0.005271742492425401
+          },
+          "cyclic_trace": {
+            "real": 0.10436045706293641,
+            "imag": 0.005271742492425177
+          },
+          "cyclic_defect": 0.010543484984850578
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": 0.0732126421842813,
+            "imag": 0.047607615464834024
+          },
+          "mixed_trace": {
+            "real": 0.08337435065731567,
+            "imag": 0.0010189660212746707
+          },
+          "cyclic_trace": {
+            "real": 0.08337435065731567,
+            "imag": -0.0010189660212751802
+          },
+          "cyclic_defect": 0.002037932042549851
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.015708337032608488,
+            "imag": 0.37219328582469574
+          },
+          "mixed_trace": {
+            "real": 0.1984704155006556,
+            "imag": 9.623001538202205e-05
+          },
+          "cyclic_trace": {
+            "real": 0.19847041550065558,
+            "imag": -9.623001538194906e-05
+          },
+          "cyclic_defect": 0.0001924600307639711
+        }
+      ]
+    },
+    {
+      "cutoff": 512,
+      "beta": 0.02,
+      "thermal_mass_omitted": 3.571284964163521e-05,
+      "phase_shift_squeezed_trace": {
+        "real": 0.3332771874536458,
+        "imag": 3.4954427930669105e-17
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": 0.03193047516755983,
+            "imag": 0.008513514169950734
+          },
+          "mixed_trace": {
+            "real": 0.0773806894963935,
+            "imag": -0.003899831306815427
+          },
+          "cyclic_trace": {
+            "real": 0.07738068949639347,
+            "imag": 0.003899831306815282
+          },
+          "cyclic_defect": 0.007799662613630709
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": 0.07836741822633383,
+            "imag": 0.03682517985524011
+          },
+          "mixed_trace": {
+            "real": 0.059181537287546715,
+            "imag": -0.0005183533229495065
+          },
+          "cyclic_trace": {
+            "real": 0.05918153728754669,
+            "imag": 0.0005183533229491264
+          },
+          "cyclic_defect": 0.0010367066458986328
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.010184097997449307,
+            "imag": 0.3741255024140804
+          },
+          "mixed_trace": {
+            "real": 0.17995508722895487,
+            "imag": 6.143998528675781e-05
+          },
+          "cyclic_trace": {
+            "real": 0.17995508722895484,
+            "imag": -6.143998528666678e-05
+          },
+          "cyclic_defect": 0.00012287997057342458
+        }
+      ]
+    },
+    {
+      "cutoff": 1024,
+      "beta": 0.12,
+      "thermal_mass_omitted": 4.304216061139887e-54,
+      "phase_shift_squeezed_trace": {
+        "real": 0.3341692878150611,
+        "imag": -3.2031892466369306e-16
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": -0.14406993932015794,
+            "imag": -0.06781062327793064
+          },
+          "mixed_trace": {
+            "real": 0.304662695282677,
+            "imag": -0.025366542083746727
+          },
+          "cyclic_trace": {
+            "real": 0.30466269528267764,
+            "imag": 0.02536654208374728
+          },
+          "cyclic_defect": 0.050733084167494
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": -0.07216047613439794,
+            "imag": -0.00393910365323822
+          },
+          "mixed_trace": {
+            "real": 0.2530438819577958,
+            "imag": -0.00787098341872721
+          },
+          "cyclic_trace": {
+            "real": 0.25304388195779565,
+            "imag": 0.00787098341872982
+          },
+          "cyclic_defect": 0.01574196683745703
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.07169722483701664,
+            "imag": 0.3537922430819035
+          },
+          "mixed_trace": {
+            "real": 0.35551356762590103,
+            "imag": 0.00023356177822857866
+          },
+          "cyclic_trace": {
+            "real": 0.3555135676259011,
+            "imag": -0.00023356177823114483
+          },
+          "cyclic_defect": 0.0004671235564597235
+        }
+      ]
+    },
+    {
+      "cutoff": 1024,
+      "beta": 0.08,
+      "thermal_mass_omitted": 2.6460377906876222e-36,
+      "phase_shift_squeezed_trace": {
+        "real": 0.3352610990667706,
+        "imag": -2.563301955462717e-16
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": -0.10315015245528562,
+            "imag": -0.05041934278943161
+          },
+          "mixed_trace": {
+            "real": 0.22184091341007853,
+            "imag": -0.017702262628077545
+          },
+          "cyclic_trace": {
+            "real": 0.22184091341007905,
+            "imag": 0.01770226262807806
+          },
+          "cyclic_defect": 0.0354045252561556
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": -0.016046684571102157,
+            "imag": 0.02957171696776191
+          },
+          "mixed_trace": {
+            "real": 0.18078145484812186,
+            "imag": -0.0017172062695073789
+          },
+          "cyclic_trace": {
+            "real": 0.18078145484812178,
+            "imag": 0.0017172062695093903
+          },
+          "cyclic_defect": 0.003434412539016769
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.045361141545532856,
+            "imag": 0.36215366354207235
+          },
+          "mixed_trace": {
+            "real": 0.2887070825672254,
+            "imag": 0.0002989085636781238
+          },
+          "cyclic_trace": {
+            "real": 0.2887070825672255,
+            "imag": -0.00029890856368018886
+          },
+          "cyclic_defect": 0.0005978171273583126
+        }
+      ]
+    },
+    {
+      "cutoff": 1024,
+      "beta": 0.05,
+      "thermal_mass_omitted": 5.809282904332702e-23,
+      "phase_shift_squeezed_trace": {
+        "real": 0.3358809034085855,
+        "imag": -1.8833220708441042e-16
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": -0.04463663606057407,
+            "imag": -0.03501881813689186
+          },
+          "mixed_trace": {
+            "real": 0.15353486741627345,
+            "imag": -0.009787630612751546
+          },
+          "cyclic_trace": {
+            "real": 0.15353486741627376,
+            "imag": 0.009787630612751936
+          },
+          "cyclic_defect": 0.01957526122550348
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": 0.03987928463423786,
+            "imag": 0.04821498093908043
+          },
+          "mixed_trace": {
+            "real": 0.1245737822040279,
+            "imag": 0.0016265897438869576
+          },
+          "cyclic_trace": {
+            "real": 0.12457378220402791,
+            "imag": -0.001626589743885699
+          },
+          "cyclic_defect": 0.0032531794877726566
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.027117506765087035,
+            "imag": 0.36823759841964643
+          },
+          "mixed_trace": {
+            "real": 0.23518897485196952,
+            "imag": 0.00018206890895840422
+          },
+          "cyclic_trace": {
+            "real": 0.23518897485196974,
+            "imag": -0.00018206890895974533
+          },
+          "cyclic_defect": 0.00036413781791814955
+        }
+      ]
+    },
+    {
+      "cutoff": 1024,
+      "beta": 0.03,
+      "thermal_mass_omitted": 4.5548440905058074e-14,
+      "phase_shift_squeezed_trace": {
+        "real": 0.33617465316108763,
+        "imag": -1.3150128559302267e-16
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": 0.006565869500652879,
+            "imag": -0.011423567003790588
+          },
+          "mixed_trace": {
+            "real": 0.10435637831815409,
+            "imag": -0.005269231546113417
+          },
+          "cyclic_trace": {
+            "real": 0.10435637831815425,
+            "imag": 0.005269231546113685
+          },
+          "cyclic_defect": 0.010538463092227102
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": 0.07321263002808201,
+            "imag": 0.047607633688788946
+          },
+          "mixed_trace": {
+            "real": 0.08337586278197251,
+            "imag": 0.0010200901863133272
+          },
+          "cyclic_trace": {
+            "real": 0.08337586278197252,
+            "imag": -0.001020090186312677
+          },
+          "cyclic_defect": 0.002040180372626004
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.015708331841473605,
+            "imag": 0.37219336757761107
+          },
+          "mixed_trace": {
+            "real": 0.19846901392081923,
+            "imag": 9.914374557173714e-05
+          },
+          "cyclic_trace": {
+            "real": 0.1984690139208194,
+            "imag": -9.914374557251347e-05
+          },
+          "cyclic_defect": 0.0001982874911442506
+        }
+      ]
+    },
+    {
+      "cutoff": 1024,
+      "beta": 0.02,
+      "thermal_mass_omitted": 1.2754076295260442e-09,
+      "phase_shift_squeezed_trace": {
+        "real": 0.3362640343031401,
+        "imag": -9.967682609691845e-17
+      },
+      "phase_shift_trace_target": 0.3363755443363322,
+      "kerr": [
+        {
+          "theta_label": "sqrt2",
+          "pure_kerr_trace": {
+            "real": 0.03192749827572664,
+            "imag": 0.008512612882907743
+          },
+          "mixed_trace": {
+            "real": 0.07733441900318942,
+            "imag": -0.0038725181030075133
+          },
+          "cyclic_trace": {
+            "real": 0.07733441900318958,
+            "imag": 0.003872518103007725
+          },
+          "cyclic_defect": 0.007745036206015238
+        },
+        {
+          "theta_label": "golden",
+          "pure_kerr_trace": {
+            "real": 0.07836479455145266,
+            "imag": 0.03682720287268768
+          },
+          "mixed_trace": {
+            "real": 0.0592106845176532,
+            "imag": -0.0005008241951042525
+          },
+          "cyclic_trace": {
+            "real": 0.059210684517653225,
+            "imag": 0.0005008241951046566
+          },
+          "cyclic_defect": 0.001001648390208909
+        },
+        {
+          "theta_label": "irrational_near_1_over_7",
+          "pure_kerr_trace": {
+            "real": 0.010183369597972204,
+            "imag": 0.3741391197652508
+          },
+          "mixed_trace": {
+            "real": 0.1799473291528892,
+            "imag": 9.019726501836046e-05
+          },
+          "cyclic_trace": {
+            "real": 0.17994732915288933,
+            "imag": -9.019726501884456e-05
+          },
+          "cyclic_defect": 0.00018039453003720503
+        }
+      ]
+    }
+  ]
+}

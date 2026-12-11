@@ -1,0 +1,13 @@
+MANUAL RELAY ONLY. No dispatch is authorized.
+
+Reconstruct the attached ninth-campaign C/D proofs. Exact revision bindings:
+PROOF_PACKET_C.md SHA256 080a538064aae26e7afb2fcaebd2faf4a6d98a0c9a8e621c48df031be0ccb823
+PROOF_PACKET_D.md SHA256 b631c3fe8425ff4d0daf2d705e0a47b719539d64eb6d901425dd130fe6ab68de
+
+Neither is independently validated or priority-cleared. B is a pinned same-session input; do not spend the review routinely re-auditing it, but challenge any dependency actually needed for a new claim.
+
+For C, verify self-adjoint domains and positive laboratory embedding; stable half-revival weight and polar extraction of the two-step shift; the kappa=1/2,3/2 disk unitary and exact covariance modulo compacts; all-traces contradiction versus a mere failure of thermal convergence; and the sharp norm-gap argument with rotation Fourier integration. Distinguish ideal Hamiltonian consistency from microscopic all-occupation validity.
+
+For D, test invertible-Gaussian rigidity, the double-angle rotation twirl identity, scalar centralizers and the measure-zero exception, Abel/Weyl averaging, L2 estimates and domination for non-norm-continuous Gaussian integrals. Decide whether the exact result is subsumed by known Gaussian/Eberlein/WAP theory. Do not infer a full mixed-word Kerr trace or a router from the separation.
+
+Return fatal/material/editorial findings with exact equations, counterexamples and repairs. State actual primary-source access and independence. Keep existence of a trace, K0/free-module obstruction, completed gate algebra, finite polynomial pulse synthesis and finite-energy physical admissibility separate. No S6 inference from parent significance. No spending, forwarding, author contact, submission, worker or scheduling.

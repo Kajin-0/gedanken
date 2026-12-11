@@ -1,0 +1,21 @@
+{
+  "resumed_utc": "2026-12-11T13:01:13.071543+00:00",
+  "main": "6bd31805b6caf66ddc50629edbadbdbf1fef6cb2",
+  "branch_head_at_resume": "a428bfb27b1fde6242a1abe3ad992b6643293263",
+  "authorization": "Owner renewed existing frontier included allowance: 100% five-hour, 55% weekly; no new campaign/worker/spend/install/dispatch",
+  "read": [
+    "CURRENT_STATE.md",
+    "PROOF_PACKET_B.md",
+    "THREAD.md",
+    "LITERATURE.md",
+    "REVIEW_RECORD_B.json",
+    "MANUAL_REVIEW_PROMPT_B.txt"
+  ],
+  "preserved_hashes": {
+    "PROOF_PACKET_A.md": "6baf81cc8dc51088a26925f191fe81d7dec790a04a2cc68d6c307d6a138a1d71",
+    "PROOF_PACKET_B.md": "47b5d9afddbca597331899c67a44b66dcd8924d5e4bfe997ef72925d9cf266b7",
+    "REVIEW_RECORD_B.json": "9704cd6780b324a85cb622ea9a5ebe3cc937afb455bc673ef49ae318d07d530b",
+    "MANUAL_REVIEW_PROMPT_B.txt": "6f029c56a77f0cdcce760f27bdd1fce585658655a1aba49e8d4e898b0af8cc39"
+  },
+  "remote_heads": "6bd31805b6caf66ddc50629edbadbdbf1fef6cb2\trefs/heads/main\ndee97f55db539169d4513b6a0af6e0626a773b28\trefs/heads/research/intrinsic-quantity-structure\nf71344a0e0dc8c987b9950567e45ecee1cd131bd\trefs/heads/research/s6-autonomy-20261210\nda0eed999ad47933a56a66e87c69e17989d079b9\trefs/heads/research/s6-casimir-inverse-response-20261210\n01ba92e83bcd5f4220f032850ed503fca5eb1dde\trefs/heads/research/s6-emergent-structure-20261210\n3b5109a26df87f7db0db3e601e78af6b8b897f84\trefs/heads/research/s6-foundational-backcasting-20261210\ncd9e9bc165d05f7ab72b38b428e87471bf820b10\trefs/heads/research/s6-foundational-depth-20261210\na428bfb27b1fde6242a1abe3ad992b6643293263\trefs/heads/research/s6-mechanism-transplantation-20261210\nddd22dc2a0e1ab2639938bbb6df845badbef6551\trefs/heads/research/s6-observable-structure-20261210\n8fea053cda0057d9a103e974e9dc3d818be96195\trefs/heads/research/s6-primitive-inquiry-20261210\nabf816ef0531f1851182f0381761fbd34d37cfe2\trefs/heads/research/s6-principle-collision-20261210\n"
+}
