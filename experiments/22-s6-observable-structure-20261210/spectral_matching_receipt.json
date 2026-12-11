@@ -1,0 +1,171 @@
+{
+  "utc": "2026-12-11T01:02:34.773242+00:00",
+  "script_sha256": "3f0c2b641cd7dc5f78d4340ed5016b14be685075abb11bb41f87237c1384fbaa",
+  "arithmetic": "Exact rational spectral/routing checks; thermal sums floating diagnostics",
+  "units": "One fixed energy unit; beta its inverse",
+  "rank_inequalities_checked": 18429,
+  "spectral_cases": [
+    {
+      "dR": 2,
+      "omegaR": [
+        "2"
+      ],
+      "dL": 1,
+      "omegaL": [
+        "1"
+      ],
+      "leading_coefficient": "1",
+      "complete_energy_cap": "160",
+      "matched_ranks": 161,
+      "min_delta": "0",
+      "max_delta": "1",
+      "proven_swap_energy_bound": "3"
+    },
+    {
+      "dR": 1,
+      "omegaR": [
+        "1",
+        "4"
+      ],
+      "dL": 1,
+      "omegaL": [
+        "2",
+        "2"
+      ],
+      "leading_coefficient": "1/8",
+      "complete_energy_cap": "100",
+      "matched_ranks": 1326,
+      "min_delta": "0",
+      "max_delta": "1",
+      "proven_swap_energy_bound": "9"
+    },
+    {
+      "dR": 2,
+      "omegaR": [
+        "1",
+        "8"
+      ],
+      "dL": 1,
+      "omegaL": [
+        "2",
+        "2"
+      ],
+      "leading_coefficient": "1/8",
+      "complete_energy_cap": "100",
+      "matched_ranks": 1326,
+      "min_delta": "0",
+      "max_delta": "3",
+      "proven_swap_energy_bound": "13"
+    },
+    {
+      "dR": 3,
+      "omegaR": [
+        "2",
+        "9"
+      ],
+      "dL": 2,
+      "omegaL": [
+        "3",
+        "4"
+      ],
+      "leading_coefficient": "1/12",
+      "complete_energy_cap": "120",
+      "matched_ranks": 1282,
+      "min_delta": "0",
+      "max_delta": "3",
+      "proven_swap_energy_bound": "18"
+    },
+    {
+      "dR": 2,
+      "omegaR": [
+        "1",
+        "2",
+        "6"
+      ],
+      "dL": 1,
+      "omegaL": [
+        "1",
+        "2",
+        "3"
+      ],
+      "leading_coefficient": "1/36",
+      "complete_energy_cap": "45",
+      "matched_ranks": 3164,
+      "min_delta": "0",
+      "max_delta": "2",
+      "proven_swap_energy_bound": "15"
+    },
+    {
+      "dR": 1,
+      "omegaR": [
+        "2/3",
+        "9/2"
+      ],
+      "dL": 2,
+      "omegaL": [
+        "2",
+        "3"
+      ],
+      "leading_coefficient": "1/6",
+      "complete_energy_cap": "100",
+      "matched_ranks": 1757,
+      "min_delta": "-2/3",
+      "max_delta": "2/3",
+      "proven_swap_energy_bound": "61/6"
+    }
+  ],
+  "digit_routing_cases": 3840,
+  "folded_strip_trajectories": 1960,
+  "sublinear_kick_block_configurations": 3872,
+  "spectral_growth_diagnostics": [
+    {
+      "beta": 0.5,
+      "binary_mode_cutoff": 90,
+      "beta_logZ": 0.6595969049507936,
+      "beta_squared_E": 0.8120503667574467,
+      "beta_E": 1.6241007335148934,
+      "beta_cubed_variance": 1.644934066848221
+    },
+    {
+      "beta": 0.2,
+      "binary_mode_cutoff": 225,
+      "beta_logZ": 0.7548189820347853,
+      "beta_squared_E": 0.8208003667574467,
+      "beta_E": 4.104001833787232,
+      "beta_cubed_variance": 1.6449340668482266
+    },
+    {
+      "beta": 0.1,
+      "binary_mode_cutoff": 450,
+      "beta_logZ": 0.7882263410627827,
+      "beta_squared_E": 0.8220503667574467,
+      "beta_E": 8.220503667574466,
+      "beta_cubed_variance": 1.6449340668482266
+    },
+    {
+      "beta": 0.05,
+      "binary_mode_cutoff": 900,
+      "beta_logZ": 0.8052425205767811,
+      "beta_squared_E": 0.8223628667574466,
+      "beta_E": 16.44725733514893,
+      "beta_cubed_variance": 1.6449340668482266
+    },
+    {
+      "beta": 0.02,
+      "binary_mode_cutoff": 2250,
+      "beta_logZ": 0.8155522282851804,
+      "beta_squared_E": 0.8224503667574465,
+      "beta_E": 41.12251833787233,
+      "beta_cubed_variance": 1.6449340668482266
+    },
+    {
+      "beta": 0.01,
+      "binary_mode_cutoff": 4500,
+      "beta_logZ": 0.8190054641879801,
+      "beta_squared_E": 0.8224628667574465,
+      "beta_E": 82.24628667574466,
+      "beta_cubed_variance": 1.6449340668482266
+    }
+  ],
+  "status": "PASS; finite checks do not prove universal claims"
+}

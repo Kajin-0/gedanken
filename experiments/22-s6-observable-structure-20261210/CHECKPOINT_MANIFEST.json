@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-11T01:18:05.591945+00:00",
+  "status": "active provisional checkpoint; no independent or CI scientific validation",
+  "main": "6bd31805b6caf66ddc50629edbadbdbf1fef6cb2",
+  "files": {
+    "CHECKPOINT.md": "965cb94fbe54d2d815f3f58d6fe6d64a228a2cd596f0fde75d66fa4177331316",
+    "COUNTERFLOW_CLASSIFICATION_R1.md": "ac8217f2ec48ae309d56a9235b1137ad939fa7533e209fb8c079ab821101f331",
+    "GENERAL_SPECTRAL_REGIMES_R1.md": "23ff364fbb998f6dd3a8d7da7a1e60def7d4fe40d366fc5fcf41c4e918682d67",
+    "OPEN_FORMULATIONS.md": "fa302ad7192a4b33b9004c198b342d307dceee3c87cf620cbca05dc06bbccd17",
+    "RECOVERY.json": "c1a9f2b348ca2b942143efc5739e9f63738ab525af4557240cf49a22c9c23053",
+    "SOURCES.md": "25ce7f50bb1ac6e6b9b6ff56bda9ed8c742a3917fba3bbb564faa9ad31c9b932",
+    "SOURCE_MANIFEST.json": "65fdad6cf4aece1b91623813f6700a43e19ba8d34a1978a31d0bd97fccd588e0",
+    "SPECTRAL_GROWTH_COUNTERMODEL_R1.md": "9b7ae6f083dff4128abf5838c8256451f43e755b0dc08e5c2ee96dd2a16d132f",
+    "THERMAL_FLOW_PROOF_R1.md": "8b9ff71acce60fda4c352d4ffea7953e113e09503073b7be3b2b3672f3641385",
+    "THREAD.md": "ae3839e46e55b229c944726b4f66b0210ef7c16bec66279ed9efb1a05d800cab",
+    "check_spectral_matching.py": "3f0c2b641cd7dc5f78d4340ed5016b14be685075abb11bb41f87237c1384fbaa",
+    "check_thermal_flow.py": "f2fe1b0901d3c7bf3a33fcde4d07a5ab1f2c435b78e582dd7edc480230318854",
+    "spectral_matching_receipt.json": "f5142bc34209d0bd37e6f9d67c7dafae3835e3b4e009ac8ba1b3d01da08eb614",
+    "thermal_flow_receipt.json": "af7a416552c3ad574c9d9c43535352a4209e39a5910f7ff49087671b306913fb"
+  },
+  "checks": [
+    "check_spectral_matching.py PASS",
+    "check_thermal_flow.py PASS"
+  ],
+  "open": [
+    "hostile audit of universal proofs",
+    "closest-priority equation/proof comparison",
+    "generalized spectral diagnostic",
+    "finite-time and uniform-error formulation"
+  ]
+}

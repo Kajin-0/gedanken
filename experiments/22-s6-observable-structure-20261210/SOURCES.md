@@ -1,0 +1,33 @@
+# Sources and exact comparison scope
+
+2026-12-11 UTC. Public primary sources were accessed without author contact, paid access or disclosure of private research. Bodies are retained privately under `/home/User/research/gedanken-s6-observable-structure-20261210`; SOURCE_MANIFEST.json binds actual acquired bytes. A full download is not a claim that every page/proof was read. Web indexing dates and rendered LaTeX dates are not version dates.
+
+## Finite-dimensional index and information-flow imports
+
+Ranard, Walter and Witteveen, *A converse to Lieb--Robinson bounds in one dimension using index theory*, arXiv:2012.00741v2 (15 March 2022), https://arxiv.org/html/2012.00741v2 . Full primary HTML acquired. Theorem 4.4 and Proposition 4.7, equations (4.11)--(4.12), directly checked: finite local dimensions, logarithmic GNVW index, circuit equivalence and Choi mutual-information formula. These are explicit imports. Their finite-dimensional continuity statements do not automatically apply at growing/infinite local dimension. We do not claim a new finite-dimensional index or a new Choi formula.
+
+Gross, Nesme, Vogts and Werner, *Index theory of one dimensional quantum walks and cellular automata*, arXiv:0910.3675v2, https://arxiv.org/abs/0910.3675v2 . Primary metadata checked in this session; the complete primary/theorem comparison was recovered from pinned second-campaign records. The finite-data theorem used here is also directly stated in the Ranard primary source above. No fresh full original-proof audit is represented.
+
+Duschatko, Dumitrescu and Potter, *Tracking the quantized information transfer at the edge of a chiral Floquet phase*, arXiv:1804.02004, https://arxiv.org/pdf/1804.02004 . Full primary PDF acquired, equations (2)--(4) and the cut-localization/maximal-entanglement argument on pages 2--3 inspected. They supply the physical mutual-information lineage. Our thermal nontracial entropy bound is not inferred from their numerical partial-entanglement observations. The latest exact PDF version must be identified before final citation; requested unversioned bytes are pinned.
+
+## Infinite-dimensional trivialization and the known geometric drive
+
+Jones, Sopenko and Thorngren, *Quantum cellular automata and invertible phases of matter*, arXiv:2608.26456v1 (26 August 2026), https://arxiv.org/html/2608.26456v1 . Full primary HTML acquired; introduction/energy remarks and Proposition 4.17, Remark 4.18 checked. Their stabilized infinite-dimensional local algebra class has no fixed reference-energy-gain restriction and erases the bosonic 1d shift classification. It is direct prior art for unrestricted trivialization, not a contradiction of the energy-restricted candidate. Its discussion already recognizes thermodynamic issues. The present distinction is an additional precise gate/spectrum assumption, not absolute novelty evidence.
+
+Po et al., *Chiral Floquet Phases of Many-body Localized Bosons*, arXiv:1609.00006v3, https://arxiv.org/abs/1609.00006v3 . Primary abstract and pinned prior full proof/trajectory access recovered. The half-plane SWAP mechanism is known. The second campaign 3b5109a pins its exact folded permutation and ordinary-oscillator energy analysis. We reuse that construction as an input to a different spectral-growth countermodel, without changing or re-reviewing the old packet. No claim of a new SWAP drive or digit dictionary.
+
+## Symmetry-resolved indices: a close priority lineage
+
+Gong, Suenderhauf, Schuch and Cirac, *Classification of Matrix-Product Unitaries with Symmetries*, arXiv:1812.09183v2, https://arxiv.org/pdf/1812.09183v2 . Full 22-page primary PDF acquired. Main Definition 2, Definition 3, equation (5), Theorem 2 and the scope of symmetry-preserving finite-dimensional gates were inspected. Character imbalance and strong/stable equivalence are established. The candidate gate class here need not commute with energy or preserve a finite-temperature Gibbs state; only an asymptotic statement is derived. That hypothesis distinction requires a closest-proof reduction audit before any originality claim.
+
+Zhang, *Note on quantum cellular automata and strong equivalence*, arXiv:2306.03171v1, https://arxiv.org/html/2306.03171v1 . Full primary HTML acquired; sections II and IV/Appendix A and reference lineage inspected in part. It emphasizes that allowed ancillary representations matter and that an SPI need not be complete. This prevents equating one necessary thermal invariant with a general classification. The complete criterion here is only proved for the declared counterflow target class; no symmetric-subalgebra classification is asserted.
+
+Zhang and Levin, *Classification of interacting Floquet phases with U(1) symmetry in two dimensions*, arXiv:2010.02253v1, https://arxiv.org/html/2010.02253v1 . Primary metadata/abstract and full-HTML access obtained; its rational character-function classification is the closest exact-energy-conservation comparator. Full equation/proof-level reduction is ongoing, not cleared. A thermal partition-function ratio for exactly conserved channels must not be presented as a newly invented invariant.
+
+## Energy and entropy frameworks
+
+Van Luijk, *Energy-limited quantum dynamics*, arXiv:2405.10259v2 (19 January 2025), https://arxiv.org/abs/2405.10259v2 . Primary metadata/abstract inspected; an attempted v3 HTML URL failed because v2 is the actual latest observed revision. General energy-limited maps and composition estimates are prior art. Our gain condition is a specified asymptotic restriction within that general subject, not a new framework. Full closest-priority comparison of the restriction remains open.
+
+Winter, *Tight uniform continuity bounds for quantum entropies: conditional entropy, relative entropy distance and energy constraints*, arXiv:1507.07775, https://arxiv.org/html/1507.07775 . Primary full-HTML access/contents obtained, bounded-energy section identified; not yet used as an imported finite-error theorem. The archived exact thermal argument derives its own Gibbs-relative-entropy continuity estimate. This source is a lead for the unresolved quantitative approximation/continuous-time step.
+
+The simplex/lattice-counting arguments and Laplace/partition asymptotics in the proofs are reproduced there. Square-box spectral counting is proved directly. Standard Gibbs variational principle, data processing and entropy identities remain mathematical imports; finite numerical checks do not independently establish them. Broader controlled-operator/K-theory, spectral asymptotic equivalence and energetic QCA priority lineages remain uncleared. Failure to find a search hit is not originality evidence.

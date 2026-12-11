@@ -1,0 +1,47 @@
+[
+  {
+    "utc": "2026-12-11T01:04:33.824823+00:00",
+    "requested_url": "https://arxiv.org/html/2012.00741v2",
+    "resolved_url": "https://arxiv.org/html/2012.00741v2",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/ranard2012.00741v2.html",
+    "bytes": 2124053,
+    "sha256": "9fb9d3cb7b64b2b79247bf84f41b81b2bf473556f4eba4503e134611c608deb0",
+    "mime": "text/html; charset=utf-8"
+  },
+  {
+    "utc": "2026-12-11T01:04:33.873526+00:00",
+    "requested_url": "https://arxiv.org/html/2608.26456v1",
+    "resolved_url": "https://arxiv.org/html/2608.26456v1",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/jones2608.26456v1.html",
+    "bytes": 1967147,
+    "sha256": "c379f56def9d57d6fc9ed290fbd32d5440b2f2c8b1e4568b9acd1428b8b0e031",
+    "mime": "text/html; charset=utf-8"
+  },
+  {
+    "utc": "2026-12-11T01:04:34.029274+00:00",
+    "requested_url": "https://arxiv.org/html/2306.03171v1",
+    "resolved_url": "https://arxiv.org/html/2306.03171v1",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/zhang2306.03171v1.html",
+    "bytes": 438822,
+    "sha256": "2202d14cd3930256b5f090a019cd6b6a50b08a38368d833cb7f655b8a513ec9c",
+    "mime": "text/html; charset=utf-8"
+  },
+  {
+    "utc": "2026-12-11T01:04:34.344016+00:00",
+    "requested_url": "https://arxiv.org/pdf/1812.09183v2",
+    "resolved_url": "https://arxiv.org/pdf/1812.09183v2",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/gong1812.09183v2.pdf",
+    "bytes": 3146121,
+    "sha256": "2897350ed49851b253e15fd125735fedaae3ed07f5620f56c923098d19060fcd",
+    "mime": "application/pdf"
+  },
+  {
+    "utc": "2026-12-11T01:04:34.398242+00:00",
+    "requested_url": "https://arxiv.org/pdf/1804.02004",
+    "resolved_url": "https://arxiv.org/pdf/1804.02004",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/duschatko1804.02004.pdf",
+    "bytes": 1377538,
+    "sha256": "07a6440ec96977d85f2d6925d81c985d99035b97d8116ec376689bc077618cf0",
+    "mime": "application/pdf"
+  }
+]

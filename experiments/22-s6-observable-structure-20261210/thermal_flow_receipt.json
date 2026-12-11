@@ -1,0 +1,159 @@
+{
+  "utc": "2026-12-11T01:02:34.993924+00:00",
+  "numpy": "2.4.2",
+  "script_sha256": "f2fe1b0901d3c7bf3a33fcde4d07a5ab1f2c435b78e582dd7edc480230318854",
+  "units": "Fixed reference energy; beta in its inverse",
+  "finite_cutoff_cases": 144,
+  "max_Gibbs_identity_residual": 2.220446049250313e-15,
+  "max_purified_chiral_MI_residual": 1.2212453270876722e-15,
+  "minimum_information_bound_slack": 0.033922759353146384,
+  "excluded_unequal_frequency_swaps": [
+    {
+      "frequency_ratio": 1.2,
+      "beta": 0.2,
+      "chi": 0.1815900092974383,
+      "beta_work": 0.03320032292667043,
+      "high_T_chi_limit": 0.1823215567939546,
+      "high_T_beta_work_limit": 0.03333333333333332
+    },
+    {
+      "frequency_ratio": 1.2,
+      "beta": 0.02,
+      "chi": 0.1823142236395512,
+      "beta_work": 0.03333200003235492,
+      "high_T_chi_limit": 0.1823215567939546,
+      "high_T_beta_work_limit": 0.03333333333333332
+    },
+    {
+      "frequency_ratio": 1.2,
+      "beta": 0.002,
+      "chi": 0.18232148346063948,
+      "beta_work": 0.0333333200000032,
+      "high_T_chi_limit": 0.1823215567939546,
+      "high_T_beta_work_limit": 0.03333333333333332
+    },
+    {
+      "frequency_ratio": 2,
+      "beta": 0.2,
+      "chi": 0.6881720699190963,
+      "beta_work": 0.4966821568814516,
+      "high_T_chi_limit": 0.6931471805599453,
+      "high_T_beta_work_limit": 0.5
+    },
+    {
+      "frequency_ratio": 2,
+      "beta": 0.02,
+      "chi": 0.6930971830598347,
+      "beta_work": 0.4999666682221566,
+      "high_T_chi_limit": 0.6931471805599453,
+      "high_T_beta_work_limit": 0.5
+    },
+    {
+      "frequency_ratio": 2,
+      "beta": 0.002,
+      "chi": 0.6931466805601953,
+      "beta_work": 0.49999966666682205,
+      "high_T_chi_limit": 0.6931471805599453,
+      "high_T_beta_work_limit": 0.5
+    },
+    {
+      "frequency_ratio": 5,
+      "beta": 0.2,
+      "chi": 1.5704510619395105,
+      "beta_work": 3.147743087406134,
+      "high_T_chi_limit": 1.6094379124341003,
+      "high_T_beta_work_limit": 3.2
+    },
+    {
+      "frequency_ratio": 5,
+      "beta": 0.02,
+      "chi": 1.609038016406552,
+      "beta_work": 3.1994667768624487,
+      "high_T_chi_limit": 1.6094379124341003,
+      "high_T_beta_work_limit": 3.2
+    },
+    {
+      "frequency_ratio": 5,
+      "beta": 0.002,
+      "chi": 1.6094339124445005,
+      "beta_work": 3.199994666677689,
+      "high_T_chi_limit": 1.6094379124341003,
+      "high_T_beta_work_limit": 3.2
+    }
+  ],
+  "allowed_digit_matched_swaps": [
+    {
+      "d": 2,
+      "beta": 0.2,
+      "chi": 0.004975110640848879,
+      "beta_work": 0.00996679946249558
+    },
+    {
+      "d": 2,
+      "beta": 0.02,
+      "chi": 4.999750011069892e-05,
+      "beta_work": 9.999666679999519e-05
+    },
+    {
+      "d": 2,
+      "beta": 0.002,
+      "chi": 4.999997500476638e-07,
+      "beta_work": 9.99999666666862e-07
+    },
+    {
+      "d": 3,
+      "beta": 0.2,
+      "chi": 0.013201271915033175,
+      "beta_work": 0.02649041587112351
+    },
+    {
+      "d": 3,
+      "beta": 0.02,
+      "chi": 0.00013332000128407628,
+      "beta_work": 0.0002666488904294906
+    },
+    {
+      "d": 3,
+      "beta": 0.002,
+      "chi": 1.333332000363896e-06,
+      "beta_work": 2.6666648888904467e-06
+    },
+    {
+      "d": 5,
+      "beta": 0.2,
+      "chi": 0.03898685049458983,
+      "beta_work": 0.07864559364392748
+    },
+    {
+      "d": 5,
+      "beta": 0.02,
+      "chi": 0.0003998960275479746,
+      "beta_work": 0.0007998613663917409
+    },
+    {
+      "d": 5,
+      "beta": 0.002,
+      "chi": 3.999989599989817e-06,
+      "beta_work": 7.999986133366831e-06
+    },
+    {
+      "d": 11,
+      "beta": 0.2,
+      "chi": 0.17837184844045462,
+      "beta_work": 0.3708117277997448
+    },
+    {
+      "d": 11,
+      "beta": 0.02,
+      "chi": 0.0019975631204802724,
+      "beta_work": 0.003996750411468852
+    },
+    {
+      "d": 11,
+      "beta": 0.002,
+      "chi": 1.9999756003308278e-05,
+      "beta_work": 3.9999674670417204e-05
+    }
+  ],
+  "status": "PASS; finite and analytic diagnostics, no universal formal verification"
+}
