@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-11T16:13:11.338112+00:00",
+  "live_main": "6bd31805b6caf66ddc50629edbadbdbf1fef6cb2",
+  "baseline": "deb55b078e592c3e1f431a66c32b5ed236eb603b",
+  "native_remote_heads": [
+    "6bd31805b6caf66ddc50629edbadbdbf1fef6cb2\trefs/heads/main",
+    "dee97f55db539169d4513b6a0af6e0626a773b28\trefs/heads/research/intrinsic-quantity-structure",
+    "24e96a327482b387f7640607a67839072c462ae0\trefs/heads/research/quantum-thermalization",
+    "f71344a0e0dc8c987b9950567e45ecee1cd131bd\trefs/heads/research/s6-autonomy-20261210",
+    "da0eed999ad47933a56a66e87c69e17989d079b9\trefs/heads/research/s6-casimir-inverse-response-20261210",
+    "01ba92e83bcd5f4220f032850ed503fca5eb1dde\trefs/heads/research/s6-emergent-structure-20261210",
+    "3b5109a26df87f7db0db3e601e78af6b8b897f84\trefs/heads/research/s6-foundational-backcasting-20261210",
+    "cd9e9bc165d05f7ab72b38b428e87471bf820b10\trefs/heads/research/s6-foundational-depth-20261210",
+    "deb55b078e592c3e1f431a66c32b5ed236eb603b\trefs/heads/research/s6-mechanism-transplantation-20261210",
+    "ddd22dc2a0e1ab2639938bbb6df845badbef6551\trefs/heads/research/s6-observable-structure-20261210",
+    "8fea053cda0057d9a103e974e9dc3d818be96195\trefs/heads/research/s6-primitive-inquiry-20261210",
+    "abf816ef0531f1851182f0381761fbd34d37cfe2\trefs/heads/research/s6-principle-collision-20261210"
+  ],
+  "only_same_campaign_writes": true,
+  "workers_or_spend_or_dispatch": false
+}

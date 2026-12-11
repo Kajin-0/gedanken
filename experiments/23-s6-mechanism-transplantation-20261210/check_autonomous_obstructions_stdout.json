@@ -1,0 +1,15 @@
+{
+  "status": "PASS_finite_and_exact_identity_checks_only",
+  "numpy": "2.4.2",
+  "fractional_divisor_cases": 240,
+  "sampled_degree3_commutant": {
+    "columns": 140,
+    "sample_inputs": 168,
+    "equation_rows": 9649,
+    "numerical_nullity": 2,
+    "expected_survivor_residual": 0.0,
+    "smallest_nonzero_scaled_singular_value": 0.004342904829876441
+  },
+  "mixed_support_orbits": 511,
+  "limits": "No finite test validates infinite-volume dynamics, graph cores, priority, or universal impossibility."
+}

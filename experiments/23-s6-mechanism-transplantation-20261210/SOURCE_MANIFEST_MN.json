@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-11T16:13:11.338112+00:00",
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2006.10707v5",
+      "path": "/home/User/research/gedanken-s6-mechanism-transplantation-20261210/allocation3-20261211/zimboras-2006.10707v5.html",
+      "bytes": 353171,
+      "sha256": "f39b8fa0bc4f8c5c719e5407ae8c000890c2faa03a63a7d17a3344f8922657a3",
+      "actual_access": "SectionII.2 Lemma1 proof equations5-11 and SectionII.3 actual primary read"
+    },
+    {
+      "url": "https://arxiv.org/html/2012.00741v2",
+      "path": "/home/User/research/gedanken-s6-mechanism-transplantation-20261210/allocation3-20261211/ranard-2012.00741v2.html",
+      "bytes": 2124053,
+      "sha256": "9fb9d3cb7b64b2b79247bf84f41b81b2bf473556f4eba4503e134611c608deb0",
+      "actual_access": "Theorem5.15/Corollary5.16 proofs and Section6.1/Corollary6.1 actual primary read"
+    },
+    {
+      "url": "https://arxiv.org/html/0802.0886v1",
+      "path": "/home/User/research/gedanken-s6-mechanism-transplantation-20261210/allocation3-20261211/nagaj-wocjan-0802.0886v1.html",
+      "bytes": 435495,
+      "sha256": "63f4192f312db38b2f1ab75384b65eca81588e455082e28d3fd8ac034d196980",
+      "actual_access": "Introduction and SectionII prepared-program/data rules and readout conditions actual primary read"
+    }
+  ],
+  "raw_bodies_uploaded_to_git": false
+}

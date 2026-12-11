@@ -1,0 +1,11 @@
+PREPARED ONLY, no dispatch authorized/performed. Ninth campaign allocation3. Review the attached EXACT revisions independently:
+PROOF_PACKET_M.md SHA256 d0d2203465151ec9f6951cea38788811bbf051c52b58e08525b7cef2660bd887
+PROOF_PACKET_N.md SHA256 c03549c8e80b93825083ccbf76db5c65ec656cbb4a005bb8a83f7358fc1435f6
+
+Bounded task: try to falsify these two scoped autonomous obstructions. M concerns the radix matched-swap ENDPOINT at arbitrary polynomial degree, not a ladder factorization. Verify the finite-difference polynomial amplitude factor, fractional-divisor valuation for both shift signs, and graph-core reduction with returned extra matter. An explicit nondiagonal polynomial commuting with P_d is a decisive falsifier. Check d=1 failure case and whether any self-adjoint extension is being excluded without the advertised core condition.
+
+N concerns the WHOLE data shift with full stationary auxiliary-algebra return, only for the specified regular AUTONOMOUS finite-range polynomial dynamics. Verify generator covariance on actual domains, the support-intersection decoupling, bounded spin-interaction extraction including density-gauge freedom, and the Taylor/uniqueness passage. Are its graph-core/regularity hypotheses physically adequate and necessary, or hiding an unjustified assumption? Identify precise countermodels or a narrower correct theorem. No bosonic LR bound or trace is asserted; verify the imported spin theorem is used only after decoupling.
+
+Compare actual closest primary proofs: Zimboras et al.2006.10707v5 SectionII.2, Ranard et al.2012.00741v2 Theorem5.15/Corollary5.16/Section6.1, known generalized-Bose/Quantum Hilbert Hotel sources. Distinguish known mechanism from any residual consequence and report exact priority collisions; no novelty from missing source access. Nagaj/Wocjan0802.0886v1 uses prepared programs/readout, not full algebra return.
+
+Do not infer a no-go for time-dependent polynomial sequences or all alternative encodings. No pure-Kerr full trace is claimed. J and ALL prior packets remain unchanged. Return exact-revision theorem defects, explicit falsifiers, hypothesis repairs, primary-source provenance and your actual exposure/tools. Finite SVD/count checks are not proof or independent validation. No S6/manuscript/submission recommendation requested.
