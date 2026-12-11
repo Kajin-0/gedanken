@@ -1,0 +1,31 @@
+{
+  "retrieved_utc": "2026-12-11T03:15:54.386188+00:00",
+  "base_main": "6bd31805b6caf66ddc50629edbadbdbf1fef6cb2",
+  "branch": "research/s6-mechanism-transplantation-20261210",
+  "native_remote_heads": "6ac6922c02a4ebd7be4f9f336d47e97fc7d6a793\trefs/heads/agent/exp03-interface-cpr-envelope\n5a812b1c625d8d456e718829d87a79764bcbe1e7\trefs/heads/agent/exp03-rfsquid-bifurcation\nede38c0ebec6fe50ba4a22dae867f1a972c6a4eb\trefs/heads/agent/experiment-03-superconducting-photon-flux\nfe9ffcb93d6f12d4ef76b6e6314126b3956f53e7\trefs/heads/agent/nonlinear-c1-preflight-2026-08-17\n5124293ff77d68c7e503fb26c80f632743dd60c3\trefs/heads/experiment-02-ai-adversarial-review-2026-08-09\n876daf3a326ba7885c1516e1084617cf7bc7e7e0\trefs/heads/experiment-02-external-review-package-2026-08-09\nb1fdafc6707c819bda8e109d4785089e33c1b23a\trefs/heads/experiment-02-manuscript-compression-2026-08-09\nb376558f95d68e392de7913875441640b967ea50\trefs/heads/experiment-02-manuscript-v1-checkpoint\nb1fdafc6707c819bda8e109d4785089e33c1b23a\trefs/heads/experiment-02-novelty-audit-2026-08-09\nb376558f95d68e392de7913875441640b967ea50\trefs/heads/experiment-02-passive-gravitational-throughput\n710d1e1685013633c7676686d70aceb70e891107\trefs/heads/experiment/harness-ablation-h01-20261210\n969fef9ecf152341bfc900740c91ae9da78ef11f\trefs/heads/governance/director-coordination-20261208\na779bcfa57c1c8095455a601385106ea1a75e0a4\trefs/heads/governance/live-recovery-verification-20261208\n53d7f7de1291fc6dd274a1c2392ef451069015a5\trefs/heads/governance/publication-closure-20261209\nbdb9f1f79f4184702ee207ad5ccee5aee7669a05\trefs/heads/governance/research-os-v3-20261208\ncf05510adc6c83c19a9dd44eb3e30edb8755052a\trefs/heads/governance/research-os-v4-20261209\n6bd31805b6caf66ddc50629edbadbdbf1fef6cb2\trefs/heads/main\n0cd25a0511a0a0b7572a0cbb98b1b8d4dad74acf\trefs/heads/prd-v7-science-freeze-2026-08-08\n367f7d79fe9831aa7a831fcdc5bfca7991ff692a\trefs/heads/research/04-arithmetic-spectral-engineering\nfd8011b6dbc7f07574f9953ee6d2b3bb2cab6b1c\trefs/heads/research/arithmetic-physical-predictability\n6ed914d768081b439fd39cfbed60ebee6903eb40\trefs/heads/research/cavity-bulk-equilibrium\na125231290bce5f565f6077b1be31c88b7b257de\trefs/heads/research/dissipative-topological-purity\n97ada9cb701a22d1f2b52fb9a4e28294f8a1d23c\trefs/heads/research/excitonic-quantum-geometry\nfa20e5b054d5c294c47cbc4cd121aa7b92e1816b\trefs/heads/research/finite-reference-detection\nc289285fc55c40df3ea5a598748a109847c995fc\trefs/heads/research/infrastructure-v1\ndee97f55db539169d4513b6a0af6e0626a773b28\trefs/heads/research/intrinsic-quantity-structure\n3ea6c6ae083396fbb2308c2660addbe8f50780b2\trefs/heads/research/melting-identifiability\n24e96a327482b387f7640607a67839072c462ae0\trefs/heads/research/quantum-thermalization\n01d736389c612a4d94d72267aacaeda7ba9ed136\trefs/heads/research/rank-boundary-realizability\n7fe617111fd583fa6d4332085c41639939a9c857\trefs/heads/research/relativistic-photodetection\n4d40317df71bea813d52a0e77e5046d46338b928\trefs/heads/research/retarded-collective-photonic-interface\nf71344a0e0dc8c987b9950567e45ecee1cd131bd\trefs/heads/research/s6-autonomy-20261210\nda0eed999ad47933a56a66e87c69e17989d079b9\trefs/heads/research/s6-casimir-inverse-response-20261210\n01ba92e83bcd5f4220f032850ed503fca5eb1dde\trefs/heads/research/s6-emergent-structure-20261210\n3b5109a26df87f7db0db3e601e78af6b8b897f84\trefs/heads/research/s6-foundational-backcasting-20261210\ncd9e9bc165d05f7ab72b38b428e87471bf820b10\trefs/heads/research/s6-foundational-depth-20261210\nddd22dc2a0e1ab2639938bbb6df845badbef6551\trefs/heads/research/s6-observable-structure-20261210\n8fea053cda0057d9a103e974e9dc3d818be96195\trefs/heads/research/s6-primitive-inquiry-20261210\nabf816ef0531f1851182f0381761fbd34d37cfe2\trefs/heads/research/s6-principle-collision-20261210\nedf1f7b58592895ca850e6b05216ca2cddd5bab3\trefs/heads/research/tddft-memory-complexity\n",
+  "previous_campaign_head": "ddd22dc2a0e1ab2639938bbb6df845badbef6551",
+  "pinned_eighth_inputs": {
+    "RECOVERY.json": {
+      "sha256": "c1a9f2b348ca2b942143efc5739e9f63738ab525af4557240cf49a22c9c23053",
+      "bytes": 23969
+    },
+    "FINAL_FILE_MANIFEST.json": {
+      "sha256": "de2089759b070d69f10dd838c440a8ecc6332878a3eb8e65b31ecf069f51054e",
+      "bytes": 5299
+    },
+    "CURRENT_STATE.md": {
+      "sha256": "30d86e2225c29bbd58873d3785d7f13c6953a477544a68ba0e9381fba7144523",
+      "bytes": 4094
+    },
+    "PROOF_PACKET_E.md": {
+      "sha256": "10ff3d53d4df41c1d3e3ab4ac452163503ef6d8802ff38953044226f6a6f6e61",
+      "bytes": 52593
+    },
+    "PRIORITY_NOTE_E.md": {
+      "sha256": "f8581c3fd5fc9b40b8a689aa71b29b73fa21414ef23a9a471b4f5482891d832f",
+      "bytes": 2742
+    }
+  },
+  "source_access": "prior handoffs and exact packet sections read; no old evidence edited",
+  "authorization": "ninth campaign, no workers/spend/install/dispatch; 20% included allowance at launch"
+}
