@@ -43,5 +43,50 @@
     "bytes": 1377538,
     "sha256": "07a6440ec96977d85f2d6925d81c985d99035b97d8116ec376689bc077618cf0",
     "mime": "application/pdf"
+  },
+  {
+    "utc": "2026-12-11T01:38:40.250135+00:00",
+    "requested_url": "https://arxiv.org/html/1507.07775v6",
+    "resolved_url": "https://arxiv.org/html/1507.07775v6",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/winter1507.07775v6.html",
+    "bytes": 544489,
+    "sha256": "e7be3426f23814f592f31d87f83b056b2b4cef72a5ed691e7eb52b74c5744960",
+    "mime": "text/html"
+  },
+  {
+    "utc": "2026-12-11T01:38:40.302179+00:00",
+    "requested_url": "https://arxiv.org/html/2006.06659v3",
+    "resolved_url": "https://arxiv.org/html/2006.06659v3",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/becker2006.06659v3.html",
+    "bytes": 1497634,
+    "sha256": "b3823618b2f9e5389ee3519f5a98114edebad5f005633a2786c39ec46179ac82",
+    "mime": "text/html"
+  },
+  {
+    "utc": "2026-12-11T01:38:40.365460+00:00",
+    "requested_url": "https://arxiv.org/html/2405.10259v2",
+    "resolved_url": "https://arxiv.org/html/2405.10259v2",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/vanluijk2405.10259v2.html",
+    "bytes": 1719596,
+    "sha256": "59fbb1830242d6c409246b11d7c6a69a33dfcde5af80855e6408253e85b49ee2",
+    "mime": "text/html"
+  },
+  {
+    "utc": "2026-12-11T01:38:40.413817+00:00",
+    "requested_url": "https://arxiv.org/html/2010.02253v1",
+    "resolved_url": "https://arxiv.org/html/2010.02253v1",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/zhanglevin2010.02253v1.html",
+    "bytes": 1415058,
+    "sha256": "e9dedd77f15232200556d2199978a1f4320582a54f118f6a427adb0fdd4f358b",
+    "mime": "text/html"
+  },
+  {
+    "utc": "2026-12-11T01:43:56.845249+00:00",
+    "requested_url": "https://arxiv.org/pdf/1810.02428v2",
+    "resolved_url": "https://arxiv.org/pdf/1810.02428v2",
+    "local_path": "/home/User/research/gedanken-s6-observable-structure-20261210/nsy1810.02428v2.pdf",
+    "bytes": 1236279,
+    "sha256": "42fc3029fa582f14a01f858463f481d5cacf21ed785791d32c72dd9df97f66cd",
+    "mime": "application/pdf"
   }
 ]

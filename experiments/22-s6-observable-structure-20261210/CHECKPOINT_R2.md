@@ -1,0 +1,11 @@
+# Second active checkpoint — eighth campaign
+
+2026-12-11 UTC. This is a resumable progress checkpoint, not an exhaustion stop. Branch/worktree remain isolated and main is still 6bd31805b6caf66ddc50629edbadbdbf1fef6cb2. Previous remote byte-verified checkpoint:16102861b974d4ca4caaffedd648e5300d02e9e8. Only this campaign is edited. Original checkout and prior seven campaigns are preserved.
+
+The strongest current core is SPECTRAL_CRITERION_PROOF_R2.md, standalone Revision B: an exact finite-block rank-energy criterion for erasing ANY nontrivial finite-data QCA index under asymptotically unit relative local energy gain, with a constructive full-auxiliary-return converse. It includes the bounded-kick finite-Gibbs obstruction and an explicit one-copy/two-copy activation countermodel. Proposed proofs, not independent validation or priority clearance; no achieved S6 claim. The code/check receipts test finite routing, spectral counts and local algebra. The full infinite-dimensional implications remain proof obligations for review.
+
+Additional retained derivations: thermal regularity iff spectral doubling; a finite-energy finite-error kick bound at fixed spatial geometry; and a bounded-current finite-time extension for ordinary oscillators with explicit information-tail control. These are separate scoped results, not prerequisites for the new algebraic criterion. No external reviewer has been dispatched. A revision-bound manual prompt will be prepared after core scope stabilizes.
+
+Next substantive route: determine whether the same mechanism yields an exact bounded/power-sublinear energy-kick classification and a sharp kick exponent for explicit reference spectra. Prove closure using legitimate operator order and attack tensor-block counterexamples. Then freeze the smallest coherent core for hostile audit/manual review, update the handoff, and verify native remote byte persistence.
+
+Actual extended check receipts: extended_mechanisms_receipt.json (NumPy2.4.2 existing runtime); catalytic_routing_receipt.json (stdlib exact integers). Scripts have no network/model calls or file writes. No workers, model switches, spending, schedules, submission, author contact or external disclosure. Native Git only. Source bodies retained privately in the authorized research directory; public URLs/access/hashes in SOURCES.md and SOURCE_MANIFEST.json.

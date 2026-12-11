@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-11T01:57:50.983833+00:00",
+  "scope": "Historical second checkpoint file hashes; later edits require a new manifest.",
+  "files": {
+    "CHECKPOINT.md": "965cb94fbe54d2d815f3f58d6fe6d64a228a2cd596f0fde75d66fa4177331316",
+    "CHECKPOINT_MANIFEST.json": "0e8c4ef7940bece1a7d0e82bb91796104907277269839aca1a57cc90a7be3ebb",
+    "CHECKPOINT_R2.md": "b96b0d234597ca1acfae8f1d2fd4d8c17dcc3132c192cdcda1f542c7b9672d4d",
+    "COUNTERFLOW_CLASSIFICATION_R1.md": "ac8217f2ec48ae309d56a9235b1137ad939fa7533e209fb8c079ab821101f331",
+    "FINITE_ERROR_RESOURCE_BOUND_R1.md": "e71a364574a04857e14b357e320b9edfbc64b5db0c812b70bd00e7c2f7dad6b3",
+    "FINITE_TIME_BOUNDED_CURRENT_R1.md": "bb3ba8a9c9817b14347f2035a4155fc098153068addaffd80f0c8764933d71f2",
+    "GENERAL_SPECTRAL_REGIMES_R1.md": "23ff364fbb998f6dd3a8d7da7a1e60def7d4fe40d366fc5fcf41c4e918682d67",
+    "OPEN_FORMULATIONS.md": "fa302ad7192a4b33b9004c198b342d307dceee3c87cf620cbca05dc06bbccd17",
+    "RECOVERY.json": "c1a9f2b348ca2b942143efc5739e9f63738ab525af4557240cf49a22c9c23053",
+    "SOURCES.md": "24b3b29d2af23b53b47e87a95bacba909ef38b3005714b5624713c59bd4acfb8",
+    "SOURCE_MANIFEST.json": "7b1c80e929a949b7356e67eb26f377648021837a00dd168c026dfaa03db421f0",
+    "SPECTRAL_ACTIVATION_R1.md": "2a28cf4155528dab9e1984e6cc992cef0307b97d68dd7fe47772d22ebb12d4db",
+    "SPECTRAL_CRITERION_PROOF_R2.md": "1fea9be7ae6b8d6fc9e852bc1ce2bdcdee9f6d5f71033145ee86c35069d680cd",
+    "SPECTRAL_GROWTH_COUNTERMODEL_R1.md": "9b7ae6f083dff4128abf5838c8256451f43e755b0dc08e5c2ee96dd2a16d132f",
+    "THERMAL_FLOW_PROOF_R1.md": "8b9ff71acce60fda4c352d4ffea7953e113e09503073b7be3b2b3672f3641385",
+    "THERMAL_REGULARITY_DOUBLING_R1.md": "0bd48757d3ebd6d2bf71b6748fe1812300d1d23255adf9cadd9c384a462b0c2b",
+    "THREAD.md": "30e21da480bd16d265aaa1db44c35b1cfcbdbf7e33aa9da09b46b4cae1417768",
+    "TYPE_I_CUT_OBSTRUCTION_R1.md": "16b603280de5908055f727e9636c7a2b0b7fa4d2dad32d42a15d5a39c84ddacf",
+    "catalytic_routing_receipt.json": "fa88639afb9d9a37b947b22cc849d250deae809e2b4be349f5438f6ee7fd6529",
+    "check_catalytic_routing.py": "ffce3afb173af76461332e7b7717d644fbe3cf5e5e95c768171925e11ae8f6dd",
+    "check_extended_mechanisms.py": "0eb908dac6897e9d4f0d688d90eeea42dd9303bfb5a5af7e91e96b7a985beb0b",
+    "check_spectral_matching.py": "3f0c2b641cd7dc5f78d4340ed5016b14be685075abb11bb41f87237c1384fbaa",
+    "check_thermal_flow.py": "f2fe1b0901d3c7bf3a33fcde4d07a5ab1f2c435b78e582dd7edc480230318854",
+    "extended_mechanisms_receipt.json": "434fd0d1adaeffa1ece547ff14badb5b87d5f570fe0130dbcb9d9631002adcc4",
+    "spectral_matching_receipt.json": "f5142bc34209d0bd37e6f9d67c7dafae3835e3b4e009ac8ba1b3d01da08eb614",
+    "thermal_flow_receipt.json": "af7a416552c3ad574c9d9c43535352a4209e39a5910f7ff49087671b306913fb"
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "activation": {
+    "exact_gap_witnesses": 7,
+    "exact_two_copy_counts": 35,
+    "maximum_energy": 65536,
+    "rows": [
+      {
+        "constructive_lower_log_slack": 3.5624655292582776,
+        "energy": 8,
+        "logN2_over_AE_logE": 2.6773317571495476,
+        "one_copy_count_bits": 5,
+        "two_copy_count_bits": 8,
+        "two_copy_count_sha256": "2c7d5490e6050836f8f2f0d496b1c8d6a38d4ffac2b898e6e77751bdcd20ebf5"
+      },
+      {
+        "constructive_lower_log_slack": 3.300455811860624,
+        "energy": 10,
+        "logN2_over_AE_logE": 2.578331509896495,
+        "one_copy_count_bits": 5,
+        "two_copy_count_bits": 8,
+        "two_copy_count_sha256": "16badfc6202cb3f8889e0f2779b19218af4cbb736e56acadce8148aba9a7a9f8"
+      },
+      {
+        "constructive_lower_log_slack": 3.614290597122864,
+        "energy": 12,
+        "logN2_over_AE_logE": 2.4540021680856277,
+        "one_copy_count_bits": 5,
+        "two_copy_count_bits": 9,
+        "two_copy_count_sha256": "4c15f47afe7f817fd559e12ddbc276f4930c5822f2049088d6f6605bec7cea56"
+      },
+      {
+        "constructive_lower_log_slack": 3.20122088962948,
+        "energy": 14,
+        "logN2_over_AE_logE": 2.3438037473010143,
+        "one_copy_count_bits": 5,
+        "two_copy_count_bits": 9,
+        "two_copy_count_sha256": "99a0b871c9047c4f5555fcf062e0623174bae38746fece6efdf032d80fb2221a"
+      },
+      {
+        "constructive_lower_log_slack": 4.045241849214369,
+        "energy": 16,
+        "logN2_over_AE_logE": 2.2090125887645176,
+        "one_copy_count_bits": 5,
+        "two_copy_count_bits": 9,
+        "two_copy_count_sha256": "353767b239099863e13ca954e20a66c9d75f777baf239f56e399958de49bf79d"
+      },
+      {
+        "constructive_lower_log_slack": 5.69971170028572,
+        "energy": 32,
+        "logN2_over_AE_logE": 2.0660852819529705,
+        "one_copy_count_bits": 9,
+        "two_copy_count_bits": 14,
+        "two_copy_count_sha256": "8d3498f1ebcbd5f1bd973e184059a6f0e06812c898d4375da115bdedff492d0f"
+      },
+      {
+        "constructive_lower_log_slack": 5.210552865122289,
+        "energy": 40,
+        "logN2_over_AE_logE": 1.9314925229273274,
+        "one_copy_count_bits": 9,
+        "two_copy_count_bits": 15,
+        "two_copy_count_sha256": "ed4a9721bc1746c8474d50ac7f0abd85f3a7f408ad34551c8ba891f28aaf2323"
+      },
+      {
+        "constructive_lower_log_slack": 5.40984825933871,
+        "energy": 48,
+        "logN2_over_AE_logE": 1.8389374780414494,
+        "one_copy_count_bits": 9,
+        "two_copy_count_bits": 16,
+        "two_copy_count_sha256": "4b8977b4c669def238795b771b5502b12a9b6ae987cc779bf9f95982a9603a40"
+      },
+      {
+        "constructive_lower_log_slack": 5.593963248985474,
+        "energy": 56,
+        "logN2_over_AE_logE": 1.7702459456866622,
+        "one_copy_count_bits": 9,
+        "two_copy_count_bits": 18,
+        "two_copy_count_sha256": "5cb9a13ea1e09c64341f98bc27f1e3170edc8639dee81a7a4ff266ae408eb887"
+      },
+      {
+        "constructive_lower_log_slack": 5.998437251517932,
+        "energy": 64,
+        "logN2_over_AE_logE": 1.6550545946108008,
+        "one_copy_count_bits": 10,
+        "two_copy_count_bits": 18,
+        "two_copy_count_sha256": "5bc6c29f505fa043bb17b78356f0ca50eea15ca4d09101b78c230d1d750a5878"
+      },
+      {
+        "constructive_lower_log_slack": 8.18882973701466,
+        "energy": 128,
+        "logN2_over_AE_logE": 1.5210772528587957,
+        "one_copy_count_bits": 22,
+        "two_copy_count_bits": 28,
+        "two_copy_count_sha256": "fc290a1581546834807a4b54cf2d605368b6f2d76c8c599b2aa102262d23fc9e"
+      },
+      {
+        "constructive_lower_log_slack": 6.666887337107825,
+        "energy": 160,
+        "logN2_over_AE_logE": 1.446917571537004,
+        "one_copy_count_bits": 22,
+        "two_copy_count_bits": 32,
+        "two_copy_count_sha256": "8e367712c8dadf5a7ca909b247b7174b83ca0f3661b4ffda33d5c4f02642002d"
+      },
+      {
+        "constructive_lower_log_slack": 7.542143564807645,
+        "energy": 192,
+        "logN2_over_AE_logE": 1.4174798905865686,
+        "one_copy_count_bits": 22,
+        "two_copy_count_bits": 36,
+        "two_copy_count_sha256": "6b53cd67c042aed8376a6deb85f54557ecdfddfa784d2de9f54da455a891ee39"
+      },
+      {
+        "constructive_lower_log_slack": 7.5893948811210095,
+        "energy": 224,
+        "logN2_over_AE_logE": 1.3923993103463093,
+        "one_copy_count_bits": 22,
+        "two_copy_count_bits": 40,
+        "two_copy_count_sha256": "7e64af50e27931fb7e119c7aa08cade092c07437599c68be6d4c49dbc7251436"
+      },
+      {
+        "constructive_lower_log_slack": 9.991509122202388,
+        "energy": 256,
+        "logN2_over_AE_logE": 1.3254593956749445,
+        "one_copy_count_bits": 29,
+        "two_copy_count_bits": 43,
+        "two_copy_count_sha256": "63ea4db880c9b0652cb09601b6725746ead1638d120bf4b201fbac70752c3747"
+      },
+      {
+        "constructive_lower_log_slack": 13.318289468543519,
+        "energy": 512,
+        "logN2_over_AE_logE": 1.234234514696334,
+        "one_copy_count_bits": 61,
+        "two_copy_count_bits": 71,
+        "two_copy_count_sha256": "5ded475ec984672f65f0fa9344ca04c6f53494c4d205fc94167e6e5768453af4"
+      },
+      {
+        "constructive_lower_log_slack": 8.843425531241124,
+        "energy": 640,
+        "logN2_over_AE_logE": 1.2054180290295216,
+        "one_copy_count_bits": 61,
+        "two_copy_count_bits": 83,
+        "two_copy_count_sha256": "e1df9e792dccf09582f08c8475ca9019f236ce71f758b46eddb17a0384537560"
+      },
+      {
+        "constructive_lower_log_slack": 11.91258596836861,
+        "energy": 768,
+        "logN2_over_AE_logE": 1.2004445249769207,
+        "one_copy_count_bits": 61,
+        "two_copy_count_bits": 97,
+        "two_copy_count_sha256": "c519f6cfb7873d28654cb57a00f6fe0ca398d5b6dbac952c6faf71219537ea57"
+      },
+      {
+        "constructive_lower_log_slack": 11.50617408291221,
+        "energy": 896,
+        "logN2_over_AE_logE": 1.1996485731658126,
+        "one_copy_count_bits": 61,
+        "two_copy_count_bits": 110,
+        "two_copy_count_sha256": "9cdad2e48641becff372f6f00173d8df921093c4be7f9d39daed3412bc06f58d"
+      },
+      {
+        "constructive_lower_log_slack": 18.839896221834138,
+        "energy": 1024,
+        "logN2_over_AE_logE": 1.1736350083017855,
+        "one_copy_count_bits": 94,
+        "two_copy_count_bits": 121,
+        "two_copy_count_sha256": "c87b95366cf1905d7aee4586f5e0bba05f19194f68afc7936801ecf63a45471b"
+      },
+      {
+        "constructive_lower_log_slack": 25.55008757923349,
+        "energy": 2048,
+        "logN2_over_AE_logE": 1.1110697417447402,
+        "one_copy_count_bits": 190,
+        "two_copy_count_bits": 207,
+        "two_copy_count_sha256": "e29a6007f527a0408e763e5d306eafc765a9a4b5af2704d12449d3d8f5f2587c"
+      },
+      {
+        "constructive_lower_log_slack": 13.041017805070283,
+        "energy": 2560,
+        "logN2_over_AE_logE": 1.1092579961792846,
+        "one_copy_count_bits": 190,
+        "two_copy_count_bits": 251,
+        "two_copy_count_sha256": "60533235e52ed897da3db2e0ae7e1e4915cf493410c0ba4eb97fa84e726edc2c"
+      },
+      {
+        "constructive_lower_log_slack": 20.401761572428796,
+        "energy": 3072,
+        "logN2_over_AE_logE": 1.1028096894541408,
+        "one_copy_count_bits": 190,
+        "two_copy_count_bits": 293,
+        "two_copy_count_sha256": "d6e3004f955060259d7e966a9d0581c0a036d8bf36944cae634854d2e1726c7f"
+      },
+      {
+        "constructive_lower_log_slack": 20.128720065059383,
+        "energy": 3584,
+        "logN2_over_AE_logE": 1.113658925621798,
+        "one_copy_count_bits": 190,
+        "two_copy_count_bits": 339,
+        "two_copy_count_sha256": "bedb1e00513453c7f575c24cde0215be0f4a5a135083a183d90222eb682488b7"
+      },
+      {
+        "constructive_lower_log_slack": 44.63929035434458,
+        "energy": 4096,
+        "logN2_over_AE_logE": 1.111526023895553,
+        "one_copy_count_bits": 316,
+        "two_copy_count_bits": 380,
+        "two_copy_count_sha256": "f75905155dc4604cba4be5f6558baa8c2069fc0e160f2089db75c651fd570837"
+      },
+      {
+        "constructive_lower_log_slack": 58.83929323970057,
+        "energy": 8192,
+        "logN2_over_AE_logE": 1.0630533490432443,
+        "one_copy_count_bits": 634,
+        "two_copy_count_bits": 670,
+        "two_copy_count_sha256": "a3550e6a665b7ac8776fd6a40abaf967d2e57617d0a9a6accc91603de4ae7c8b"
+      },
+      {
+        "constructive_lower_log_slack": 26.067416315188098,
+        "energy": 10240,
+        "logN2_over_AE_logE": 1.0727890221394107,
+        "one_copy_count_bits": 634,
+        "two_copy_count_bits": 825,
+        "two_copy_count_sha256": "c716768d152f60401b0e35a9607d9e5e06cdfe812cb1fce65b447a3c27cb4a98"
+      },
+      {
+        "constructive_lower_log_slack": 42.02174770166198,
+        "energy": 12288,
+        "logN2_over_AE_logE": 1.0620156836116696,
+        "one_copy_count_bits": 634,
+        "two_copy_count_bits": 961,
+        "two_copy_count_sha256": "768e0c78650d68866c3d2936a8cdd96d7e6fdf53e7e702954b5cef8771490ef2"
+      },
+      {
+        "constructive_lower_log_slack": 41.71697665628858,
+        "energy": 14336,
+        "logN2_over_AE_logE": 1.0759882873475317,
+        "one_copy_count_bits": 634,
+        "two_copy_count_bits": 1118,
+        "two_copy_count_sha256": "09258ba0b338920b3e86bf7852e8fc2a2f47b1f84594c953028af41424f71196"
+      },
+      {
+        "constructive_lower_log_slack": 121.86482673627518,
+        "energy": 16384,
+        "logN2_over_AE_logE": 1.0833369712327292,
+        "one_copy_count_bits": 1093,
+        "two_copy_count_bits": 1268,
+        "two_copy_count_sha256": "9797a81848cd2296d202d9b64dfef05d75868b09b1b6ed688665ec2cf83765e0"
+      },
+      {
+        "constructive_lower_log_slack": 161.00523016518878,
+        "energy": 32768,
+        "logN2_over_AE_logE": 1.0438300081404897,
+        "one_copy_count_bits": 2189,
+        "two_copy_count_bits": 2281,
+        "two_copy_count_sha256": "d960d1276007f47a95a49fc3cf974ff1a60f65fd5675318b860b4aabb0bcbc7e"
+      },
+      {
+        "constructive_lower_log_slack": 64.7610547646268,
+        "energy": 40960,
+        "logN2_over_AE_logE": 1.0561620696999978,
+        "one_copy_count_bits": 2189,
+        "two_copy_count_bits": 2824,
+        "two_copy_count_sha256": "f472e06be2c5d7827b5ec7dc3259f671aeebe4893936d3d2b30ed9595454d871"
+      },
+      {
+        "constructive_lower_log_slack": 107.01693080054201,
+        "energy": 49152,
+        "logN2_over_AE_logE": 1.0445757686012034,
+        "one_copy_count_bits": 2189,
+        "two_copy_count_bits": 3295,
+        "two_copy_count_sha256": "2700ebc453160962ff4eb4051608f16dff5abaaf7bfbc97d012f33a4f13823f8"
+      },
+      {
+        "constructive_lower_log_slack": 106.41698431582199,
+        "energy": 57344,
+        "logN2_over_AE_logE": 1.0583979154090313,
+        "one_copy_count_bits": 2189,
+        "two_copy_count_bits": 3840,
+        "two_copy_count_sha256": "31e24de70d9d0ecfd8720b572e212b461b9825fc094841dfe467178447d92b5f"
+      },
+      {
+        "constructive_lower_log_slack": 361.8554920591105,
+        "energy": 65536,
+        "logN2_over_AE_logE": 1.068615020486356,
+        "one_copy_count_bits": 3856,
+        "two_copy_count_bits": 4378,
+        "two_copy_count_sha256": "ffcb5075e4effb52011d45e406d8ace608c45479920bd4489eff4e3b1b9340b8"
+      }
+    ],
+    "scope": "Integer multiplicities and cumulative convolutions exact; logarithms/asymptotic ratios floating diagnostics."
+  },
+  "code_sha256": "ffce3afb173af76461332e7b7717d644fbe3cf5e5e95c768171925e11ae8f6dd",
+  "intermediate_spectrum_diagnostics": [
+    {
+      "absolute_absorption_excess": 1.097139901809153,
+      "d": 2,
+      "decimal_rank_power": 1,
+      "relative_absorption_excess": 0.2961662066061548
+    },
+    {
+      "absolute_absorption_excess": 1.7831419706146985,
+      "d": 3,
+      "decimal_rank_power": 1,
+      "relative_absorption_excess": 0.4813482696293756
+    },
+    {
+      "absolute_absorption_excess": 3.333522352626564,
+      "d": 7,
+      "decimal_rank_power": 1,
+      "relative_absorption_excess": 0.8998639719385308
+    },
+    {
+      "absolute_absorption_excess": 1.443704618139357,
+      "d": 2,
+      "decimal_rank_power": 2,
+      "relative_absorption_excess": 0.19071062228332236
+    },
+    {
+      "absolute_absorption_excess": 2.3470900894300417,
+      "d": 3,
+      "decimal_rank_power": 2,
+      "relative_absorption_excess": 0.31004611738868504
+    },
+    {
+      "absolute_absorption_excess": 4.384467219286174,
+      "d": 7,
+      "decimal_rank_power": 2,
+      "relative_absorption_excess": 0.5791797444331379
+    },
+    {
+      "absolute_absorption_excess": 2.4677927977598593,
+      "d": 2,
+      "decimal_rank_power": 4,
+      "relative_absorption_excess": 0.12464676989326406
+    },
+    {
+      "absolute_absorption_excess": 3.999917725187167,
+      "d": 3,
+      "decimal_rank_power": 4,
+      "relative_absorption_excess": 0.2020335032730367
+    },
+    {
+      "absolute_absorption_excess": 7.424008128724399,
+      "d": 7,
+      "decimal_rank_power": 4,
+      "relative_absorption_excess": 0.374982305543174
+    },
+    {
+      "absolute_absorption_excess": 6.089260607295955,
+      "d": 2,
+      "decimal_rank_power": 8,
+      "relative_absorption_excess": 0.08444688637097242
+    },
+    {
+      "absolute_absorption_excess": 9.828019839009514,
+      "d": 3,
+      "decimal_rank_power": 8,
+      "relative_absorption_excess": 0.13629662583369906
+    },
+    {
+      "absolute_absorption_excess": 18.0815729031563,
+      "d": 7,
+      "decimal_rank_power": 8,
+      "relative_absorption_excess": 0.25075828262823485
+    },
+    {
+      "absolute_absorption_excess": 25.295286313599604,
+      "d": 2,
+      "decimal_rank_power": 16,
+      "relative_absorption_excess": 0.05861433853327558
+    },
+    {
+      "absolute_absorption_excess": 40.657332776115936,
+      "d": 3,
+      "decimal_rank_power": 16,
+      "relative_absorption_excess": 0.09421133398747328
+    },
+    {
+      "absolute_absorption_excess": 74.15742623847137,
+      "d": 7,
+      "decimal_rank_power": 16,
+      "relative_absorption_excess": 0.17183788443466796
+    },
+    {
+      "absolute_absorption_excess": 219.6826796893447,
+      "d": 2,
+      "decimal_rank_power": 32,
+      "relative_absorption_excess": 0.041110453491720156
+    },
+    {
+      "absolute_absorption_excess": 351.8557016438299,
+      "d": 3,
+      "decimal_rank_power": 32,
+      "relative_absorption_excess": 0.06584473331570906
+    },
+    {
+      "absolute_absorption_excess": 637.0557388606458,
+      "d": 7,
+      "decimal_rank_power": 32,
+      "relative_absorption_excess": 0.11921581783825186
+    },
+    {
+      "absolute_absorption_excess": 5412.233841855341,
+      "d": 2,
+      "decimal_rank_power": 64,
+      "relative_absorption_excess": 0.028926576798487424
+    },
+    {
+      "absolute_absorption_excess": 8644.419397537393,
+      "d": 3,
+      "decimal_rank_power": 64,
+      "relative_absorption_excess": 0.04620152581867765
+    },
+    {
+      "absolute_absorption_excess": 15560.106439695606,
+      "d": 7,
+      "decimal_rank_power": 64,
+      "relative_absorption_excess": 0.08316355631932515
+    },
+    {
+      "absolute_absorption_excess": 582191.1495658532,
+      "d": 2,
+      "decimal_rank_power": 128,
+      "relative_absorption_excess": 0.020380554024582498
+    },
+    {
+      "absolute_absorption_excess": 927912.6135173999,
+      "d": 3,
+      "decimal_rank_power": 128,
+      "relative_absorption_excess": 0.032483099689827544
+    },
+    {
+      "absolute_absorption_excess": 1662871.503034003,
+      "d": 7,
+      "decimal_rank_power": 128,
+      "relative_absorption_excess": 0.058211538476315994
+    },
+    {
+      "absolute_absorption_excess": 503160080.08786774,
+      "d": 2,
+      "decimal_rank_power": 256,
+      "relative_absorption_excess": 0.01437283744780804
+    },
+    {
+      "absolute_absorption_excess": 800696595.0591583,
+      "d": 3,
+      "decimal_rank_power": 256,
+      "relative_absorption_excess": 0.02287200924959909
+    },
+    {
+      "absolute_absorption_excess": 1430192492.8874893,
+      "d": 7,
+      "decimal_rank_power": 256,
+      "relative_absorption_excess": 0.04085364684685966
+    },
+    {
+      "absolute_absorption_excess": 8277161469531.375,
+      "d": 2,
+      "decimal_rank_power": 512,
+      "relative_absorption_excess": 0.010143367729157804
+    },
+    {
+      "absolute_absorption_excess": 13156717104649.125,
+      "d": 3,
+      "decimal_rank_power": 512,
+      "relative_absorption_excess": 0.01612309004629231
+    },
+    {
+      "absolute_absorption_excess": 23444196245008.625,
+      "d": 7,
+      "decimal_rank_power": 512,
+      "relative_absorption_excess": 0.02873003076030667
+    }
+  ],
+  "python": "3.13.7",
+  "routing": {
+    "exact_basis_cases": 25332,
+    "exact_original_site_block_rotation_cases": 8,
+    "scope": "Even finite periodic routing algebra, including both physical bond colors. Proof establishes infinite/entangled endpoint."
+  },
+  "scope": "Exact finite deterministic checks; no independent/infinite-dimensional validation.",
+  "status": "PASS"
+}
