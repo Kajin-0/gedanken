@@ -1,0 +1,36 @@
+{
+  "request_id": "finite-reference-physical-R1-20261211",
+  "task": "new curvature metastability / reset-record discriminator / finite spin realization",
+  "prepared_utc": "2026-12-11T18:57:00.278867+00:00",
+  "status": "PREPARED_ONLY_NOT_DISPATCHED",
+  "returned_review": null,
+  "reviewer_model": null,
+  "packet": {
+    "filename": "PHYSICAL_MECHANISM_REVIEW_PACKET_2026-12-11_R1.md",
+    "sha256": "9444ccd4988f52facec2d88396ae18aeef21b1761ea31fbdcb4a4f25bc60a07f"
+  },
+  "prompt": {
+    "filename": "MANUAL_REVIEW_PROMPT_PHYSICAL_2026-12-11_R1.txt",
+    "sha256": "b26d89c24e9bba272e97bb939426ff77f137e7667058d8b187fd92fdfbfa86ee"
+  },
+  "baseline_science_head": "fa20e5b054d5c294c47cbc4cd121aa7b92e1816b",
+  "governance_head": "0914050de13c7791457de9210c65d32799cc431a",
+  "mode": "Manual-owner-relay standalone exposed-proof adversarial review; no claim of proof blindness or independent verification.",
+  "author_self_checks": {
+    "exposure": "same-session author and exposed-context reconstruction",
+    "formal_proof": false,
+    "independent_reviewer": false,
+    "script": "check_physical_mechanism_2026-12-11_R1.py",
+    "sha256": "f6861bbd50778f71e64003aed814093b89786cd59841ae3406219c892588c17d",
+    "stdout_sha256": "0a71382d146352fe1af56c84c074f74f496d1702760fa0a1ed2d6bf72fe6ad41",
+    "finite_check_status": "PASS_finite_checks_only"
+  },
+  "known_blockers": [
+    "Independent correctness review absent.",
+    "Complete priority comparison not cleared.",
+    "Efficient pulse compilation, duration, leakage and all physical resource costs unmeasured.",
+    "No full-protocol experimental dataset recovered; all predictions conditional.",
+    "No S5/S6 or manuscript qualification asserted."
+  ],
+  "prior_review_preservation": "All baseline files preserved; earlier owner-received manual packet has no returned review known to this session and is not superseded or re-audited."
+}

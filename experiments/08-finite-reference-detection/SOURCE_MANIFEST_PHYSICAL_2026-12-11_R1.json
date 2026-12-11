@@ -1,0 +1,85 @@
+{
+  "revision": "physical-mechanism-R1",
+  "recorded_utc": "2026-12-11T18:57:00.278867+00:00",
+  "primary_text_retrieval": {
+    "utc": "2026-12-11T18:42:51.421704+00:00",
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/quant-ph/0602069v2",
+        "retained_path": "/home/User/research/gedanken-finite-reference-detection/physical-mechanism-20261211/bartlett-0602069v2.html",
+        "bytes": 294913,
+        "sha256": "c093edcd3e7ad8ec699e78a4ae0088f7199498d936fb454bf1b73e513f2b5a29"
+      },
+      {
+        "url": "https://arxiv.org/html/quant-ph/0612126v2",
+        "retained_path": "/home/User/research/gedanken-finite-reference-detection/physical-mechanism-20261211/poulin-yard-0612126v2.html",
+        "bytes": 238332,
+        "sha256": "a5717de6bd1522fa1d14574f52beeeb25cde16964c0bc56cd35c5102df16546e"
+      },
+      {
+        "url": "https://arxiv.org/html/1005.0798v1",
+        "retained_path": "/home/User/research/gedanken-finite-reference-detection/physical-mechanism-20261211/ahmadi-1005.0798v1.html",
+        "bytes": 265060,
+        "sha256": "015adbfa5b5ca963e1f63f80dfce0fd51b5d37eb0dc2a4970676eac50428227f"
+      },
+      {
+        "url": "https://arxiv.org/html/1503.01496v1",
+        "retained_path": "/home/User/research/gedanken-finite-reference-detection/physical-mechanism-20261211/heeres-1503.01496v1.html",
+        "bytes": 108471,
+        "sha256": "3822bab4b295ac99c3e3cff9128d6d12adda3f2f1c4906cfb45def1862965114"
+      },
+      {
+        "url": "https://arxiv.org/html/quant-ph/0010031v2",
+        "retained_path": "/home/User/research/gedanken-finite-reference-detection/physical-mechanism-20261211/schirmer-0010031v2.html",
+        "bytes": 337975,
+        "sha256": "1693e6e18e8926271c5a2318635ecbe240e4ad4a4bd0258126dab95f77e3a79c"
+      },
+      {
+        "url": "https://arxiv.org/html/quant-ph/0503150v2",
+        "retained_path": "/home/User/research/gedanken-finite-reference-detection/physical-mechanism-20261211/schirmer-pullen-solomon-0503150v2.html",
+        "bytes": 239999,
+        "sha256": "31a036d1eadf960cc82afd5d526aa8800744e6e3feaab51c9759158345eabe7a"
+      }
+    ]
+  },
+  "additional_retrieval_and_own_exploration": {
+    "utc": "2026-12-11T18:50:15.262357+00:00",
+    "records": [
+      {
+        "url": "https://ems.press/content/serial-article-files/38075?nt=1",
+        "retained_path": "/home/User/research/gedanken-finite-reference-detection/physical-mechanism-20261211/carrillo-mccann-villani-2003.pdf",
+        "bytes": 326321,
+        "sha256": "39d7da9bb79caab9ee3b2d1b573c65530e908b4dd942ef2006bbc503c957c4a3"
+      },
+      {
+        "url": "https://arxiv.org/pdf/quant-ph/0503150v2",
+        "retained_path": "/home/User/research/gedanken-finite-reference-detection/physical-mechanism-20261211/schirmer-pullen-solomon-0503150v2.pdf",
+        "bytes": 417672,
+        "sha256": "00a794f8bcba23a511884609a22b5dcd50e28a9989ca19aa2ffaa39ae1f59fb4"
+      },
+      {
+        "retained_path": "/home/User/research/gedanken-finite-reference-detection/physical-mechanism-20261211/exploratory_reference_physical_probe.py",
+        "bytes": 1643,
+        "sha256": "38cc30506e23146aa06eba90bf2513eef9867291df057c9d5bd12edc265a73ff",
+        "type": "own exploratory deterministic source; not final proof certificate"
+      },
+      {
+        "retained_path": "/home/User/research/gedanken-finite-reference-detection/physical-mechanism-20261211/exploratory_reference_spin_lie_probe.py",
+        "bytes": 908,
+        "sha256": "453604e7a8ae2796684f78f602d215197cb7264481c42293d2b2fd3c1e617567",
+        "type": "own exploratory deterministic source; not final proof certificate"
+      }
+    ]
+  },
+  "own_probe_remote_filenames": [
+    "explore_physical_noise_spectrum_2026-12-11_R1.py",
+    "explore_spin_lie_control_2026-12-11_R1.py"
+  ],
+  "access_scope_ledger": "PHYSICAL_MECHANISM_LITERATURE_2026-12-11_R1.md",
+  "restrictions": [
+    "Public source bodies retained locally, not committed.",
+    "Article text/figures are not raw experimental measurements.",
+    "Accessed portions and inaccessible variants are specified in ledger; no exhaustive priority clearance.",
+    "Own exploratory scripts are now preserved remotely but their numerical suggestions are not theorems."
+  ]
+}

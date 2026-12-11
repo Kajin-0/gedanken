@@ -1,0 +1,284 @@
+{
+  "recorded_utc": "2026-12-11T18:57:00.278867+00:00",
+  "owner_scope": "Resume existing finite-reference campaign for NEW physical mechanism and experimental development, not ninth router or new S6 search.",
+  "branch": "research/finite-reference-detection",
+  "worktree": "/home/User/worktrees/gedanken/finite-reference-detection",
+  "baseline_head": "fa20e5b054d5c294c47cbc4cd121aa7b92e1816b",
+  "live_main": "0914050de13c7791457de9210c65d32799cc431a",
+  "live_governance_pins": [
+    {
+      "path": "AGENTS.md",
+      "git_blob": "79a6587f910e2995a4b1d66c409f585093cb0edf",
+      "sha256": "a3c3c0114ad2ec5eea114a80124f296e4ea98e07ddee353f255bd6a6f4310390"
+    },
+    {
+      "path": "research_system/START_HERE.md",
+      "git_blob": "1cac33f948ef47e8394e4ba053214f6f0747e878",
+      "sha256": "99b9dd8ea9a268514761a2d64d48ecdfbaf4b8effc27df7c7f759a4157eea500"
+    },
+    {
+      "path": "research_system/QUALIFICATION.md",
+      "git_blob": "8c6c76fa55b70db60e89b6c780e45ae311370ff0",
+      "sha256": "a97960122dc64395257573685b0542ef5745b9121167bb1b512834d553d57fc1"
+    },
+    {
+      "path": "research_system/FOUNDATIONAL_DISCOVERY.md",
+      "git_blob": "c8822e6347a7ad7528dd71a31bb280f762b5dc08",
+      "sha256": "c9404bb8404cb0d00899c5ce48aaba438fb21f8f8e7610c589419165d9b69776"
+    },
+    {
+      "path": "research_system/PROBLEM_MINING.md",
+      "git_blob": "6ce8f9af0ee8c3da19cf2f88f03e82eff166d735",
+      "sha256": "b16855491025de803f03acb41273f3bc648cedf8c02a30089947058229a6ae0f"
+    },
+    {
+      "path": "research_system/REVIEW_HANDOFF.md",
+      "git_blob": "08cf5db042ab0a9ca3a08c931ce814b6320dfab4",
+      "sha256": "743c270677bbff3f0b449f1a924428f28a0477f667f870500f4f6d822eb29598"
+    }
+  ],
+  "old_campaign_files": [
+    {
+      "path": "experiments/08-finite-reference-detection/ADAPTIVE_QUARTIC_ENTROPY_LIFETIME_2026-12-08.md",
+      "sha256": "dbf14ac3a292014bef007699b16b4f150dd2948bc7dbdc3770ca928ac2f2cb4f",
+      "bytes": 10147
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/AGENTS.md",
+      "sha256": "f4f5e854719bcb515860456a62923bd032f2c0fc222ab556d56842a160496f57",
+      "bytes": 861
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/ARBITRARY_EFFECT_QUARTIC_LIFETIME_2026-12-08.md",
+      "sha256": "4df40e5223b46c9b6f96c6bbc5e2c4c9c9fdc22c2f10ea0c5821398f96179c6f",
+      "bytes": 7704
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/CURRENT_STATE.md",
+      "sha256": "22b91dc45816080d59b1d6a665e1b79cec411a0fe82b35c4dc254d6eadcb5c52",
+      "bytes": 8591
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/DEGENERATE_HARMONIC_RECOVERY_2026-12-08.md",
+      "sha256": "63ba3fea2f4dd25ed58dc8fdab5ab92be9968d664e7c2368ab21a75c02e093af",
+      "bytes": 11513
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/DEGENERATE_RECOVERY_SHARPNESS_AND_SLD_OBSTRUCTION_2026-12-08.md",
+      "sha256": "197dc2456515a34cf1cc9f134f8001f234c37748eaee7f659075a8ae0b331a05",
+      "bytes": 9435
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/FINITE_ERROR_LIFETIME.md",
+      "sha256": "07ef7fc9fce8a2722eba337c5ca71b87270713662dbc5af2f7411d7cd4bcd528",
+      "bytes": 17530
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/FINITE_ERROR_LIFETIME_PROTOCOL.md",
+      "sha256": "d9eb6e15f831edf25517b0b2eae5780ce3629cd620c90f6bf0caea5fa172fa0c",
+      "bytes": 1553
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/FINITE_REFERENCE_DETECTION.md",
+      "sha256": "0b7f20ff2ee7913bed63867e81d585eb95ae3f421cb05da6cf46f9d836a192c4",
+      "bytes": 13785
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/GENERAL_RECOVERY_QUARTIC_HARMONIC_2026-12-08.md",
+      "sha256": "58a2261af2d39a2c640c67dc97e86034a0ee2f2979c47769161e00419f6aebf9",
+      "bytes": 11116
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/GEOMETRIC_CHISQUARE_AND_PACKET_OBSTRUCTIONS_2026-12-08.md",
+      "sha256": "e888b9604dde68000f0bb5d6957a6287a4faf95b771b428f2349f2653837734e",
+      "bytes": 13322
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/HANDOFF.md",
+      "sha256": "2806d61be1b3dff6ce62108110774d82730a929152e8440c042a07a878980054",
+      "bytes": 1744
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/NARROW_SPAN_OPTIMAL_LIFETIME.md",
+      "sha256": "ec604616c696d305093ed40bbf177df79a80fd673ca22428e7fe0c568d52ecda",
+      "bytes": 9430
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/NARROW_SPAN_OPTIMAL_LIFETIME_PROTOCOL.md",
+      "sha256": "34df0cede76b95aad3b61e3e513f1dfb23c7c01c74e3250b42d05abffdabd128",
+      "bytes": 1633
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/PROTOCOL.md",
+      "sha256": "f91e16a31e4f0e10020b6bdb81878fbec748ace6b93e5a5211f49db33f97bca7",
+      "bytes": 2161
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/REPEATED_USE_CONSUMPTION.md",
+      "sha256": "52437add5d82b24325c7044ff6e78fa512a13a4c004eb5b8d749645f2b3c84b3",
+      "bytes": 17203
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/REPEATED_USE_PROTOCOL.md",
+      "sha256": "414ac67412b9683f79e8dc7ab0a8791ff7607251827f4c19a248d38a5714e37f",
+      "bytes": 1742
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/RESEARCH_LOG.md",
+      "sha256": "20657ae33a36ed361932f97d873db973a30513bf0fb4c7fe181b070e16bad179",
+      "bytes": 16014
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/SPECTRAL_WIDTH_LIFETIME.md",
+      "sha256": "12d22494f00fa9fd1ad28a0d8e2a841412077c3760300d7de31e9a5ec3f70a86",
+      "bytes": 16137
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/SPECTRAL_WIDTH_LIFETIME_PROTOCOL.md",
+      "sha256": "0e9cfc92db4a5bbeb60373ced72e8372dca42a0f74344747e88eae10e73030c9",
+      "bytes": 1818
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/STATIONARY_QUARTIC_LIFETIME_UPPER_2026-12-08.md",
+      "sha256": "25c25d5c9071d1c6b70b17fd1927077f9813345f471acbfafe89786a7b0608af",
+      "bytes": 12091
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/calculations/check.py",
+      "sha256": "3cacf425a640c36611dbe2d0f7bbe6d375becfe685877c3efac4a65f9658f454",
+      "bytes": 3103
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/calculations/finite_error_lifetime_check.py",
+      "sha256": "b3c6fe040447629b6f4b9c9044628f135da04ee8e46a3831049c3509dc66db86",
+      "bytes": 3914
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/calculations/finite_error_lifetime_results.txt",
+      "sha256": "28581bac36292b92aef53fac61b835d2865c4aac1364382889e5bd986867fcb9",
+      "bytes": 727
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/calculations/narrow_span_opt_check.py",
+      "sha256": "a7e33fc788ed2b666aae6499df40926a9c99e9cfd050f504f49a63569a95b44a",
+      "bytes": 3364
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/calculations/narrow_span_opt_results.txt",
+      "sha256": "12b505b6cd8fea02a6bf41873f4ed8973e32e79da6589806ab4a46ff01f394cb",
+      "bytes": 919
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/calculations/repeated_use_check.py",
+      "sha256": "01fbbee40175161f3ceeef145016a609e170fb3fa7fe1e0fc5a85d1df3bb2fad",
+      "bytes": 3563
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/calculations/repeated_use_results.txt",
+      "sha256": "53955fb6d0b6058852877d5cf88bb8eda407a58f0217a44009507bb494f9f6ed",
+      "bytes": 331
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/calculations/results.txt",
+      "sha256": "de62b25bafd3d3c962d32a7471f3765532494bde52dbcdc21132b746b0897f7c",
+      "bytes": 692
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/calculations/width_lifetime_check.py",
+      "sha256": "61159f88575c4abb67ed58aa29151bb22772871f550a066207dedfbfc9737e57",
+      "bytes": 4520
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/calculations/width_lifetime_results.txt",
+      "sha256": "9b1750a0545aaa0e2de88cbce840165e08ea5299290c7e97829ec1f9f17defb2",
+      "bytes": 306
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_adaptive_quartic_entropy.js",
+      "sha256": "655fda79522d0eb8afcf700b12d201b10fa30a8b3a6bf9173d390e896cd9bc8a",
+      "bytes": 2970
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_adaptive_quartic_entropy_stdout.json",
+      "sha256": "3acb00c706833553ba03f01f61ac78f9e437b1f94b23052a920315f7583d6edb",
+      "bytes": 488
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_arbitrary_effect_quartic.js",
+      "sha256": "1a898e654cd3a87b0974eb16de071584d2323d64dba9c13c9e6fe4e8d827e095",
+      "bytes": 3417
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_arbitrary_effect_quartic_stdout.json",
+      "sha256": "bbe522b1028bacf85e27c75fa70250bcfb39131b55a704f61235b48bd2c5d31a",
+      "bytes": 355
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_degenerate_harmonic.js",
+      "sha256": "66b63705cce81c8c4849a1afac67eb52f5dc06140634539d133aa069ff8a22ab",
+      "bytes": 3785
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_degenerate_harmonic_stdout.json",
+      "sha256": "447decfa574864397a656f62e1dc6a35b89fd4fa257b882364765da1648e09d1",
+      "bytes": 443
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_degenerate_sharpness.js",
+      "sha256": "f05326b6f0f8719a0f13a3ad6b74113afb34a7c873cc597c352d1384de5257a1",
+      "bytes": 3441
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_degenerate_sharpness_stdout.json",
+      "sha256": "9123748755d2bda598a3772c6b3bbb937177ec0aab81191fd28166d7a93ab758",
+      "bytes": 2487
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_general_recovery_harmonic.js",
+      "sha256": "5fa0ec6739c553bd0a5879c599a397d35affbf18171977764ab3384f9886842d",
+      "bytes": 2808
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_general_recovery_harmonic_stdout.json",
+      "sha256": "f14d20e2128d232215c61810eb4d79545465ba08002c0248e4e0e6acea50ec8a",
+      "bytes": 372
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_geometric_packets.js",
+      "sha256": "f9a2a3d576417f7d893105672770404e017ff80756d36a069a15741dd82ab4fd",
+      "bytes": 4144
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_geometric_packets_stdout.json",
+      "sha256": "bedd46ba3130f9f5a6fbae00ffc7ec558ce8b13e1b33293a65a354d65a322c26",
+      "bytes": 558
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_stationary_quartic.js",
+      "sha256": "2b440805407b47cfbdcf826fac7c8c98f5f3e98ebf2db644b15ab389db03098c",
+      "bytes": 3779
+    },
+    {
+      "path": "experiments/08-finite-reference-detection/check_stationary_quartic_stdout.json",
+      "sha256": "9ba83e26803d27e9e53e41ff50523ceb4aebb5d9d4fd911fc7f6916dca6ecbf7",
+      "bytes": 2354
+    }
+  ],
+  "writer_isolation": "No existing branch worktree/writer found at initial recovery; isolated tracking worktree created at exact observed remote head. No other campaign changes.",
+  "resource_snapshot": {
+    "utc": "2026-12-11T18:53:59.546Z",
+    "primary_used_percent": 26,
+    "primary_window_minutes": 300,
+    "weekly_used_percent": 64,
+    "credits": false,
+    "balance": "0"
+  },
+  "checkpoint_reason": "Coherent new physical mechanism/test and conditional implementation lever reached; preserve qualification frontier while conserving weekly allowance. Not scientific or quota exhaustion.",
+  "prohibitions_observed": [
+    "No new spend, model dispatch, weaker model or worker.",
+    "No dependency installation or modification.",
+    "No scheduling, external contact, reviewer dispatch or submission.",
+    "No governance, frozen science, earlier proof/review, or concurrent campaign edits."
+  ],
+  "ci": "No applicable experiment-08 workflow found in inspected native Git workflow paths; checks are local authored deterministic checks, not CI or validation."
+}
