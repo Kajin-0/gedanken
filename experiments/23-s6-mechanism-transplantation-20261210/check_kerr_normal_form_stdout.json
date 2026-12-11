@@ -1,0 +1,232 @@
+{
+  "status": "PASS exact finite commutator and stated bulk diagnostics",
+  "script_sha256": "6641a32428fc2c6aa450d0b2995bf876683d1ad14b99b3a15a915ae2af88b7d3",
+  "numpy": "2.4.2",
+  "g": 0.5,
+  "time_in_inverse_Kerr_units": 0.7853981633974483,
+  "infinite_theorem_candidate_norm_gap": 0.17402890815152966,
+  "lower_bound_series": 0.17401455943262692,
+  "rows": [
+    {
+      "size": 256,
+      "parity": 0,
+      "commutator_error": 4.440892098500626e-16,
+      "predicted_first_harmonic": {
+        "real": -0.13452616518843605,
+        "imag": 0.1104027705816623
+      },
+      "bulk": [
+        {
+          "parity_fock_lower": 8,
+          "parity_fock_upper": 16,
+          "normal_form_residual_bulk_norm": 0.006132765519578399,
+          "echo_reference_bulk_norm_error": 0.0014843345157803842,
+          "phase_shift_coefficient": {
+            "real": -0.1343887288284218,
+            "imag": 0.11047260225316552
+          },
+          "phase_shift_coefficient_error": 0.0001541597074429721
+        },
+        {
+          "parity_fock_lower": 16,
+          "parity_fock_upper": 32,
+          "normal_form_residual_bulk_norm": 0.003266886698327293,
+          "echo_reference_bulk_norm_error": 0.0007794731910107957,
+          "phase_shift_coefficient": {
+            "real": -0.13446430887171273,
+            "imag": 0.11045180284563844
+          },
+          "phase_shift_coefficient_error": 7.893267276103369e-05
+        },
+        {
+          "parity_fock_lower": 32,
+          "parity_fock_upper": 64,
+          "normal_form_residual_bulk_norm": 0.001721041668424863,
+          "echo_reference_bulk_norm_error": 0.0004117569089625576,
+          "phase_shift_coefficient": {
+            "real": -0.1344972027995804,
+            "imag": 0.1104312129942466
+          },
+          "phase_shift_coefficient_error": 4.0592989565204444e-05
+        },
+        {
+          "parity_fock_lower": 64,
+          "parity_fock_upper": 128,
+          "normal_form_residual_bulk_norm": 0.0008952434764836579,
+          "echo_reference_bulk_norm_error": 0.00021602056577191037,
+          "phase_shift_coefficient": {
+            "real": -0.13451220956686183,
+            "imag": 0.11041802905317852
+          },
+          "phase_shift_coefficient_error": 2.0678015536653098e-05
+        }
+      ]
+    },
+    {
+      "size": 256,
+      "parity": 1,
+      "commutator_error": 4.440892098500626e-16,
+      "predicted_first_harmonic": {
+        "real": -0.1104027705816623,
+        "imag": -0.13452616518843605
+      },
+      "bulk": [
+        {
+          "parity_fock_lower": 8,
+          "parity_fock_upper": 16,
+          "normal_form_residual_bulk_norm": 0.005805656398138374,
+          "echo_reference_bulk_norm_error": 0.0014063320227282795,
+          "phase_shift_coefficient": {
+            "real": -0.1102471331030129,
+            "imag": -0.1345854621770391
+          },
+          "phase_shift_coefficient_error": 0.00016655076588755667
+        },
+        {
+          "parity_fock_lower": 16,
+          "parity_fock_upper": 32,
+          "normal_form_residual_bulk_norm": 0.0031760917348242147,
+          "echo_reference_bulk_norm_error": 0.0007600167633507372,
+          "phase_shift_coefficient": {
+            "real": -0.11032981503169575,
+            "imag": -0.1345661501287675
+          },
+          "phase_shift_coefficient_error": 8.319439719253988e-05
+        },
+        {
+          "parity_fock_lower": 32,
+          "parity_fock_upper": 64,
+          "normal_form_residual_bulk_norm": 0.001696295140817411,
+          "echo_reference_bulk_norm_error": 0.0004066496699175731,
+          "phase_shift_coefficient": {
+            "real": -0.11036798878594452,
+            "imag": -0.13454932559482144
+          },
+          "phase_shift_coefficient_error": 4.1787291576386535e-05
+        },
+        {
+          "parity_fock_lower": 64,
+          "parity_fock_upper": 128,
+          "normal_form_residual_bulk_norm": 0.0008886383500271501,
+          "echo_reference_bulk_norm_error": 0.00021466794076319744,
+          "phase_shift_coefficient": {
+            "real": -0.1103858787714992,
+            "imag": -0.1345386254979568
+          },
+          "phase_shift_coefficient_error": 2.0990296899739458e-05
+        }
+      ]
+    },
+    {
+      "size": 512,
+      "parity": 0,
+      "commutator_error": 8.881784197001252e-16,
+      "predicted_first_harmonic": {
+        "real": -0.13452616518843605,
+        "imag": 0.1104027705816623
+      },
+      "bulk": [
+        {
+          "parity_fock_lower": 8,
+          "parity_fock_upper": 16,
+          "normal_form_residual_bulk_norm": 0.006132765519463539,
+          "echo_reference_bulk_norm_error": 0.0014843345157903335,
+          "phase_shift_coefficient": {
+            "real": -0.13438872882843475,
+            "imag": 0.1104726022531571
+          },
+          "phase_shift_coefficient_error": 0.00015415970742760053
+        },
+        {
+          "parity_fock_lower": 16,
+          "parity_fock_upper": 32,
+          "normal_form_residual_bulk_norm": 0.0032668866980918266,
+          "echo_reference_bulk_norm_error": 0.0007794731910300873,
+          "phase_shift_coefficient": {
+            "real": -0.13446430887171545,
+            "imag": 0.11045180284566579
+          },
+          "phase_shift_coefficient_error": 7.893267277589361e-05
+        },
+        {
+          "parity_fock_lower": 32,
+          "parity_fock_upper": 64,
+          "normal_form_residual_bulk_norm": 0.0017210416686835096,
+          "echo_reference_bulk_norm_error": 0.0004117569090449434,
+          "phase_shift_coefficient": {
+            "real": -0.13449720279975744,
+            "imag": 0.11043121299434261
+          },
+          "phase_shift_coefficient_error": 4.059298950616935e-05
+        },
+        {
+          "parity_fock_lower": 64,
+          "parity_fock_upper": 128,
+          "normal_form_residual_bulk_norm": 0.0008952434706984152,
+          "echo_reference_bulk_norm_error": 0.00021602056672963206,
+          "phase_shift_coefficient": {
+            "real": -0.13451220956752902,
+            "imag": 0.11041802905311326
+          },
+          "phase_shift_coefficient_error": 2.0678015038215665e-05
+        }
+      ]
+    },
+    {
+      "size": 512,
+      "parity": 1,
+      "commutator_error": 8.881784197001252e-16,
+      "predicted_first_harmonic": {
+        "real": -0.1104027705816623,
+        "imag": -0.13452616518843605
+      },
+      "bulk": [
+        {
+          "parity_fock_lower": 8,
+          "parity_fock_upper": 16,
+          "normal_form_residual_bulk_norm": 0.005805656398037816,
+          "echo_reference_bulk_norm_error": 0.0014063320227396194,
+          "phase_shift_coefficient": {
+            "real": -0.11024713310301756,
+            "imag": -0.13458546217705653
+          },
+          "phase_shift_coefficient_error": 0.00016655076588940505
+        },
+        {
+          "parity_fock_lower": 16,
+          "parity_fock_upper": 32,
+          "normal_form_residual_bulk_norm": 0.0031760917346445616,
+          "echo_reference_bulk_norm_error": 0.0007600167633105881,
+          "phase_shift_coefficient": {
+            "real": -0.11032981503169312,
+            "imag": -0.13456615012879508
+          },
+          "phase_shift_coefficient_error": 8.3194397208112e-05
+        },
+        {
+          "parity_fock_lower": 32,
+          "parity_fock_upper": 64,
+          "normal_form_residual_bulk_norm": 0.0016962951406296791,
+          "echo_reference_bulk_norm_error": 0.0004066496700670359,
+          "phase_shift_coefficient": {
+            "real": -0.1103679887858906,
+            "imag": -0.13454932559481472
+          },
+          "phase_shift_coefficient_error": 4.178729161754026e-05
+        },
+        {
+          "parity_fock_lower": 64,
+          "parity_fock_upper": 128,
+          "normal_form_residual_bulk_norm": 0.0008886383496152216,
+          "echo_reference_bulk_norm_error": 0.00021466793926827002,
+          "phase_shift_coefficient": {
+            "real": -0.11038587877106462,
+            "imag": -0.13453862549791074
+          },
+          "phase_shift_coefficient_error": 2.0990297222116643e-05
+        }
+      ]
+    }
+  ],
+  "scope": "Finite truncated Jacobi matrices; bulk exclusions reduce artifacts but do not certify convergence, compactness, domains, remote novelty or a router."
+}

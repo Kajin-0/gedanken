@@ -1,0 +1,83 @@
+{
+  "G": [
+    {
+      "file": "hu-zhang-1112.0854v1.html",
+      "url": "https://arxiv.org/html/1112.0854v1",
+      "retrieved_utc": "2026-12-11T14:14:58.960358+00:00",
+      "final_url": "https://arxiv.org/html/1112.0854v1",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 212548,
+      "sha256": "e72ad691e92cbecff0f4416cd0feb97d6f3b072fc1946c4b5767ccd89af9596f",
+      "status": "retrieved"
+    },
+    {
+      "file": "dodonov-9308004v1.pdf",
+      "url": "https://arxiv.org/pdf/hep-th/9308004v1",
+      "retrieved_utc": "2026-12-11T14:14:58.961342+00:00",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "nist-legendre-generating.html",
+      "url": "https://dlmf.nist.gov/18.12",
+      "retrieved_utc": "2026-12-11T14:14:58.961884+00:00",
+      "final_url": "https://dlmf.nist.gov/18.12",
+      "content_type": "text/html",
+      "bytes": 198498,
+      "sha256": "890fb74948c2744e646a93e02edfe5b420bdada00951834f5eab1a3b9fc3e5b9",
+      "status": "retrieved"
+    },
+    {
+      "file": "nist-legendre-integral.html",
+      "url": "https://dlmf.nist.gov/18.10",
+      "retrieved_utc": "2026-12-11T14:14:58.962349+00:00",
+      "final_url": "https://dlmf.nist.gov/18.10",
+      "content_type": "text/html",
+      "bytes": 191125,
+      "sha256": "efa6a5198b005a3e9748c202f8772fc4bcfc17f702ea64eab6e672d3cae4e7d4",
+      "status": "retrieved"
+    }
+  ],
+  "G_Berry": {
+    "file": "berry-klein-1996-author.pdf",
+    "url": "https://michaelberryphysics.wordpress.com/wp-content/uploads/2013/07/berry274.pdf",
+    "bytes": 618532,
+    "sha256": "f302849db7cf7f5d3efecd34dd3773ac47f7d92a59940cfc3c76bb65a9fb8b03",
+    "content_type": "application/pdf",
+    "retrieved_utc": "2026-12-11T14:15:27.828088+00:00",
+    "actual_read_scope": "Fourier evolution and fractional/integer revival passages; not full asymptotic fractal proofs; no Kerr trace theorem imported"
+  },
+  "H": [
+    {
+      "file": "bruderer-1007.3828v2.pdf",
+      "url": "https://arxiv.org/pdf/1007.3828v2",
+      "retrieved_utc": "2026-12-11T14:26:28.101803+00:00",
+      "final_url": "https://arxiv.org/pdf/1007.3828v2",
+      "content_type": "application/pdf",
+      "status": "retrieved",
+      "bytes": 453558,
+      "sha256": "a667b5fe2e2153418ae4ccf02d659201061803250556721548bfe1ac3d245a6e"
+    },
+    {
+      "file": "frattini-2209.03934v1.html",
+      "url": "https://arxiv.org/html/2209.03934v1",
+      "retrieved_utc": "2026-12-11T14:26:28.102620+00:00",
+      "final_url": "https://arxiv.org/html/2209.03934v1",
+      "content_type": "text/html; charset=utf-8",
+      "status": "retrieved",
+      "bytes": 643112,
+      "sha256": "012bbc8db7660083c82e0f2b243821d3176949d512f8fa7a06d3efc7d4615a74"
+    },
+    {
+      "file": "janas-naboko-zielinski-opuscula-2020.pdf",
+      "url": "https://www.opuscula.agh.edu.pl/vol40/2/art/opuscula_math_4013.pdf",
+      "retrieved_utc": "2026-12-11T14:26:28.103236+00:00",
+      "final_url": "https://opuscula.agh.edu.pl/vol40/2/art/opuscula_math_4013.pdf",
+      "content_type": "application/pdf",
+      "status": "retrieved",
+      "bytes": 542468,
+      "sha256": "ee79d376be5fe07e2a6c62945ec9c1e0adc339bd7d2f91752a2627d9ac234e93"
+    }
+  ],
+  "correction": "The provisional raw filename janas-naboko-zielinski-opuscula-2020.pdf is misleading. Its actual authors are Ayoub Harrat, El Hassan Zerouali and Lech Zielinski, Opuscula Math40(2)241-270(2020), DOI10.7494/OpMath.2020.40.2.241. Preserve original filename/receipt as retrieved; no theorem of it is imported. Native PDF retrieved, no installed PDF text parser; metadata and abstract accessed, complete closest-proof comparison remains OPEN."
+}

@@ -1,0 +1,14 @@
+{
+  "status": "prepared_only_not_dispatched",
+  "packets_sha256": {
+    "PROOF_PACKET_G.md": "04705cb66ddaba877a0cf269464c4e97af7e6a97e957ce079deecde1f5956ffb",
+    "PROOF_PACKET_H.md": "9f5fc33228abf05151e6f0f501984d177fefda9111edea53a559d670aef8846f"
+  },
+  "maturity_reported": 3,
+  "independent_review": false,
+  "ci_validated": false,
+  "originality_not_cleared": true,
+  "achieved_significance": null,
+  "full_Kerr_trace": "NOT proved",
+  "exact_finite_pulse_router": "NOT proved"
+}

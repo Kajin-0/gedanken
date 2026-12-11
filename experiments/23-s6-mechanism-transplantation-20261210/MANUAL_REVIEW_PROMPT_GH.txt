@@ -1,0 +1,12 @@
+MANUAL OWNER RELAY ONLY. Do not dispatch automatically.
+
+Bounded adversarial review of the exact G/H packets below. Return PASS/FAIL/UNCERTAIN per obligation, a concrete counterexample or minimal repair, exact affected claim, and dependencies. Do not infer novelty, all-word trace closure, microscopic validity, full-return exact synthesis or S6 significance.
+
+PROOF_PACKET_G.md: 04705cb66ddaba877a0cf269464c4e97af7e6a97e957ce079deecde1f5956ffb
+PROOF_PACKET_H.md: 9f5fc33228abf05151e6f0f501984d177fefda9111edea53a559d670aef8846f
+
+G: independently verify (1) kernel normalization and Siegel-disk linear thermal contraction for B q^N A, including actual right-transpose convention; (2) beta-moment diagonal identity and uniform-in-linear-phase Weyl/Abel estimate; (3) two-variable determinant identity, fixed total degree and the opposite-Kerr phase linearization; (4) unitary Gaussian antidiagonal norm, trace-class absolute tail and perturbed Legendre bounds; (5) finite resonance/equidistribution order of limits, rotation exceptions and arbitrary OUTER CENTERED Gaussian sandwiches. Check limits at r=0, theta=pi and near rational times. No displacement, general multimode, unequal Kerr powers, longer words or slice theorem is claimed.
+
+H: independently verify (1) Kato-Rellich domain D(N²), truncation-to-form energy bound and on-site locality; (2) the sign/constants of W=exp((g/4)(S-S*)) normal form, smoothing commutators at the unilateral boundary; (3) explicit compact gauge with [D,K]=B, domain preservation and compact Duhamel remainder; (4) BOTH parity revival phases i,-i for D=N²+N at pi/4; (5) extraction of the boundary coordinate without assuming its prior membership, logarithm of the essential arc, Fredholm compact/irreducibility lift; (6) thermal Fourier-null statement for B's COMPLETE Gaussian mixture algebra, Bessel coefficient and strictly positive norm gap; (7) strong Trotter applicability and why no operator-norm convergence follows. Packet B is the pinned Gaussian completion input; C/E only supply explicitly identified downstream consequences. Review H independently before accepting those consequences.
+
+Known Gaussian photon statistics/Legendre identities, Weyl sums, compact perturbation normal forms, Wannier-Stark/Bessel gauges and Trotter mathematics are not claimed new. The original ideal physical parent remains open. Finite numerical diagnostics do not prove the infinite theorems. Gemini dispatch is not authorized.
