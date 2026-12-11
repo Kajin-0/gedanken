@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-12-11T03:26:40.975654+00:00",
+  "first_science_remote_verified": "00edaf3d8270d15926e3e3a2603da5be91fd78da",
+  "first_remote_files_byte_verified": 3,
+  "iq_head": "dee97f55db539169d4513b6a0af6e0626a773b28",
+  "iq_path": "research/intrinsic-quantity-structure/CURRENT_STATE.md",
+  "iq_sha256": "e3a1c95a2a27c86c12cf847f2ae886c377b6117b6f198ef9b4b954bd181a449c",
+  "iq_access": "Current-state blob pinned. Oversized output was truncated; methodological phase-transfer summary and pinned eighth IQ evidence used. No claim of full live IQ proof audit.",
+  "active_overlap": "quantum-thermalization 24e96a3 boundary observability handoff read; no takeover; eighth source evidence pinned in RECOVERY.json",
+  "source_bodies": "retained public raw archive on VPS; remote campaign includes exact URLs/retrieval SHA receipts, not source bodies",
+  "initial_checkpoint_verified": true
+}

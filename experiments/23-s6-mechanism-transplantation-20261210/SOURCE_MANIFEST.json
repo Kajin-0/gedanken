@@ -1,0 +1,56 @@
+[
+  {
+    "name": "lledo-martinez-2111.15221v2.html",
+    "requested_url": "https://arxiv.org/html/2111.15221v2",
+    "final_url": "https://arxiv.org/html/2111.15221v2",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 254962,
+    "sha256": "c8b7f1de4e09924bb168af47cc4c9776d256af362bb7fe1c9c1f2a3bfbf7b638",
+    "retrieved_utc": "2026-12-11T03:18:16.896158+00:00"
+  },
+  {
+    "name": "gaussian-semigroup-2601.22252v1.html",
+    "requested_url": "https://arxiv.org/html/2601.22252v1",
+    "final_url": "https://arxiv.org/html/2601.22252v1",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 1993759,
+    "sha256": "987c837aebde1c73124ae257777cda4179d3b9d422bb1202b51ca16a0867136b",
+    "retrieved_utc": "2026-12-11T03:18:16.899789+00:00"
+  },
+  {
+    "name": "derezinski-1701.07297v2.html",
+    "requested_url": "https://arxiv.org/html/1701.07297v2",
+    "final_url": "https://arxiv.org/html/1701.07297v2",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 856496,
+    "sha256": "c83a77ded4a09605d71427776f213ca6cdd55eed8daa72bea94a3e0df1df08be",
+    "retrieved_utc": "2026-12-11T03:18:16.881857+00:00"
+  },
+  {
+    "name": "jones-2608.26456v1.html",
+    "requested_url": "https://arxiv.org/html/2608.26456v1",
+    "final_url": "https://arxiv.org/html/2608.26456v1",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 1967147,
+    "sha256": "c379f56def9d57d6fc9ed290fbd32d5440b2f2c8b1e4568b9acd1428b8b0e031",
+    "retrieved_utc": "2026-12-11T03:18:16.879102+00:00"
+  },
+  {
+    "name": "bosonic-completeness-2025.html",
+    "requested_url": "https://www.nature.com/articles/s41467-025-64872-3",
+    "final_url": "https://www.nature.com/articles/s41467-025-64872-3?error=cookies_not_supported&code=4ea72488-49c4-4f8d-bd96-d7ccf8eba5b8",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 408980,
+    "sha256": "12e73707959e5258129765143211f1f252ee35121f4ef460fc89efb92c2d068a",
+    "retrieved_utc": "2026-12-11T03:18:18.127649+00:00"
+  },
+  {
+    "name": "robinsonglasgow.pdf",
+    "requested_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/96220E6AD9F12AAAB80777873EEF30A4/S001708950000882Xa.pdf/div-class-title-inner-bogoliubov-automorphisms-of-the-minimal-span-class-italic-c-span-class-sup-span-span-weyl-algebra-div.pdf",
+    "final_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/96220E6AD9F12AAAB80777873EEF30A4/S001708950000882Xa.pdf/div-class-title-inner-bogoliubov-automorphisms-of-the-minimal-span-class-italic-c-span-class-sup-span-span-weyl-algebra-div.pdf",
+    "content_type": "application/pdf",
+    "bytes": 481676,
+    "sha256": "d88dff98c5ad8ef4aa73d102dbe25618d4f1c192b4cb2f2d8a0df2cafc298e8e",
+    "retrieved_utc": "2026-12-11T03:18:17.473337+00:00"
+  }
+]

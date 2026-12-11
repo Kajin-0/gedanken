@@ -1,0 +1,14 @@
+{
+  "status": "prepared_only_not_dispatched",
+  "packet": "PROOF_PACKET_B.md",
+  "sha256": "47b5d9afddbca597331899c67a44b66dcd8924d5e4bfe997ef72925d9cf266b7",
+  "proof_revision": "B",
+  "independent_review": false,
+  "formal_verification": false,
+  "maturity": 3,
+  "novelty_evidence_at_most": 2,
+  "achieved_significance": null,
+  "actual_checks": "check_gaussian_completion_stdout.json",
+  "resource": "existing authorized included inference only; no workers/install/spend",
+  "ci": "Existing workflow triggers target other tracks; no ninth proof CI was run or claimed. Commits skip CI; local deterministic receipt is not independent validation."
+}

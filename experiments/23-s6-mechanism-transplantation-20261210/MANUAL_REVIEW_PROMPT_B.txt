@@ -1,0 +1,9 @@
+Manually relayed bounded adversarial review. Do not dispatch automatically.
+
+Review ONLY the attached standalone PROOF_PACKET_B.md, revision B, SHA256 47b5d9afddbca597331899c67a44b66dcd8924d5e4bfe997ef72925d9cf266b7. You may consult legitimate cited public sources. No repository archive or private unrelated material is needed. This is a same-session candidate with unknown originality and no independent validation.
+
+Reconstruct the exact scoped result, then try to refute it. Focus on: (1) bounded Bargmann Gaussian kernels imply strict ||A||,||C||<1 even with linear terms; (2) mixed product rank formula and totality of the squeezed coherent family; (3) equal-mode one-sided inverse implies inverse, including singular B; (4) thermal scalar selection for complex oscillatory diagonals; (5) positivity, mixtures/Fubini and norm closure; (6) coherent slice closure and the type-I spatial cut reduction; (7) rational fractional-revival identity and topology of limits.
+
+Separate finite-depth full-auxiliary-return circuit theorem from the explicitly conditional finite-time paragraph and from the unresolved general polynomial-control question. Search for exact prior reduction in Gaussian semigroup/Weyl/oscillator C*-algebra and hybrid-QCA literature; a familiar ingredient alone is not the same as the whole theorem. Sohrab/Cordes 1981 is an unexamined priority lead.
+
+Return fatal / material / editorial findings with exact equation/section and a counterexample or repair where possible. Do not assign S6 from parent significance. State actual source access and whether your validation is independent. No simulation can certify the universal theorem. Do not spend, contact authors, submit, schedule, or disclose the packet onward.

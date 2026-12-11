@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-12-11T03:27:25.364204+00:00",
+  "main_baseline": "6bd31805b6caf66ddc50629edbadbdbf1fef6cb2",
+  "active_proof": "PROOF_PACKET_B.md",
+  "active_proof_sha256": "47b5d9afddbca597331899c67a44b66dcd8924d5e4bfe997ef72925d9cf266b7",
+  "files": {
+    "CURRENT_STATE.md": {
+      "bytes": 3637,
+      "sha256": "c2f6f043aa1b5cff0960d2bc59bb0b8d11f63a36c48b17f1c31a1984e40e3d18"
+    },
+    "IQ_OVERLAP_RECEIPT.json": {
+      "bytes": 1367,
+      "sha256": "879c92e70424b463b0718d982951678c3a9a754e4089b63f327c63fe1fdceca6"
+    },
+    "LITERATURE.md": {
+      "bytes": 5867,
+      "sha256": "a32bc8e9116c306c3c06876a29d4aa9af6617ded3fd11df9d68fdd5c8c72c8e8"
+    },
+    "MANUAL_REVIEW_PROMPT_B.txt": {
+      "bytes": 1737,
+      "sha256": "6f029c56a77f0cdcce760f27bdd1fce585658655a1aba49e8d4e898b0af8cc39"
+    },
+    "PROOF_PACKET_A.md": {
+      "bytes": 8505,
+      "sha256": "6baf81cc8dc51088a26925f191fe81d7dec790a04a2cc68d6c307d6a138a1d71"
+    },
+    "PROOF_PACKET_B.md": {
+      "bytes": 20877,
+      "sha256": "47b5d9afddbca597331899c67a44b66dcd8924d5e4bfe997ef72925d9cf266b7"
+    },
+    "RECOVERY.json": {
+      "bytes": 4909,
+      "sha256": "6d74a7ff952b3efbacb48bd6f2bd823b76cc4a253fe6d76ea4639add8ad9ed9e"
+    },
+    "RECOVERY_SUPPLEMENT.json": {
+      "bytes": 903,
+      "sha256": "d0d1337b3331e833dc2c6f32aed61a692439b5863b6b169b295ecbfbc31978f3"
+    },
+    "REVIEW_RECORD_B.json": {
+      "bytes": 651,
+      "sha256": "9704cd6780b324a85cb622ea9a5ebe3cc937afb455bc673ef49ae318d07d530b"
+    },
+    "SOURCE_MANIFEST.json": {
+      "bytes": 2792,
+      "sha256": "07e2f66a68a3402ab3f52c01a3d74d17394a393bc2de2f3206c3a13c4e7c8e7c"
+    },
+    "THREAD.md": {
+      "bytes": 6286,
+      "sha256": "35dcd675771b82eca755d8f6b863d5992f4833c79cc3eb788b4a95d37a62d336"
+    },
+    "check_gaussian_completion.py": {
+      "bytes": 6553,
+      "sha256": "fe31bfc6ad2ddc89ccf30140da88e91ceed2e6360f92217914442f59b1c58ec0"
+    },
+    "check_gaussian_completion_stdout.json": {
+      "bytes": 3585,
+      "sha256": "55324d73332f7c97e97e9ca1097369eca25bb849e452afa8cc0e47c224eca483"
+    }
+  }
+}

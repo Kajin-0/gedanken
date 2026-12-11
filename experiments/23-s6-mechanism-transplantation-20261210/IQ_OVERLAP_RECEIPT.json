@@ -1,0 +1,10 @@
+{
+  "head": "dee97f55db539169d4513b6a0af6e0626a773b28",
+  "path": "research/intrinsic-quantity-structure/CURRENT_STATE.md",
+  "blob_sha256": "e3a1c95a2a27c86c12cf847f2ae886c377b6117b6f198ef9b4b954bd181a449c",
+  "bounded_relevant_excerpts": [
+    "# IQ37 \u2014 exact channel expansion law for phase-covariant interconnects (2026-12-10 local date)",
+    "Conversely if every active group has n_i<=2, a finite homogeneous-output unitary extension of some isometry exists. Let s2 count active groups with n_i=2. For such a group, L_k plus L_-k is a trivial rank-two complex bundle over CP^1: determinant trivial, clutching map in SU(2) nullhomotopic (pi_1 SU(2)=0). Tensor these trivial rank-two bundles across active groups; choose k_i=a_i-b_i. The resulting trivial rank 2^s2 split bundle contains L_(a-b), up to trivial factors from n_i=1. Pull back to full B, tensor by L_b, take p copies. This constructs some continuous covariant unitary with p original input columns, q=p*2^s2 (reorder ports). Lower bound from IQ37 q>=p+s2. This existence construction need not extend an arbitrary already specified IQ37 isometry at that size. For one active two-mode group (other active groups n_i=1), exact minimum p+1 for any prescribed minimal isometry: rank-one complement C with first Chern class q c1(L_b)-p c"
+  ],
+  "use": "Overlap only; no edit or theorem extension"
+}

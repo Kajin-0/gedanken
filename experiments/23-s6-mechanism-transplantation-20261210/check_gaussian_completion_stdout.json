@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "scope": "finite algebra/analytic checks; not infinite-dimensional proof or priority validation",
+  "python": "3.13.7",
+  "numpy": "2.4.2",
+  "script_sha256": "fe31bfc6ad2ddc89ccf30140da88e91ceed2e6360f92217914442f59b1c58ec0",
+  "seed": 9122026,
+  "mixed_matrix_trials": 240,
+  "max_mixed_formula_error": 7.881459871168632e-16,
+  "minimum_real_gaussian_eigenvalue": 0.2752354350863468,
+  "rank_bound_max_excess": 0,
+  "independent_quadrature_error": 3.331391796911832e-16,
+  "thermal_formulas": [
+    {
+      "beta": 1,
+      "identity": 1.0,
+      "displacement_d1": 0.5821725756700977,
+      "rotation_theta_0.7": 0.8353641188522475,
+      "squeeze_0.8": 0.7145099751123997,
+      "shear_Q2_0.6": 0.7811470488820961,
+      "positive_filter_Q2_0.6": 0.659613953781856,
+      "vacuum_projection": 0.6321205588285577
+    },
+    {
+      "beta": 0.3,
+      "identity": 1.0,
+      "displacement_d1": 0.186532842397623,
+      "rotation_theta_0.7": 0.4020407294209615,
+      "squeeze_0.8": 0.33748360882594325,
+      "shear_Q2_0.6": 0.49075224611424045,
+      "positive_filter_Q2_0.6": 0.4458799523006613,
+      "vacuum_projection": 0.2591817793182821
+    },
+    {
+      "beta": 0.1,
+      "identity": 1.0,
+      "displacement_d1": 0.006709935286462019,
+      "rotation_theta_0.7": 0.1443490116760257,
+      "squeeze_0.8": 0.12058856580813204,
+      "shear_Q2_0.6": 0.28805697461917396,
+      "positive_filter_Q2_0.6": 0.2772435042548465,
+      "vacuum_projection": 0.09516258196404043
+    },
+    {
+      "beta": 0.03,
+      "identity": 1.0,
+      "displacement_d1": 5.770530953950848e-08,
+      "rotation_theta_0.7": 0.04370465214692949,
+      "squeeze_0.8": 0.03648719922688859,
+      "shear_Q2_0.6": 0.1580832631403092,
+      "positive_filter_Q2_0.6": 0.15616804861362066,
+      "vacuum_projection": 0.02955446645149182
+    },
+    {
+      "beta": 0.01,
+      "identity": 1.0,
+      "displacement_d1": 1.9279463709357447e-22,
+      "rotation_theta_0.7": 0.014580114672176493,
+      "squeeze_0.8": 0.01217163031091604,
+      "shear_Q2_0.6": 0.09128512781408617,
+      "positive_filter_Q2_0.6": 0.09090871525464499,
+      "vacuum_projection": 0.009950166250831947
+    },
+    {
+      "beta": 0.003,
+      "identity": 1.0,
+      "displacement_d1": 4.145071847276156e-73,
+      "rotation_theta_0.7": 0.004374440950080051,
+      "squeeze_0.8": 0.0036518044853534066,
+      "shear_Q2_0.6": 0.04999990312546502,
+      "positive_filter_Q2_0.6": 0.049937598263998934,
+      "vacuum_projection": 0.002995504496627024
+    },
+    {
+      "beta": 0.001,
+      "identity": 1.0,
+      "displacement_d1": 7.124279555580246e-218,
+      "rotation_theta_0.7": 0.0014581588986716674,
+      "squeeze_0.8": 0.0012172774053439267,
+      "shear_Q2_0.6": 0.028867507244950456,
+      "positive_filter_Q2_0.6": 0.02885549163992705,
+      "vacuum_projection": 0.0009995001666250085
+    }
+  ],
+  "swap_slice_second_singular_value": 1.3417020370433333e-17,
+  "window_router_unitary_dimension": 48,
+  "hilbert_hotel_infinite_trace_countermodel": [
+    {
+      "beta": 0.1,
+      "tau_beta_S0starS0": 1,
+      "tau_beta_S0S0star": 0.52497918747894,
+      "trace_defect": 0.47502081252106
+    },
+    {
+      "beta": 0.01,
+      "tau_beta_S0starS0": 1,
+      "tau_beta_S0S0star": 0.5024999791668749,
+      "trace_defect": 0.49750002083312506
+    },
+    {
+      "beta": 0.001,
+      "tau_beta_S0starS0": 1,
+      "tau_beta_S0S0star": 0.5002499999791666,
+      "trace_defect": 0.49975000002083336
+    }
+  ],
+  "fractional_revival_checks": 1920,
+  "max_fractional_revival_error": 8.95090418262362e-15
+}
