@@ -1,0 +1,17 @@
+MANUAL OWNER RELAY ONLY. Do not dispatch automatically.
+
+Adversarially review the exact attached packets E/F, with C as the physical pulse/disk-coordinate input. Do not research broadly or infer independent validation. Return PASS/FAIL/UNCERTAIN for each obligation, exact page/equation, a counterexample or minimally repaired statement, and which downstream claims fail. No guarantee of priority, microscopic validity or S6 significance is requested.
+
+Revision hashes:
+PROOF_PACKET_C.md: 080a538064aae26e7afb2fcaebd2faf4a6d98a0c9a8e621c48df031be0ccb823
+PROOF_PACKET_D.md: b631c3fe8425ff4d0daf2d705e0a47b719539d64eb6d901425dd130fe6ab68de
+PROOF_PACKET_E.md: 70ed3c4eb320b10d30fbfb6a257d0d402be5801434bf811efefe678797896fa2
+PROOF_PACKET_F.md: 93da5ee823afae8e85a67b5ea6e177d6ed56386b7a8414cbc1f7bf1ce6e685cd
+
+E obligations: (1) boundedness/invertibility of ordinary composition operators for kappa=1/2 and 3/2; (2) removal of projective phases using analytic multipliers and multiplicativity of Calkin polar parts; (3) concrete crossed-product faithfulness, with actual Jury ideal-intersection/amenability hypotheses; (4) Emerson-Meyer surface Euler-unit order, injection through the Toeplitz extension and finite free-module multiplicity; (5) both parity sectors, no prepared-state flag, spatial matched-swap cancellation and identity on full auxiliaries; (6) whether finite data matrix entries really lie in the physical generated algebra, conditional-control bounded norm-product lemma, and no hidden strong-to-norm step; (7) squeezed-resolvent infinite mean energy.
+
+F obligations: (1) finite analytic symbols for the PRECISE calibrated alphabet only; (2) multi-mode all-even quotient, compact-factor ideal, product-boundary faithfulness, permutations; (3) bi-order and Malcev-Neumann skew-field hypotheses; (4) the complete partial-matrix-element closure modulo the ideal, including a mode permutation across the cut; (5) exact full-algebra-return cut factorization and rectangular symbol rank; (6) fixed macro-architecture compactness/resource qualification. Check that E's positive approximation uses the SAME sufficient finite alphabet.
+
+Virili 1410.1643 is WITHDRAWN; none of its general sofic crossed-product conclusions may be imported. Generic intermode Gaussian mixing, arbitrary intermediate durations, displacements, irrational Kerr, exact finite-energy completed routers and exact finite-pulse synthesis are explicitly OUTSIDE these claims. Diagnose overreach if any is used.
+
+Finite checks validate only their stated finite matrix identities. No independent or priority clearance has occurred. Attach LITERATURE_EF.md and source manifests for primary hypotheses; do not treat missing source access as clearance.

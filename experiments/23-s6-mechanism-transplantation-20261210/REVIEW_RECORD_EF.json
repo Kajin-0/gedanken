@@ -1,0 +1,15 @@
+{
+  "status": "prepared_only_not_dispatched",
+  "packets_sha256": {
+    "PROOF_PACKET_C.md": "080a538064aae26e7afb2fcaebd2faf4a6d98a0c9a8e621c48df031be0ccb823",
+    "PROOF_PACKET_D.md": "b631c3fe8425ff4d0daf2d705e0a47b719539d64eb6d901425dd130fe6ab68de",
+    "PROOF_PACKET_E.md": "70ed3c4eb320b10d30fbfb6a257d0d402be5801434bf811efefe678797896fa2",
+    "PROOF_PACKET_F.md": "93da5ee823afae8e85a67b5ea6e177d6ed56386b7a8414cbc1f7bf1ce6e685cd"
+  },
+  "independent_review": false,
+  "ci_validated": false,
+  "maturity_reported": 3,
+  "originality_not_cleared": true,
+  "achieved_significance": null,
+  "physical_parent": "open beyond explicitly restricted finite calibrated alphabet"
+}

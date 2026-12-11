@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "scope": "finite bounded-control and exact analytic overlap checks only",
+  "seed": 23112026,
+  "numpy": "2.4.2",
+  "script_sha256": "d6ce9acfdba9b1652a9144bba875a9a99d8aac861f4a4f8f34a51b446bc17855",
+  "all_flag_identity_error": 1.4008249997209999e-15,
+  "conditional_conjugation_error": 1.1102230246251565e-16,
+  "bounded_trotter_rows": [
+    {
+      "steps": 4,
+      "all_flag_operator_norm_error": 0.36978810508708576,
+      "conservative_bound": 15.683161831128048
+    },
+    {
+      "steps": 16,
+      "all_flag_operator_norm_error": 0.09133532113862149,
+      "conservative_bound": 3.920790457782012
+    },
+    {
+      "steps": 64,
+      "all_flag_operator_norm_error": 0.022756396296483156,
+      "conservative_bound": 0.980197614445503
+    },
+    {
+      "steps": 256,
+      "all_flag_operator_norm_error": 0.005684195667099121,
+      "conservative_bound": 0.24504940361137575
+    }
+  ],
+  "squeezed_resolvent_rows": [
+    {
+      "partial_cutoff": 5,
+      "hilbert_norm_squared": 11.030639204233083,
+      "number_energy_form": 22.874298890290124,
+      "diagonal_lower_bound": 8.065323781323688
+    },
+    {
+      "partial_cutoff": 10,
+      "hilbert_norm_squared": 14.183728784155337,
+      "number_energy_form": 475.9741823208828,
+      "diagonal_lower_bound": 147.92528487068896
+    },
+    {
+      "partial_cutoff": 20,
+      "hilbert_norm_squared": 14.795413189183474,
+      "number_energy_form": 123214.84736949757,
+      "diagonal_lower_bound": 37916.803149275715
+    },
+    {
+      "partial_cutoff": 40,
+      "hilbert_norm_squared": 14.806703670266984,
+      "number_energy_form": 7946683558.065178,
+      "diagonal_lower_bound": 2445326552.9386363
+    },
+    {
+      "partial_cutoff": 80,
+      "hilbert_norm_squared": 14.80670590829864,
+      "number_energy_form": 3.3049443837540418e+19,
+      "diagonal_lower_bound": 1.0169862928865192e+19
+    }
+  ],
+  "resolvent_parameters": {
+    "r": 0.5,
+    "c": 0.8,
+    "c_exp_r": 1.3189770165601027
+  },
+  "conditional_flag_arithmetic_checks": 84
+}

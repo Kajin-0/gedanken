@@ -1,0 +1,42 @@
+[
+  {
+    "file": "boyer-rolfsen-wiest-2005.pdf",
+    "url": "https://www.numdam.org/item/10.5802/aif.2098.pdf",
+    "final_url": "https://www.numdam.org/item/10.5802/aif.2098.pdf",
+    "content_type": "application/pdf",
+    "bytes": 646871,
+    "sha256": "2edb06961950dd663113cde36f0988eabfd45ab46a6a756cc66fdb6d11089d07",
+    "retrieved_utc": "2026-12-11T13:46:33.428694+00:00",
+    "status": "primary_source"
+  },
+  {
+    "file": "ferreira-1108.3311v1.html",
+    "url": "https://arxiv.org/html/1108.3311v1",
+    "final_url": "https://arxiv.org/html/1108.3311v1",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 569430,
+    "sha256": "4435aac997dd9623568c663e81c575c87b41ae530e9ce880e2ad037e0138ccd0",
+    "retrieved_utc": "2026-12-11T13:46:32.172148+00:00",
+    "status": "primary_source"
+  },
+  {
+    "file": "virili-1410.1643-latest-withdrawn.html",
+    "url": "https://arxiv.org/abs/1410.1643",
+    "final_url": "https://arxiv.org/abs/1410.1643",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 38803,
+    "sha256": "913cdb17e753c9a7c830a87355b50339f898d4fd4413b62dd483cdbb1e98b4c8",
+    "retrieved_utc": "2026-12-11T13:46:32.143062+00:00",
+    "status": "withdrawn_do_not_import"
+  },
+  {
+    "file": "virili-1410.1643v2-withdrawn-lineage.html",
+    "url": "https://arxiv.org/html/1410.1643v2",
+    "final_url": "https://arxiv.org/html/1410.1643v2",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 1085737,
+    "sha256": "641055280907664a03a58da7b43dc5349a32219c75547222e4566c998c4fbfd7",
+    "retrieved_utc": "2026-12-11T13:46:32.168455+00:00",
+    "status": "withdrawn_do_not_import"
+  }
+]
